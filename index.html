@@ -167,11 +167,16 @@ const CATALOG=[
    {id:'fiz-h07',ders:'Fizik',c:'var(--fiz)',konu:'Hareket: konum, yer değiştirme, hız, sürat',dosya:'fiz-h07.html',dk:80},
    {id:'kim-h07',ders:'Kimya',c:'var(--kim)',konu:'Periyodik özellikler I: atom yarıçapı ve iyonlaşma enerjisi',dosya:'kim-h07.html',dk:80},
    {id:'biy-h07',ders:'Biyoloji',c:'var(--biy)',konu:'Virüsler ve biyoçeşitlilik kavramı',dosya:'biy-h07.html',dk:80}]},
- {hafta:8,baslik:'8. Hafta · Yakında',paketler:[
-   {id:'mat-h08',ders:'Matematik',c:'var(--mat)',konu:'Doğrusal denklem ve eşitsizlikler',dosya:'',dk:240},
-   {id:'fiz-h08',ders:'Fizik',c:'var(--fiz)',konu:'Düzgün doğrusal ve ivmeli hareket',dosya:'',dk:80},
-   {id:'kim-h08',ders:'Kimya',c:'var(--kim)',konu:'Periyodik özellikler II: elektron ilgisi, elektronegatiflik, metalik özellik',dosya:'',dk:80},
-   {id:'biy-h08',ders:'Biyoloji',c:'var(--biy)',konu:'Biyoçeşitliliğin önemi ve korunması',dosya:'',dk:80}]}];
+ {hafta:8,baslik:'8. Hafta · Denklem ve eşitsizlikler, ivmeli hareket, elektronegatiflik, biyoçeşitliliğin korunması',paketler:[
+   {id:'mat-h08',ders:'Matematik',c:'var(--mat)',konu:'Doğrusal denklem ve eşitsizlikler',dosya:'mat-h08.html',dk:240},
+   {id:'fiz-h08',ders:'Fizik',c:'var(--fiz)',konu:'Düzgün doğrusal ve ivmeli hareket',dosya:'fiz-h08.html',dk:80},
+   {id:'kim-h08',ders:'Kimya',c:'var(--kim)',konu:'Periyodik özellikler II: elektron ilgisi, elektronegatiflik, metalik özellik',dosya:'kim-h08.html',dk:80},
+   {id:'biy-h08',ders:'Biyoloji',c:'var(--biy)',konu:'Biyoçeşitliliğin önemi ve korunması',dosya:'biy-h08.html',dk:80}]},
+ {hafta:9,baslik:'9. Hafta · Yakında',paketler:[
+   {id:'mat-h09',ders:'Matematik',c:'var(--mat)',konu:'Mutlak değerli denklem ve eşitsizlikler',dosya:'',dk:240},
+   {id:'fiz-h09',ders:'Fizik',c:'var(--fiz)',konu:'Sürtünme kuvveti',dosya:'',dk:80},
+   {id:'kim-h09',ders:'Kimya',c:'var(--kim)',konu:'Kimyasal türler arası etkileşim ve iyonik bağ',dosya:'',dk:80},
+   {id:'biy-h09',ders:'Biyoloji',c:'var(--biy)',konu:'Canlıların temel bileşenleri: inorganik moleküller',dosya:'',dk:80}]}];
 const ALLBADGES=[['ilk-adim','İlk Adım'],['tuzak-avcisi','Tuzak Avcısı'],['dort-dortluk','Dört Dörtlük'],['seri','Seri Çalışan'],['maratoncu','Maratoncu'],['sinav-kurdu','Sınav Kurdu'],['unite-ustasi','Ünite Ustası']];
 const $=s=>document.querySelector(s);
 let S=JSON.parse(localStorage.getItem('ah9-student')||'null'), P=null, mode='login';
