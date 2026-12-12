@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kimya 9 · Ara Değerlendirme 1 (H1–4)</title>
+<style>
+:root{
+  --bg:#f5f7fb; --paper:#ffffff; --ink:#14213d; --ink2:#3d4a6b; --line:#d5dbe8;
+  --navy:#1b2f6e; --navy2:#2f4aa8; --sky:#dfe7ff; --gold:#c98a12; --gold2:#fff3d6;
+  --ok:#1f7a4d; --ok2:#dff5e9; --bad:#b3261e; --bad2:#fde4e2; --tip:#7a4d00;
+  --r:10px; --font:system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,sans-serif;
+}
+[data-theme="dark"]{
+  --bg:#0f1526; --paper:#182036; --ink:#e9edf7; --ink2:#b8c2dc; --line:#2b3654;
+  --navy:#9fb3ff; --navy2:#7d95f0; --sky:#1f2c55; --gold:#f0b642; --gold2:#3a2d0f;
+  --ok:#5ed39a; --ok2:#123524; --bad:#ff8a80; --bad2:#3d1613; --tip:#f0c98a;
+}
+[data-theme="light"]{--navy:#14532d;--navy2:#1f8a4c;--sky:#dcf3e4;--gold:#b45309;--gold2:#fff1dc}
+[data-theme="dark"]{--navy:#8ee6b0;--navy2:#3fbf75;--sky:#12331f;--gold:#f5b35a;--gold2:#3a2610}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.55;font-size:17px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+[data-motion="off"] *{animation:none!important;transition:none!important}
+
+/* üst şerit */
+.top{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff;padding:10px 14px}
+[data-theme="dark"] .top{background:#101a3d}
+.top .row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;max-width:1040px;margin:0 auto}
+.top .crumb{font-size:14px;opacity:.9;flex:1;min-width:200px}
+.top .crumb b{font-size:16px;display:block;opacity:1}
+.top button{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:20px;padding:5px 11px;font:inherit;font-size:13px;cursor:pointer}
+.top button:focus-visible,button:focus-visible,[tabindex]:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.prog{height:6px;background:rgba(255,255,255,.25);border-radius:3px;margin-top:8px;max-width:1040px;margin-left:auto;margin-right:auto;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--gold);transition:width .4s}
+
+/* sekmeler */
+nav.tabs{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:64px;z-index:19}
+nav.tabs .in{display:flex;gap:4px;overflow-x:auto;padding:8px 10px;max-width:1040px;margin:0 auto;scrollbar-width:thin}
+nav.tabs button{flex:0 0 auto;border:1px solid transparent;background:none;color:var(--ink2);padding:7px 12px;border-radius:20px;font:inherit;font-size:14px;cursor:pointer;white-space:nowrap;display:flex;gap:6px;align-items:center}
+nav.tabs button[aria-selected="true"]{background:var(--sky);color:var(--navy);border-color:var(--navy2);font-weight:600}
+nav.tabs button .n{width:20px;height:20px;border-radius:50%;background:var(--line);color:var(--ink);font-size:12px;display:inline-flex;align-items:center;justify-content:center;font-weight:600}
+nav.tabs button.done .n{background:var(--ok);color:#fff}
+
+main{max-width:1040px;margin:0 auto;padding:18px 14px 60px}
+section.tab{display:none}
+section.tab.active{display:block}
+h1{font-size:clamp(26px,5vw,38px);line-height:1.15;margin:8px 0 6px;color:var(--navy)}
+h2{font-size:clamp(22px,4vw,28px);margin:0 0 12px;color:var(--navy)}
+h3{font-size:19px;margin:26px 0 8px}
+p{margin:8px 0;max-width:72ch}
+.lead{font-size:19px;color:var(--ink2)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin:14px 0}
+.box{border-left:5px solid var(--navy2);background:var(--sky);padding:12px 14px;border-radius:0 var(--r) var(--r) 0;margin:14px 0}
+.box.def{border-color:var(--navy2)}
+.box.warn{border-color:var(--gold);background:var(--gold2)}
+.box.life{border-color:var(--ok);background:var(--ok2)}
+.box .t{font-weight:700;margin-bottom:4px}
+.formula{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;margin:10px 0;display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center}
+.formula .m{font-size:21px;font-variant-numeric:tabular-nums}
+.formula .why{font-size:14px;color:var(--ink2);max-width:36ch}
+@media(max-width:560px){.formula{grid-template-columns:1fr}}
+sup{font-size:.7em;vertical-align:.5em}
+.rad{white-space:nowrap}
+.rad::before{content:"√";font-size:1.05em}
+.rad>i{font-style:normal;border-top:1.5px solid currentColor;padding:0 2px}
+.rad.n3::before{content:"∛"} .rad.n4::before{content:"∜"}
+.rad.nx{position:relative} .rad.nx::before{content:"√"} .rad.nx>small{position:absolute;left:-2px;top:-8px;font-size:.55em}
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:.9em;margin:0 2px}
+.frac>span:first-child{border-bottom:1.5px solid currentColor;padding:0 3px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.steps li{margin:6px 0}
+.steps .why{color:var(--ink2);font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:10px 0}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:var(--sky);color:var(--navy)}
+kbd{background:var(--line);padding:1px 6px;border-radius:4px;font-size:.85em}
+
+/* etkileşim */
+.sim{background:var(--paper);border:2px solid var(--navy2);border-radius:var(--r);padding:14px;margin:16px 0}
+.sim h3{margin-top:0}
+.sim .hint{font-size:14px;color:var(--ink2);background:var(--bg);padding:8px 10px;border-radius:6px;margin-bottom:10px}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.ctrl button,.btn{background:var(--navy2);color:#fff;border:0;border-radius:8px;padding:8px 14px;font:inherit;font-size:15px;cursor:pointer;min-height:40px}
+.ctrl button.alt,.btn.alt{background:var(--paper);color:var(--navy);border:1.5px solid var(--navy2)}
+.ctrl label{display:flex;align-items:center;gap:6px;font-size:14px}
+input[type=range]{width:160px;accent-color:var(--navy2)}
+input[type=number],input[type=text]{font:inherit;padding:7px 9px;border:1.5px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);width:110px}
+.readout{font-size:18px;font-variant-numeric:tabular-nums;margin:8px 0;padding:8px 10px;background:var(--sky);border-radius:8px;display:inline-block}
+svg{max-width:100%;height:auto;display:block}
+.svgwrap{background:var(--bg);border-radius:8px;padding:6px}
+
+/* test */
+.q{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:14px;margin:12px 0}
+.q .stem{font-weight:600;margin-bottom:8px}
+.q .tag{font-size:12px;color:var(--navy);background:var(--sky);padding:2px 8px;border-radius:10px;margin-left:6px;font-weight:600}
+.opts{display:grid;gap:6px}
+.opts label{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border:1.5px solid var(--line);border-radius:8px;cursor:pointer}
+.opts label:has(input:checked){border-color:var(--navy2);background:var(--sky)}
+.q.right .opts label:has(input:checked){border-color:var(--ok);background:var(--ok2)}
+.q.wrong .opts label:has(input:checked){border-color:var(--bad);background:var(--bad2)}
+.fb{display:none;margin-top:10px;padding:10px;border-radius:8px;font-size:15px}
+.q.right .fb{display:block;background:var(--ok2);border-left:4px solid var(--ok)}
+.q.wrong .fb{display:block;background:var(--bad2);border-left:4px solid var(--bad)}
+.q.shown .fb{display:block;background:var(--sky);border-left:4px solid var(--navy2)}
+.score{font-size:20px;font-weight:700;margin:14px 0}
+.nextbtn{margin:24px 0 0;display:flex;gap:10px;flex-wrap:wrap}
+.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.summary .card{margin:0}
+.summary .card b{display:block;color:var(--navy);margin-bottom:4px}
+@media(max-width:600px){.top{position:static;padding:8px 12px}.top .crumb{font-size:12px}.top .crumb b{font-size:14px}.top button{padding:4px 9px;font-size:12px}nav.tabs{top:0}}
+footer{max-width:1040px;margin:0 auto;padding:10px 14px 40px;font-size:13px;color:var(--ink2);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.sr{position:absolute;left:-9999px}
+/* ara değerlendirme */
+.timer{font-variant-numeric:tabular-nums;font-weight:700;background:rgba(255,255,255,.18);border-radius:20px;padding:5px 12px;font-size:15px}
+.timer.low{background:var(--bad);color:#fff}
+.adcard{border:2px solid var(--gold);background:var(--gold2);border-radius:var(--r);padding:16px;margin:14px 0}
+.qmeta{font-size:12px;color:var(--ink2);margin-bottom:6px;display:flex;gap:6px;flex-wrap:wrap}
+.qmeta span{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:1px 8px}
+.q textarea{font:inherit;width:100%;min-height:110px;padding:8px 10px;border:1.5px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink)}
+.qnav{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.qnav a{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:8px;border:1.5px solid var(--line);color:var(--ink);text-decoration:none;font-size:14px;background:var(--paper)}
+.qnav a.ans{background:var(--sky);border-color:var(--navy2);color:var(--navy);font-weight:600}
+.map{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.map .card{margin:0;border-left:6px solid var(--ok)}
+.map .card.mid{border-left-color:var(--gold)}
+.map .card.bad{border-left-color:var(--bad)}
+.map .card b{display:block;color:var(--navy)}
+.hidden{display:none!important}
+</style>
+</head>
+<body data-theme="light" data-motion="on">
+
+<header class="top">
+  <div class="row">
+    <div class="crumb">Kimya · Ara Değerlendirme 1<b>Ünite 1 Etkileşim: kimya hayattır, atom modelleri, atom altı parçacıklar ve elektron dizilimi</b></div>
+    <span class="timer hidden" id="timer" role="timer" aria-live="off">--:--</span>
+    <a href="index.html" style="color:#fff;font-size:13px;text-decoration:none;border:1px solid rgba(255,255,255,.35);border-radius:20px;padding:5px 11px">← Ana sayfa</a><button id="themeBtn" aria-label="Koyu/açık tema">☾ Koyu tema</button>
+  </div>
+  <div class="prog" aria-hidden="true"><i id="progBar"></i></div>
+</header>
+
+<main>
+<div id="noLogin" class="box warn" style="display:none;margin-top:0"><div class="t">Giriş yapılmadı</div>Ara değerlendirme sonucu öğretmenine ancak giriş yaparsan ulaşır. <a href="index.html">Ana sayfadan giriş yap</a>, sonra bu sayfaya dön.</div>
+
+<section id="intro">
+  <h1>Ünite 1 Etkileşim: kimya hayattır, atom modelleri, atom altı parçacıklar ve elektron dizilimi</h1>
+  <p class="lead">Bu sınav ilk dört haftada öğrendiklerini yeni durumlarda kullanmanı ölçer: güvenlik etiketlerini ve değişimleri yorumlamak, deney sonuçlarından atom modeline akıl yürütmek, iyon ve izotoplarda tanecik sayısı bulmak, elektron dizilimlerini ve kutu diyagramlarını değerlendirmek. Sorular ezber değil gerekçe ister; bir çözümdeki hatayı bulmanı ya da bir grafiği okumanı isteyenler de var.</p>
+  <div class="adcard">
+    <div class="grid2">
+      <div><b>Kapsam</b><ul id="kapsam" style="margin:6px 0 0;padding-left:20px"></ul></div>
+      <div><b>Biçim</b><ul style="margin:6px 0 0;padding-left:20px"><li><span id="nQ"></span> soru (<span id="nMc"></span> çoktan seçmeli + <span id="nOpen"></span> açık uçlu)</li><li>Süre: <b><span id="sure"></span> dakika</b>, tek oturum</li><li>Süre bitince cevapların kendiliğinden kaydedilir</li><li>Kaydettikten sonra cevaplar kilitlenir; yalnız öğretmenin yeniden açabilir</li></ul></div>
+    </div>
+  </div>
+  <div class="box def"><div class="t">Bu sınav haftalık testlerden nasıl farklı?</div>Sorular paketlerde görmediğin bağlamlarda kavramı kullanmanı (transfer), en az iki kavramı birleştirmeni (çok adım), tablo/grafik/deney düzeneği yorumlamanı ve bir çözümdeki hatayı bulmanı ister. Puanını hemen görmezsin; kaydettiğinde hangi haftaya dönmen gerektiğini gösteren bir <b>"yeniden çalış" haritası</b> görürsün. Ayrıntılı döküm öğretmenine ve velinize gider.</div>
+  <div id="readyWarn" class="box warn hidden"><div class="t">Henüz önerilmez</div><span id="readyTxt"></span></div>
+  <div class="box warn"><div class="t">Başlamadan önce</div>Sessiz bir yer, kâğıt-kalem ve <span id="sure2"></span> dakika ayır. Hesap makinesi, not ve paketler kapalı. Sayfayı kapatırsan süre işlemeye devam eder.</div>
+  <div class="nextbtn"><button class="btn" id="startBtn">Sınavı başlat →</button></div>
+</section>
+
+<section id="exam" class="hidden">
+  <h2>Ünite 1 Etkileşim: kimya hayattır, atom modelleri, atom altı parçacıklar ve elektron dizilimi</h2>
+  <p style="color:var(--ink2)">Soruların yanıtlandığını aşağıdaki numaralardan izleyebilirsin. İşaretlemeler her seçimde bu cihaza kaydedilir.</p>
+  <div class="qnav" id="qnav" aria-label="Soru gezgini"></div>
+  <div id="quiz"></div>
+  <div class="ctrl" style="margin-top:20px"><button class="btn" id="quizCheck">Cevapları kaydet ve bitir</button></div>
+</section>
+
+<section id="after" class="hidden">
+  <h2>Cevapların kaydedildi 🔒</h2>
+  <p id="afterInfo"></p>
+  <div class="box life"><div class="t">Yeniden çalış haritası</div>Puanını öğretmenin değerlendirecek; burada yalnız hangi haftalara dönmen gerektiğini görüyorsun. Açık uçlu sorular haritaya katılmaz.</div>
+  <div class="map" id="map"></div>
+  <div class="box def" style="margin-top:16px"><div class="t">Sonraki adım</div>Kırmızı ve sarı kartlardaki haftaların <b>Özet</b> ve <b>Çözümlü</b> sekmelerini yeniden çalış; sonra o paketin <b>Kendini sına</b> sorularını cevaplarına bakarak gözden geçir.</div>
+  <div class="nextbtn"><a class="btn" href="index.html" style="text-decoration:none">Ana sayfaya dön</a><button class="btn alt" id="reviewBtn">Verdiğim cevaplara bak</button></div>
+  <div id="review" class="hidden"></div>
+</section>
+</main>
+<footer><span>Fen Lisesi 9 · Kimya · Ara Değerlendirme 1 · MEB Türkiye Yüzyılı Maarif Modeli'ne göre hazırlandı · <b>ad1.0</b></span></footer>
+<script>
+(function(){
+"use strict";
+const S=JSON.parse(localStorage.getItem('ah9-student')||'null');
+const PAKET='kim-ad1', HAFTA=4, SURE=40, DERS='Kimya';
+const BASEKEY='ah9-kim-ad1';
+const KEY=BASEKEY+(S?'-'+S.id:'');
+let WEBHOOK=localStorage.getItem('ah9-webhook')||'https://script.google.com/macros/s/AKfycbw8VTyagXZXHCfXm4SAO73OP6yTJWAshco_J7Yhiptx7QrNQC-NFwAMXmG-ELhO2PLpuQ/exec';
+const STUDENT='Öğrenci', PACKAGE='Kimya 9 · Ara Değerlendirme 1 · H1–4';
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+/* kapsam: [{h, konu, dosya, key}] */
+const KAPSAM=[{"h": 1, "konu": "Kimya hayattır · güvenlik", "dosya": "kim-h01.html", "key": "ah9-kim-h01"}, {"h": 2, "konu": "Atom teorileri I", "dosya": "kim-h02.html", "key": "ah9-kim-h02"}, {"h": 3, "konu": "Atom teorileri II, atom altı parçacıklar", "dosya": "kim-h03.html", "key": "ah9-kim-h03"}, {"h": 4, "konu": "Orbitaller ve elektron dizilimi", "dosya": "kim-h04.html", "key": "ah9-kim-h04"}];
+const QUIZ=[{"tag": "bağlam", "s": "Bir öğrenci evde, mutfak ve banyo dolaplarındaki dört ürünün etiketini inceleyip aşağıdaki tabloyu hazırlıyor.<table style=\"font-weight:400;font-size:15px\"><tr><th>Ürün</th><th>Etiketteki piktogram</th><th>Etiketteki uyarı</th></tr><tr><td>A · Kolonya</td><td>Alev</td><td>Isı, kıvılcım ve açık alevden uzak tutunuz.</td></tr><tr><td>B · Lavabo açıcı</td><td>Aşındırıcı (dökülen sıvının yaktığı el ve metal)</td><td>Ciltte ciddi yanıklara ve göz hasarına yol açar.</td></tr><tr><td>C · Piknik tüpü</td><td>Basınçlı gaz (gaz silindiri)</td><td>Isınırsa patlayabilir.</td></tr><tr><td>D · Fare zehri</td><td>Ünlem işareti</td><td>Yutulması hâlinde öldürücüdür.</td></tr></table>Hangi ürünün etiketinde piktogram ile uyarı birbiriyle <b>uyuşmuyor</b>?", "o": ["D; \"yutulması hâlinde öldürücü\" akut zehirliliktir ve kuru kafa piktogramıyla gösterilir", "A; kolonya bitkisel kaynaklı olduğu için piktogram taşımaz", "B; aşındırıcı piktogramı yalnız metalleri aşındıran ürünlerde kullanılır, cilt yanığı ünlemle gösterilir", "C; basınçlı gaz için ayrı bir piktogram yoktur, tüpün üzerinde yalnız alev bulunur"], "a": 0, "h": 1, "lvl": "temel", "tip": "yorumlama", "e": "Ünlem işareti tahriş/orta düzey zararı, kuru kafa ise az miktarı bile öldürebilen akut zehirliliği gösterir; D satırında uyarı kuru kafa gerektirir. A çeldiricisi \"doğal = güvenli\" yanılgısıdır (kolonya alkol içerir, yanıcıdır). B: aşındırıcı piktogramı hem deriyi hem metali yakan maddeler içindir. C: basınçlı gaz (gaz silindiri) ayrı bir GHS piktogramıdır."}, {"s": "Bir öğrencinin defterindeki deney → sonuç eşleştirmesi şöyledir:<br>I. Katot ışınları elektrik alanda (+) levhaya doğru sapar → ışını oluşturan tanecikler negatif yüklüdür.<br>II. Altın yapraktan alfa parçacıklarının çoğu sapmadan geçer → atomun merkezinde yoğun bir çekirdek vardır.<br>III. Katot metali değiştirildiğinde e/m oranı aynı kalır → elektron bütün atomların ortak parçasıdır.<br>Hangi eşleştirme hatalıdır ve doğrusu nedir?", "o": ["II; sapmadan geçiş atomun büyük kısmının boşluk olduğunu gösterir, çekirdek sonucu geri seken parçacıklardan çıkarılır", "I; (+) levhaya doğru sapan tanecikler pozitif yüklü olmalıdır", "III; e/m oranının değişmemesi kullanılan metallerin aynı element olduğunu gösterir", "Hiçbiri; üç eşleştirme de doğrudur"], "a": 0, "h": 2, "lvl": "temel", "tip": "hata bulma", "e": "Boşluk sonucu sapmadan geçenlerden, çekirdek sonucu (az sayıdaki) geri sekenlerden çıkar; II bu ikisini karıştırır (H2 sık yapılan hata). I çeldiricisi \"aynı yük çeker\" yanılgısıdır: zıt yükler çeker. III çeldiricisi e/m'yi metale özgü sanmaktır; farklı metallerde aynı e/m çıkması tam tersine evrensel bir parçacığı gösterir."}, {"tag": "bağlam", "s": "<b>Bilgi:</b> İyotlu sofra tuzuna iyot, iyodür iyonu (I⁻) içeren bir tuz olarak eklenir; bu iyot <sup>127</sup>I izotopudur. Bazı tiroit tedavilerinde ise radyoaktif <sup>131</sup>I kullanılır. İyotun atom numarası 53'tür.<br><sup>127</sup><sub>53</sub>I⁻ iyonu ile <sup>131</sup><sub>53</sub>I atomu karşılaştırıldığında hangisi doğrudur?", "o": ["Proton sayıları aynı; nötron sayıları da elektron sayıları da farklıdır", "Proton ve elektron sayıları aynı; yalnız nötron sayıları farklıdır", "Nötron sayıları aynı; proton ve elektron sayıları farklıdır", "Proton sayıları farklıdır; çünkü I⁻ iyonunda bir proton fazladır"], "a": 0, "h": 3, "lvl": "temel", "tip": "çok adım", "e": "¹²⁷I⁻: 53 p, 127 − 53 = 74 n, 53 + 1 = 54 e. ¹³¹I: 53 p, 78 n, 53 e. İkisi aynı elementtir (izotop çekirdekler) ama biri iyon olduğu için elektron sayısı da farklıdır. B çeldiricisi \"izotoplarda yalnız nötron farklıdır\" ezberini iyon yükünü hesaba katmadan uygulamaktır. C izotop/izoton karışıklığıdır (74 ≠ 78). D yükü protona uygulamaktır: yük yalnız elektron sayısını değiştirir."}, {"tag": "bağlam", "s": "Bir öğrencinin mutfakta gözlediği beş olay:<br>I. Kireçlenmiş çaydanlığa sirke konunca köpürerek gaz çıkması<br>II. Tavada ısıtılan toz şekerin kahverengi, farklı tatta bir karamele dönüşmesi<br>III. Tuzlu suyun kaynatılıp suyu bitince tencerenin dibinde tuz kalması<br>IV. Mayalanan sütün yoğurda dönüşmesi<br>V. Tereyağının sıcak tavada erimesi<br>Hangilerinde <b>yeni madde oluşmuştur</b>?", "o": ["I, II ve IV", "I, II, III ve IV", "Yalnız I ve IV", "II, IV ve V"], "a": 0, "h": 1, "lvl": "orta", "tip": "transfer", "e": "I: kireç (kalsiyum karbonat) sirkeyle tepkimeye girer, CO₂ gazı çıkar. II: karamelleşmede şeker molekülleri parçalanıp yeni maddeler oluşur (renk, tat, koku değişir; soğuyunca şekere dönmez). IV: bakteriler laktozu laktik aside çevirir. III ve V fizikseldir: tuz suyun içinde zaten vardı (çözünme/buharlaşma geri dönüşlüdür), tereyağı yalnız hâl değiştirir. \"I, II, III ve IV\" çözünme/buharlaştırmayı kimyasal sanmaktır (H1 sık yapılan hata); \"Yalnız I ve IV\" karamelleşmeyi erime sanmaktır; \"II, IV ve V\" erimeyi kimyasal değişim sanmaktır."}, {"s": "Bir öğrencinin laboratuvarda sülfürik asidi seyreltme planı:<br>1) Gözlük, önlük ve eldiven takar.<br>2) Bir behere 20 mL derişik sülfürik asit koyar.<br>3) Asidin üzerine 180 mL suyu bir defada döker.<br>4) Isınan karışımı cam bagetle karıştırıp soğumaya bırakır.<br>5) Oluşan buharın kokusunu anlamak için kabın ağzına eğilip derin nefes alır.<br>6) Artan çözeltiyi lavaboya değil atık kabına döker.<br>Plandaki <b>hatalı</b> adımlar hangileridir?", "o": ["3 ve 5", "Yalnız 3", "Yalnız 5", "3, 5 ve 6"], "a": 0, "h": 1, "lvl": "orta", "tip": "hata bulma", "e": "3: seyrelme çok ısı verir; su aside dökülürse az su anında kaynar ve asit sıçrar. Doğrusu önce suyu koymak, asidi yavaşça ve karıştırarak suya eklemektir. 5: buhar doğrudan içe çekilmez; koku, elle yelpazelenerek ve uzaktan alınır. \"Yalnız 3\" koklama kuralını, \"Yalnız 5\" sıra kuralını (H1 sık yapılan hata: suyu aside eklemek) gözden kaçırır. 6 doğru bir uygulamadır; atık kabını hata sanmak kuralı tersinden okumaktır."}, {"s": "Aşağıdaki katot ışını tüpünde levhalar arasına elektrik alanı uygulanınca ışın P levhasına doğru sapıyor.<svg viewBox=\"0 0 360 180\" role=\"img\" aria-label=\"Katot ışını tüpü: ışın P levhasına doğru sapıyor\" style=\"max-width:420px;margin:8px 0\"><rect x=\"8\" y=\"40\" width=\"344\" height=\"100\" rx=\"46\" fill=\"none\" stroke=\"var(--ink2)\" stroke-width=\"2\"/><rect x=\"30\" y=\"68\" width=\"10\" height=\"44\" fill=\"var(--ink2)\"/><text x=\"35\" y=\"160\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--ink)\">Katot (−)</text><rect x=\"92\" y=\"60\" width=\"8\" height=\"24\" fill=\"var(--ink2)\"/><rect x=\"92\" y=\"96\" width=\"8\" height=\"24\" fill=\"var(--ink2)\"/><text x=\"96\" y=\"160\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--ink)\">Anot (+)</text><rect x=\"160\" y=\"52\" width=\"90\" height=\"7\" fill=\"var(--navy2)\"/><text x=\"205\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"var(--ink)\">P</text><rect x=\"160\" y=\"121\" width=\"90\" height=\"7\" fill=\"var(--navy2)\"/><text x=\"205\" y=\"146\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"var(--ink)\">R</text><rect x=\"326\" y=\"58\" width=\"6\" height=\"64\" fill=\"var(--ink2)\"/><text x=\"300\" y=\"20\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--ink)\">Floresan ekran</text><line x1=\"312\" y1=\"24\" x2=\"327\" y2=\"56\" stroke=\"var(--ink2)\"/><path d=\"M40 90 L160 90 Q215 90 250 74 L326 66\" fill=\"none\" stroke=\"var(--gold)\" stroke-width=\"3\" stroke-dasharray=\"7 4\"/><circle cx=\"326\" cy=\"66\" r=\"5\" fill=\"var(--gold)\"/><text x=\"130\" y=\"84\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--ink2)\">ışın</text></svg>Buna göre:<br>I. P levhası (+) yüklüdür.<br>II. Katot metali değiştirilirse ışın R levhasına doğru sapar.<br>III. Levhalar yüksüz bırakılıp tüpün yanına güçlü bir mıknatıs getirilirse ışın yine sapar.<br>yargılarından hangileri doğrudur?", "o": ["I ve III", "Yalnız I", "I ve II", "Yalnız III"], "a": 0, "h": 2, "lvl": "orta", "tip": "yorumlama", "e": "Işın negatif yüklü taneciklerden (elektron) oluşur; zıt yükler çektiği için P (+) yüklüdür (I doğru). Elektron bütün atomlarda aynıdır; metal değişince sapma yönü değişmez (II yanlış; ışını metale özgü sanmak). Yüklü tanecikler manyetik alanda da sapar (III doğru; Thomson iki alanı birlikte kullandı). \"Yalnız I\" manyetik alanın etkisini, \"Yalnız III\" zıt yük çekimini (\"aynı yük çeker\" yanılgısıyla P'yi negatif sanmak) kaçırır."}, {"s": "Karanlık bir depoda göremediğin bir düzeneğin yapısını anlamak için depoya doğru, aynı hızla 1000 küçük çelik bilye fırlatıyorsun. Sayaçlar şunu gösteriyor: 996 bilye doğrultusunu değiştirmeden geçiyor, 3 bilye biraz sapıyor, 1 bilye geldiği yöne geri dönüyor.<br>Bu sonucu en iyi açıklayan düzenek hangisidir?", "o": ["Geniş boş bir alanda seyrek dağılmış, çok küçük ama ağır ve sert birkaç engel", "Depoyu baştan başa dolduran, bilyeleri hafifçe yavaşlatan ince bir köpük", "Deponun ortasında, girişin büyük kısmını kapatan büyük bir engel", "Havada asılı, bilyelerden binlerce kat hafif çok sayıda toz zerresi"], "a": 0, "h": 2, "lvl": "orta", "tip": "transfer", "e": "Bu, Rutherford'un akıl yürütmesidir: geçenlerin çokluğu → çoğunlukla boşluk; geri dönüşün varlığı → küçük, ağır, sert bir merkez; azlığı → merkez çok küçük. Köpük, Thomson modelinin karşılığıdır (yayılmış zayıf engel geri döndüremez). Büyük engel \"çekirdek büyüktür\" yanılgısıdır; o zaman bilyelerin çoğu geri dönerdi (H2 sık yapılan hata). Hafif toz zerreleri elektronların karşılığıdır; hafif tanecik ağır bir bilyeyi geri döndüremez."}, {"s": "Y³⁻ iyonunun elektron sayısı <sup>40</sup><sub>20</sub>Ca²⁺ iyonunun elektron sayısına eşittir. Y atomunun çekirdeğinde nötron sayısı proton sayısından 1 fazladır.<br>Y'nin kütle numarası kaçtır?", "o": ["31", "43", "37", "34"], "a": 0, "h": 3, "lvl": "orta", "tip": "çok adım", "e": "Ca²⁺: 20 − 2 = 18 elektron. Y³⁻ 3 elektron almış: Z = 18 − 3 = 15. n = 15 + 1 = 16 → A = 15 + 16 = 31. 43: yükü ters yönde uygulamak (Z = 18 + 3 = 21, n = 22). 37: elektron sayısını proton sayısı sanmak (Z = 18, n = 19). 34: kütle numarasını elektron + nötron diye toplamak (18 + 16). Ca'nın kütle numarası (40) yalnız çeldiricidir; elektron sayısı için gerekmez."}, {"s": "Bir öğrencinin ₁₆S atomu ve S²⁻ iyonu için çözümü:<br>1) ₁₆S: 1s² 2s² 2p⁶ 3s² 3p⁴<br>2) 3p kutuları: [↑↓] [↑] [↑] → 2 eşleşmemiş elektron<br>3) Değerlik elektronu sayısı = son alt kabuktaki elektronlar = 4<br>4) S²⁻ oluşurken iki elektron 3p'den ayrılır: 1s² 2s² 2p⁶ 3s² 3p²<br>Hangi adımlar hatalıdır?", "o": ["3 ve 4", "Yalnız 4", "2 ve 4", "Yalnız 3"], "a": 0, "h": 4, "lvl": "orta", "tip": "hata bulma", "e": "1 doğru (2 + 2 + 6 + 2 + 4 = 16). 2 doğru: Hund'a göre dört elektron üç kutuya önce tek tek, sonra bir kutuda eşleşir → 2 eşleşmemiş. 3 yanlış: değerlik, en dış katmandaki (n = 3) tüm elektronlardır: 3s² + 3p⁴ = 6 (H4 sık yapılan hata). 4 yanlış: \"2−\" iki elektron <b>aldı</b> demektir; S²⁻ 18 elektronludur: 1s² 2s² 2p⁶ 3s² 3p⁶ (Ar ile izoelektronik). \"2 ve 4\" Hund kuralını yanlış uygulamaktır; \"Yalnız 4\" değerliği son alt kabukla karıştırır; \"Yalnız 3\" anyonda elektron çıkarılır sanmaktır."}, {"s": "Varsayımsal bir X atomunun enerji seviyeleri aşağıda verilmiştir. Temel hâldeki (n = 1) X atomlarından oluşan bir gaz yalnız 8,0 eV enerjili fotonlarla aydınlatılıyor.<svg viewBox=\"0 0 360 215\" role=\"img\" aria-label=\"Varsayımsal X atomunun enerji seviyeleri\" style=\"max-width:420px;margin:8px 0\"><line x1=\"120\" y1=\"194.0\" x2=\"300\" y2=\"194.0\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"112\" y=\"199.0\" text-anchor=\"end\" font-size=\"14\" fill=\"var(--ink)\">n = 1  ·  −10,0 eV</text><line x1=\"120\" y1=\"105.1\" x2=\"300\" y2=\"105.1\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"112\" y=\"110.1\" text-anchor=\"end\" font-size=\"14\" fill=\"var(--ink)\">n = 2  ·  −5,0 eV</text><line x1=\"120\" y1=\"51.8\" x2=\"300\" y2=\"51.8\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"112\" y=\"56.8\" text-anchor=\"end\" font-size=\"14\" fill=\"var(--ink)\">n = 3  ·  −2,0 eV</text><line x1=\"120\" y1=\"34.0\" x2=\"300\" y2=\"34.0\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"112\" y=\"39.0\" text-anchor=\"end\" font-size=\"14\" fill=\"var(--ink)\">n = 4  ·  −1,0 eV</text><line x1=\"200\" y1=\"191.0\" x2=\"200\" y2=\"64.8\" stroke=\"var(--gold)\" stroke-width=\"3\"/><path d=\"M193 66.8 L200 54.8 L207 66.8 z\" fill=\"var(--gold)\"/><text x=\"210\" y=\"127.9\" font-size=\"13\" fill=\"var(--ink)\">8,0 eV foton soğruluyor</text><text x=\"300\" y=\"16\" text-anchor=\"end\" font-size=\"12\" fill=\"var(--ink2)\">enerji ↑</text></svg>Aydınlatma sırasında ve sonrasında bu gazın <b>yayımlayabileceği</b> fotonların enerjileri hangileridir?", "o": ["8,0 eV, 5,0 eV ve 3,0 eV", "Yalnız 8,0 eV", "1,0 eV, 3,0 eV, 4,0 eV, 5,0 eV, 8,0 eV ve 9,0 eV", "Hiç foton yayımlanmaz; 8,0 eV hiçbir seviyenin enerjisine eşit olmadığı için soğrulamaz"], "a": 0, "h": 3, "lvl": "fen", "tip": "yorumlama", "e": "Soğurulan foton enerjisi iki seviye arasındaki farka eşit olmalıdır: −2,0 − (−10,0) = 8,0 eV → yalnız n = 1 → 3 uyarılması olur (n = 4 için 9,0 eV gerekirdi). n = 3'teki elektron doğrudan 1'e (8,0 eV) ya da basamaklı 3 → 2 (3,0 eV) ve 2 → 1 (5,0 eV) inebilir. \"Yalnız 8,0 eV\" basamaklı dönüşü unutur. Altı enerjilik seçenek uyarılmamış n = 4 seviyesini de sayar. Son seçenek seviye enerjisini seviye farkıyla karıştırır (H3 sık yapılan hata: soğurma/yayımlama ve enerji farkı)."}, {"s": "Aşağıda dört taneciğin 4s ve 3d kutu diyagramları verilmiştir.<svg viewBox=\"0 0 340 222\" role=\"img\" aria-label=\"Dört taneciğin 4s ve 3d kutu diyagramı\" style=\"max-width:420px;margin:8px 0\"><text x=\"104\" y=\"16\" text-anchor=\"middle\" font-size=\"13\" fill=\"var(--ink2)\">4s</text><text x=\"232\" y=\"16\" text-anchor=\"middle\" font-size=\"13\" fill=\"var(--ink2)\">3d</text><text x=\"4\" y=\"50\" font-size=\"15\" font-weight=\"700\" fill=\"var(--ink)\">I.</text><text x=\"34\" y=\"50\" font-size=\"15\" fill=\"var(--ink)\">₂₂Ti</text><rect x=\"88\" y=\"28\" width=\"32\" height=\"32\" fill=\"var(--paper)\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><text x=\"104\" y=\"51\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"var(--navy2)\">↑↓</text><rect x=\"150\" y=\"28\" width=\"32\" height=\"32\" fill=\"var(--paper)\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><text x=\"166\" y=\"51\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"var(--navy2)\">↑</text><rect x=\"183\" y=\"28\" width=\"32\" height=\"32\" fill=\"var(--paper)\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><text x=\"199\" y=\"51\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"var(--navy2)\">↑</text><rect x=\"216\" y=\"28\" width=\"32\" height=\"32\" fill=\"var(--paper)\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><rect x=\"249\" y=\"28\" width=\"32\" height=\"32\" fill=\"var(--paper)\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><rect x=\"282\" y=\"28\" width=\"32\" height=\"32\" fill=\"var(--paper)\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><text x=\"4\" y=\"96\" font-size=\"15\" font-weight=\"700\" fill=\"var(--ink)\">II.</text><text x=\"34\" y=\"96\" font-size=\"15\" fill=\"var(--ink)\">₂₇Co²⁺</text><rect x=\"88\" y=\"74\" width=\"32\" height=\"32\" fill=\"var(--paper)\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><rect x=\"150\" y=\"74\" width=\"32\" height=\"32\" fill=\"var(--paper)\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><text x=\"166\" y=\"97\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"var(--navy2)\">↑↓</text><rect x=\"183\" y=\"74\" width=\"32\" height=\"32\" fill=\"var(--paper)\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><text x=\"199\" y=\"97\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"var(--navy2)\">↑↓</text><rect x=\"216\" y=\"74\" width=\"32\" height=\"32\" fill=\"var(--paper)\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><text x=\"232\" y=\"97\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"var(--navy2)\">↑</text><rect x=\"249\" y=\"74\" width=\"32\" height=\"32\" fill=\"var(--paper)\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><text x=\"265\" y=\"97\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"var(--navy2)\">↑</text><rect x=\"282\" y=\"74\" width=\"32\" height=\"32\" fill=\"var(--paper)\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><text x=\"298\" y=\"97\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"var(--navy2)\">↑</text><text x=\"4\" y=\"142\" font-size=\"15\" font-weight=\"700\" fill=\"var(--ink)\">III.</text><text x=\"34\" y=\"142\" font-size=\"15\" fill=\"var(--ink)\">₂₄Cr</text><rect x=\"88\" y=\"120\" width=\"32\" height=\"32\" fill=\"var(--paper)\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><text x=\"104\" y=\"143\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"var(--navy2)\">↑↓</text><rect x=\"150\" y=\"120\" width=\"32\" height=\"32\" fill=\"var(--paper)\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><text x=\"166\" y=\"143\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"var(--navy2)\">↑</text><rect x=\"183\" y=\"120\" width=\"32\" height=\"32\" fill=\"var(--paper)\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><text x=\"199\" y=\"143\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"var(--navy2)\">↑</text><rect x=\"216\" y=\"120\" width=\"32\" height=\"32\" fill=\"var(--paper)\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><text x=\"232\" y=\"143\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"var(--navy2)\">↑</text><rect x=\"249\" y=\"120\" width=\"32\" height=\"32\" fill=\"var(--paper)\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><text x=\"265\" y=\"143\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"var(--navy2)\">↑</text><rect x=\"282\" y=\"120\" width=\"32\" height=\"32\" fill=\"var(--paper)\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><text x=\"4\" y=\"188\" font-size=\"15\" font-weight=\"700\" fill=\"var(--ink)\">IV.</text><text x=\"34\" y=\"188\" font-size=\"15\" fill=\"var(--ink)\">₂₈Ni</text><rect x=\"88\" y=\"166\" width=\"32\" height=\"32\" fill=\"var(--paper)\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><text x=\"104\" y=\"189\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"var(--navy2)\">↑↓</text><rect x=\"150\" y=\"166\" width=\"32\" height=\"32\" fill=\"var(--paper)\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><text x=\"166\" y=\"189\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"var(--navy2)\">↑↓</text><rect x=\"183\" y=\"166\" width=\"32\" height=\"32\" fill=\"var(--paper)\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><text x=\"199\" y=\"189\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"var(--navy2)\">↑↓</text><rect x=\"216\" y=\"166\" width=\"32\" height=\"32\" fill=\"var(--paper)\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><text x=\"232\" y=\"189\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"var(--navy2)\">↑↓</text><rect x=\"249\" y=\"166\" width=\"32\" height=\"32\" fill=\"var(--paper)\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><text x=\"265\" y=\"189\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"var(--navy2)\">↑↓</text><rect x=\"282\" y=\"166\" width=\"32\" height=\"32\" fill=\"var(--paper)\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><text x=\"4\" y=\"218\" font-size=\"11.5\" fill=\"var(--ink2)\">Her satırda 4s ve 3d kutuları; [Ar] iç kısmı çizilmedi.</text></svg>Hangileri taneciğin <b>temel hâl</b> dizilimini doğru gösterir?", "o": ["I ve II", "I, II ve III", "I, II ve IV", "I ve III"], "a": 0, "h": 4, "lvl": "fen", "tip": "yorumlama", "e": "I. Ti: [Ar] 4s² 3d²; iki 3d elektronu ayrı kutularda, aynı yönde ✓. II. Co: [Ar] 4s² 3d⁷ → Co²⁺: elektronlar önce en dış katmandan (4s) ayrılır → [Ar] 3d⁷: [↑↓][↑↓][↑][↑][↑] ✓. III. Cr bir istisnadır: [Ar] 4s¹ 3d⁵ (iki alt kabuk da yarı dolu); çizilen 4s² 3d⁴ Aufbau beklentisidir ✗. IV. Ni: [Ar] 4s² 3d⁸ sayısı doğru ama boş kutu varken eşleşme yapılmış; doğrusu [↑↓][↑↓][↑↓][↑][↑] (Hund) ✗. \"I, II ve III\" Cr istisnasını, \"I, II ve IV\" Hund ihlalini kaçırır; \"I ve III\" katyonda elektronu 3d'den çıkarıp Co²⁺ için 4s² 3d⁵ bekleyen \"son giren ilk çıkar\" hatasıdır."}, {"tag": "bağlam", "s": "<b>Bilgi:</b> Boya sanayisinde beyaz pigment olarak kullanılan titanyum dioksitte (TiO₂) titanyum Ti⁴⁺ iyonu hâlindedir ve toz beyazdır. Ti³⁺ iyonu içeren sulu çözeltiler ise mor renklidir. d alt kabuğu kısmen dolu olan iyonlar genellikle görünür ışığın bir kısmını soğurur ve renkli görünür; d alt kabuğu boş ya da tam dolu olan iyonların bileşikleri genellikle beyaz ya da renksizdir.<br>₂₂Ti için bu gözlemleri dizilimlerle en iyi açıklayan ifade hangisidir?", "o": ["Ti³⁺: [Ar] 3d¹; 3d kısmen dolu olduğu için renkli. Ti⁴⁺: [Ar]; 3d boş olduğu için beyaz", "Ti³⁺: [Ar] 4s¹; elektronlar önce 3d'den ayrıldığı için 3d boştur, renk 4s elektronundan gelir", "Ti³⁺ ile Ti⁴⁺'nın proton sayıları farklı olduğu için çekirdekleri farklı renkte ışık yayar", "Ti³⁺: [Ar] 3d¹; 3d yarı dolu ve küresel simetrik olduğu için renkli. Ti⁴⁺ küresel simetrik olmadığı için beyaz"], "a": 0, "h": 4, "lvl": "fen", "tip": "çok adım", "e": "Ti: [Ar] 4s² 3d². Katyonda elektronlar önce 4s'den ayrılır: Ti²⁺ [Ar] 3d², Ti³⁺ [Ar] 3d¹ (1 eşleşmemiş, kısmen dolu → renkli), Ti⁴⁺ [Ar] (Ar ile izoelektronik, d elektronu yok → beyaz). B çeldiricisi \"son giren ilk çıkar\" hatasıdır (H4). C yükü protona uygulamaktır (H3): iyonlaşma proton sayısını değiştirmez. D yarı dolu tanımını karıştırır: 3d¹ yarı dolu değildir (yarı dolu 3d⁵); [Ar] dizilimi ise tüm alt kabukları dolu olduğu için küresel simetriktir."}, {"s": "Başka bir evrende Pauli ilkesinin \"bir orbitalde en çok <b>üç</b> elektron bulunabilir\" biçiminde olduğunu düşün. Alt kabuklardaki orbital sayıları (s: 1, p: 3, d: 5) ve Aufbau doldurma sırası bizim evrenimizdekiyle aynıdır.<br>Bu evrende 1. ve 2. katmanları tamamen dolu, 3. katmanı boş olan atomun atom numarası kaç olurdu?", "o": ["15", "10", "12", "9"], "a": 0, "h": 4, "lvl": "fen", "tip": "transfer", "e": "Kapasite = orbital sayısı × 3: 1s³ (3) + 2s³ (3) + 2p⁹ (9) = 15. 10, kuralı değiştirmeden bizim evrenimizdeki neonu yazmaktır. 12, yalnız 2. katmanın kapasitesini (3 + 9) alıp 1. katmanı unutmaktır. 9, p alt kabuğunun orbital sayısını (3) elektron kapasitesi sanmaktır (3 + 3 + 3; H4 testindeki \"3p kaç elektron alır\" yanılgısının uzantısı)."}, {"open": true, "tag": "bağlam", "s": "Kocaeli'de bir fabrikanın bacasından alınan gaz numunesi alevde ısıtılıyor ve yaydığı ışık bir spektroskopla inceleniyor. Aşağıda A, B ve C elementlerinin çizgi spektrumları ile numunenin spektrumu verilmiştir.<svg viewBox=\"0 0 360 212\" role=\"img\" aria-label=\"A, B, C elementlerinin ve numunenin çizgi spektrumları\" style=\"max-width:440px;margin:8px 0\"><text x=\"54\" y=\"31\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"var(--ink)\">A</text><rect x=\"60\" y=\"12\" width=\"280\" height=\"28\" fill=\"#0b0b12\" stroke=\"var(--line)\"/><line x1=\"106.7\" y1=\"14\" x2=\"106.7\" y2=\"38\" stroke=\"#0033ff\" stroke-width=\"3.5\"/><line x1=\"237.3\" y1=\"14\" x2=\"237.3\" y2=\"38\" stroke=\"#ffd700\" stroke-width=\"3.5\"/><text x=\"54\" y=\"71\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"var(--ink)\">B</text><rect x=\"60\" y=\"52\" width=\"280\" height=\"28\" fill=\"#0b0b12\" stroke=\"var(--line)\"/><line x1=\"78.7\" y1=\"54\" x2=\"78.7\" y2=\"78\" stroke=\"#7f00ff\" stroke-width=\"3.5\"/><line x1=\"172.0\" y1=\"54\" x2=\"172.0\" y2=\"78\" stroke=\"#24ff00\" stroke-width=\"3.5\"/><line x1=\"293.3\" y1=\"54\" x2=\"293.3\" y2=\"78\" stroke=\"#ff0000\" stroke-width=\"3.5\"/><text x=\"54\" y=\"111\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"var(--ink)\">C</text><rect x=\"60\" y=\"92\" width=\"280\" height=\"28\" fill=\"#0b0b12\" stroke=\"var(--line)\"/><line x1=\"134.7\" y1=\"94\" x2=\"134.7\" y2=\"118\" stroke=\"#00ccff\" stroke-width=\"3.5\"/><line x1=\"256.0\" y1=\"94\" x2=\"256.0\" y2=\"118\" stroke=\"#ff8900\" stroke-width=\"3.5\"/><line x1=\"330.7\" y1=\"94\" x2=\"330.7\" y2=\"118\" stroke=\"#ff0000\" stroke-width=\"3.5\"/><text x=\"54\" y=\"151\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"var(--ink)\">Numune</text><rect x=\"60\" y=\"132\" width=\"280\" height=\"28\" fill=\"#0b0b12\" stroke=\"var(--line)\"/><line x1=\"106.7\" y1=\"134\" x2=\"106.7\" y2=\"158\" stroke=\"#0033ff\" stroke-width=\"3.5\"/><line x1=\"134.7\" y1=\"134\" x2=\"134.7\" y2=\"158\" stroke=\"#00ccff\" stroke-width=\"3.5\"/><line x1=\"237.3\" y1=\"134\" x2=\"237.3\" y2=\"158\" stroke=\"#ffd700\" stroke-width=\"3.5\"/><line x1=\"256.0\" y1=\"134\" x2=\"256.0\" y2=\"158\" stroke=\"#ff8900\" stroke-width=\"3.5\"/><line x1=\"330.7\" y1=\"134\" x2=\"330.7\" y2=\"158\" stroke=\"#ff0000\" stroke-width=\"3.5\"/><line x1=\"60.0\" y1=\"172\" x2=\"60.0\" y2=\"177\" stroke=\"var(--ink2)\"/><text x=\"60.0\" y=\"191\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--ink2)\">400</text><line x1=\"153.3\" y1=\"172\" x2=\"153.3\" y2=\"177\" stroke=\"var(--ink2)\"/><text x=\"153.3\" y=\"191\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--ink2)\">500</text><line x1=\"246.7\" y1=\"172\" x2=\"246.7\" y2=\"177\" stroke=\"var(--ink2)\"/><text x=\"246.7\" y=\"191\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--ink2)\">600</text><line x1=\"340.0\" y1=\"172\" x2=\"340.0\" y2=\"177\" stroke=\"var(--ink2)\"/><text x=\"340.0\" y=\"191\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--ink2)\">700</text><text x=\"200\" y=\"207\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--ink2)\">dalga boyu (nm)</text></svg>a) Numunede hangi elementler vardır, hangisi yoktur? Gerekçesini spektrumdan göster.<br>b) Her elementin kendine özgü, kesikli çizgiler vermesini Bohr modeliyle açıkla.<br>c) Rutherford modeli bu gözlemi neden açıklayamaz?", "ans": "Puanlama (4 puan): a) [1] A ve C var (A: 450, 590 nm; C: 480, 610, 690 nm çizgilerinin hepsi numunede), B yok (420, 520, 650 nm çizgilerinin hiçbiri yok). Bir elementin varlığı için çizgilerinin TÜMÜ bulunmalı; tek çizgi eşleşmesi yetmez. b) [2] Elektron yalnız belirli enerji seviyelerinde bulunur; ısıyla üst seviyeye çıkan (soğurma) elektron alt seviyeye inerken seviye farkına eşit enerjili foton yayar (yayımlama). Seviyeler kesikli olduğu için yalnız belirli enerjiler/dalga boyları çıkar; her elementin seviye dizisi farklı olduğu için çizgi takımı elemente özgüdür (\"parmak izi\"). Karışımın spektrumu bileşenlerin çizgilerinin toplamıdır. (Yalnız \"elektron enerji alınca ışık yayar\" yazan 1 puan alır.) c) [1] Rutherford modelinde elektronun enerjisi için bir sınır/seviye yoktur; dolanan elektron sürekli ışıyıp çekirdeğe düşmeli, sürekli (her renkte) ışık yaymalıdır; belirli çizgileri ve atomun kararlılığını açıklayamaz.", "h": 3, "lvl": "fen", "tip": "yorumlama"}, {"open": true, "s": "Bir öğrenci şöyle diyor: \"Atom numarası 1-36 arasındaki elementlerden 4. katmanında yalnız bir elektron bulunan tek element potasyumdur (₁₉K); çünkü Aufbau ilkesine göre 4s dolmadan 3d'ye elektron girmez, 4s dolduktan sonra da 4. katmanda en az iki elektron olur.\"<br>İddiayı değerlendir. Koşulu sağlayan tüm elementlerin temel hâl dizilimlerini yaz ve her birinin eşleşmemiş elektron sayısını gerekçesiyle belirt.", "ans": "Puanlama (4 puan): [1] İddia yanlış: krom ve bakır Aufbau beklentisinden sapar. [1] ₁₉K: [Ar] 4s¹ → 1 eşleşmemiş. [1] ₂₄Cr: [Ar] 4s¹ 3d⁵ (beklenen 4s² 3d⁴ değil); 4s ve 3d ikisi de yarı dolu, küresel simetrik ve daha düşük enerjili → 4s'de 1 + 3d'de 5 = 6 eşleşmemiş. [1] ₂₉Cu: [Ar] 4s¹ 3d¹⁰ (beklenen 4s² 3d⁹ değil); 3d tam dolu, 4s yarı dolu → 1 eşleşmemiş. Öğrencinin \"4s dolduktan sonra en az iki elektron\" önermesi Cr ve Cu'da geçersizdir; Z = 20-36 arasındaki diğer elementlerde (Ca, Sc-V, Mn-Ni, Zn-Kr) 4. katmanda en az 2 elektron vardır. Eşleşmemiş sayıları Hund kuralıyla (kutu diyagramıyla) gerekçelendirilmelidir.", "h": 4, "lvl": "fen", "tip": "hata bulma"}];
+let state={quiz:{},started:null,deadline:null,submitted:null,auto:false,reopened:0,theme:'light',session:null};
+try{const s=JSON.parse(localStorage.getItem(KEY));if(s)state=Object.assign(state,s);}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}};
+const body=document.body;
+function applyTheme(){body.dataset.theme=state.theme;$('#themeBtn').textContent=state.theme==='dark'?'☀ Açık tema':'☾ Koyu tema';}
+$('#themeBtn').onclick=()=>{state.theme=state.theme==='dark'?'light':'dark';save();applyTheme();};
+const NS='http://www.w3.org/2000/svg';
+function el(t,a,txt){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;return e;}
+const css=v=>getComputedStyle(body).getPropertyValue(v).trim();
+
+/* giriş ekranı */
+const MC=QUIZ.filter(q=>!q.open).length, OP=QUIZ.length-MC;
+$('#nQ').textContent=QUIZ.length;$('#nMc').textContent=MC;$('#nOpen').textContent=OP;$('#sure').textContent=SURE;$('#sure2').textContent=SURE;
+$('#kapsam').innerHTML=KAPSAM.map(k=>'<li>H'+k.h+' · '+k.konu+'</li>').join('');
+function weekDone(k){try{const s=JSON.parse(localStorage.getItem(k.key+(S?'-'+S.id:''))||'null');return !!(s&&s.done&&s.done.length>=8);}catch(e){return false;}}
+const nDone=KAPSAM.filter(weekDone).length;
+if(nDone<3){$('#readyWarn').classList.remove('hidden');$('#readyTxt').textContent='Bu cihazda kapsamdaki '+KAPSAM.length+' haftanın '+nDone+' tanesini bitirmiş görünüyorsun. En az 3 hafta bitmeden başlaman önerilmez; yine de başlayabilirsin.';}
+
+/* soru çizimi */
+function shuf(arr,seed){let h=2166136261;for(const c of seed)h=Math.imul(h^c.charCodeAt(0),16777619)>>>0;const a=arr.slice();for(let i=a.length-1;i>0;i--){h=(Math.imul(h,1103515245)+12345)>>>0;const j=h%(i+1);[a[i],a[j]]=[a[j],a[i]];}return a;}
+const LVL={temel:'Temel',orta:'Orta',fen:'Fen lisesi'};
+function makeQ(q,i){const id='q'+i;const d=document.createElement('div');d.className='q';d.id='Q'+(i+1);
+  let h='<div class="qmeta"><span>Soru '+(i+1)+'</span><span>'+(LVL[q.lvl]||q.lvl)+'</span>'+(q.tip?'<span>'+q.tip+'</span>':'')+'</div><div class="stem">'+q.s+(q.tag?'<span class="tag">Maarif tarzı · bağlam</span>':'')+'</div>';
+  if(q.open){h+='<textarea aria-label="Soru '+(i+1)+' cevabı" placeholder="Gerekçeli cevabını yaz">'+(state.quiz[id]||'').replace(/</g,'&lt;')+'</textarea>';}
+  else{const order=shuf([0,1,2,3],PAKET+id+(S?S.id:''));h+='<div class="opts">'+order.map(k=>'<label><input type="radio" name="'+id+'" value="'+k+'"'+(state.quiz[id]===k?' checked':'')+'> <span>'+q.o[k]+'</span></label>').join('')+'</div>';}
+  d.innerHTML=h;
+  if(q.open)d.querySelector('textarea').oninput=e=>{state.quiz[id]=e.target.value;save();renderNav();};
+  else d.querySelectorAll('input').forEach(r=>r.onchange=()=>{state.quiz[id]=+r.value;save();renderNav();});
+  return d;}
+const answered=i=>{const v=state.quiz['q'+i];return v!=null&&v!=='';};
+function renderNav(){$('#qnav').innerHTML=QUIZ.map((q,i)=>'<a href="#Q'+(i+1)+'" class="'+(answered(i)?'ans':'')+'">'+(i+1)+'</a>').join('');
+  const n=QUIZ.filter((q,i)=>answered(i)).length;$('#progBar').style.width=Math.round(100*n/QUIZ.length)+'%';}
+function renderQuiz(){const box=$('#quiz');box.innerHTML='';QUIZ.forEach((q,i)=>box.appendChild(makeQ(q,i)));renderNav();}
+
+/* zamanlayıcı */
+let tmr=null;
+function tick(){const left=Math.max(0,Math.round((new Date(state.deadline)-Date.now())/1000));
+  const m=Math.floor(left/60),s=left%60;const t=$('#timer');t.textContent='⏱ '+m+':'+String(s).padStart(2,'0');t.classList.toggle('low',left<=300);
+  if(left<=0){clearInterval(tmr);submit(true);}}
+function startTimer(){$('#timer').classList.remove('hidden');clearInterval(tmr);tick();tmr=setInterval(tick,1000);}
+
+/* ekranlar */
+function show(id){['intro','exam','after'].forEach(x=>$('#'+x).classList.toggle('hidden',x!==id));window.scrollTo(0,0);}
+function startExam(){if(!state.started){state.started=new Date().toISOString();state.deadline=new Date(Date.now()+SURE*60000).toISOString();save();syncProgress();}
+  show('exam');renderQuiz();startTimer();}
+$('#startBtn').onclick=()=>{if(!state.started&&!confirm(SURE+' dakikalık süre şimdi başlayacak ve durdurulamaz. Başlayalım mı?'))return;startExam();};
+function submit(auto){if(state.submitted)return;
+  if(!auto){const empty=QUIZ.filter((q,i)=>!answered(i)).length;const left=Math.round((new Date(state.deadline)-Date.now())/60000);
+    if(!confirm((empty?empty+' soru boş. ':'')+(left>0?'Sürenin bitmesine '+left+' dakika var. ':'')+'Cevapların kaydedilip kilitlensin mi?'))return;}
+  state.submitted=new Date().toISOString();state.auto=!!auto;save();clearInterval(tmr);$('#timer').classList.add('hidden');report('quiz');showAfter();}
+$('#quizCheck').onclick=()=>submit(false);
+
+/* yeniden çalış haritası (puan gösterilmez) */
+function showAfter(){show('after');$('#progBar').style.width='100%';
+  $('#afterInfo').textContent=(state.auto?'Süre doldu; cevapların kendiliğinden ':'Cevapların ')+new Date(state.submitted).toLocaleString('tr-TR')+' tarihinde kaydedildi ve kilitlendi. Değiştirmek için öğretmenin sınavı yeniden açması gerekir.';
+  $('#map').innerHTML=KAPSAM.map(k=>{const qs=QUIZ.map((q,i)=>[q,i]).filter(([q])=>!q.open&&q.h===k.h);const miss=qs.filter(([q,i])=>state.quiz['q'+i]!==q.a).length;
+    const r=qs.length?miss/qs.length:0;const cls=r===0?'':r<0.5?'mid':'bad';
+    const msg=r===0?'Bu haftanın sorularını kaçırmadın. Tebrikler!':'H'+k.h+' sorularının '+miss+'/'+qs.length+' tanesini kaçırdın → '+k.konu+' konusuna dön.';
+    return '<div class="card '+cls+'"><b>H'+k.h+' · '+k.konu+'</b><p style="margin:6px 0">'+msg+'</p>'+(r>0&&k.dosya?'<a class="btn'+(cls==='bad'?'':' alt')+'" style="text-decoration:none;display:inline-block" href="'+k.dosya+'#b8">Paketi aç →</a>':'')+'</div>';}).join('');
+  $('#review').innerHTML='';$('#review').classList.add('hidden');}
+$('#reviewBtn').onclick=()=>{const r=$('#review');if(!r.classList.contains('hidden')){r.classList.add('hidden');return;}
+  r.innerHTML='<h3>Verdiğin cevaplar</h3><p style="color:var(--ink2)">Doğru cevaplar öğretmen sınavı değerlendirdikten sonra sınıfta konuşulacak.</p>'+QUIZ.map((q,i)=>{const v=state.quiz['q'+i];return '<div class="q"><div class="qmeta"><span>Soru '+(i+1)+'</span></div><div class="stem">'+q.s+'</div><p><b>Cevabın:</b> '+(v==null||v===''?'<i>boş</i>':q.open?String(v).replace(/</g,'&lt;'):q.o[v])+'</p></div>';}).join('');r.classList.remove('hidden');};
+
+/* sunucu eşitlemesi: öğretmen yeniden açınca kilidi kaldır */
+let syncT=null;
+function syncProgress(){if(!S||!WEBHOOK)return;clearTimeout(syncT);syncT=setTimeout(()=>{
+  const d={action:'progress',id:S.id,pin:S.pin,paket:PAKET,hafta:HAFTA,done:state.submitted?[1]:[],mini:0,miniOf:0,activeSec:state.session?state.session.activeSec:0};
+  const cb='cb'+Date.now();const sc=document.createElement('script');window[cb]=r=>{delete window[cb];sc.remove();try{const p=r&&r.progress&&r.progress[PAKET];if(p){
+    if(!p.locked&&state.submitted&&Date.now()-new Date(state.submitted)>120000){state.submitted=null;state.auto=false;state.reopened++;state.deadline=new Date(Date.now()+SURE*60000).toISOString();save();show('exam');renderQuiz();startTimer();alert('Öğretmenin sınavı yeniden açtı. '+SURE+' dakikalık yeni süren başladı.');}
+    else if(p.locked&&!state.submitted){state.submitted=p.quizSubmitted||new Date().toISOString();save();clearInterval(tmr);$('#timer').classList.add('hidden');showAfter();}}}catch(e){}};
+  sc.onerror=()=>{delete window[cb];sc.remove();};sc.src=WEBHOOK+'?cb='+cb+'&d='+encodeURIComponent(JSON.stringify(d));document.body.appendChild(sc);},800);}
+
+/* rapor: haftalık paketlerle aynı biçim (veli paneli okur) */
+function plain(h){return h.replace(/<svg[\s\S]*?<\/svg>/g,'[şekil]').replace(/<sup>(.*?)<\/sup>/g,'^$1').replace(/<sub>(.*?)<\/sub>/g,'$1').replace(/<span class="rad[^"]*"><i>/g,'√(').replace(/<\/i><\/span>/g,')').replace(/<span class="frac"><span>(.*?)<\/span><span>(.*?)<\/span><\/span>/g,'($1)/($2)').replace(/<[^>]+>/g,' ').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/\s+/g,' ').trim();}
+function fmt(sec){const h=Math.floor(sec/3600),m=Math.round(sec%3600/60);return (h?h+' sa ':'')+m+' dk';}
+function buildReport(ev){const ans=QUIZ.map((q,i)=>{const v=state.quiz['q'+i];
+  return q.open?{n:i+1,soru:plain(q.s),cevap:v||'',dogru:plain(q.ans),tip:'açık uçlu',hafta:q.h}
+  :{n:i+1,soru:plain(q.s),cevap:v==null?'':plain(q.o[v]),dogru:plain(q.o[q.a]),puan:v==null?0:(+v===q.a?1:0),tip:(q.tip||'standart')+' · '+(LVL[q.lvl]||''),hafta:q.h};});
+  const haftalar=KAPSAM.map(k=>{const it=ans.filter(a=>a.hafta===k.h&&a.tip!=='açık uçlu');return {hafta:k.h,konu:k.konu,dogru:it.reduce((a,b)=>a+b.puan,0),of:it.length};});
+  const dur=state.started?Math.round(((state.submitted?new Date(state.submitted):new Date())-new Date(state.started))/1000):0;
+  return {event:ev,student:S?S.ad:STUDENT,studentId:S?S.id:'',studentPin:S?S.pin:'',paket:PAKET,hafta:HAFTA,package:PACKAGE,sent:new Date().toISOString(),ad:true,
+    session:{start:state.started,lastActive:state.submitted,activeSec:dur,active:fmt(dur),visits:state.session?state.session.visits:1,tabs:[],done:state.submitted?[1]:[],ua:navigator.userAgent.slice(0,120),otomatikKayit:!!state.auto,yenidenAcma:state.reopened},
+    mini:{score:0,of:0,items:[]},haftalar,
+    quiz:{submitted:state.submitted||null,score:ans.reduce((a,b)=>a+(b.puan||0),0),of:MC,items:ans}};}
+function report(ev){const payload=buildReport(ev);const box=JSON.parse(localStorage.getItem(KEY+'-outbox')||'[]');box.push(payload);localStorage.setItem(KEY+'-outbox',JSON.stringify(box.slice(-20)));flush();}
+async function flush(){if(!WEBHOOK||!navigator.onLine)return;let box=JSON.parse(localStorage.getItem(KEY+'-outbox')||'[]');if(!box.length)return;
+  const rest=[];for(const p of box){try{await fetch(WEBHOOK,{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'text/plain'},body:JSON.stringify(p)});}catch(e){rest.push(p);}}
+  localStorage.setItem(KEY+'-outbox',JSON.stringify(rest));}
+window.addEventListener('online',flush);
+
+
+
+/* başlat */
+if(!state.session)state.session={visits:0};state.session.visits++;save();
+if(!S)$('#noLogin').style.display='';applyTheme();
+if(state.submitted)showAfter();
+else if(state.started){if(new Date(state.deadline)<=Date.now()){show('exam');renderQuiz();submit(true);}else startExam();}
+else show('intro');
+setTimeout(syncProgress,1500);flush();
+})();
+</script>
+</body>
+</html>

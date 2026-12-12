@@ -20,3 +20,21 @@
 - [ ] `index.html` içindeki CATALOG'da haftanın 4 satırında `dosya:` dolduruldu; bir sonraki hafta "Yakında" satırlarıyla eklendi
 - [ ] Depoya commit edildi; Netlify deploy "ready"; https://fenlisesi9.netlify.app/ açılıyor, yeni hafta kartı görünüyor
 - [ ] Notion "Ders Paketleri" satırları: Durum=Done, Dosya, Etkileşimler, Test soru sayısı, Notlar
+
+---
+
+# Ara değerlendirme (AD) kalite listesi
+
+## İçerik
+- [ ] `kit_yol_haritasi.md` §6'ya uygun: Matematik 20 soru / 60 dk, diğerleri 15 soru / 40 dk; 2'si açık uçlu (fen lisesi kademesi, `ans` alanında öğretmen ölçütü)
+- [ ] Zorluk toplamda temel %20 · orta %40 · fen lisesi %40; sorular kolaydan zora, açık uçlular sonda
+- [ ] Kapsamdaki haftalardan yaklaşık eşit ÇS; her soruda `h` (hafta), `lvl`, `tip` alanları dolu
+- [ ] Her tipten en az 3 ÇS: transfer · çok adım · yorumlama (tablo/grafik/düzenek) · hata bulma
+- [ ] En az 3 `tag:'bağlam'`; gerekirse `<b>Bilgi:</b>`; kişi/okul adı yok
+- [ ] Sorular haftalık paketlerin test, hatırlatma ve çözümlü örneklerinden farklı; çeldiriciler "Sık yapılan 5 hata" listelerinden; ikinci doğru seçenek yok (Python ile doğrulandı)
+
+## Teknik
+- [ ] `kit_ad_template.html` + `build_ad()` ile üretildi; KEY `ah9-<ders>-ad1`, PAKET `<ders>-ad1`, KAPSAM anahtarları haftalık paket KEY'leriyle aynı
+- [ ] JS söz dizimi hatasız; 390 px'te giriş → başlat → tüm doğrular işaretlenip kaydedildiğinde harita "kaçırmadın" diyor ve outbox `quiz.score` = ÇS sayısı
+- [ ] Yeniden yüklemede süre ve cevaplar korunuyor; süre bitince otomatik kayıt; kayıttan sonra puan ve doğru cevap gösterilmiyor
+- [ ] `index.html` CATALOG'da ilgili haftanın `ad` alanı dolu
