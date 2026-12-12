@@ -26,7 +26,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:7px 6px;b
     <label>Veli PIN</label><input id="vPin" type="password" inputmode="numeric" maxlength="6">
     <p class="note"><a href="#" id="vForgot" style="color:var(--acc)">PIN'imi unuttum</a></p>
   </div>
-  <div id="ogrForm" style="display:none"><label>Öğretmen PIN</label><input id="tPin" type="password" inputmode="numeric" maxlength="8"></div>
+  <div id="ogrForm" style="display:none"><label>Öğretmen PIN</label><input id="tPin" type="password" inputmode="numeric" maxlength="12"></div>
   <div class="err" id="verr"></div>
   <button class="btn" id="vgo">Giriş</button>
 </div>
@@ -49,8 +49,13 @@ table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:7px 6px;b
 <div id="panel" style="display:none">
   <div class="card"><div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;align-items:center"><b id="who">Öğrenciler</b><div><button class="btn alt sm" id="refresh">Yenile</button> <button class="btn alt sm" id="logout">Çıkış</button></div></div>
     <table id="students"></table><p class="note">Bir öğrenciye dokununca paket detayı ve test cevapları açılır. 🔒 = test kaydedilip kilitlenmiş. 📝 = ara değerlendirme (açık uçlu sorular elle değerlendirilir).</p></div>
+  <div class="card" id="tpinBox" style="display:none"><b>Öğretmen PIN'ini değiştir</b>
+    <label>Yeni PIN (8-12 rakam)</label><input id="tp1" type="password" inputmode="numeric" maxlength="12">
+    <label>Tekrar</label><input id="tp2" type="password" inputmode="numeric" maxlength="12">
+    <div class="err" id="tperr"></div><button class="btn sm" id="tpGo">PIN'i değiştir</button></div>
   <div id="detail"></div>
 </div>
+<p class="note" style="text-align:center;margin:26px 0 0">Gönüllü olarak hazırlanmış, ücretsiz, okul dışı bir çalışma aracıdır. Millî Eğitim Bakanlığı ya da herhangi bir okulla bağlantılı değildir. · <a href="hakkinda.html" style="color:var(--acc)">Hakkında ve gizlilik</a></p>
 </div>
 <script>
 (function(){
@@ -70,7 +75,12 @@ $('#vgo').onclick=async()=>{$('#verr').textContent='';$('#vgo').disabled=true;
 $('#logout').onclick=()=>{sessionStorage.removeItem('ah9-veli');CRED=null;DATA=null;$('#panel').style.display='none';$('#gate').style.display='';};
 async function load(){try{const r=await api(Object.assign({action:'veli'},creds()));if(!r.ok)throw new Error(r.error);DATA=r;show();}catch(e){$('#verr').textContent=e.message;$('#gate').style.display='';$('#panel').style.display='none';}}
 $('#refresh').onclick=load;
-function show(){$('#gate').style.display='none';$('#panel').style.display='';$('#who').textContent=DATA.tur==='ogretmen'?'Tüm öğrenciler (öğretmen)':'Öğrencilerim · '+DATA.eposta;render();}
+function show(){$('#gate').style.display='none';$('#panel').style.display='';$('#who').textContent=DATA.tur==='ogretmen'?'Tüm öğrenciler (öğretmen)':'Öğrencilerim · '+DATA.eposta;$('#tpinBox').style.display=DATA.tur==='ogretmen'?'':'none';render();}
+$('#tpGo').onclick=async()=>{const a=$('#tp1').value.trim(),b=$('#tp2').value.trim();$('#tperr').style.color='';
+  if(!/^\d{8,12}$/.test(a)){$('#tperr').textContent='PIN 8-12 rakam olmalı.';return;}if(a!==b){$('#tperr').textContent='PIN\'ler aynı değil.';return;}
+  if(!confirm('Öğretmen PIN\'i değişsin mi? Eski PIN hemen geçersiz olur.'))return;$('#tpGo').disabled=true;
+  try{const r=await api({action:'ogretmen',vpin:CRED.vpin,op:'pindegistir',yeniPin:a});if(!r.ok)throw new Error(r.error);CRED.vpin=a;sessionStorage.setItem('ah9-veli',JSON.stringify(CRED));$('#tp1').value=$('#tp2').value='';$('#tperr').style.color='var(--ok)';$('#tperr').textContent=r.message;}
+  catch(e){$('#tperr').textContent=e.message;}$('#tpGo').disabled=false;};
 function render(){const st=DATA.students.slice().sort((a,b)=>b.xp-a.xp);
   $('#students').innerHTML='<tr><th>Öğrenci</th><th>E-posta / veli</th><th>Seviye</th><th>Puan</th><th>Seri</th><th>Dk</th><th>Test</th><th>Son giriş</th></tr>'+(st.length?st.map(s=>{const tests=Object.values(s.progress).filter(p=>p.quizSubmitted).length;return '<tr class="st" data-id="'+s.id+'"><td><b>'+esc(s.ad)+'</b></td><td class="note">'+esc(s.eposta||'—')+'<br>'+esc(s.veliEposta||'—')+'</td><td>'+s.level+'</td><td>'+s.xp+'</td><td>'+s.streak+'</td><td>'+s.totalMin+'</td><td>'+tests+'</td><td>'+tr(s.sonGiris)+'</td></tr>';}).join(''):'<tr><td colspan="8" class="note">Henüz onaylanmış öğrenci yok.</td></tr>');
   document.querySelectorAll('.st').forEach(r=>r.onclick=()=>detail(r.dataset.id));}

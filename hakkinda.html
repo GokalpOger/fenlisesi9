@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Hakkında ve gizlilik · Fen Lisesi Öğrenme Platformu</title>
+<style>
+:root{--bg:#f4f6fb;--paper:#fff;--ink:#141a2e;--ink2:#4a5472;--line:#dbe0ec;--acc:#1b2f6e;--font:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box}body{margin:0;font-family:var(--font);background:var(--bg);color:var(--ink);font-size:16px;line-height:1.6}
+.wrap{max-width:760px;margin:0 auto;padding:18px 16px 60px}h1{font-size:26px;margin:4px 0 6px;color:var(--acc)}h2{font-size:19px;margin:26px 0 6px;color:var(--acc)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:12px 0}
+.note{font-size:14px;color:var(--ink2)}a{color:var(--acc)}ul{padding-left:20px;margin:6px 0}li{margin:3px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{padding:7px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{background:#eef2ff;color:var(--acc)}
+@media(max-width:600px){table{font-size:13px}}
+</style>
+</head>
+<body><div class="wrap">
+<p class="note"><a href="./">← Platforma dön</a></p>
+<h1>Hakkında ve gizlilik</h1>
+<p class="note">Son güncelleme: 12.12.2026</p>
+
+<div class="card">
+<h2 style="margin-top:4px">Bu platform nedir?</h2>
+<p>Fen Lisesi Öğrenme Platformu, 9. sınıf öğrencileri için gönüllü olarak hazırlanmış, <b>ücretsiz ve okul dışı</b> bir çalışma aracıdır. Matematik, fizik, kimya ve biyoloji için haftalık konu paketleri, kendini sınama testleri ve ara değerlendirmeler sunar.</p>
+<ul>
+<li><b>Millî Eğitim Bakanlığı'nın ya da herhangi bir okulun resmî aracı değildir</b> ve onlarla bağlantılı değildir.</li>
+<li>İçerik, Türkiye Yüzyılı Maarif Modeli öğretim programları gözetilerek hazırlanır; ancak resmî ders materyali değildir. Hata görürseniz bildirmeniz bizi sevindirir.</li>
+<li>Paketlerdeki testler kendini sınamak içindir. Okul notunu etkilemez; okul sınavlarının yerine geçmez.</li>
+<li>Reklam yoktur, ücret alınmaz, veriler satılmaz ya da reklam amacıyla kullanılmaz.</li>
+</ul>
+</div>
+
+<div class="card">
+<h2 style="margin-top:4px">Hangi bilgileri tutuyoruz?</h2>
+<table>
+<tr><th>Bilgi</th><th>Neden</th></tr>
+<tr><td>Takma ad</td><td>Giriş ve liderlik tablosunda görünen ad. Gerçek ad istenmez.</td></tr>
+<tr><td>Öğrencinin e-posta adresi</td><td>Kayıt doğrulama kodu, PIN sıfırlama ve hatırlatma e-postaları.</td></tr>
+<tr><td>Velinin e-posta adresi</td><td>Hesabın açılması için veli onayı, test raporları ve haftalık özet.</td></tr>
+<tr><td>PIN</td><td>Giriş için. Sunucuda PIN'in kendisi değil, geri çevrilemeyen özeti saklanır.</td></tr>
+<tr><td>Çalışma kayıtları</td><td>Bitirilen bölümler, test cevapları ve puanları, çalışma süreleri, çalışılan günler, kayıt ve son giriş zamanı. Puan, seviye, rozet ve veli raporları bunlardan hesaplanır.</td></tr>
+</table>
+<p class="note">Bu cihazda: ilerlemen ve giriş bilgilerin tarayıcının yerel belleğinde saklanır, böylece bir dahaki gelişinde kaldığın yerden devam edersin. Ortak bir bilgisayar kullanıyorsan çalışmanın sonunda "Çıkış"a bas.</p>
+</div>
+
+<div class="card">
+<h2 style="margin-top:4px">Kim neyi görür?</h2>
+<ul>
+<li><b>Öğrenci:</b> kendi ilerlemesini, puanını ve rozetlerini.</li>
+<li><b>Veli:</b> yalnızca kendi onayladığı öğrencilerin ilerlemesini ve test cevaplarını.</li>
+<li><b>Platform yöneticisi (öğretmen):</b> tüm öğrencilerin ilerlemesini ve test cevaplarını; gerektiğinde testi yeniden açmak, PIN sıfırlama bağlantısı göndermek ya da hesabı silmek için.</li>
+<li><b>Herkes (liderlik tablosu):</b> yalnızca takma ad, çalışma puanı (bitirilen bölümler) ve çalışma serisi. <b>Test puanları sıralamaya girmez ve başkalarına gösterilmez.</b></li>
+</ul>
+</div>
+
+<div class="card">
+<h2 style="margin-top:4px">Veriler nerede?</h2>
+<ul>
+<li>Sayfalar Netlify üzerinden yayınlanır. Netlify, her web sitesinde olduğu gibi teknik erişim kayıtları tutabilir.</li>
+<li>Hesap ve çalışma kayıtları, platform yöneticisinin Google hesabındaki bir Google E-Tablo'da tutulur ve Google Apps Script ile işlenir. E-postalar aynı hesaptan gönderilir.</li>
+<li>Bu hizmetlerin sunucuları yurt dışında olabilir.</li>
+</ul>
+</div>
+
+<div class="card">
+<h2 style="margin-top:4px">Ne kadar süre saklanır, nasıl silinir?</h2>
+<ul>
+<li>Hesap, siz silinmesini isteyene ya da platform kapanana kadar saklanır.</li>
+<li>Silme, düzeltme ya da "hakkımda ne tutuluyor" sorusu için platformdan aldığınız herhangi bir e-postayı yanıtlamanız yeterlidir. Hesap ve ilerleme kayıtları silinir; arşivdeki test raporlarının da silinmesini isterseniz belirtin.</li>
+<li>Hesap yalnızca veli onayıyla açılır. Veli, onay e-postasındaki bağlantıya tıklamazsa hesap açılmaz ve kayıt bilgileri kullanılmaz.</li>
+</ul>
+</div>
+
+<div class="card">
+<h2 style="margin-top:4px">Güvenlik</h2>
+<ul>
+<li>Art arda hatalı PIN denemesinde giriş 15 dakika kilitlenir.</li>
+<li>Kendi PIN'inizi kimseyle paylaşmayın. Unutursanız giriş ekranındaki "PIN'imi unuttum" bağlantısını kullanın.</li>
+</ul>
+</div>
+</div></body></html>
