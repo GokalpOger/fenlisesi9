@@ -35,6 +35,8 @@ label{display:block;font-size:14px;color:var(--ink2);margin:10px 0 4px}
 .tile .t{font-weight:700}.tile .m{font-size:13px;color:var(--ink2)}.tile .bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden}.tile .bar i{display:block;height:100%;background:var(--c)}
 .tile .score{font-weight:700;color:var(--c)}.tile a{margin-top:auto;text-decoration:none}
 .tile.locked{opacity:.6}
+.adbox{grid-column:1/-1;border:2px solid var(--gold);background:#fff8e6;border-radius:12px;padding:12px;margin-top:4px}[data-theme="dark"] .adbox{background:#3a2d0f}
+.adbox>.h{font-weight:700;margin-bottom:4px}.adbox .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin-top:8px}.adbox .tile{background:var(--paper)}
 /* rozet / lider */
 .badges{display:flex;flex-wrap:wrap;gap:8px}.badge{border:1.5px solid var(--gold);background:#fff8e6;color:#6a4500;border-radius:20px;padding:6px 12px;font-size:14px}[data-theme="dark"] .badge{background:#3a2d0f;color:#f0d59b}
 .badge.off{border-color:var(--line);background:var(--paper);color:var(--ink2);opacity:.7}
@@ -144,7 +146,12 @@ const CATALOG=[
    {id:'mat-h04',ders:'Matematik',c:'var(--mat)',konu:'Özdeşlikler: iki kare farkı ve tam kare',dosya:'mat-h04.html',dk:240},
    {id:'fiz-h04',ders:'Fizik',c:'var(--fiz)',konu:'Vektörlerde işlemler',dosya:'fiz-h04.html',dk:80},
    {id:'kim-h04',ders:'Kimya',c:'var(--kim)',konu:'Orbitaller ve elektron dizilimi',dosya:'kim-h04.html',dk:80},
-   {id:'biy-h04',ders:'Biyoloji',c:'var(--biy)',konu:'Arkeler ve protistler',dosya:'biy-h04.html',dk:80}]},
+   {id:'biy-h04',ders:'Biyoloji',c:'var(--biy)',konu:'Arkeler ve protistler',dosya:'biy-h04.html',dk:80}],
+  ad:{baslik:'Ara Değerlendirme 1 · H1–4',kapsam:[1,2,3,4],paketler:[
+   {id:'mat-ad1',ders:'Matematik',c:'var(--mat)',onek:'mat',dosya:'mat-ad1.html',dk:60,soru:20},
+   {id:'fiz-ad1',ders:'Fizik',c:'var(--fiz)',onek:'fiz',dosya:'fiz-ad1.html',dk:40,soru:15},
+   {id:'kim-ad1',ders:'Kimya',c:'var(--kim)',onek:'kim',dosya:'kim-ad1.html',dk:40,soru:15},
+   {id:'biy-ad1',ders:'Biyoloji',c:'var(--biy)',onek:'biy',dosya:'biy-ad1.html',dk:40,soru:15}]}},
  {hafta:5,baslik:'5. Hafta · Yakında',paketler:[
    {id:'mat-h05',ders:'Matematik',c:'var(--mat)',konu:'Doğrusal fonksiyon kavramı',dosya:'',dk:240},
    {id:'fiz-h05',ders:'Fizik',c:'var(--fiz)',konu:'Kuvvet ve doğadaki temel kuvvetler',dosya:'',dk:80},
@@ -228,6 +235,14 @@ function render(){$('#hName').textContent=P.ad;$('#hLevel').textContent=P.level+
       t.innerHTML='<div class="t">'+pk.ders+'</div><div class="m">'+pk.konu+' · ~'+pk.dk+' dk</div><div class="bar"><i style="width:'+pc+'%"></i></div><div class="m">%'+pc+' · '+(p?p.xp:0)+' puan</div>'+sc+
         (pk.dosya?'<a class="btn sm" href="'+pk.dosya+'">'+(pc===0?'Başla':pc===100?'Tekrar et':'Devam et')+' →</a>':'<span class="m">Yakında</span>');
       body.appendChild(t);});
+    if(w.ad){const ab=document.createElement('div');ab.className='adbox';
+      ab.innerHTML='<div class="h">📝 '+w.ad.baslik+'</div><div class="note">Tek oturum, süreli; kaydedince kilitlenir. Puan sonra öğretmenden gelir; kaydedince "yeniden çalış" haritanı görürsün.</div><div class="grid"></div>';
+      w.ad.paketler.forEach(pk=>{const p=P.progress[pk.id];const fin=w.ad.kapsam.filter(h=>{const q=P.progress[pk.onek+'-h0'+h];return q&&q.done.length>=8;}).length;
+        const t=document.createElement('div');t.className='tile'+(pk.dosya?'':' locked');t.style.setProperty('--c',pk.c);
+        const st=p&&p.quizSubmitted?'<span class="score">Kaydedildi 🔒</span>':fin<3?'<span class="m">⚠ Önerilmez: kapsamdaki haftaların '+fin+'/'+w.ad.kapsam.length+' tanesi bitti (en az 3)</span>':'<span class="m">Hazırsın: '+fin+'/'+w.ad.kapsam.length+' hafta bitti</span>';
+        t.innerHTML='<div class="t">'+pk.ders+'</div><div class="m">'+pk.soru+' soru · '+pk.dk+' dk</div>'+st+(pk.dosya?'<a class="btn sm'+(p&&p.quizSubmitted?' alt':'')+'" href="'+pk.dosya+'">'+(p&&p.quizSubmitted?'Haritamı gör':'Sınava git')+' →</a>':'<span class="m">Yakında</span>');
+        ab.querySelector('.grid').appendChild(t);});
+      body.appendChild(ab);}
     if(soft&&avail.length){const n=document.createElement('div');n.className='note';n.style.gridColumn='1/-1';n.textContent='Öneri: önce '+prev.baslik.split(' ·')[0]+'\'yı %70\'in üzerine çıkar.';body.prepend(n);}
     wk.appendChild(d);});
   /* hedef */

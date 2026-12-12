@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matematik 9 · Ara Değerlendirme 1 (H1–4)</title>
+<style>
+:root{
+  --bg:#f5f7fb; --paper:#ffffff; --ink:#14213d; --ink2:#3d4a6b; --line:#d5dbe8;
+  --navy:#1b2f6e; --navy2:#2f4aa8; --sky:#dfe7ff; --gold:#c98a12; --gold2:#fff3d6;
+  --ok:#1f7a4d; --ok2:#dff5e9; --bad:#b3261e; --bad2:#fde4e2; --tip:#7a4d00;
+  --r:10px; --font:system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,sans-serif;
+}
+[data-theme="dark"]{
+  --bg:#0f1526; --paper:#182036; --ink:#e9edf7; --ink2:#b8c2dc; --line:#2b3654;
+  --navy:#9fb3ff; --navy2:#7d95f0; --sky:#1f2c55; --gold:#f0b642; --gold2:#3a2d0f;
+  --ok:#5ed39a; --ok2:#123524; --bad:#ff8a80; --bad2:#3d1613; --tip:#f0c98a;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.55;font-size:17px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+[data-motion="off"] *{animation:none!important;transition:none!important}
+
+/* üst şerit */
+.top{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff;padding:10px 14px}
+[data-theme="dark"] .top{background:#101a3d}
+.top .row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;max-width:1040px;margin:0 auto}
+.top .crumb{font-size:14px;opacity:.9;flex:1;min-width:200px}
+.top .crumb b{font-size:16px;display:block;opacity:1}
+.top button{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:20px;padding:5px 11px;font:inherit;font-size:13px;cursor:pointer}
+.top button:focus-visible,button:focus-visible,[tabindex]:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.prog{height:6px;background:rgba(255,255,255,.25);border-radius:3px;margin-top:8px;max-width:1040px;margin-left:auto;margin-right:auto;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--gold);transition:width .4s}
+
+/* sekmeler */
+nav.tabs{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:64px;z-index:19}
+nav.tabs .in{display:flex;gap:4px;overflow-x:auto;padding:8px 10px;max-width:1040px;margin:0 auto;scrollbar-width:thin}
+nav.tabs button{flex:0 0 auto;border:1px solid transparent;background:none;color:var(--ink2);padding:7px 12px;border-radius:20px;font:inherit;font-size:14px;cursor:pointer;white-space:nowrap;display:flex;gap:6px;align-items:center}
+nav.tabs button[aria-selected="true"]{background:var(--sky);color:var(--navy);border-color:var(--navy2);font-weight:600}
+nav.tabs button .n{width:20px;height:20px;border-radius:50%;background:var(--line);color:var(--ink);font-size:12px;display:inline-flex;align-items:center;justify-content:center;font-weight:600}
+nav.tabs button.done .n{background:var(--ok);color:#fff}
+
+main{max-width:1040px;margin:0 auto;padding:18px 14px 60px}
+section.tab{display:none}
+section.tab.active{display:block}
+h1{font-size:clamp(26px,5vw,38px);line-height:1.15;margin:8px 0 6px;color:var(--navy)}
+h2{font-size:clamp(22px,4vw,28px);margin:0 0 12px;color:var(--navy)}
+h3{font-size:19px;margin:26px 0 8px}
+p{margin:8px 0;max-width:72ch}
+.lead{font-size:19px;color:var(--ink2)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin:14px 0}
+.box{border-left:5px solid var(--navy2);background:var(--sky);padding:12px 14px;border-radius:0 var(--r) var(--r) 0;margin:14px 0}
+.box.def{border-color:var(--navy2)}
+.box.warn{border-color:var(--gold);background:var(--gold2)}
+.box.life{border-color:var(--ok);background:var(--ok2)}
+.box .t{font-weight:700;margin-bottom:4px}
+.formula{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;margin:10px 0;display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center}
+.formula .m{font-size:21px;font-variant-numeric:tabular-nums}
+.formula .why{font-size:14px;color:var(--ink2);max-width:36ch}
+@media(max-width:560px){.formula{grid-template-columns:1fr}}
+sup{font-size:.7em;vertical-align:.5em}
+.rad{white-space:nowrap}
+.rad::before{content:"√";font-size:1.05em}
+.rad>i{font-style:normal;border-top:1.5px solid currentColor;padding:0 2px}
+.rad.n3::before{content:"∛"} .rad.n4::before{content:"∜"}
+.rad.nx{position:relative} .rad.nx::before{content:"√"} .rad.nx>small{position:absolute;left:-2px;top:-8px;font-size:.55em}
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:.9em;margin:0 2px}
+.frac>span:first-child{border-bottom:1.5px solid currentColor;padding:0 3px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.steps li{margin:6px 0}
+.steps .why{color:var(--ink2);font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:10px 0}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:var(--sky);color:var(--navy)}
+kbd{background:var(--line);padding:1px 6px;border-radius:4px;font-size:.85em}
+
+/* etkileşim */
+.sim{background:var(--paper);border:2px solid var(--navy2);border-radius:var(--r);padding:14px;margin:16px 0}
+.sim h3{margin-top:0}
+.sim .hint{font-size:14px;color:var(--ink2);background:var(--bg);padding:8px 10px;border-radius:6px;margin-bottom:10px}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.ctrl button,.btn{background:var(--navy2);color:#fff;border:0;border-radius:8px;padding:8px 14px;font:inherit;font-size:15px;cursor:pointer;min-height:40px}
+.ctrl button.alt,.btn.alt{background:var(--paper);color:var(--navy);border:1.5px solid var(--navy2)}
+.ctrl label{display:flex;align-items:center;gap:6px;font-size:14px}
+input[type=range]{width:160px;accent-color:var(--navy2)}
+input[type=number],input[type=text]{font:inherit;padding:7px 9px;border:1.5px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);width:110px}
+.readout{font-size:18px;font-variant-numeric:tabular-nums;margin:8px 0;padding:8px 10px;background:var(--sky);border-radius:8px;display:inline-block}
+svg{max-width:100%;height:auto;display:block}
+.svgwrap{background:var(--bg);border-radius:8px;padding:6px}
+
+/* test */
+.q{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:14px;margin:12px 0}
+.q .stem{font-weight:600;margin-bottom:8px}
+.q .tag{font-size:12px;color:var(--navy);background:var(--sky);padding:2px 8px;border-radius:10px;margin-left:6px;font-weight:600}
+.opts{display:grid;gap:6px}
+.opts label{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border:1.5px solid var(--line);border-radius:8px;cursor:pointer}
+.opts label:has(input:checked){border-color:var(--navy2);background:var(--sky)}
+.q.right .opts label:has(input:checked){border-color:var(--ok);background:var(--ok2)}
+.q.wrong .opts label:has(input:checked){border-color:var(--bad);background:var(--bad2)}
+.fb{display:none;margin-top:10px;padding:10px;border-radius:8px;font-size:15px}
+.q.right .fb{display:block;background:var(--ok2);border-left:4px solid var(--ok)}
+.q.wrong .fb{display:block;background:var(--bad2);border-left:4px solid var(--bad)}
+.q.shown .fb{display:block;background:var(--sky);border-left:4px solid var(--navy2)}
+.score{font-size:20px;font-weight:700;margin:14px 0}
+.nextbtn{margin:24px 0 0;display:flex;gap:10px;flex-wrap:wrap}
+.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.summary .card{margin:0}
+.summary .card b{display:block;color:var(--navy);margin-bottom:4px}
+@media(max-width:600px){.top{position:static;padding:8px 12px}.top .crumb{font-size:12px}.top .crumb b{font-size:14px}.top button{padding:4px 9px;font-size:12px}nav.tabs{top:0}}
+footer{max-width:1040px;margin:0 auto;padding:10px 14px 40px;font-size:13px;color:var(--ink2);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.sr{position:absolute;left:-9999px}
+/* ara değerlendirme */
+.timer{font-variant-numeric:tabular-nums;font-weight:700;background:rgba(255,255,255,.18);border-radius:20px;padding:5px 12px;font-size:15px}
+.timer.low{background:var(--bad);color:#fff}
+.adcard{border:2px solid var(--gold);background:var(--gold2);border-radius:var(--r);padding:16px;margin:14px 0}
+.qmeta{font-size:12px;color:var(--ink2);margin-bottom:6px;display:flex;gap:6px;flex-wrap:wrap}
+.qmeta span{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:1px 8px}
+.q textarea{font:inherit;width:100%;min-height:110px;padding:8px 10px;border:1.5px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink)}
+.qnav{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.qnav a{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:8px;border:1.5px solid var(--line);color:var(--ink);text-decoration:none;font-size:14px;background:var(--paper)}
+.qnav a.ans{background:var(--sky);border-color:var(--navy2);color:var(--navy);font-weight:600}
+.map{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.map .card{margin:0;border-left:6px solid var(--ok)}
+.map .card.mid{border-left-color:var(--gold)}
+.map .card.bad{border-left-color:var(--bad)}
+.map .card b{display:block;color:var(--navy)}
+.hidden{display:none!important}
+</style>
+</head>
+<body data-theme="light" data-motion="on">
+
+<header class="top">
+  <div class="row">
+    <div class="crumb">Matematik · Ara Değerlendirme 1<b>Ünite 1 Sayılar: dört haftanın ara değerlendirmesi</b></div>
+    <span class="timer hidden" id="timer" role="timer" aria-live="off">--:--</span>
+    <a href="index.html" style="color:#fff;font-size:13px;text-decoration:none;border:1px solid rgba(255,255,255,.35);border-radius:20px;padding:5px 11px">← Ana sayfa</a><button id="themeBtn" aria-label="Koyu/açık tema">☾ Koyu tema</button>
+  </div>
+  <div class="prog" aria-hidden="true"><i id="progBar"></i></div>
+</header>
+
+<main>
+<div id="noLogin" class="box warn" style="display:none;margin-top:0"><div class="t">Giriş yapılmadı</div>Ara değerlendirme sonucu öğretmenine ancak giriş yaparsan ulaşır. <a href="index.html">Ana sayfadan giriş yap</a>, sonra bu sayfaya dön.</div>
+
+<section id="intro">
+  <h1>Ünite 1 Sayılar: dört haftanın ara değerlendirmesi</h1>
+  <p class="lead">Bu sınav Sayılar ünitesinin dört haftasını birlikte ölçer: üslü ve köklü gösterimler, gerçek sayı aralıkları, sayı kümeleri ve işlem özellikleri, özdeşlikler. Sorular haftalık testlerden farklıdır: yeni bağlamlarda kullanma, iki haftanın kavramını birleştiren çok adımlı çözümler, şekil ve tablo yorumlama ve bir çözümdeki hatayı bulma. Son iki soruda gerekçeli kısa yanıt yazacaksın.</p>
+  <div class="adcard">
+    <div class="grid2">
+      <div><b>Kapsam</b><ul id="kapsam" style="margin:6px 0 0;padding-left:20px"></ul></div>
+      <div><b>Biçim</b><ul style="margin:6px 0 0;padding-left:20px"><li><span id="nQ"></span> soru (<span id="nMc"></span> çoktan seçmeli + <span id="nOpen"></span> açık uçlu)</li><li>Süre: <b><span id="sure"></span> dakika</b>, tek oturum</li><li>Süre bitince cevapların kendiliğinden kaydedilir</li><li>Kaydettikten sonra cevaplar kilitlenir; yalnız öğretmenin yeniden açabilir</li></ul></div>
+    </div>
+  </div>
+  <div class="box def"><div class="t">Bu sınav haftalık testlerden nasıl farklı?</div>Sorular paketlerde görmediğin bağlamlarda kavramı kullanmanı (transfer), en az iki kavramı birleştirmeni (çok adım), tablo/grafik/deney düzeneği yorumlamanı ve bir çözümdeki hatayı bulmanı ister. Puanını hemen görmezsin; kaydettiğinde hangi haftaya dönmen gerektiğini gösteren bir <b>"yeniden çalış" haritası</b> görürsün. Ayrıntılı döküm öğretmenine ve velinize gider.</div>
+  <div id="readyWarn" class="box warn hidden"><div class="t">Henüz önerilmez</div><span id="readyTxt"></span></div>
+  <div class="box warn"><div class="t">Başlamadan önce</div>Sessiz bir yer, kâğıt-kalem ve <span id="sure2"></span> dakika ayır. Hesap makinesi, not ve paketler kapalı. Sayfayı kapatırsan süre işlemeye devam eder.</div>
+  <div class="nextbtn"><button class="btn" id="startBtn">Sınavı başlat →</button></div>
+</section>
+
+<section id="exam" class="hidden">
+  <h2>Ünite 1 Sayılar: dört haftanın ara değerlendirmesi</h2>
+  <p style="color:var(--ink2)">Soruların yanıtlandığını aşağıdaki numaralardan izleyebilirsin. İşaretlemeler her seçimde bu cihaza kaydedilir.</p>
+  <div class="qnav" id="qnav" aria-label="Soru gezgini"></div>
+  <div id="quiz"></div>
+  <div class="ctrl" style="margin-top:20px"><button class="btn" id="quizCheck">Cevapları kaydet ve bitir</button></div>
+</section>
+
+<section id="after" class="hidden">
+  <h2>Cevapların kaydedildi 🔒</h2>
+  <p id="afterInfo"></p>
+  <div class="box life"><div class="t">Yeniden çalış haritası</div>Puanını öğretmenin değerlendirecek; burada yalnız hangi haftalara dönmen gerektiğini görüyorsun. Açık uçlu sorular haritaya katılmaz.</div>
+  <div class="map" id="map"></div>
+  <div class="box def" style="margin-top:16px"><div class="t">Sonraki adım</div>Kırmızı ve sarı kartlardaki haftaların <b>Özet</b> ve <b>Çözümlü</b> sekmelerini yeniden çalış; sonra o paketin <b>Kendini sına</b> sorularını cevaplarına bakarak gözden geçir.</div>
+  <div class="nextbtn"><a class="btn" href="index.html" style="text-decoration:none">Ana sayfaya dön</a><button class="btn alt" id="reviewBtn">Verdiğim cevaplara bak</button></div>
+  <div id="review" class="hidden"></div>
+</section>
+</main>
+<footer><span>Fen Lisesi 9 · Matematik · Ara Değerlendirme 1 · MEB Türkiye Yüzyılı Maarif Modeli'ne göre hazırlandı · <b>ad1.0</b></span></footer>
+<script>
+(function(){
+"use strict";
+const S=JSON.parse(localStorage.getItem('ah9-student')||'null');
+const PAKET='mat-ad1', HAFTA=4, SURE=60, DERS='Matematik';
+const BASEKEY='ah9-mat-ad1';
+const KEY=BASEKEY+(S?'-'+S.id:'');
+let WEBHOOK=localStorage.getItem('ah9-webhook')||'https://script.google.com/macros/s/AKfycbw8VTyagXZXHCfXm4SAO73OP6yTJWAshco_J7Yhiptx7QrNQC-NFwAMXmG-ELhO2PLpuQ/exec';
+const STUDENT='Öğrenci', PACKAGE='Matematik 9 · Ara Değerlendirme 1 · H1–4';
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+/* kapsam: [{h, konu, dosya, key}] */
+const KAPSAM=[{"h": 1, "konu": "Üslü ve köklü gösterimler", "dosya": "mat-h01.html", "key": "ah9-mat-h01"}, {"h": 2, "konu": "Gerçek sayı aralıkları", "dosya": "mat-h02.html", "key": "ah9-mat-h02"}, {"h": 3, "konu": "Sayı kümeleri ve işlem özellikleri", "dosya": "mat-h03.html", "key": "ah9-mat-h03"}, {"h": 4, "konu": "Özdeşlikler: iki kare farkı ve tam kare", "dosya": "mat-h04.html", "key": "ah9-mat-h04"}];
+const QUIZ=[{"s": "Bir öğrenci −5<sup>2</sup> + 2<sup>−1</sup> · 4 + 5<sup>0</sup> işlemini şöyle yapmıştır:<br>1. adım: −5<sup>2</sup> = 25<br>2. adım: 2<sup>−1</sup> · 4 = <span class=\"frac\"><span>1</span><span>2</span></span> · 4 = 2<br>3. adım: 5<sup>0</sup> = 1<br>4. adım: 25 + 2 + 1 = 28<br>Bu çözüm için hangisi doğrudur?", "o": ["1. adımda hata var: −5<sup>2</sup> = −25 olmalı; doğru sonuç −22", "2. adımda hata var: 2<sup>−1</sup> = −2 olmalı; doğru sonuç 18", "3. adımda hata var: 5<sup>0</sup> = 0 olmalı; doğru sonuç 27", "Çözümde hata yok; sonuç 28"], "a": 0, "e": "Üs yalnız hemen solundaki sayıya aittir: −5² = −(5²) = −25; (−5)² olsaydı 25 olurdu. Doğru sonuç −25 + 2 + 1 = −22. Çeldiriciler: \"2⁻¹ = −2\" negatif üssü negatif sayı sanma hatası (H1); \"5⁰ = 0\" sıfırıncı kuvvet hatası; \"hata yok\" −5² ile (−5)²'yi karıştırmak (H1 sık hata 1).", "h": 1, "lvl": "temel", "tip": "hata bulma"}, {"s": "A ve B aralıkları aşağıdaki sayı doğrularında gösterilmiştir (dolu nokta: dahil, boş nokta: hariç).<div class=\"svgwrap\"><svg viewBox=\"0 0 350 150\" role=\"img\" aria-label=\"A ve B aralıklarının sayı doğrusu gösterimi\"><text x=\"8\" y=\"46\" style=\"fill:var(--ink);font-size:17px;font-weight:700\">A</text><line x1=\"22\" y1=\"40\" x2=\"342\" y2=\"40\" style=\"stroke:var(--ink2);stroke-width:1.5\"/><polygon points=\"342,40 334,35 334,45\" style=\"fill:var(--ink2)\"/><line x1=\"30\" y1=\"35\" x2=\"30\" y2=\"45\" style=\"stroke:var(--ink2)\"/><text x=\"30\" y=\"62\" text-anchor=\"middle\" style=\"fill:var(--ink);font-size:13px\">−4</text><line x1=\"63\" y1=\"35\" x2=\"63\" y2=\"45\" style=\"stroke:var(--ink2)\"/><text x=\"63\" y=\"62\" text-anchor=\"middle\" style=\"fill:var(--ink);font-size:13px\">−3</text><line x1=\"96\" y1=\"35\" x2=\"96\" y2=\"45\" style=\"stroke:var(--ink2)\"/><text x=\"96\" y=\"62\" text-anchor=\"middle\" style=\"fill:var(--ink);font-size:13px\">−2</text><line x1=\"129\" y1=\"35\" x2=\"129\" y2=\"45\" style=\"stroke:var(--ink2)\"/><text x=\"129\" y=\"62\" text-anchor=\"middle\" style=\"fill:var(--ink);font-size:13px\">−1</text><line x1=\"162\" y1=\"35\" x2=\"162\" y2=\"45\" style=\"stroke:var(--ink2)\"/><text x=\"162\" y=\"62\" text-anchor=\"middle\" style=\"fill:var(--ink);font-size:13px\">0</text><line x1=\"195\" y1=\"35\" x2=\"195\" y2=\"45\" style=\"stroke:var(--ink2)\"/><text x=\"195\" y=\"62\" text-anchor=\"middle\" style=\"fill:var(--ink);font-size:13px\">1</text><line x1=\"228\" y1=\"35\" x2=\"228\" y2=\"45\" style=\"stroke:var(--ink2)\"/><text x=\"228\" y=\"62\" text-anchor=\"middle\" style=\"fill:var(--ink);font-size:13px\">2</text><line x1=\"261\" y1=\"35\" x2=\"261\" y2=\"45\" style=\"stroke:var(--ink2)\"/><text x=\"261\" y=\"62\" text-anchor=\"middle\" style=\"fill:var(--ink);font-size:13px\">3</text><line x1=\"294\" y1=\"35\" x2=\"294\" y2=\"45\" style=\"stroke:var(--ink2)\"/><text x=\"294\" y=\"62\" text-anchor=\"middle\" style=\"fill:var(--ink);font-size:13px\">4</text><line x1=\"327\" y1=\"35\" x2=\"327\" y2=\"45\" style=\"stroke:var(--ink2)\"/><text x=\"327\" y=\"62\" text-anchor=\"middle\" style=\"fill:var(--ink);font-size:13px\">5</text><line x1=\"63\" y1=\"40\" x2=\"195\" y2=\"40\" style=\"stroke:var(--navy2);stroke-width:6;stroke-linecap:butt\"/><circle cx=\"63\" cy=\"40\" r=\"6.5\" style=\"fill:var(--navy);stroke:var(--navy);stroke-width:2.5\"/><circle cx=\"195\" cy=\"40\" r=\"6.5\" style=\"fill:var(--paper);stroke:var(--navy);stroke-width:2.5\"/><text x=\"8\" y=\"114\" style=\"fill:var(--ink);font-size:17px;font-weight:700\">B</text><line x1=\"22\" y1=\"108\" x2=\"342\" y2=\"108\" style=\"stroke:var(--ink2);stroke-width:1.5\"/><polygon points=\"342,108 334,103 334,113\" style=\"fill:var(--ink2)\"/><line x1=\"30\" y1=\"103\" x2=\"30\" y2=\"113\" style=\"stroke:var(--ink2)\"/><text x=\"30\" y=\"130\" text-anchor=\"middle\" style=\"fill:var(--ink);font-size:13px\">−4</text><line x1=\"63\" y1=\"103\" x2=\"63\" y2=\"113\" style=\"stroke:var(--ink2)\"/><text x=\"63\" y=\"130\" text-anchor=\"middle\" style=\"fill:var(--ink);font-size:13px\">−3</text><line x1=\"96\" y1=\"103\" x2=\"96\" y2=\"113\" style=\"stroke:var(--ink2)\"/><text x=\"96\" y=\"130\" text-anchor=\"middle\" style=\"fill:var(--ink);font-size:13px\">−2</text><line x1=\"129\" y1=\"103\" x2=\"129\" y2=\"113\" style=\"stroke:var(--ink2)\"/><text x=\"129\" y=\"130\" text-anchor=\"middle\" style=\"fill:var(--ink);font-size:13px\">−1</text><line x1=\"162\" y1=\"103\" x2=\"162\" y2=\"113\" style=\"stroke:var(--ink2)\"/><text x=\"162\" y=\"130\" text-anchor=\"middle\" style=\"fill:var(--ink);font-size:13px\">0</text><line x1=\"195\" y1=\"103\" x2=\"195\" y2=\"113\" style=\"stroke:var(--ink2)\"/><text x=\"195\" y=\"130\" text-anchor=\"middle\" style=\"fill:var(--ink);font-size:13px\">1</text><line x1=\"228\" y1=\"103\" x2=\"228\" y2=\"113\" style=\"stroke:var(--ink2)\"/><text x=\"228\" y=\"130\" text-anchor=\"middle\" style=\"fill:var(--ink);font-size:13px\">2</text><line x1=\"261\" y1=\"103\" x2=\"261\" y2=\"113\" style=\"stroke:var(--ink2)\"/><text x=\"261\" y=\"130\" text-anchor=\"middle\" style=\"fill:var(--ink);font-size:13px\">3</text><line x1=\"294\" y1=\"103\" x2=\"294\" y2=\"113\" style=\"stroke:var(--ink2)\"/><text x=\"294\" y=\"130\" text-anchor=\"middle\" style=\"fill:var(--ink);font-size:13px\">4</text><line x1=\"327\" y1=\"103\" x2=\"327\" y2=\"113\" style=\"stroke:var(--ink2)\"/><text x=\"327\" y=\"130\" text-anchor=\"middle\" style=\"fill:var(--ink);font-size:13px\">5</text><line x1=\"129\" y1=\"108\" x2=\"294\" y2=\"108\" style=\"stroke:var(--navy2);stroke-width:6;stroke-linecap:butt\"/><circle cx=\"129\" cy=\"108\" r=\"6.5\" style=\"fill:var(--paper);stroke:var(--navy);stroke-width:2.5\"/><circle cx=\"294\" cy=\"108\" r=\"6.5\" style=\"fill:var(--navy);stroke:var(--navy);stroke-width:2.5\"/></svg></div>A ∪ B kümesi hangisidir?", "o": ["[−3, 4]", "(−1, 1)", "[−3, 4)", "(−3, 4]"], "a": 0, "e": "A = [−3, 1), B = (−1, 4]; aralıklar örtüştüğü için birleşim kesintisizdir: −3 A'da dahil, 4 B'de dahil → [−3, 4]. (−1, 1) kesişimdir (birleşim/kesişim karışıklığı). [−3, 4) ve (−3, 4] uç ayracını yanlış kümeden almaktan gelir: birleşimde bir uç, kümelerden <em>birinde</em> dahilse dahildir.", "h": 2, "lvl": "temel", "tip": "yorumlama"}, {"tag": "bağlam", "s": "Bir telefondaki hesap uygulamasının \"tam sayı modu\" yalnız tam sayı girişi kabul ediyor; bir işlemin sonucu tam sayı değilse ekranda \"HATA\" yazıyor. İki tam sayı girildiğinde aşağıdaki işlemlerden hangisi <b>hiçbir zaman</b> \"HATA\" vermez?", "o": ["Birinci sayıdan ikincisini çıkarmak", "Birinci sayıyı ikinci sayıya bölmek (ikinci sayı 0 değil)", "İki sayının ortalamasını almak", "Birinci sayının, ikinci sayı kadar kuvvetini almak (a<sup>b</sup>, a ≠ 0)"], "a": 0, "e": "ℤ çıkarmaya kapalıdır: iki tam sayının farkı daima tam sayıdır. Bölme: 6 ÷ 3 = 2 gibi örnekler kapalılığı kanıtlamaz; 7 ÷ 2 = 3,5 tek karşı örnek yeter (H3 sık hata). Ortalama: (3 + 4)/2 = 3,5. Kuvvet: 2<sup>−1</sup> = 1/2; negatif üs ters çevirir (H1).", "h": 3, "lvl": "temel", "tip": "transfer"}, {"s": "Bir öğrenci, bir A(x) ifadesinin bazı x değerlerindeki sonuçlarını tabloya yazmıştır.<table><tr><th>x</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr><tr><td style=\"text-align:center\">A(x)</td><td style=\"text-align:center\">4</td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0</td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">4</td></tr></table>A(x) aşağıdakilerden hangisi olabilir?", "o": ["(x − 3)<sup>2</sup>", "x<sup>2</sup> − 9", "(x + 3)<sup>2</sup>", "9 − x<sup>2</sup>"], "a": 0, "e": "(x − 3)² için x = 1, 2, 3, 4, 5 → 4, 1, 0, 1, 4: tablonun tamamı uyuyor. x² − 9 ve 9 − x² yalnız x = 3'te 0 verir; \"farkın karesi = kareler farkı\" yanılgısından gelir ve tek değere bakmanın yetmediğini gösterir. (x + 3)² işaret hatasıdır: x = 1 için 16.", "h": 4, "lvl": "temel", "tip": "yorumlama"}, {"tag": "bağlam", "s": "İzmit Körfezi'ne bir günde 12 mm yağmur yağıyor.<br><b>Bilgi:</b> Körfez'in yüzey alanını yaklaşık 3,1 × 10<sup>8</sup> m² kabul edin. \"12 mm yağış\", yağmurun düz bir yüzeyde 12 mm yüksekliğinde su birikintisi oluşturacağı anlamına gelir. 1 mm = 10<sup>−3</sup> m.<br>Körfez yüzeyine düşen yağmur suyunun hacmi bilimsel gösterimle yaklaşık kaç m³'tür?", "o": ["3,72 × 10<sup>6</sup>", "3,72 × 10<sup>5</sup>", "3,72 × 10<sup>7</sup>", "3,72 × 10<sup>12</sup>"], "a": 0, "e": "Hacim = taban alanı × yükseklik = 3,1 × 10⁸ · 12 × 10⁻³ = 37,2 × 10⁵ = 3,72 × 10⁶ m³ (yaklaşık 3,7 milyar litre). 3,72 × 10⁵: 37,2'yi 3,72 yaparken üssü 1 artırmamak (normalleştirme hatası). 3,72 × 10⁷: 12 mm'yi 12 × 10⁻² m almak (mm/cm karışıklığı). 3,72 × 10¹²: 10⁻³'ün işaretini atmak.", "h": 1, "lvl": "orta", "tip": "transfer"}, {"s": "(<span class=\"rad\"><i>20</i></span>, 3<span class=\"rad\"><i>10</i></span>) aralığında kaç tam sayı vardır?", "o": ["5", "4", "6", "Sonsuz"], "a": 0, "e": "16 < 20 < 25 → 4 < √20 < 5; 3√10 = √90 ve 81 < 90 < 100 → 9 < √90 < 10. Aralıktaki tam sayılar 5, 6, 7, 8, 9 → 5 tane. 4: √10 ≈ 3 alıp 3√10 ≈ 9 sanmak (9 dışarıda kalır). 6: uçları en yakın tam sayıya yuvarlayıp 4 ile 9'u dahil saymak. Sonsuz: aralıkta sonsuz <em>gerçek</em> sayı vardır ama tam sayı sayısı sonludur (H2).", "h": 1, "lvl": "orta", "tip": "çok adım"}, {"s": "Bir öğrenci −2 &lt; 3 − x ≤ 5 eşitsizliğinin çözüm kümesini şöyle bulmuştur:<br>1. adım: Her taraftan 3 çıkarırsam −5 &lt; −x ≤ 2.<br>2. adım: Her tarafı −1 ile çarpıp yönleri çevirirsem 5 &gt; x ≥ −2.<br>3. adım: Çözüm kümesi (−2, 5].<br>Bu çözüm için hangisi doğrudur?", "o": ["Yalnız 3. adım hatalı; doğru çözüm kümesi [−2, 5)", "Yalnız 3. adım hatalı; doğru çözüm kümesi [−2, 5]", "2. adım hatalı: yönler korunmalıydı; doğru çözüm kümesi (−5, 2]", "Çözümde hata yok"], "a": 0, "e": "2. adım doğrudur: negatif sayıyla çarpınca eşitsizlik yön değiştirir; 5 > x ≥ −2, yani −2 ≤ x < 5. \"x ≥ −2\" → −2 dahil (köşeli), \"x < 5\" → 5 hariç (yuvarlak): [−2, 5). Öğrenci ayraçları ters yazmış (H2 uç tuzağı). Kontrol: x = −2 → 3 − (−2) = 5 ≤ 5 ✓; x = 5 → 3 − 5 = −2, \"−2 < −2\" sağlanmaz. [−2, 5]: iki ucu da kapalı sanmak. (−5, 2]: −x için yazılanı x için okumak.", "h": 2, "lvl": "orta", "tip": "hata bulma"}, {"tag": "bağlam", "s": "Kocaeli'deki bir fabrikada üretilen vidaların çapı iki kez kontrol ediliyor. 1. kontrolde çapı [7,95; 8,05] mm aralığında olan vidalar geçiyor. Bu vidaları alan müşteri, çapı 7,98 mm'den küçük ya da 8,03 mm'den büyük olan vidaları reddediyor. 1. kontrolden geçtiği hâlde müşterinin reddettiği vidaların çap kümesi hangisidir? (Ondalık virgülle karışmasın diye aralık uçları \";\" ile ayrılmıştır.)", "o": ["[7,95; 7,98) ∪ (8,03; 8,05]", "[7,95; 7,98] ∪ [8,03; 8,05]", "(7,95; 7,98) ∪ (8,03; 8,05)", "[7,98; 8,03]"], "a": 0, "e": "Müşterinin kabul ettiği aralık [7,98; 8,03] (7,98 ve 8,03 reddedilmez). İstenen: [7,95; 8,05] − [7,98; 8,03] = [7,95; 7,98) ∪ (8,03; 8,05]. Fark alınırken çıkarılan kümede dahil olan uç sonuçta hariç olur; 7,95 ve 8,05 ise 1. kontrolde dahildir. [7,98; 8,03]: kesişimi (iki kontrolden de geçenleri) yazmak. Diğer iki seçenek uç ayracı hatalarıdır (H2).", "h": 2, "lvl": "orta", "tip": "transfer"}, {"s": "Aşağıdaki şemada 1: doğal sayılar, 2: tam sayı olup doğal sayı olmayanlar, 3: rasyonel olup tam sayı olmayanlar, 4: irrasyonel sayılar bölgesidir.<div class=\"svgwrap\"><svg viewBox=\"0 0 360 214\" role=\"img\" aria-label=\"İç içe sayı kümeleri: 1 doğal, 2 tam ama doğal değil, 3 rasyonel ama tam değil, 4 irrasyonel\"><rect x=\"4\" y=\"4\" width=\"352\" height=\"206\" rx=\"8\" style=\"fill:var(--paper);stroke:var(--navy);stroke-width:1.6\"/><text x=\"11\" y=\"22\" style=\"fill:var(--navy);font-size:15px;font-weight:700\">ℝ</text><rect x=\"14\" y=\"30\" width=\"222\" height=\"172\" rx=\"8\" style=\"fill:var(--bg);stroke:var(--navy);stroke-width:1.6\"/><text x=\"21\" y=\"48\" style=\"fill:var(--navy);font-size:15px;font-weight:700\">ℚ</text><rect x=\"24\" y=\"60\" width=\"148\" height=\"134\" rx=\"8\" style=\"fill:var(--sky);stroke:var(--navy);stroke-width:1.6\"/><text x=\"31\" y=\"78\" style=\"fill:var(--navy);font-size:15px;font-weight:700\">ℤ</text><rect x=\"34\" y=\"90\" width=\"78\" height=\"96\" rx=\"8\" style=\"fill:var(--paper);stroke:var(--navy);stroke-width:1.6\"/><text x=\"41\" y=\"108\" style=\"fill:var(--navy);font-size:15px;font-weight:700\">ℕ</text><rect x=\"246\" y=\"30\" width=\"100\" height=\"172\" rx=\"8\" style=\"fill:var(--bg);stroke:var(--navy);stroke-width:1.6\"/><text x=\"253\" y=\"48\" style=\"fill:var(--navy);font-size:15px;font-weight:700\">ℚ′</text><circle cx=\"73\" cy=\"145\" r=\"13\" style=\"fill:var(--gold2);stroke:var(--gold);stroke-width:2\"/><text x=\"73\" y=\"150\" text-anchor=\"middle\" style=\"fill:var(--ink);font-size:15px;font-weight:700\">1</text><circle cx=\"142\" cy=\"145\" r=\"13\" style=\"fill:var(--gold2);stroke:var(--gold);stroke-width:2\"/><text x=\"142\" y=\"150\" text-anchor=\"middle\" style=\"fill:var(--ink);font-size:15px;font-weight:700\">2</text><circle cx=\"204\" cy=\"145\" r=\"13\" style=\"fill:var(--gold2);stroke:var(--gold);stroke-width:2\"/><text x=\"204\" y=\"150\" text-anchor=\"middle\" style=\"fill:var(--ink);font-size:15px;font-weight:700\">3</text><circle cx=\"296\" cy=\"120\" r=\"13\" style=\"fill:var(--gold2);stroke:var(--gold);stroke-width:2\"/><text x=\"296\" y=\"125\" text-anchor=\"middle\" style=\"fill:var(--ink);font-size:15px;font-weight:700\">4</text></svg></div>−<span class=\"rad\"><i>9</i></span>, <span class=\"rad\"><i>2,25</i></span> ve 0,999… (0,(9)) sayılarının yerleştirileceği bölgeler sırasıyla hangisidir?", "o": ["2, 3, 1", "4, 3, 3", "2, 4, 3", "2, 3, 3"], "a": 0, "e": "−√9 = −3 → tam sayı, doğal değil: 2. √2,25 = 1,5 = 3/2 → rasyonel, tam değil: 3. 0,(9) = 9/9 = 1 → doğal sayı: 1. \"4, 3, 3\" ve \"2, 4, 3\": kök işaretini görünce irrasyonel demek (H3 sık hata 1). \"2, 3, 3\": 0,999…'un 1'e eşit olduğunu gözden kaçırmak (devirli ondalık tuzağı).", "h": 3, "lvl": "orta", "tip": "yorumlama"}, {"s": "Bir öğrenci 0,4555… = 0,4(5) sayısını kesre şöyle çevirmiştir: \"Devreden basamak 5; virgülden sonraki iki basamağı alırım: 0,4(5) = <span class=\"frac\"><span>45</span><span>99</span></span> = <span class=\"frac\"><span>5</span><span>11</span></span>.\" Bu çözüm için hangisi doğrudur?", "o": ["Devretmeyen 4 basamağı hesaba katılmamış; doğrusu <span class=\"frac\"><span>41</span><span>90</span></span>", "Devirli ondalıklar 100'e bölünür; doğrusu <span class=\"frac\"><span>45</span><span>100</span></span> = <span class=\"frac\"><span>9</span><span>20</span></span>", "Payda 90 olmalı, pay değişmez; doğrusu <span class=\"frac\"><span>45</span><span>90</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span>", "Çözümde hata yok; <span class=\"frac\"><span>5</span><span>11</span></span> doğrudur"], "a": 0, "e": "45/99 = 0,454545… olur; burada 4 de devreder. Doğrusu: x = 0,4(5) → 100x = 45,(5), 10x = 4,(5) → 90x = 41 → x = 41/90 (kısayol: (45 − 4)/90). 9/20 = 0,45 sonludur (H3 sık hata: devirliyi 100'e bölmek). 1/2 = 0,5: paydayı düzeltip payı düzeltmemek. \"Hata yok\": 5/11 = 0,(45) ile 0,4(5)'i karıştırmak.", "h": 3, "lvl": "orta", "tip": "hata bulma"}, {"s": "x = <span class=\"rad\"><i>5</i></span> + 2 olduğuna göre x<sup>2</sup> − <span class=\"frac\"><span>1</span><span>x<sup>2</sup></span></span> ifadesinin değeri kaçtır?", "o": ["8<span class=\"rad\"><i>5</i></span>", "0", "4<span class=\"rad\"><i>5</i></span>", "18"], "a": 0, "e": "1/x = 1/(√5 + 2) = √5 − 2 (eşlenikle çarp: (√5 + 2)(√5 − 2) = 5 − 4 = 1). x + 1/x = 2√5, x − 1/x = 4. İki kare farkı: x² − 1/x² = (x − 1/x)(x + 1/x) = 4 · 2√5 = 8√5. Sağlama: x² = 9 + 4√5, 1/x² = 9 − 4√5. 0: (√5 ± 2)² = 5 + 4 yazmak, yani (a + b)² = a² + b² hatası (H4). 4√5: orta terimi 2ab yerine ab almak. 18: x² + 1/x² hesaplamak.", "h": 4, "lvl": "orta", "tip": "çok adım"}, {"tag": "bağlam", "s": "Bir afet tatbikatında, kare biçimli bir alana 25 sıra × 25 sütun düzeninde, eşit aralıklı 625 çadır kuruluyor. En dış halkadaki çadırlar (alanın kenarlarına bitişik olanlar) giriş-çıkış için ayrılacak. Bir öğrenci bu sayıyı \"tüm çadırlar − iç karedeki çadırlar\" = 25<sup>2</sup> − 23<sup>2</sup> diye kuruyor. En dış halkada kaç çadır vardır?", "o": ["96", "100", "92", "4"], "a": 0, "e": "25² − 23² = (25 − 23)(25 + 23) = 2 · 48 = 96 (genel olarak n² − (n − 2)² = 4n − 4). 100: 4 kenar × 25 sayıp köşe çadırlarını iki kez saymak. 92: köşeleri hiç saymamak (4 · 23). 4: (n − 2)² = n² − 4 yazıp 25² − (25² − 4) = 4 bulmak; farkın karesini iki kare farkı sanma hatası (H4).", "h": 4, "lvl": "orta", "tip": "transfer"}, {"s": "(<span class=\"rad\"><i>3</i></span> − <span class=\"rad\"><i>2</i></span>)<sup>20</sup> · (<span class=\"rad\"><i>3</i></span> + <span class=\"rad\"><i>2</i></span>)<sup>21</sup> işleminin sonucu kaçtır?", "o": ["<span class=\"rad\"><i>3</i></span> + <span class=\"rad\"><i>2</i></span>", "1", "<span class=\"rad\"><i>3</i></span> − <span class=\"rad\"><i>2</i></span>", "(2<span class=\"rad\"><i>3</i></span>)<sup>21</sup>"], "a": 0, "e": "(√3 + √2)²¹ = (√3 + √2)²⁰ · (√3 + √2). Üsleri eşit çarpanlar birleşir: [(√3 − √2)(√3 + √2)]²⁰ = (3 − 2)²⁰ = 1. Sonuç 1 · (√3 + √2) = √3 + √2. \"1\": aᵐ · bⁿ = (ab)ᵐ⁺ⁿ diye tabanları çarpıp üsleri toplamak (H1: taban/üs kuralı karışıklığı). \"√3 − √2\": artan çarpanı yanlış tabandan almak. \"(2√3)²¹\": tabanları toplamak.", "h": 1, "lvl": "fen", "tip": "çok adım"}, {"s": "x &lt; 2 olmak üzere bir öğrenci <span class=\"rad\"><i>x<sup>2</sup> − 4x + 4</i></span> + x ifadesini şöyle sadeleştirmiştir:<br>1. adım: x<sup>2</sup> − 4x + 4 = (x − 2)<sup>2</sup><br>2. adım: <span class=\"rad\"><i>(x − 2)<sup>2</sup></i></span> = x − 2<br>3. adım: (x − 2) + x = 2x − 2<br>Bu çözüm için hangisi doğrudur?", "o": ["2. adım hatalı: <span class=\"rad\"><i>(x − 2)<sup>2</sup></i></span> = |x − 2| = 2 − x olmalı; ifade 2'ye eşittir", "1. adım hatalı: x<sup>2</sup> − 4x + 4 = (x + 2)<sup>2</sup> olmalı; ifade 2x + 2'ye eşittir", "2. adım hatalı: kök terimlere dağıtılmalı, <span class=\"rad\"><i>x<sup>2</sup></i></span> − <span class=\"rad\"><i>4x</i></span> + <span class=\"rad\"><i>4</i></span> yazılmalı", "Çözümde hata yok; ifade her x &lt; 2 için 2x − 2'ye eşittir"], "a": 0, "e": "√(k²) = |k|. x < 2 ise x − 2 < 0, |x − 2| = 2 − x; ifade (2 − x) + x = 2 (sabit!). Sağlama: x = 0 → √4 + 0 = 2, oysa 2x − 2 = −2. \"Hata yok\": √(x²) = x yanılgısı (H1 sık hata 5). (x + 2)²: farkın karesinde işaret hatası (H4); x² + 4x + 4 olur. \"Kök dağıtılır\": √(a + b) = √a + √b yanılgısı (H1 sık hata 4).", "h": 1, "lvl": "fen", "tip": "hata bulma"}, {"s": "A = [8<sup>−1/3</sup>, (<span class=\"rad\"><i>3</i></span>)<sup>4</sup>) ve B = (2<sup>−1</sup>, 16<sup>3/4</sup>] aralıkları veriliyor. A − B kümesi hangisidir?", "o": ["{<span class=\"frac\"><span>1</span><span>2</span></span>} ∪ (8, 9)", "(8, 9)", "{<span class=\"frac\"><span>1</span><span>2</span></span>} ∪ [8, 9)", "[−2, <span class=\"frac\"><span>1</span><span>2</span></span>] ∪ (8, 9)"], "a": 0, "e": "8<sup>−1/3</sup> = 1/∛8 = 1/2; (√3)⁴ = 3² = 9; 2⁻¹ = 1/2; 16<sup>3/4</sup> = (∜16)³ = 2³ = 8. A = [1/2, 9), B = (1/2, 8]. A − B: 1/2 A'da var, B'de yok → kalır; (8, 9) kalır; 8 B'de dahil → çıkar. Sonuç {1/2} ∪ (8, 9). \"(8, 9)\": tek elemanlı ucu unutmak. \"[8, 9)\": çıkarılan kümede dahil olan ucu farkta dahil saymak. \"[−2, 1/2]\": negatif üssü negatif sayı sanmak (8<sup>−1/3</sup> = −2; H1 sık hata 2).", "h": 2, "lvl": "fen", "tip": "çok adım"}, {"s": "Bir öğrenci <span class=\"rad\"><i>2</i></span> + <span class=\"rad\"><i>3</i></span> sayısının irrasyonel olduğunu göstermek istiyor. Aşağıdaki akıl yürütmelerden hangisi <b>geçerlidir</b>? (<span class=\"rad\"><i>6</i></span>'nın irrasyonel olduğu biliniyor.)", "o": ["r = <span class=\"rad\"><i>2</i></span> + <span class=\"rad\"><i>3</i></span> rasyonel olsaydı r<sup>2</sup> = 5 + 2<span class=\"rad\"><i>6</i></span> de rasyonel olurdu; o zaman <span class=\"rad\"><i>6</i></span> = <span class=\"frac\"><span>r<sup>2</sup> − 5</span><span>2</span></span> rasyonel olurdu. Bu çelişkidir.", "İki irrasyonel sayının toplamı her zaman irrasyoneldir; <span class=\"rad\"><i>2</i></span> ve <span class=\"rad\"><i>3</i></span> irrasyonel olduğundan toplamları da irrasyoneldir.", "<span class=\"rad\"><i>2</i></span> + <span class=\"rad\"><i>3</i></span> = <span class=\"rad\"><i>5</i></span> ve 5 tam kare olmadığından toplam irrasyoneldir.", "Hesap makinesi 3,1462643699… gösteriyor; ekrandaki basamaklarda tekrar eden bir blok yok, öyleyse sayı irrasyoneldir."], "a": 0, "e": "Geçerli yol çelişkiyle ispattır: (√2 + √3)² = 2 + 2√6 + 3 = 5 + 2√6 (H4: tam kare); ℚ çarpma, çıkarma ve sıfırdan farklı sayıyla bölmeye kapalı olduğundan r rasyonelse (r² − 5)/2 de rasyoneldir (H3). İkinci seçenek yanlış genelleme: √2 + (−√2) = 0 (H3 sık hata 2). Üçüncü: √a + √b ≠ √(a + b) (H1 sık hata 4); √2 + √3 ≈ 3,146 iken √5 ≈ 2,236. Dördüncü: sonlu sayıda basamağa bakmak ispat değildir; devir çok uzun olabilir.", "h": 3, "lvl": "fen", "tip": "çok adım"}, {"s": "Bir öğrenci dört kümenin dört işleme kapalı olup olmadığını aşağıdaki tabloya yazmıştır (\"Evet\": kapalı). Tablodaki hücrelerden yalnız biri yanlıştır.<table><tr><th>Küme</th><th>+</th><th>−</th><th>×</th><th>÷</th></tr><tr><td style=\"text-align:center\">ℤ</td><td style=\"text-align:center\">Evet</td><td style=\"text-align:center\">Evet</td><td style=\"text-align:center\">Evet</td><td style=\"text-align:center\">Hayır</td></tr><tr><td style=\"text-align:center\">Tek tam sayılar</td><td style=\"text-align:center\">Hayır</td><td style=\"text-align:center\">Hayır</td><td style=\"text-align:center\">Evet</td><td style=\"text-align:center\">Hayır</td></tr><tr><td style=\"text-align:center\">ℚ⁺</td><td style=\"text-align:center\">Evet</td><td style=\"text-align:center\">Evet</td><td style=\"text-align:center\">Evet</td><td style=\"text-align:center\">Evet</td></tr><tr><td style=\"text-align:center\">ℚ′</td><td style=\"text-align:center\">Hayır</td><td style=\"text-align:center\">Hayır</td><td style=\"text-align:center\">Hayır</td><td style=\"text-align:center\">Hayır</td></tr></table><p style=\"font-weight:400;font-size:14px;margin:0 0 8px\">ℚ⁺: pozitif rasyonel sayılar · ℚ′: irrasyonel sayılar · ÷ sütununda bölen 0 değildir.</p>Yanlış doldurulmuş hücre hangisidir?", "o": ["ℚ⁺ satırı, − sütunu", "Tek tam sayılar satırı, × sütunu", "ℚ′ satırı, × sütunu", "ℤ satırı, ÷ sütunu"], "a": 0, "e": "ℚ⁺ çıkarmaya kapalı değildir: 1 − 2 = −1 ∉ ℚ⁺; \"Hayır\" olmalı. Diğer hücreler doğrudur: tek × tek = (2m + 1)(2n + 1) = 2(2mn + m + n) + 1, yine tek (Evet doğru). ℚ′ × ℚ′: √2 · √2 = 2 ∉ ℚ′ (Hayır doğru; \"irrasyonel × irrasyonel irrasyoneldir\" yanılgısı, H3). ℤ ÷: 6 ÷ 3 = 2 tutsa da 1 ÷ 2 ∉ ℤ (Hayır doğru; tek örnekle kapalılık sanmak, H3).", "h": 3, "lvl": "fen", "tip": "yorumlama"}, {"tag": "bağlam", "s": "Kocaeli'de bir parkta, kenarı x metre olan kare bir çim alanın içine kenarı y metre olan kare bir süs havuzu yapılacak. x ve y pozitif tam sayılar, y &lt; x ve havuz dışında kalan çim alan tam 45 m² olacak. Kaç farklı (x, y) tasarımı mümkündür?", "o": ["3", "6", "1", "2"], "a": 0, "e": "x² − y² = 45 → (x − y)(x + y) = 45. 45 = 1 · 45 = 3 · 15 = 5 · 9 (küçük çarpan x − y). x − y = 1, x + y = 45 → (23, 22); 3 ve 15 → (9, 6); 5 ve 9 → (7, 2). Üç tasarım. 6: 45'in bölen sayısını çözüm sayısı sanmak (x − y < x + y koşulu çiftleri yarıya indirir). 1: yalnız tanıdık kareleri denemek (49 − 4). 2: x − y = 1 durumunu (\"kenarlar arasında 1 m fark\") gözden kaçırmak.", "h": 4, "lvl": "fen", "tip": "transfer"}, {"open": true, "s": "Bir öğrenci \"x<sup>2</sup> = y<sup>2</sup> ise x = y'dir\" diyor.<br>a) Bu iddiayı bir karşı örnekle çürüt.<br>b) x<sup>2</sup> − y<sup>2</sup> = 0 eşitliğini iki kare farkı özdeşliğiyle çarpanlarına ayırarak x<sup>2</sup> = y<sup>2</sup> eşitliğinin tam olarak hangi durumlarda sağlandığını gerekçelendir.<br>c) A = [−3, 2) aralığındaki her x için x<sup>2</sup> değerlerinden oluşan küme hangi aralıktır? Uçların neden dahil ya da hariç olduğunu açıkla.", "ans": "Puanlama (5 p). a) 1 p: geçerli karşı örnek, örn. x = 3, y = −3 (9 = 9 ama 3 ≠ −3). b) 2 p: x² − y² = (x − y)(x + y) = 0 (1 p); çarpım sıfırsa çarpanlardan en az biri sıfırdır → x = y veya x = −y, yani |x| = |y| (1 p). c) 2 p: [0, 9] (1 p) + uç gerekçesi (1 p): x ∈ [−3, 0] için x² ∈ [0, 9], x ∈ [0, 2) için x² ∈ [0, 4); birleşim [0, 9]. 9 dahil çünkü −3 ∈ A ve (−3)² = 9; 0 dahil çünkü 0 ∈ A; 4 de dahil (x = −2), 2'nin hariç olması sonucu etkilemez. Sık hatalar: uçların karesini alıp [9, 4) ya da [4, 9) yazmak; 0'ı atlamak; (−3)² = −9 yazmak.", "h": 4, "lvl": "fen", "tip": "çok adım"}, {"open": true, "s": "a) 0,999… = 0,(9) sayısının 1'e eşit olduğunu <b>iki farklı yolla</b> gerekçelendir.<br>b) Bir öğrenci \"[0, 1) aralığının en büyük elemanı 0,999…'dur\" diyor. (a)'daki sonucu kullanarak bu iddiayı değerlendir; [0, 1) aralığının en büyük elemanı var mıdır? Gerekçelendir.<br>c) 0,(9) sayısı ℕ, ℤ, ℚ, ℚ′ ve ℝ kümelerinden hangilerinin elemanıdır?", "ans": "Puanlama (5 p). a) 2 p (her geçerli yol 1 p): (i) x = 0,(9) → 10x = 9,(9) → 9x = 9 → x = 1; (ii) 1/3 = 0,(3), iki taraf 3 ile çarpılınca 1 = 0,(9); (iii) devirli → kesir kuralı: 9/9 = 1; (iv) 1 − 0,(9) farkı her pozitif sayıdan küçüktür, öyleyse 0'dır. b) 2 p: 0,(9) = 1 ve 1 ∉ [0, 1), iddia yanlış (1 p); en büyük eleman yoktur: aralıktan hangi a seçilirse seçilsin (a + 1)/2 sayısı da aralıktadır ve a'dan büyüktür (1 p). c) 1 p: ℕ, ℤ, ℚ, ℝ (0,(9) = 1); ℚ′ değil. Sık hatalar: \"0,999… 1'e çok yakın ama eşit değil\" demek; \"en büyük eleman 0,99…9 (sonlu)\" demek; 0,(9)'u yalnız ℚ'ya koymak.", "h": 3, "lvl": "fen", "tip": "çok adım"}];
+let state={quiz:{},started:null,deadline:null,submitted:null,auto:false,reopened:0,theme:'light',session:null};
+try{const s=JSON.parse(localStorage.getItem(KEY));if(s)state=Object.assign(state,s);}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}};
+const body=document.body;
+function applyTheme(){body.dataset.theme=state.theme;$('#themeBtn').textContent=state.theme==='dark'?'☀ Açık tema':'☾ Koyu tema';}
+$('#themeBtn').onclick=()=>{state.theme=state.theme==='dark'?'light':'dark';save();applyTheme();};
+const NS='http://www.w3.org/2000/svg';
+function el(t,a,txt){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;return e;}
+const css=v=>getComputedStyle(body).getPropertyValue(v).trim();
+
+/* giriş ekranı */
+const MC=QUIZ.filter(q=>!q.open).length, OP=QUIZ.length-MC;
+$('#nQ').textContent=QUIZ.length;$('#nMc').textContent=MC;$('#nOpen').textContent=OP;$('#sure').textContent=SURE;$('#sure2').textContent=SURE;
+$('#kapsam').innerHTML=KAPSAM.map(k=>'<li>H'+k.h+' · '+k.konu+'</li>').join('');
+function weekDone(k){try{const s=JSON.parse(localStorage.getItem(k.key+(S?'-'+S.id:''))||'null');return !!(s&&s.done&&s.done.length>=8);}catch(e){return false;}}
+const nDone=KAPSAM.filter(weekDone).length;
+if(nDone<3){$('#readyWarn').classList.remove('hidden');$('#readyTxt').textContent='Bu cihazda kapsamdaki '+KAPSAM.length+' haftanın '+nDone+' tanesini bitirmiş görünüyorsun. En az 3 hafta bitmeden başlaman önerilmez; yine de başlayabilirsin.';}
+
+/* soru çizimi */
+function shuf(arr,seed){let h=2166136261;for(const c of seed)h=Math.imul(h^c.charCodeAt(0),16777619)>>>0;const a=arr.slice();for(let i=a.length-1;i>0;i--){h=(Math.imul(h,1103515245)+12345)>>>0;const j=h%(i+1);[a[i],a[j]]=[a[j],a[i]];}return a;}
+const LVL={temel:'Temel',orta:'Orta',fen:'Fen lisesi'};
+function makeQ(q,i){const id='q'+i;const d=document.createElement('div');d.className='q';d.id='Q'+(i+1);
+  let h='<div class="qmeta"><span>Soru '+(i+1)+'</span><span>'+(LVL[q.lvl]||q.lvl)+'</span>'+(q.tip?'<span>'+q.tip+'</span>':'')+'</div><div class="stem">'+q.s+(q.tag?'<span class="tag">Maarif tarzı · bağlam</span>':'')+'</div>';
+  if(q.open){h+='<textarea aria-label="Soru '+(i+1)+' cevabı" placeholder="Gerekçeli cevabını yaz">'+(state.quiz[id]||'').replace(/</g,'&lt;')+'</textarea>';}
+  else{const order=shuf([0,1,2,3],PAKET+id+(S?S.id:''));h+='<div class="opts">'+order.map(k=>'<label><input type="radio" name="'+id+'" value="'+k+'"'+(state.quiz[id]===k?' checked':'')+'> <span>'+q.o[k]+'</span></label>').join('')+'</div>';}
+  d.innerHTML=h;
+  if(q.open)d.querySelector('textarea').oninput=e=>{state.quiz[id]=e.target.value;save();renderNav();};
+  else d.querySelectorAll('input').forEach(r=>r.onchange=()=>{state.quiz[id]=+r.value;save();renderNav();});
+  return d;}
+const answered=i=>{const v=state.quiz['q'+i];return v!=null&&v!=='';};
+function renderNav(){$('#qnav').innerHTML=QUIZ.map((q,i)=>'<a href="#Q'+(i+1)+'" class="'+(answered(i)?'ans':'')+'">'+(i+1)+'</a>').join('');
+  const n=QUIZ.filter((q,i)=>answered(i)).length;$('#progBar').style.width=Math.round(100*n/QUIZ.length)+'%';}
+function renderQuiz(){const box=$('#quiz');box.innerHTML='';QUIZ.forEach((q,i)=>box.appendChild(makeQ(q,i)));renderNav();}
+
+/* zamanlayıcı */
+let tmr=null;
+function tick(){const left=Math.max(0,Math.round((new Date(state.deadline)-Date.now())/1000));
+  const m=Math.floor(left/60),s=left%60;const t=$('#timer');t.textContent='⏱ '+m+':'+String(s).padStart(2,'0');t.classList.toggle('low',left<=300);
+  if(left<=0){clearInterval(tmr);submit(true);}}
+function startTimer(){$('#timer').classList.remove('hidden');clearInterval(tmr);tick();tmr=setInterval(tick,1000);}
+
+/* ekranlar */
+function show(id){['intro','exam','after'].forEach(x=>$('#'+x).classList.toggle('hidden',x!==id));window.scrollTo(0,0);}
+function startExam(){if(!state.started){state.started=new Date().toISOString();state.deadline=new Date(Date.now()+SURE*60000).toISOString();save();syncProgress();}
+  show('exam');renderQuiz();startTimer();}
+$('#startBtn').onclick=()=>{if(!state.started&&!confirm(SURE+' dakikalık süre şimdi başlayacak ve durdurulamaz. Başlayalım mı?'))return;startExam();};
+function submit(auto){if(state.submitted)return;
+  if(!auto){const empty=QUIZ.filter((q,i)=>!answered(i)).length;const left=Math.round((new Date(state.deadline)-Date.now())/60000);
+    if(!confirm((empty?empty+' soru boş. ':'')+(left>0?'Sürenin bitmesine '+left+' dakika var. ':'')+'Cevapların kaydedilip kilitlensin mi?'))return;}
+  state.submitted=new Date().toISOString();state.auto=!!auto;save();clearInterval(tmr);$('#timer').classList.add('hidden');report('quiz');showAfter();}
+$('#quizCheck').onclick=()=>submit(false);
+
+/* yeniden çalış haritası (puan gösterilmez) */
+function showAfter(){show('after');$('#progBar').style.width='100%';
+  $('#afterInfo').textContent=(state.auto?'Süre doldu; cevapların kendiliğinden ':'Cevapların ')+new Date(state.submitted).toLocaleString('tr-TR')+' tarihinde kaydedildi ve kilitlendi. Değiştirmek için öğretmenin sınavı yeniden açması gerekir.';
+  $('#map').innerHTML=KAPSAM.map(k=>{const qs=QUIZ.map((q,i)=>[q,i]).filter(([q])=>!q.open&&q.h===k.h);const miss=qs.filter(([q,i])=>state.quiz['q'+i]!==q.a).length;
+    const r=qs.length?miss/qs.length:0;const cls=r===0?'':r<0.5?'mid':'bad';
+    const msg=r===0?'Bu haftanın sorularını kaçırmadın. Tebrikler!':'H'+k.h+' sorularının '+miss+'/'+qs.length+' tanesini kaçırdın → '+k.konu+' konusuna dön.';
+    return '<div class="card '+cls+'"><b>H'+k.h+' · '+k.konu+'</b><p style="margin:6px 0">'+msg+'</p>'+(r>0&&k.dosya?'<a class="btn'+(cls==='bad'?'':' alt')+'" style="text-decoration:none;display:inline-block" href="'+k.dosya+'#b8">Paketi aç →</a>':'')+'</div>';}).join('');
+  $('#review').innerHTML='';$('#review').classList.add('hidden');}
+$('#reviewBtn').onclick=()=>{const r=$('#review');if(!r.classList.contains('hidden')){r.classList.add('hidden');return;}
+  r.innerHTML='<h3>Verdiğin cevaplar</h3><p style="color:var(--ink2)">Doğru cevaplar öğretmen sınavı değerlendirdikten sonra sınıfta konuşulacak.</p>'+QUIZ.map((q,i)=>{const v=state.quiz['q'+i];return '<div class="q"><div class="qmeta"><span>Soru '+(i+1)+'</span></div><div class="stem">'+q.s+'</div><p><b>Cevabın:</b> '+(v==null||v===''?'<i>boş</i>':q.open?String(v).replace(/</g,'&lt;'):q.o[v])+'</p></div>';}).join('');r.classList.remove('hidden');};
+
+/* sunucu eşitlemesi: öğretmen yeniden açınca kilidi kaldır */
+let syncT=null;
+function syncProgress(){if(!S||!WEBHOOK)return;clearTimeout(syncT);syncT=setTimeout(()=>{
+  const d={action:'progress',id:S.id,pin:S.pin,paket:PAKET,hafta:HAFTA,done:state.submitted?[1]:[],mini:0,miniOf:0,activeSec:state.session?state.session.activeSec:0};
+  const cb='cb'+Date.now();const sc=document.createElement('script');window[cb]=r=>{delete window[cb];sc.remove();try{const p=r&&r.progress&&r.progress[PAKET];if(p){
+    if(!p.locked&&state.submitted&&Date.now()-new Date(state.submitted)>120000){state.submitted=null;state.auto=false;state.reopened++;state.deadline=new Date(Date.now()+SURE*60000).toISOString();save();show('exam');renderQuiz();startTimer();alert('Öğretmenin sınavı yeniden açtı. '+SURE+' dakikalık yeni süren başladı.');}
+    else if(p.locked&&!state.submitted){state.submitted=p.quizSubmitted||new Date().toISOString();save();clearInterval(tmr);$('#timer').classList.add('hidden');showAfter();}}}catch(e){}};
+  sc.onerror=()=>{delete window[cb];sc.remove();};sc.src=WEBHOOK+'?cb='+cb+'&d='+encodeURIComponent(JSON.stringify(d));document.body.appendChild(sc);},800);}
+
+/* rapor: haftalık paketlerle aynı biçim (veli paneli okur) */
+function plain(h){return h.replace(/<svg[\s\S]*?<\/svg>/g,'[şekil]').replace(/<sup>(.*?)<\/sup>/g,'^$1').replace(/<sub>(.*?)<\/sub>/g,'$1').replace(/<span class="rad[^"]*"><i>/g,'√(').replace(/<\/i><\/span>/g,')').replace(/<span class="frac"><span>(.*?)<\/span><span>(.*?)<\/span><\/span>/g,'($1)/($2)').replace(/<[^>]+>/g,' ').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/\s+/g,' ').trim();}
+function fmt(sec){const h=Math.floor(sec/3600),m=Math.round(sec%3600/60);return (h?h+' sa ':'')+m+' dk';}
+function buildReport(ev){const ans=QUIZ.map((q,i)=>{const v=state.quiz['q'+i];
+  return q.open?{n:i+1,soru:plain(q.s),cevap:v||'',dogru:plain(q.ans),tip:'açık uçlu',hafta:q.h}
+  :{n:i+1,soru:plain(q.s),cevap:v==null?'':plain(q.o[v]),dogru:plain(q.o[q.a]),puan:v==null?0:(+v===q.a?1:0),tip:(q.tip||'standart')+' · '+(LVL[q.lvl]||''),hafta:q.h};});
+  const haftalar=KAPSAM.map(k=>{const it=ans.filter(a=>a.hafta===k.h&&a.tip!=='açık uçlu');return {hafta:k.h,konu:k.konu,dogru:it.reduce((a,b)=>a+b.puan,0),of:it.length};});
+  const dur=state.started?Math.round(((state.submitted?new Date(state.submitted):new Date())-new Date(state.started))/1000):0;
+  return {event:ev,student:S?S.ad:STUDENT,studentId:S?S.id:'',studentPin:S?S.pin:'',paket:PAKET,hafta:HAFTA,package:PACKAGE,sent:new Date().toISOString(),ad:true,
+    session:{start:state.started,lastActive:state.submitted,activeSec:dur,active:fmt(dur),visits:state.session?state.session.visits:1,tabs:[],done:state.submitted?[1]:[],ua:navigator.userAgent.slice(0,120),otomatikKayit:!!state.auto,yenidenAcma:state.reopened},
+    mini:{score:0,of:0,items:[]},haftalar,
+    quiz:{submitted:state.submitted||null,score:ans.reduce((a,b)=>a+(b.puan||0),0),of:MC,items:ans}};}
+function report(ev){const payload=buildReport(ev);const box=JSON.parse(localStorage.getItem(KEY+'-outbox')||'[]');box.push(payload);localStorage.setItem(KEY+'-outbox',JSON.stringify(box.slice(-20)));flush();}
+async function flush(){if(!WEBHOOK||!navigator.onLine)return;let box=JSON.parse(localStorage.getItem(KEY+'-outbox')||'[]');if(!box.length)return;
+  const rest=[];for(const p of box){try{await fetch(WEBHOOK,{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'text/plain'},body:JSON.stringify(p)});}catch(e){rest.push(p);}}
+  localStorage.setItem(KEY+'-outbox',JSON.stringify(rest));}
+window.addEventListener('online',flush);
+
+
+
+/* başlat */
+if(!state.session)state.session={visits:0};state.session.visits++;save();
+if(!S)$('#noLogin').style.display='';applyTheme();
+if(state.submitted)showAfter();
+else if(state.started){if(new Date(state.deadline)<=Date.now()){show('exam');renderQuiz();submit(true);}else startExam();}
+else show('intro');
+setTimeout(syncProgress,1500);flush();
+})();
+</script>
+</body>
+</html>
