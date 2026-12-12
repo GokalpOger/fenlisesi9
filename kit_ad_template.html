@@ -258,7 +258,8 @@ let syncT=null;
 function syncProgress(){if(!S||!WEBHOOK)return;clearTimeout(syncT);syncT=setTimeout(()=>{
   const d={action:'progress',id:S.id,pin:S.pin,paket:PAKET,hafta:HAFTA,done:state.submitted?[1]:[],mini:0,miniOf:0,activeSec:state.session?state.session.activeSec:0};
   const cb='cb'+Date.now();const sc=document.createElement('script');window[cb]=r=>{delete window[cb];sc.remove();try{const p=r&&r.progress&&r.progress[PAKET];if(p){
-    if(!p.locked&&state.submitted&&Date.now()-new Date(state.submitted)>120000){state.submitted=null;state.auto=false;state.reopened++;state.deadline=new Date(Date.now()+SURE*60000).toISOString();save();show('exam');renderQuiz();startTimer();alert('Öğretmenin sınavı yeniden açtı. '+SURE+' dakikalık yeni süren başladı.');}
+    const pending=JSON.parse(localStorage.getItem(KEY+'-outbox')||'[]').length;
+    if(!p.locked&&state.submitted&&!pending&&Date.now()-new Date(state.submitted)>120000){state.submitted=null;state.auto=false;state.reopened++;state.deadline=new Date(Date.now()+SURE*60000).toISOString();save();show('exam');renderQuiz();startTimer();alert('Öğretmenin sınavı yeniden açtı. '+SURE+' dakikalık yeni süren başladı.');}
     else if(p.locked&&!state.submitted){state.submitted=p.quizSubmitted||new Date().toISOString();save();clearInterval(tmr);$('#timer').classList.add('hidden');showAfter();}}}catch(e){}};
   sc.onerror=()=>{delete window[cb];sc.remove();};sc.src=WEBHOOK+'?cb='+cb+'&d='+encodeURIComponent(JSON.stringify(d));document.body.appendChild(sc);},800);}
 
