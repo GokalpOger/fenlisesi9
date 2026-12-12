@@ -117,9 +117,10 @@ table{width:100%;border-collapse:collapse;font-size:15px}td,th{padding:8px 6px;b
   <div class="card"><div class="badges" id="badges"></div></div>
 
   <h2>Liderlik tablosu</h2>
-  <div class="card"><table id="board"></table><p class="note">Puan: bölüm başına 10 · test yüzdesi kadar puan · bağlam sorusu başına +5 · haftada 4 dersi bitirene +50. Seviyeler: Çırak 0 · Kalfa 200 · Usta 600 · Şampiyon 1200.</p></div>
+  <div class="card"><table id="board"></table><p class="note">Tablo yalnız çalışmayı sıralar: bitirilen bölüm başına 10 · haftada 4 dersin testini kaydedene +50. Test puanları sıralamaya girmez, başkalarına görünmez.</p><p class="note">Kendi puanın (yukarıda): bölüm başına 10 · test yüzdesi kadar puan · bağlam sorusu başına +5 · haftada 4 dersi bitirene +50. Seviyeler: Çırak 0 · Kalfa 200 · Usta 600 · Şampiyon 1200.</p></div>
   <p class="note" style="text-align:center;margin-top:20px"><span id="sync"></span> · <a href="veli.html" style="color:var(--ink2)">veli</a></p>
 </div>
+<p class="note" style="text-align:center;margin:26px 0 0">Gönüllü olarak hazırlanmış, ücretsiz, okul dışı bir çalışma aracıdır. Millî Eğitim Bakanlığı ya da herhangi bir okulla bağlantılı değildir. · <a href="hakkinda.html" style="color:var(--acc)">Hakkında ve gizlilik</a></p>
 </div>
 <script>
 (function(){
@@ -240,7 +241,7 @@ function render(){$('#hName').textContent=P.ad;$('#hLevel').textContent=P.level+
   const base=[0,200,600,1200].filter(x=>x<=P.xp).pop(),next=P.next;const w=next?Math.round(100*(P.xp-base)/(next-base)):100;$('#xpBar').style.width=w+'%';
   $('#xpText').textContent=next?(next-P.xp)+' puan sonra bir üst seviye':'En üst seviyedesin!';
   $('#sXp').textContent=P.xp;$('#sMin').textContent=P.totalMin;$('#sBadge').textContent=P.badges.length;$('#sStreak').textContent=P.streak;
-  const rank=P.board.findIndex(b=>b.id===P.id);$('#sRank').textContent=rank>=0?(rank+1)+'.':'–';
+  const rank=P.board.findIndex(b=>b.me||(b.id&&b.id===P.id));$('#sRank').textContent=rank>=0?(rank+1)+'.':'–';
   /* haftalar */
   const wk=$('#weeks');wk.innerHTML='';let firstOpenSet=false;
   CATALOG.forEach((w,wi)=>{const avail=w.paketler.filter(p=>p.dosya);const done=avail.length?Math.round(avail.reduce((a,p)=>a+pct(p),0)/avail.length):0;
@@ -272,7 +273,7 @@ function render(){$('#hName').textContent=P.ad;$('#hLevel').textContent=P.level+
   /* rozetler */
   const have=new Set(P.badges.map(b=>b.k));$('#badges').innerHTML=ALLBADGES.map(([k,n])=>{const b=P.badges.find(x=>x.k===k);return '<span class="badge'+(b?'':' off')+'" title="'+(b?b.d:'')+'">'+(b?'🏅 ':'🔒 ')+n+'</span>';}).join('');
   /* liderlik */
-  $('#board').innerHTML='<tr><th>#</th><th>Öğrenci</th><th>Seviye</th><th>Puan</th><th>Seri</th></tr>'+P.board.map((b,i)=>'<tr'+(b.id===P.id?' class="me"':'')+'><td><span class="top3">'+(i===0?'🥇':i===1?'🥈':i===2?'🥉':(i+1)+'.')+'</span></td><td>'+esc(b.ad)+'</td><td>'+b.level+'</td><td>'+b.xp+'</td><td>'+(b.streak?b.streak+'🔥':'')+'</td></tr>').join('');
+  $('#board').innerHTML='<tr><th>#</th><th>Öğrenci</th><th>Çalışma puanı</th><th>Seri</th></tr>'+P.board.map((b,i)=>'<tr'+((b.me||(b.id&&b.id===P.id))?' class="me"':'')+'><td><span class="top3">'+(i===0?'🥇':i===1?'🥈':i===2?'🥉':(i+1)+'.')+'</span></td><td>'+esc(b.ad)+'</td><td>'+(b.puan!=null?b.puan:'—')+'</td><td>'+(b.streak?b.streak+'🔥':'')+'</td></tr>').join('');
   $('#sync').textContent='Güncellendi '+new Date().toLocaleTimeString('tr-TR',{hour:'2-digit',minute:'2-digit'});}
 function esc(x){return String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;');}
 /* otomatik giriş */
