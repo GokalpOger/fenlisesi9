@@ -162,11 +162,16 @@ const CATALOG=[
    {id:'fiz-h06',ders:'Fizik',c:'var(--fiz)',konu:'Newton\'un hareket yasaları',dosya:'fiz-h06.html',dk:80},
    {id:'kim-h06',ders:'Kimya',c:'var(--kim)',konu:'Periyodik tablonun gelişimi ve düzeni',dosya:'kim-h06.html',dk:80},
    {id:'biy-h06',ders:'Biyoloji',c:'var(--biy)',konu:'Hayvanlar âlemi',dosya:'biy-h06.html',dk:80}]},
- {hafta:7,baslik:'7. Hafta · Yakında',paketler:[
-   {id:'mat-h07',ders:'Matematik',c:'var(--mat)',konu:'Mutlak değer fonksiyonu',dosya:'',dk:240},
-   {id:'fiz-h07',ders:'Fizik',c:'var(--fiz)',konu:'Hareket: konum, yer değiştirme, hız, sürat',dosya:'',dk:80},
-   {id:'kim-h07',ders:'Kimya',c:'var(--kim)',konu:'Periyodik özellikler I: atom yarıçapı ve iyonlaşma enerjisi',dosya:'',dk:80},
-   {id:'biy-h07',ders:'Biyoloji',c:'var(--biy)',konu:'Virüsler ve biyoçeşitlilik kavramı',dosya:'',dk:80}]}];
+ {hafta:7,baslik:'7. Hafta · Mutlak değer, hareket, periyodik özellikler, virüsler',paketler:[
+   {id:'mat-h07',ders:'Matematik',c:'var(--mat)',konu:'Mutlak değer fonksiyonu',dosya:'mat-h07.html',dk:240},
+   {id:'fiz-h07',ders:'Fizik',c:'var(--fiz)',konu:'Hareket: konum, yer değiştirme, hız, sürat',dosya:'fiz-h07.html',dk:80},
+   {id:'kim-h07',ders:'Kimya',c:'var(--kim)',konu:'Periyodik özellikler I: atom yarıçapı ve iyonlaşma enerjisi',dosya:'kim-h07.html',dk:80},
+   {id:'biy-h07',ders:'Biyoloji',c:'var(--biy)',konu:'Virüsler ve biyoçeşitlilik kavramı',dosya:'biy-h07.html',dk:80}]},
+ {hafta:8,baslik:'8. Hafta · Yakında',paketler:[
+   {id:'mat-h08',ders:'Matematik',c:'var(--mat)',konu:'Doğrusal denklem ve eşitsizlikler',dosya:'',dk:240},
+   {id:'fiz-h08',ders:'Fizik',c:'var(--fiz)',konu:'Düzgün doğrusal ve ivmeli hareket',dosya:'',dk:80},
+   {id:'kim-h08',ders:'Kimya',c:'var(--kim)',konu:'Periyodik özellikler II: elektron ilgisi, elektronegatiflik, metalik özellik',dosya:'',dk:80},
+   {id:'biy-h08',ders:'Biyoloji',c:'var(--biy)',konu:'Biyoçeşitliliğin önemi ve korunması',dosya:'',dk:80}]}];
 const ALLBADGES=[['ilk-adim','İlk Adım'],['tuzak-avcisi','Tuzak Avcısı'],['dort-dortluk','Dört Dörtlük'],['seri','Seri Çalışan'],['maratoncu','Maratoncu'],['sinav-kurdu','Sınav Kurdu'],['unite-ustasi','Ünite Ustası']];
 const $=s=>document.querySelector(s);
 let S=JSON.parse(localStorage.getItem('ah9-student')||'null'), P=null, mode='login';
