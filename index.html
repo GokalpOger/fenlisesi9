@@ -157,11 +157,16 @@ const CATALOG=[
    {id:'fiz-h05',ders:'Fizik',c:'var(--fiz)',konu:'Kuvvet ve doğadaki temel kuvvetler',dosya:'fiz-h05.html',dk:80},
    {id:'kim-h05',ders:'Kimya',c:'var(--kim)',konu:'Periyodik tabloda yer bulma',dosya:'kim-h05.html',dk:80},
    {id:'biy-h05',ders:'Biyoloji',c:'var(--biy)',konu:'Mantarlar ve bitkiler âlemi',dosya:'biy-h05.html',dk:80}]},
- {hafta:6,baslik:'6. Hafta · Yakında',paketler:[
-   {id:'mat-h06',ders:'Matematik',c:'var(--mat)',konu:'Doğrusal fonksiyonların nitel özellikleri',dosya:'',dk:240},
-   {id:'fiz-h06',ders:'Fizik',c:'var(--fiz)',konu:'Newton\'un hareket yasaları',dosya:'',dk:80},
-   {id:'kim-h06',ders:'Kimya',c:'var(--kim)',konu:'Periyodik tablonun gelişimi ve düzeni',dosya:'',dk:80},
-   {id:'biy-h06',ders:'Biyoloji',c:'var(--biy)',konu:'Hayvanlar âlemi',dosya:'',dk:80}]}];
+ {hafta:6,baslik:'6. Hafta · Doğrusal fonksiyon özellikleri, Newton yasaları, periyodik tablonun düzeni, hayvanlar',paketler:[
+   {id:'mat-h06',ders:'Matematik',c:'var(--mat)',konu:'Doğrusal fonksiyonların nitel özellikleri',dosya:'mat-h06.html',dk:240},
+   {id:'fiz-h06',ders:'Fizik',c:'var(--fiz)',konu:'Newton\'un hareket yasaları',dosya:'fiz-h06.html',dk:80},
+   {id:'kim-h06',ders:'Kimya',c:'var(--kim)',konu:'Periyodik tablonun gelişimi ve düzeni',dosya:'kim-h06.html',dk:80},
+   {id:'biy-h06',ders:'Biyoloji',c:'var(--biy)',konu:'Hayvanlar âlemi',dosya:'biy-h06.html',dk:80}]},
+ {hafta:7,baslik:'7. Hafta · Yakında',paketler:[
+   {id:'mat-h07',ders:'Matematik',c:'var(--mat)',konu:'Mutlak değer fonksiyonu',dosya:'',dk:240},
+   {id:'fiz-h07',ders:'Fizik',c:'var(--fiz)',konu:'Hareket: konum, yer değiştirme, hız, sürat',dosya:'',dk:80},
+   {id:'kim-h07',ders:'Kimya',c:'var(--kim)',konu:'Periyodik özellikler I: atom yarıçapı ve iyonlaşma enerjisi',dosya:'',dk:80},
+   {id:'biy-h07',ders:'Biyoloji',c:'var(--biy)',konu:'Virüsler ve biyoçeşitlilik kavramı',dosya:'',dk:80}]}];
 const ALLBADGES=[['ilk-adim','İlk Adım'],['tuzak-avcisi','Tuzak Avcısı'],['dort-dortluk','Dört Dörtlük'],['seri','Seri Çalışan'],['maratoncu','Maratoncu'],['sinav-kurdu','Sınav Kurdu'],['unite-ustasi','Ünite Ustası']];
 const $=s=>document.querySelector(s);
 let S=JSON.parse(localStorage.getItem('ah9-student')||'null'), P=null, mode='login';
