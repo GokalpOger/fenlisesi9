@@ -192,7 +192,7 @@ SEC=r'''
     <h3>Hareket galerisi: sınıflandır</h3>
     <div class="hint">Her kartta bir hareketi izle ve onu tek bir kutuya koy: Öteleme, Dönme ya da Titreşim. Karar sırası: önce "Denge konumu çevresinde tekrar tekrar gidip geliyor mu?" (evet → titreşim), sonra "Mavi ok yön değiştiriyor mu?" (hayır → öteleme, evet → dönme). Çekmece, kapı ve asansör gibi bazı animasyonlar bir kez hareket edip başa sarar; bu başa sarma gidip gelme değildir. Animasyon durduğunda hareketin ardışık konumları soluktan koyuya doğru çizilir. 15 kartın sonunda oluşturduğun grupları adlarıyla görürsün.</div>
     <div class="ctrl"><button id="hgPlay">▶ Oynat</button><button class="alt" id="hgPrev">← Önceki</button><button class="alt" id="hgNext">Sonraki →</button><button class="alt" id="hgReset">Baştan başla</button></div>
-    <div class="svgwrap"><svg id="hgSvg" viewBox="0 0 720 270" role="img" aria-label="Hareket kartı: animasyonlu cisim"></svg></div>
+    <div class="svgwrap"><svg id="hgSvg" viewBox="0 0 720 295" role="img" aria-label="Hareket kartı: animasyonlu cisim"></svg></div>
     <div class="ctrl"><button class="alt" data-hgk="Ö">Öteleme</button><button class="alt" data-hgk="D">Dönme</button><button class="alt" data-hgk="T">Titreşim</button></div>
     <div class="readout" id="hgOut" style="display:block"></div>
   </div>
@@ -366,8 +366,8 @@ function ferris(g,t,c,sp){const cx=360,cy=118,R=92,a=t*0.45;
   circ(g,cx,cy,6,{fill:c.ink});arw(g,P0[0],P0[1]+28,P0[0],P0[1]+9,c.gd,3);
   if(sp){circ(g,cx-17,cy+5,R,Object.assign({fill:'none',stroke:c.bad,'stroke-width':2},DASH));circ(g,cx+17,cy+31,R,Object.assign({fill:'none',stroke:c.ok,'stroke-width':2},DASH));
     circ(g,P0[0]-17,P0[1]+5,5,{fill:c.bad});circ(g,P0[0]+17,P0[1]+31,5,{fill:c.ok});
-    txt(g,16,22,'kabinin iki köşesinin yolları: eş büyüklükte, kaymış çemberler (öteleme)',{'font-size':'13','font-weight':'700'});
-    arw(g,cx,cy,cx+0.62*R*Math.sin(a),cy-0.62*R*Math.cos(a),c.ink,3);txt(g,560,120,'çarkın kolu döner',{'font-size':'13'});}
+    txt(g,16,272,'kırmızı ve yeşil: kabinin iki köşesinin yolları, eş büyüklükte kaymış çemberler (öteleme)',{'font-size':'13','font-weight':'700'});
+    arw(g,cx,cy,cx+0.62*R*Math.sin(a),cy-0.62*R*Math.cos(a),c.ink,3);txt(g,478,40,'siyah ok: çarkın kolu döner',{'font-size':'13'});}
   return P0;}
 /* animasyon denetimi: motionOn() kapalıysa oynatmaz, durağan (ardışık konumlu) çizim kalır */
 function mkLoop(S,draw,btn,maxT,onOff,onStart){
@@ -454,7 +454,7 @@ $('#tiG').addEventListener('input',()=>{TI.t=TI.run?TI.t:0;tiDraw();});['#tiS','
 const HG=__HG__;
 const HGN={'Ö':'Öteleme','D':'Dönme','T':'Titreşim'},HGA={'Ö':'yönünü koruyarak yer değiştirenler','D':'bir eksen çevresinde dönenler','T':'denge konumu çevresinde tekrar tekrar gidip gelenler'};
 const HGF={
- cekmece:{sp:2,f:(g,t,c)=>{const o=Math.min(1,(t%4)/2)*120;rect(g,230,60,240,170,{fill:c.sk,stroke:c.ink,'stroke-width':2});rect(g,240+o,110,220,60,{fill:c.pp,stroke:c.ink,'stroke-width':2});rect(g,452+o,128,12,24,{fill:c.ink});arw(g,300+o,140,380+o,140,c.gd,4);txt(g,230,252,'yandan görünüş',{'font-size':'12',fill:c.i2});}},
+ cekmece:{sp:2,f:(g,t,c)=>{const o=Math.min(1,(t%4)/2)*120;rect(g,230,60,240,170,{fill:'none',stroke:c.ink,'stroke-width':2});rect(g,240+o,110,220,60,{fill:c.pp,stroke:c.ink,'stroke-width':2});rect(g,452+o,128,12,24,{fill:c.ink});arw(g,300+o,140,380+o,140,c.gd,4);txt(g,230,252,'yandan görünüş',{'font-size':'12',fill:c.i2});}},
  asansor:{sp:2.5,f:(g,t,c)=>{const y=190-Math.min(1,(t%4)/2.5)*160;rect(g,318,15,84,236,{fill:'none',stroke:c.i2,'stroke-width':3});line(g,360,15,360,y,{stroke:c.i2,'stroke-width':2});rect(g,325,y,70,55,{fill:c.sk,stroke:c.ink,'stroke-width':2});arw(g,360,y+46,360,y+10,c.gd,4);}},
  rampa:{sp:2.5,f:(g,t,c)=>{const x0=170,y0=50,x1=550,y1=230,a=Math.atan2(y1-y0,x1-x0),ux=Math.cos(a),uy=Math.sin(a),nx=uy,ny=-ux,s=Math.min(1,(t%4)/2.5);
    pg(g,[[x0,y0],[x1,y1],[x0,y1]],{fill:c.sk,stroke:c.ink,'stroke-width':2});const bx=x0+ux*(40+s*300),by=y0+uy*(40+s*300);
@@ -466,11 +466,11 @@ const HGF={
    circ(g,cx,cy,15,{fill:c.ink});arw(g,cx+Math.sin(a)*25,cy-Math.cos(a)*25,cx+Math.sin(a)*90,cy-Math.cos(a)*90,c.gd,3);txt(g,20,250,'alttan görünüş',{'font-size':'12',fill:c.i2});}},
  kapi:{sp:2,f:(g,t,c)=>{const a=Math.min(1,(t%4)/2)*1.4,hx=300,hy=200,ex=hx+130*Math.cos(a),ey=hy-130*Math.sin(a);line(g,180,hy,hx,hy,{stroke:c.ink,'stroke-width':8});line(g,hx+135,hy,560,hy,{stroke:c.ink,'stroke-width':8});
    line(g,hx,hy,ex,ey,{stroke:c.nv,'stroke-width':9,'stroke-linecap':'round'});circ(g,hx,hy,7,{fill:c.ink});arw(g,hx+28*Math.cos(a),hy-28*Math.sin(a)-14*Math.cos(a)*0,hx+100*Math.cos(a),hy-100*Math.sin(a),c.gd,3);txt(g,180,240,'üstten görünüş: menteşe solda',{'font-size':'12',fill:c.i2});}},
- yelkovan:{sp:1.5,f:(g,t,c)=>{const cx=360,cy=130,a=t*1.2;circ(g,cx,cy,100,{fill:c.pp,stroke:c.ink,'stroke-width':3});for(let k=0;k<12;k++){const b=k*Math.PI/6;line(g,cx+88*Math.sin(b),cy-88*Math.cos(b),cx+97*Math.sin(b),cy-97*Math.cos(b),{stroke:c.ink,'stroke-width':2});}
+ yelkovan:{sp:1.5,f:(g,t,c)=>{const cx=360,cy=130,a=t*1.2;circ(g,cx,cy,100,{fill:'none',stroke:c.ink,'stroke-width':3});for(let k=0;k<12;k++){const b=k*Math.PI/6;line(g,cx+88*Math.sin(b),cy-88*Math.cos(b),cx+97*Math.sin(b),cy-97*Math.cos(b),{stroke:c.ink,'stroke-width':2});}
    line(g,cx,cy,cx+50*Math.sin(a/12),cy-50*Math.cos(a/12),{stroke:c.ink,'stroke-width':6,'stroke-linecap':'round'});arw(g,cx,cy,cx+82*Math.sin(a),cy-82*Math.cos(a),c.gd,5);circ(g,cx,cy,6,{fill:c.ink});}},
- topac:{sp:0.8,f:(g,t,c)=>{const cx=360,cy=130,a=t*5;circ(g,cx,cy,82,{fill:c.sk,stroke:c.ink,'stroke-width':2});[0,Math.PI].forEach(b=>{const P=[[cx,cy]];for(let k=0;k<=8;k++){const an=a+b+k*0.08;P.push([cx+80*Math.sin(an),cy-80*Math.cos(an)]);}pg(g,P,{fill:c.nv});});
+ topac:{sp:0.8,f:(g,t,c)=>{const cx=360,cy=130,a=t*5;circ(g,cx,cy,82,{fill:'none',stroke:c.ink,'stroke-width':2});[0,Math.PI].forEach(b=>{const P=[[cx,cy]];for(let k=0;k<=8;k++){const an=a+b+k*0.08;P.push([cx+80*Math.sin(an),cy-80*Math.cos(an)]);}pg(g,P,{fill:c.nv});});
    circ(g,cx,cy,6,{fill:c.ink});arw(g,cx,cy,cx+66*Math.sin(a+Math.PI/2),cy-66*Math.cos(a+Math.PI/2),c.gd,3);txt(g,20,250,'üstten görünüş',{'font-size':'12',fill:c.i2});}},
- kazan:{sp:0.6,f:(g,t,c)=>{const cx=360,cy=135,a=t*6;rect(g,250,20,220,228,{rx:8,fill:c.pp,stroke:c.ink,'stroke-width':2});circ(g,cx,cy,86,{fill:c.sk,stroke:c.ink,'stroke-width':3});
+ kazan:{sp:0.6,f:(g,t,c)=>{const cx=360,cy=140,a=t*6;rect(g,250,28,220,226,{rx:8,fill:'none',stroke:c.ink,'stroke-width':2});circ(g,cx,cy,86,{fill:'none',stroke:c.ink,'stroke-width':3});
    for(let k=0;k<10;k++){const an=a+k*Math.PI/5;circ(g,cx+64*Math.sin(an),cy-64*Math.cos(an),5,{fill:c.pp,stroke:c.ink});}circ(g,cx+40*Math.sin(a),cy-40*Math.cos(a),16,{fill:c.nv,opacity:.8});arw(g,cx,cy,cx+70*Math.sin(a+Math.PI),cy-70*Math.cos(a+Math.PI),c.gd,3);}},
  gitar:{sp:0.667,f:(g,t,c)=>{const A=38*Math.cos(2*Math.PI*1.5*t),P=[];for(let k=0;k<=40;k++){const u=k/40;P.push([140+440*u,130-A*Math.sin(Math.PI*u)]);}line(g,140,130,580,130,Object.assign({stroke:c.ok,'stroke-width':1.5},DASH));
    pl(g,P,{stroke:c.nv,'stroke-width':4});[140,580].forEach(x=>rect(g,x-6,112,12,36,{fill:c.ink}));txt(g,140,220,'kesikli çizgi: denge konumu (düz tel)',{'font-size':'12',fill:c.i2});}},
@@ -483,8 +483,8 @@ const HGF={
  telefon:{sp:0.0833,f:(g,t,c)=>{const on=(t%1.5)<1,dx=on?6*Math.sin(2*Math.PI*12*t):0;line(g,360,30,360,240,Object.assign({stroke:c.ok,'stroke-width':1.5},DASH));
    rect(g,320+dx,45,80,170,{rx:12,fill:c.pp,stroke:c.ink,'stroke-width':3});rect(g,328+dx,60,64,130,{rx:4,fill:c.sk});arw(g,360+dx,170,360+dx,80,c.gd,4);
    if(on)[[300,90],[300,170],[420,90],[420,170]].forEach(p=>line(g,p[0]-6,p[1],p[0]+6,p[1]-10,{stroke:c.i2,'stroke-width':2}));txt(g,20,250,'üstten görünüş · kesikli çizgi: denge konumu',{'font-size':'12',fill:c.i2});}},
- sarkac:{sp:1.667,f:(g,t,c)=>{const px=360,py=75,L=150,th=0.35*Math.cos(2*Math.PI*0.6*t),bx=px+L*Math.sin(th),by=py+L*Math.cos(th);rect(g,290,8,140,252,{rx:8,fill:c.sk,stroke:c.ink,'stroke-width':2});
-   circ(g,360,42,24,{fill:c.pp,stroke:c.ink,'stroke-width':2});line(g,px,py,px,py+L+25,Object.assign({stroke:c.ok,'stroke-width':1.5},DASH));line(g,px,py,bx,by,{stroke:c.ink,'stroke-width':3});circ(g,bx,by,16,{fill:c.nv,stroke:c.ink,'stroke-width':2});
+ sarkac:{sp:1.667,f:(g,t,c)=>{const px=360,py=75,L=150,th=0.35*Math.cos(2*Math.PI*0.6*t),bx=px+L*Math.sin(th),by=py+L*Math.cos(th);rect(g,290,8,140,252,{rx:8,fill:'none',stroke:c.ink,'stroke-width':2});
+   circ(g,360,42,24,{fill:'none',stroke:c.ink,'stroke-width':2});line(g,px,py,px,py+L+25,Object.assign({stroke:c.ok,'stroke-width':1.5},DASH));line(g,px,py,bx,by,{stroke:c.ink,'stroke-width':3});circ(g,bx,by,16,{fill:c.nv,stroke:c.ink,'stroke-width':2});
    const ux=(px-bx)/L,uy=(py-by)/L;arw(g,bx+ux*22,by+uy*22,bx+ux*80,by+uy*80,c.gd,3);}}
 };
 let HGS={i:0,ans:{},run:false,raf:0,last:0,t:0};
@@ -493,7 +493,8 @@ function hgSum(){const rows=['Ö','D','T'].map(k=>{const it=HG.map((x,i)=>[x,i])
   const sc=HG.filter((x,i)=>HGS.ans[i]===x[1]).length;
   return '<br><b>Senin gruplaman ('+sc+' / '+HG.length+' doğru):</b><br>'+rows+(sc<HG.length?'<br>Kırmızı kartlar yanlış gruba konmuş; o kartlara dönüp açıklamayı oku.':'<br>Bütün kartlar doğru grupta!');}
 function hgDraw(){const c=C(),svg=$('#hgSvg');svg.innerHTML='';const it=HG[HGS.i],F=HGF[it[2]];
-  if(HGS.run)F.f(grp(svg),HGS.t,c);else[0.18,0.32,0.55,1].forEach((op,k)=>F.f(grp(svg,op),(k+1)*F.sp/4,c));
+  const G=op=>{const g=grp(svg,op);g.setAttribute('transform','translate(0,22)');return g;};
+  if(HGS.run)F.f(G(),HGS.t,c);else[0.18,0.32,0.55,1].forEach((op,k)=>F.f(G(op),(k+1)*F.sp/4,c));
   txt(svg,12,22,(HGS.i+1)+' / '+HG.length+' · '+it[0],{'font-weight':'700','font-size':'15'});
   const a=HGS.ans[HGS.i],n=Object.keys(HGS.ans).length;
   $$('[data-hgk]').forEach(b=>b.classList.toggle('alt',b.dataset.hgk!==a));
