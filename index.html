@@ -175,11 +175,21 @@ const CATALOG=[
    {id:'fiz-h08',prog:'FİZ.10.1.1, FİZ.10.1.2, FİZ.10.1.3, FİZ.11.1.2',durum:'üst sınıf',ders:'Fizik',c:'var(--fiz)',konu:'Düzgün doğrusal ve ivmeli hareket',dosya:'fiz-h08.html',dk:80},
    {id:'kim-h08',prog:'KİM.9.1.8, KİM.9.2.5',durum:'kısmen',ders:'Kimya',c:'var(--kim)',konu:'Periyodik özellikler II: elektron ilgisi, elektronegatiflik, metalik özellik',dosya:'kim-h08.html',dk:80},
    {id:'biy-h08',prog:'BİY.9.2.6',durum:'kısmen',ders:'Biyoloji',c:'var(--biy)',konu:'Biyoçeşitliliğin önemi ve korunması',dosya:'biy-h08.html',dk:80}]},
- {hafta:9,baslik:'9. Hafta · Yakında',paketler:[
-   {id:'mat-h09',prog:'MAT.9.1.4, MAT.9.1.2',ders:'Matematik',c:'var(--mat)',konu:'Kümeler ve önermeler',dosya:'',dk:240},
-   {id:'fiz-h09',prog:'FİZ.9.2.7',ders:'Fizik',c:'var(--fiz)',konu:'Hareket türleri: öteleme, dönme, titreşim',dosya:'',dk:80},
-   {id:'kim-h09',prog:'KİM.9.1.7, KİM.9.1.5',ders:'Kimya',c:'var(--kim)',konu:'İyon oluşumu ve izoelektronik tanecikler',dosya:'',dk:80},
-   {id:'biy-h09',prog:'BİY.9.1.1, BİY.9.1.2',ders:'Biyoloji',c:'var(--biy)',konu:'Biyolojide dönüm noktaları ve bilimsel araştırma',dosya:'',dk:80}]}];
+ {hafta:9,baslik:'9. Hafta · Kümeler ve önermeler, hareket türleri, iyon oluşumu, biyolojide dönüm noktaları',paketler:[
+   {id:'mat-h09',prog:'MAT.9.1.4, MAT.9.1.2',durum:'programda',ders:'Matematik',c:'var(--mat)',konu:'Kümeler ve önermeler',dosya:'mat-h09.html',dk:240},
+   {id:'fiz-h09',prog:'FİZ.9.2.7',durum:'programda',ders:'Fizik',c:'var(--fiz)',konu:'Hareket türleri: öteleme, dönme, titreşim',dosya:'fiz-h09.html',dk:80},
+   {id:'kim-h09',prog:'KİM.9.1.7, KİM.9.1.5',durum:'programda',ders:'Kimya',c:'var(--kim)',konu:'İyon oluşumu ve izoelektronik tanecikler',dosya:'kim-h09.html',dk:80},
+   {id:'biy-h09',prog:'BİY.9.1.1, BİY.9.1.2',durum:'programda',ders:'Biyoloji',c:'var(--biy)',konu:'Biyolojide dönüm noktaları ve bilimsel araştırma',dosya:'biy-h09.html',dk:80}]},
+ {hafta:10,baslik:'10. Hafta · Doğrusal referans fonksiyon, hareketin temel kavramları, periyodik özellikler, bilim etiği',paketler:[
+   {id:'mat-h10',prog:'MAT.9.2.1',durum:'programda',ders:'Matematik',c:'var(--mat)',konu:'Doğrusal referans fonksiyon f(x) = x ve dönüşümler',dosya:'mat-h10.html',dk:240},
+   {id:'fiz-h10',prog:'FİZ.9.2.6',durum:'programda',ders:'Fizik',c:'var(--fiz)',konu:'Hareketin temel kavramları (grafiksiz)',dosya:'fiz-h10.html',dk:80},
+   {id:'kim-h10',prog:'KİM.9.1.8, KİM.9.1.4',durum:'programda',ders:'Kimya',c:'var(--kim)',konu:'Periyodik özellikler: yarıçap, iyonlaşma enerjisi, elektronegatiflik',dosya:'kim-h10.html',dk:80},
+   {id:'biy-h10',prog:'BİY.9.1.3',durum:'programda',ders:'Biyoloji',c:'var(--biy)',konu:'Bilim etiği: vaka çözümlemeleri',dosya:'biy-h10.html',dk:80}]},
+ {hafta:11,baslik:'11. Hafta · Yakında',paketler:[
+   {id:'mat-h11',prog:'MAT.9.2.3, MAT.9.2.2',ders:'Matematik',c:'var(--mat)',konu:'Mutlak değerli denklem ve eşitsizlikler',dosya:'',dk:240},
+   {id:'fiz-h11',prog:'FİZ.9.2.4, FİZ.9.2.5',ders:'Fizik',c:'var(--fiz)',konu:'Kuvvet ve vektör pekiştirme: trigonometrisiz bileşke',dosya:'',dk:80},
+   {id:'kim-h11',prog:'KİM.9.1.2, KİM.9.1.1',ders:'Kimya',c:'var(--kim)',konu:'Kimya Hayattır II: kimyasal madde kullanımı ve Tema 1 bütünleştirme',dosya:'',dk:80},
+   {id:'biy-h11',prog:'BİY.9.1.4',ders:'Biyoloji',c:'var(--biy)',konu:'Canlıların ortak özellikleri',dosya:'',dk:80}]}];
 const DURUM={'programda':['Programda','ok'],'kısmen':['Programda + ek içerik','mix'],'üst sınıf':['Üst sınıf konusu','up'],'program dışı':['Program dışı','up']};
 function progLine(pk){if(!pk.prog)return '';const d=DURUM[pk.durum];return '<div class="prog">'+(d?'<span class="chip '+d[1]+'" title="Resmî 2026 programına göre">'+d[0]+'</span> ':'')+'<span>'+pk.prog+'</span></div>';}
 const ALLBADGES=[['ilk-adim','İlk Adım'],['tuzak-avcisi','Tuzak Avcısı'],['dort-dortluk','Dört Dörtlük'],['seri','Seri Çalışan'],['maratoncu','Maratoncu'],['sinav-kurdu','Sınav Kurdu'],['unite-ustasi','Ünite Ustası']];
