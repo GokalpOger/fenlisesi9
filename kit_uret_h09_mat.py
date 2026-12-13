@@ -833,7 +833,7 @@ t6=SEC.split('id="t6"')[1].split('id="t7"')[0]; assert t6.count('Temel ·')==2 a
 t4=SEC.split('id="t4"')[1].split('id="t5"')[0]; assert t4.count('<b>Durum:</b>')==4 and t4.count('<b>Sonuç:</b>')==4
 t8=SEC.split('id="t8"')[1]; assert t8.count('<li>')==5 and 'AD-2' in t8 and 'H12' in t8 and 'Hafta 10' in t8
 CODES=['MAT.9.1.4','MAT.9.1.2']
-CRUMB='Matematik · Tema 1 Sayılar · Hafta 09 · '+', '.join(CODES)
+CRUMB='Matematik · Tema 1 Sayılar · Hafta 9 · '+', '.join(CODES)
 assert all(c in CRUMB and c in t1 for c in CODES) and 'Program çıktıları' in t1 and 'Ünite' not in CRUMB+SEC
 # HTML metninde çıplak "<" kalmasın (etiket dışı)
 for blk in [SEC]+[q["s"] for q in QUIZ_L+MINI_L]+[o for q in mc+MINI_L for o in q["o"]]+[q["e"] for q in QUIZ_L+MINI_L]+[q["ans"] for q in QUIZ_L if q.get("open")]:
