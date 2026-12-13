@@ -140,10 +140,10 @@ SEC=r'''
   <p><b>Bilgi:</b> Gerçek titreşimler zamanla söner: hava ve sürtünme yüzünden uç konumlar giderek denge konumuna yaklaşır ve cisim sonunda denge konumunda durur. Titreşimi sürdürmek için cismi dışarıdan tekrar tekrar itmek gerekir; salıncağı itmek gibi.</p>
   <div class="sim">
     <h3>Titreşim: denge konumu çevresinde gidip gelme</h3>
-    <div class="hint">Bir sistem seç: yaydaki kütle, sarkaç (salıncak gibi) ya da iki ucu sabit gerilmiş bir tel. Kesikli çizgi denge konumunu, noktalı çizgiler uç konumları gösterir. "Genlik" sürgüsü cismi denge konumundan ne kadar uzağa çekip bıraktığını seçer (sayısal değer yok). "Sönüm" açıksa hava ve sürtünmenin etkisiyle gidip gelmeler giderek küçülür. Mavi ok cisme çizilmiş bir işarettir. "Ardışık konumlar" bir tam gidip gelmenin konumlarını soluk olarak çizer. Görev: Cisim nerede en hızlı, nerede bir an duruyor? Mavi ok hangi sistemde yön değiştiriyor?</div>
+    <div class="hint">Bir sistem seç: yaydaki kütle, sarkaç (salıncak gibi) ya da iki ucu sabit gerilmiş bir tel. Kesikli çizgi denge konumunu, noktalı çizgiler uç konumları gösterir. "Genlik" sürgüsü cismi denge konumundan ne kadar uzağa çekip bıraktığını seçer (sayısal değer yok). "Sönüm" açıksa hava ve sürtünmenin etkisiyle gidip gelmeler giderek küçülür. Mavi ok cisme çizilmiş bir işarettir. "Adım" düğmesi hareketi küçük adımlarla ilerletir (bir tam gidip gelme 8 adım). "Ardışık konumlar" bir tam gidip gelmenin konumlarını soluk olarak çizer. Görev: Cisim nerede en hızlı, nerede bir an duruyor? Mavi ok hangi sistemde yön değiştiriyor?</div>
     <div class="ctrl"><button data-tis="0">Yaydaki kütle</button><button class="alt" data-tis="1">Sarkaç</button><button class="alt" data-tis="2">Gerilmiş tel</button></div>
     <div class="ctrl"><label>Genlik <input type="range" id="tiG" min="1" max="5" step="1" value="3"><output id="tiGo">orta</output></label><label><input type="checkbox" id="tiS"> Sönüm</label><label><input type="checkbox" id="tiGh"> Ardışık konumlar</label></div>
-    <div class="ctrl"><button id="tiPlay">▶ Oynat</button><button class="alt" id="tiRe">Yeniden çek ve bırak</button></div>
+    <div class="ctrl"><button id="tiPlay">▶ Oynat</button><button class="alt" id="tiStep">Adım ›</button><button class="alt" id="tiRe">Yeniden çek ve bırak</button></div>
     <div class="svgwrap"><svg id="tiSvg" viewBox="0 0 720 280" role="img" aria-label="Yaydaki kütle, sarkaç ya da gerilmiş telin denge konumu çevresinde titreşimi"></svg></div>
     <div class="readout" id="tiOut" style="display:block"></div>
   </div>
@@ -406,7 +406,7 @@ function tkDraw(){const c=C(),svg=$('#tkSvg');svg.innerHTML='';const m=TK.m,p=Ma
   $('#tkOut').innerHTML=s+'</span>';}
 function tkWheel(g,P,c,lite){wheelD(g,P.cx,P.cy,TKR,P.rot,c,lite);}
 const TKL=mkLoop(TK,tkDraw,'#tkPlay',TKD,()=>{TK.t=TKD;},()=>{if(TK.t>=TKD-1e-9)TK.t=0;});
-$('#tkT').addEventListener('input',()=>{TKL.stop();TK.t=+$('#tkT').value/100*TKD;tkDraw();});
+$('#tkT').addEventListener('input',()=>{const v=+$('#tkT').value;TKL.stop();TK.t=v/100*TKD;tkDraw();});
 ['#tkM','#tkK','#tkA','#tkG'].forEach(s=>$(s).addEventListener('change',tkDraw));
 $$('[data-tkm]').forEach(b=>b.onclick=()=>{TKL.stop();TK.m=+b.dataset.tkm;TK.t=0.4*TKD;tkDraw();});
 
@@ -427,14 +427,14 @@ function tiDraw(){const c=C(),svg=$('#tiSvg');svg.innerHTML='';const s=TI.s,t=TI
   else if(s===1){line(g0,300,25,420,25,{stroke:c.ink,'stroke-width':4});circ(g0,360,25,4,{fill:c.ink});line(g0,360,25,360,262,Object.assign({stroke:c.ok,'stroke-width':2},DASH));txt(g0,368,262,'denge konumu',Object.assign({},lab,{fill:c.ok,'font-weight':'700'}));
     const P=[];for(let k=-20;k<=20;k++){const th=A*0.5*k/20;P.push([360+205*Math.sin(th),25+205*Math.cos(th)]);}pl(g0,P,Object.assign({stroke:c.i2,'stroke-width':2},DOT));
     [-1,1].forEach(k=>{const th=k*A*0.5;line(g0,360,25,360+222*Math.sin(th),25+222*Math.cos(th),Object.assign({stroke:c.i2,'stroke-width':1.5},DOT));});txt(g0,360+230*Math.sin(A*0.5),25+230*Math.cos(A*0.5),'uç konum',lab);}
-  else{line(g0,160,150,560,150,Object.assign({stroke:c.ok,'stroke-width':2},DASH));txt(g0,400,180,'denge konumu (düz tel)',Object.assign({},lab,{fill:c.ok,'font-weight':'700'}));
+  else{line(g0,160,150,560,150,Object.assign({stroke:c.ok,'stroke-width':2},DASH));txt(g0,300,262,'kesikli çizgi: denge konumu (düz tel)',Object.assign({},lab,{fill:c.ok,'font-weight':'700'}));
     [-1,1].forEach(k=>{const P=[];for(let j=0;j<=40;j++){const u=j/40;P.push([160+400*u,150-k*A*70*Math.sin(Math.PI*u)]);}pl(g0,P,Object.assign({stroke:c.i2,'stroke-width':1.5},DOT));});
     [160,560].forEach(px=>pg(g0,[[px,150],[px-10,170],[px+10,170]],{fill:c.ink}));txt(g0,370,150-A*70-10,'uç konum',lab);}
   if($('#tiGh').checked){for(let k=0;k<8;k++)tiBody(grp(svg,0.25),t+k*0.25,false,c);}
   tiBody(grp(svg),t,true,c);
   const who=['Kütle','Sarkaç','Telin ortası'][s];let st;
   if(A<0.04)st='Titreşim neredeyse söndü: '+who.toLowerCase()+' denge konumunda duruyor.';
-  else if(!TI.run&&t===0)st=who+' uç konumda tutuluyor; "Oynat" ile bırak.';
+  else if(!TI.run&&t===0)st=motionOn()?who+' uç konumda tutuluyor; "Oynat" ile bırak ya da "Adım" ile adım adım ilerlet.':who+' uç konumda tutuluyor. "Adım" düğmesiyle hareketi adım adım ilerletebilirsin.';
   else if(Math.abs(x)<0.25*A)st=who+' denge konumundan geçiyor: en hızlı olduğu yer.';
   else if(Math.abs(x)>0.92*A)st=who+' uç konumda: bir an duruyor, sonra yön değiştirecek.';
   else{const side=s===0?(x>0?'denge konumunun altında':'denge konumunun üstünde'):s===1?(x>0?'denge konumunun sağında':'denge konumunun solunda'):(x>0?'denge konumunun üstünde':'denge konumunun altında');
@@ -446,6 +446,7 @@ function tiDraw(){const c=C(),svg=$('#tiSvg');svg.innerHTML='';const s=TI.s,t=TI
   $('#tiOut').innerHTML=o+'</span>';}
 const TIL=mkLoop(TI,tiDraw,'#tiPlay',60,()=>{$('#tiGh').checked=true;});
 $('#tiRe').onclick=()=>{TIL.stop();TI.t=0;tiDraw();};
+$('#tiStep').onclick=()=>{TIL.stop();TI.t=Math.round((TI.t+0.25)*100)/100;tiDraw();};
 $$('[data-tis]').forEach(b=>b.onclick=()=>{TIL.stop();TI.s=+b.dataset.tis;TI.t=0;tiDraw();});
 $('#tiG').addEventListener('input',()=>{TI.t=TI.run?TI.t:0;tiDraw();});['#tiS','#tiGh'].forEach(s=>$(s).addEventListener('change',tiDraw));
 

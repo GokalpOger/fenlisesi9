@@ -285,6 +285,19 @@ SEC=r'''
     <div class="readout" id="pmOut" style="display:block"></div>
   </div>
   <div class="box def"><div class="t">Bu simülasyon neyi gösteriyor?</div>Üç haritanın aynı iki etmenin farklı yüzleri olduğunu: yarıçap sol alta doğru, İE₁ ve elektronegatiflik sağ üste doğru büyür. İlişki grafiğinde her periyodun noktaları sağdan sola doğru yükselen bir çizgi oluşturur: atom küçüldükçe İE₁ ve elektronegatiflik artar. İE₁ grafiğinde bu çizgiyi bozan iki küçük kırılma (Be-B, N-O ve Mg-Al, P-S) küresel simetriden gelir; elektronegatiflik grafiğinde kırılma yoktur. Soy gazlar yarıçap ve elektronegatiflik karşılaştırmasına katılmaz.</div>
+
+  <h3>3.6 Veriye dayalı akıl yürütme: önerme, çıkarım, tahmin</h3>
+  <p><b>Bilgi:</b> Bir veriye bakarak kurulan bir önerme üç durumdan birindedir. <b>Geçerli</b> (veriye dayalı): veri önermeyi destekler. <b>Geçersiz</b>: önerme veriyle çelişir. <b>Dayanaksız</b>: veri bu konuda bilgi vermez; önerme gerçekte doğru da olabilir, yanlış da, ama bu veriden çıkmaz. <b>Geçerli tahmin</b>, geçerli bir önermeye dayanarak henüz bakılmamış bir durum için yapılan ve sonra veriyle sınanan öngörüdür.</p>
+  <p><b>Veri:</b> Çok elektronlu atomlarda orbitallerin bağıl enerji diyagramı (ölçeksiz): 1s &lt; 2s &lt; 2p &lt; 3s &lt; 3p &lt; 4s &lt; 3d; aynı alt kabuktaki orbitaller eşit enerjilidir. Bu diyagram yalnız <b>sırayı</b> verir.</p>
+  <table>
+    <tr><th>Önerme</th><th>Karar</th><th>Gerekçe</th></tr>
+    <tr><td>"4s orbitali 3d'den düşük enerjilidir; önce 4s dolar."</td><td>Geçerli</td><td>Sıra doğrudan diyagramda.</td></tr>
+    <tr><td>"Üç 2p orbitalinin enerjileri farklıdır."</td><td>Geçersiz</td><td>Diyagramda aynı alt kabuktaki orbitaller eşit enerjili.</td></tr>
+    <tr><td>"3d orbitali çekirdeğe 4s'den daha yakındır."</td><td>Dayanaksız</td><td>Diyagram uzaklık bilgisi vermez.</td></tr>
+    <tr><td>"2s ile 2p arasındaki fark, 3s ile 3p arasındaki farka eşittir."</td><td>Dayanaksız</td><td>Ölçeksiz diyagramdan fark büyüklüğü okunmaz.</td></tr>
+  </table>
+  <p><b>Geçerli tahmin ve yargı:</b> "2p, 2s'den yüksek enerjilidir" önermesi geçerliyse, ₅B'nin 2p'deki elektronu ₄Be'nin 2s'deki elektronundan daha kolay kopmalıdır: İE₁(B) &lt; İE₁(Be) beklenir. Ölçüm: B «IE:B» &lt; Be «IE:Be» kJ/mol. Tahmin doğrulandı; önerme bir ölçümle daha desteklendi. Aynı mantık 3. periyotta da sınanabilir (6. sekmedeki Fen lisesi örneği).</p>
+  <div class="box warn"><div class="t">Dikkat: geçersiz çıkarım tuzakları</div>Bir diyagramdan okunmayan bilgiyi okumak (uzaklık, fark büyüklüğü) · tek elektronlu hidrojen atomunun verisini çok elektronlu atomlara genellemek · farklı türden verileri (metalik ve kovalent yarıçap gibi) karşılaştırmak. 5. sekmedeki önerme ayıklayıcı bu üç tuzağı sınar.</div>
   <div class="nextbtn"><button class="btn" data-done="3" data-go="4">Günlük yaşam örneklerine geç →</button></div>
 </section>
 <section class="tab" id="t4" role="tabpanel" aria-labelledby="tab4">
