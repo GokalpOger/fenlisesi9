@@ -10,6 +10,10 @@
 - [ ] Test: 12 çoktan seçmeli (4 temel · 5 orta · 3 fen lisesi) + 2 açık uçlu; en az 3 `tag:'bağlam'`; konu anlatımında geçmeyen olgu gerekiyorsa soru içinde `<b>Bilgi:</b>` bloğu; çeldiriciler tipik hatalardan; `a:0` doğru cevap (şablon karıştırır)
 - [ ] Özet: 4 kart + "Sık yapılan 5 hata" + "Gelecek haftaya köprü"
 - [ ] Sayısal hesaplar iki kez doğrulandı; birimler SI; TDK yazımı; "Ali Han" veya okul adı geçmiyor
+- [ ] (Yol haritası v2, H9'dan itibaren) Öğrenme çıktısı kodları CRUMB'da (`<Ders> · Tema <n> <ad> · Hafta <n> · KOD, KOD`) ve Neden sekmesindeki "Program çıktıları" kartında görünüyor; çıktının kapsam/sınır notlarına uyuldu; üst sınıf konusu yok
+- [ ] Program dışı derinlik yalnız `<div class="box warn"><div class="t">Fen lisesi derinliği (program dışı)</div>…</div>` kutusunda; o kutudan test, mini veya hatırlatma sorusu gelmiyor (betikte assert)
+- [ ] O haftaya düşen fen lisesi zorunlu (*) zenginleştirme uygulaması "Fen lisesi uygulaması (*)" kutusunda var
+- [ ] Gelecek haftaya köprü `kit_mufredat_9.json` planındaki bir sonraki haftayla aynı; AD takvimi doğru (AD-2 H12 sonrası, H5–H12)
 
 ## Teknik
 - [ ] `python3 kit_ornek_*.py` benzeri script ile `kit_template.html` üzerinden üretildi; yer tutucu kalmadı

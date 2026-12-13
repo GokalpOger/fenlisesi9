@@ -5,7 +5,7 @@ J=lambda x:json.dumps(x,ensure_ascii=False)
 # Program sınırı: matematiksel modellerden kaçınılır. Pakette denklem, sayısal hız/süre hesabı yok;
 # "ne kadar hızlı" sorusu hiç sorulmuyor. Konum, yer değiştirme, sürat, hız H10'un konusu (yalnız günlük anlamıyla geçer).
 CODE='FİZ.9.2.7'
-CRUMB='Fizik · Tema 2 Kuvvet ve Hareket · Hafta 09 · '+CODE
+CRUMB='Fizik · Tema 2 Kuvvet ve Hareket · Hafta 9 · '+CODE
 
 # ---------- sınıflandırma verileri (metin, test ve simülasyonlar aynı tablodan beslenir) ----------
 # Hareket galerisi: [ad, tek etiket (Ö/D/T), çizim türü, açıklama]. Tek etiket kuralı: tekrarlı gidip gelme varsa T,

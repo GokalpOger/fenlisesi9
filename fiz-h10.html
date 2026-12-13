@@ -675,7 +675,7 @@ function setupScreen(){
 if(location.hash==='#kurulum')setTimeout(setupScreen,100);
 window.addEventListener('hashchange',()=>{if(location.hash==='#kurulum')setupScreen();});
 /* başlat */
-if(!S)$('#noLogin').style.display='';setTimeout(syncProgress,1500);applyTheme();applyMotion();renderMini();renderQuiz();rfDraw();gpDraw();pkDraw();krDraw();ydDraw();window.QUIZ=QUIZ;window.MINI=MINI;flush();
+if(!S)$('#noLogin').style.display='';setTimeout(syncProgress,1500);applyTheme();applyMotion();renderMini();renderQuiz();rfDraw();gpDraw();pkDraw();krDraw();ydDraw();flush();
 const h=+(location.hash.replace('#b',''))||1;go(h>=1&&h<=8?h:1);
 document.addEventListener('keydown',e=>{if(e.target.matches('input,select,textarea'))return;const cur=+$('section.tab.active').id.slice(1);if(e.key==='ArrowRight'&&cur<8)go(cur+1);if(e.key==='ArrowLeft'&&cur>1)go(cur-1);});
 })();

@@ -731,6 +731,27 @@
      "durum": "kısmen",
      "gerekce": "20 soru, H1–H4'e dengeli dağıtılmış; Sayılar teması (Tema 1) ölçülüyor. MAT.9.1.4'ün önerme/niceleyici/bağlaç kısmı paketlerde olmadığı için ölçülmüyor.",
      "program_disi": "Paketlerdeki program dışı ekleri devralıyor: devirli ondalık içeren soru(lar) var (taramada 'devirli' 4 kez geçiyor). Bu soruların 9. sınıf çıktısı karşılığı bulunamadı."
+    },
+    {
+     "paket": "mat-h09",
+     "baslik": "Matematik 9 · Hafta 9 · Kümeler ve Önermeler",
+     "ciktilar": [
+      "MAT.9.1.4",
+      "MAT.9.1.2"
+     ],
+     "durum": "programda",
+     "gerekce": "Yol haritası v2 ile üretildi. Küme dili, aralıkların küme işlemleri, aralığın mutlak değerle gösterimi (çözüm yok, H11), önerme, bağlaçlar, niceleyiciler ve değil.",
+     "program_disi": "Etiketli iki kutu (test edilmez): n elemanlı kümenin 2ⁿ alt kümesi; koşullu önermenin karşıtı, tersi, karşıt tersi ve p ⇒ q ≡ p′ ∨ q."
+    },
+    {
+     "paket": "mat-h10",
+     "baslik": "Matematik 9 · Hafta 10 · Doğrusal Referans Fonksiyon ve Dönüşümler",
+     "ciktilar": [
+      "MAT.9.2.1"
+     ],
+     "durum": "programda",
+     "gerekce": "Yol haritası v2 ile üretildi. f(x) = x ve g(x) = a·f(x − r) + k; işaret tablosu, aralıkta max-min, artanlık ve bire birlik ispatı, sabit fonksiyon, buz ısıtma parçalı fonksiyonu. Örtenlik ve teklik-çiftlik yok.",
+     "program_disi": "Yok."
     }
    ],
    "karsilanmayan_ciktilar": [
@@ -1552,6 +1573,26 @@
      "durum": "kısmen",
      "gerekce": "H1–H4 kapsamını ölçüyor: alt dal eşleştirme (mikrodalga fırın), fizik/kariyer, SI temel büyüklük ve birim, skaler/vektörel ayrımı, eşit ve zıt vektör, aynı doğrultuda 2a⃗−½b⃗, ızgarada vektör toplama, Δv⃗ hata bulma, ortalama sürat/hız (9.2.6, tablodan), drone ile göreli hız (dik vektör toplamı, 6-8-10). Deney tasarlama soruları (değişken kontrolü) programın genel fen becerileriyle uyumlu.",
      "program_disi": "Anlamlı basamak ile yoğunluk hata bulma sorusu ve sensörde yanlış çevre değeri (sistematik hata) sorusu fizik programında bulunamadı (H2'nin program dışı kısmı). Birim çevirme (mm yağış → litre, ışık hızı tahmini deneyi) programda ayrı çıktı değil. Vektör çıkarma ve Δv⃗ açıkça çıktıda yok (bkz. H4)."
+    },
+    {
+     "paket": "fiz-h09",
+     "baslik": "Fizik 9 · Hafta 9 · Hareket Türleri",
+     "ciktilar": [
+      "FİZ.9.2.7"
+     ],
+     "durum": "programda",
+     "gerekce": "Yol haritası v2 ile üretildi. Öteleme, dönme, titreşim; birleşik hareketler; sınıflandırma ölçütleri. Matematiksel model yok.",
+     "program_disi": "Etiketli kutu (test edilmez): çok atomlu moleküllerin öteleme, dönme ve titreşim hareketleri."
+    },
+    {
+     "paket": "fiz-h10",
+     "baslik": "Fizik 9 · Hafta 10 · Hareketin Temel Kavramları",
+     "ciktilar": [
+      "FİZ.9.2.6"
+     ],
+     "durum": "programda",
+     "gerekce": "Yol haritası v2 ile üretildi. Grafiksiz; ivme yalnız kavram, ivmeli hesap yok. Fen lisesi (*) uygulamaları: drama senaryosu ve sürat göstergesini hız göstergesine dönüştürme önerisi.",
+     "program_disi": "Etiketli kutu (test edilmez): anlık hızın üst sınıflarda türevle tanımlanacağı."
     }
    ],
    "karsilanmayan_ciktilar": [
@@ -2363,6 +2404,28 @@
      "durum": "kısmen",
      "gerekce": "15 soru H1–H4 kapsamında: etiket/piktogram, seyreltme güvenliği, atom modeli deney-sonuç akıl yürütmesi, enerji seviyeleri ve çizgi spektrumu, iyon tanecik sayıları, dizilim ve kutu diyagramı hata bulma. Büyük kısmı T1 çıktılarıyla uyumlu.",
      "program_disi": "İyot izotopları (¹²⁷I/¹³¹I) sorusu üst sınıf (KİM.10.1.4, yalnız tanım). Katot ışını tüpü sorusu e/m ayrıntısına dayanıyor (programda bulunamadı). 'Yeni madde oluştu mu' sorusu kimyasal değişim kanıtları; 9. sınıfta yok, KİM.10.1.1'e yakın (ortaokul tekrarı da sayılabilir)."
+    },
+    {
+     "paket": "kim-h09",
+     "baslik": "Kimya 9 · Hafta 9 · İyon Oluşumu ve İzoelektronik Tanecikler",
+     "ciktilar": [
+      "KİM.9.1.7",
+      "KİM.9.1.5"
+     ],
+     "durum": "programda",
+     "gerekce": "Yol haritası v2 ile üretildi. İlk 20 elementte atom → iyon dizilimi örüntüsü (tümevarım), elektronun ayrıldığı/girdiği orbital, izoelektronik tanecikler, grup adları tekrarı.",
+     "program_disi": "Etiketli kutu (test edilmez): Fe²⁺, Fe³⁺, Zn²⁺ dizilimleri (4s önce boşalır)."
+    },
+    {
+     "paket": "kim-h10",
+     "baslik": "Kimya 9 · Hafta 10 · Periyodik Özellikler: Sentez",
+     "ciktilar": [
+      "KİM.9.1.8",
+      "KİM.9.1.4"
+     ],
+     "durum": "programda",
+     "gerekce": "Yol haritası v2 ile üretildi. Kovalent yarıçap (Cordero 2008), İE₁ ve ardışık İE, Pauling elektronegatifliği; küresel simetri düzensizlikleri; izoelektronik yarıçap; veriye dayalı önerme ayıklama. Elektron ilgisi ve metalik özellik yok.",
+     "program_disi": "Etiketli kutu (test edilmez): elektronegatiflik ölçeklerinin tarihçesi (Pauling 1932, Allred, Mulliken, Allen)."
     }
    ],
    "karsilanmayan_ciktilar": [
@@ -3206,6 +3269,27 @@
      "durum": "kısmen",
      "gerekce": "H1–H4 kapsamı: bilimin doğası/hipotez, ortak özellikler, sınıflandırma birimleri ve ikili adlandırma, domain tablosu soruları programla örtüşüyor.",
      "program_disi": "Soruların bir bölümü H2–H4'ün program dışı içeriğine dayanıyor: endospor (Bacillus cereus pilav), penisilin–peptidoglikan sentezi, antibiyotik eklenen kültür grafiği (direnç), sıtma gametositleri, Trypanosoma, yalancı ayakla hareket eden protist tanıma, köstebek–danaburnu ön bacak karşılaştırması (analog/homolog yapı — 9.2.4'te açıkça verilmez denen kavram)."
+    },
+    {
+     "paket": "biy-h09",
+     "baslik": "Biyoloji 9 · Hafta 9 · Biyolojide Dönüm Noktaları ve Bilimsel Araştırma",
+     "ciktilar": [
+      "BİY.9.1.1",
+      "BİY.9.1.2"
+     ],
+     "durum": "programda",
+     "gerekce": "Yol haritası v2 ile üretildi. Akşemseddin, Leeuwenhoek, Jenner, Pasteur, Fleming, DNA çift sarmal, PZR, İnsan Genom Projesi, CRISPR-Cas9; araştırılabilir soru, değişkenler, kaynak güvenilirliği, bilimin doğası.",
+     "program_disi": "Etiketli kutu (test edilmez): PZR döngüsünün sıcaklık basamakları, primer, Taq polimeraz, kılavuz RNA."
+    },
+    {
+     "paket": "biy-h10",
+     "baslik": "Biyoloji 9 · Hafta 10 · Bilim Etiği: Vaka Çözümlemeleri",
+     "ciktilar": [
+      "BİY.9.1.3"
+     ],
+     "durum": "programda",
+     "gerekce": "Yol haritası v2 ile üretildi. Franklin ve 1962 Nobel, HeLa, aşı araştırmalarında etik, acil durum etiği, Nürnberg Kodu, Helsinki Bildirgesi, 3R, bilimsel yanıltma. Fen lisesi zorunlu (*) zenginleştirme 1 bu haftada.",
+     "program_disi": "Etiketli kutu (test edilmez): Belmont Raporu ilkeleri ve nadir yan etki olasılığı hesabı."
     }
    ],
    "karsilanmayan_ciktilar": [

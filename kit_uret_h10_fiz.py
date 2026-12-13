@@ -667,6 +667,6 @@ assert not re.search(r'^(?:const|let|function)\s+(fmt|plain|el|css|go|tick|save|
 assert 'grafi' not in SIM.lower()
 
 OUT='fiz-h10.html'
-build({'TITLE':'Fizik 9 · Hafta 10 · Hareketin temel kavramları','CRUMB':CRUMB,'SUBTITLE':'Referans noktası, konum, yol ve yer değiştirme, sürat ve hız (ortalama, anlık), ivme kavramı: grafiksiz, tümevarımla','PALETTE':PALETTES['fiz'],'FOOT':'Fen Lisesi 9 · Fizik · Tema 2 · Hafta 10 · FİZ.9.2.6','KEY':'ah9-fiz-h10','PACKAGE':'Fizik 9 · Tema 2 · Hafta 10 · Hareketin temel kavramları (FİZ.9.2.6)','PAKET':'fiz-h10','HAFTA':'10','SECTIONS':SEC,'MINI':MINI,'QUIZ':QUIZ,'SIMJS':SIM,'INIT':'rfDraw();gpDraw();pkDraw();krDraw();ydDraw();window.QUIZ=QUIZ;window.MINI=MINI;'},OUT)
+build({'TITLE':'Fizik 9 · Hafta 10 · Hareketin temel kavramları','CRUMB':CRUMB,'SUBTITLE':'Referans noktası, konum, yol ve yer değiştirme, sürat ve hız (ortalama, anlık), ivme kavramı: grafiksiz, tümevarımla','PALETTE':PALETTES['fiz'],'FOOT':'Fen Lisesi 9 · Fizik · Tema 2 · Hafta 10 · FİZ.9.2.6','KEY':'ah9-fiz-h10','PACKAGE':'Fizik 9 · Tema 2 · Hafta 10 · Hareketin temel kavramları (FİZ.9.2.6)','PAKET':'fiz-h10','HAFTA':'10','SECTIONS':SEC,'MINI':MINI,'QUIZ':QUIZ,'SIMJS':SIM,'INIT':'rfDraw();gpDraw();pkDraw();krDraw();ydDraw();'},OUT)
 html=open(OUT,encoding='utf-8').read()
 assert '{{' not in html and len(html.encode('utf-8'))<=400*1024

@@ -48,6 +48,8 @@ Haftalık 6 ders saati · yıllık 216 saat · 20 öğrenme çıktısı
 | mat-h07 | MAT.9.2.2, MAT.9.2.3 | Programda + ek içerik | (1) Cebirsel üçgen eşitsizliği /a + b/ ≤ /a/ + /b/ ve alt sınır //a/ − /b// ≤ /a + b/: programda 'üçgen eşitsizliği' yalnız geometrik anlamda (MAT.9.3.1) geçiyor; mutlak değer eşitsizliği olarak bulunamadı. (2) Uzaklıklar toplamı f(x) = /x − 1/ + /x − 5/: p… |
 | mat-h08 | MAT.9.2.3, MAT.9.1.2 | Programda + ek içerik | Parametreli denklem/eşitsizlik tartışması ('(a² − 9)x = a + 3', 'her x için sağlanıyorsa m') programda bulunamadı. Fen lisesi derinliği. |
 | mat-ad1 | MAT.9.1.1, MAT.9.1.2, MAT.9.1.3, MAT.9.1.4 | Programda + ek içerik | Paketlerdeki program dışı ekleri devralıyor: devirli ondalık içeren soru(lar) var (taramada 'devirli' 4 kez geçiyor). Bu soruların 9. sınıf çıktısı karşılığı bulunamadı. |
+| mat-h09 | MAT.9.1.4, MAT.9.1.2 | Programda | Etiketli iki kutu (test edilmez): n elemanlı kümenin 2ⁿ alt kümesi; koşullu önermenin karşıtı, tersi, karşıt tersi ve p ⇒ q ≡ p′ ∨ q. |
+| mat-h10 | MAT.9.2.1 | Programda | Yok. |
 
 Karşılanmamış çıktılar (H1–H8 sonrası): MAT.9.3.1, MAT.9.4.1, MAT.9.4.2, MAT.9.4.3, MAT.9.4.4, MAT.9.4.5, MAT.9.5.1, MAT.9.5.2, MAT.9.5.3, MAT.9.6.1, MAT.9.6.2, MAT.9.7.1, MAT.9.7.2
 
@@ -122,6 +124,8 @@ Haftalık 2 ders saati · yıllık 68 saat · 24 öğrenme çıktısı
 | fiz-h07 | FİZ.9.2.6, FİZ.10.1.1 | Programda + ek içerik | 9.2.6 açıkça 'Hareketin temel kavramlarına yönelik grafiklerden … kaçınılır' diyor. Paketin merkezindeki konum-zaman grafiği (eğim = hız, kiriş/teğet ile anlık hız, grafikten hareket öyküsü) ve iki aracın karşılaşma problemleri FİZ.10.1.1'de (sabit hızlı ha… |
 | fiz-h08 | FİZ.10.1.1, FİZ.10.1.2, FİZ.10.1.3, FİZ.11.1.2 | Üst sınıf konusu | Yukarı atılan topun v-t grafiği ve tepe noktası (g = 10 m/s²) FİZ.11.1.1–11.1.2'de (serbest düşme). Program 'düşey atış hareketi' adlandırmasından kaçınılmasını istiyor; paket 'yukarı atış' diyor. Durma mesafesinde frenleme ivmesi verilen değer olarak kulla… |
 | fiz-ad1 | FİZ.9.1.1, FİZ.9.1.2, FİZ.9.1.4, FİZ.9.2.1, FİZ.9.2.2, FİZ.9.2.3, FİZ.9.2.4, FİZ.9.2.6 | Programda + ek içerik | Anlamlı basamak ile yoğunluk hata bulma sorusu ve sensörde yanlış çevre değeri (sistematik hata) sorusu fizik programında bulunamadı (H2'nin program dışı kısmı). Birim çevirme (mm yağış → litre, ışık hızı tahmini deneyi) programda ayrı çıktı değil. Vektör ç… |
+| fiz-h09 | FİZ.9.2.7 | Programda | Etiketli kutu (test edilmez): çok atomlu moleküllerin öteleme, dönme ve titreşim hareketleri. |
+| fiz-h10 | FİZ.9.2.6 | Programda | Etiketli kutu (test edilmez): anlık hızın üst sınıflarda türevle tanımlanacağı. |
 
 Karşılanmamış çıktılar (H1–H8 sonrası): FİZ.9.2.7, FİZ.9.3.1, FİZ.9.3.2, FİZ.9.3.3, FİZ.9.3.4, FİZ.9.3.5, FİZ.9.3.6, FİZ.9.3.7, FİZ.9.4.1, FİZ.9.4.2, FİZ.9.4.3, FİZ.9.4.4, FİZ.9.4.5, FİZ.9.4.6
 
@@ -193,6 +197,8 @@ Haftalık 2 ders saati · yıllık 72 saat · 23 öğrenme çıktısı
 | kim-h07 | KİM.9.1.8, KİM.9.1.7 | Programda | Ayrı konu yok. 'Perdeleme' ve 'etkin çekirdek yükü' terimleri programda geçmiyor (program 'enerji seviyeleri', 'proton-elektron sayısı', 'çekirdek yükü ve elektron-elektron itme' diyor). Program İE düzensizliğini 'küresel simetri' ile açıklatmak istiyor; pa… |
 | kim-h08 | KİM.9.1.8, KİM.9.2.5 | Programda + ek içerik | Elektron ilgisi kavramı programın hiçbir sınıfında geçmiyor (doğrulandı: tire/satır kırılımları birleştirilerek arandı, 0 sonuç). Metalik/ametalik özelliğin periyodik eğilimi de geçmiyor; T1 içerik çerçevesi periyodik özellikleri yalnız 'Atom Yarıçapı, İyon… |
 | kim-ad1 | KİM.9.1.1, KİM.9.1.2, KİM.9.1.3, KİM.9.1.4, KİM.9.1.5, KİM.9.1.7 | Programda + ek içerik | İyot izotopları (¹²⁷I/¹³¹I) sorusu üst sınıf (KİM.10.1.4, yalnız tanım). Katot ışını tüpü sorusu e/m ayrıntısına dayanıyor (programda bulunamadı). 'Yeni madde oluştu mu' sorusu kimyasal değişim kanıtları; 9. sınıfta yok, KİM.10.1.1'e yakın (ortaokul tekrarı… |
+| kim-h09 | KİM.9.1.7, KİM.9.1.5 | Programda | Etiketli kutu (test edilmez): Fe²⁺, Fe³⁺, Zn²⁺ dizilimleri (4s önce boşalır). |
+| kim-h10 | KİM.9.1.8, KİM.9.1.4 | Programda | Etiketli kutu (test edilmez): elektronegatiflik ölçeklerinin tarihçesi (Pauling 1932, Allred, Mulliken, Allen). |
 
 Karşılanmamış çıktılar (H1–H8 sonrası): KİM.9.2.1, KİM.9.2.2, KİM.9.2.3, KİM.9.2.4, KİM.9.2.5, KİM.9.2.6, KİM.9.2.7, KİM.9.2.8, KİM.9.2.9, KİM.9.2.10, KİM.9.2.11, KİM.9.2.12, KİM.9.2.13, KİM.9.3.1, KİM.9.3.2
 
@@ -270,6 +276,8 @@ Haftalık 2 ders saati · yıllık 72 saat · 14 öğrenme çıktısı
 | biy-h07 | BİY.9.1.4, BİY.9.2.6 | Programda + ek içerik | Aşı, bağışıklık belleği ve toplum bağışıklığı (simülasyonlar dâhil) üst sınıf: BİY.11.1.11 'Bağışıklığı sınıflandırabilme' (11. sınıf Tepki teması). Litik/lizogenik döngü ve retrovirüsler programın 'çoğalma mekanizmalarını genel olarak' sınırını aşıyor. Sim… |
 | biy-h08 | BİY.9.2.6 | Programda + ek içerik | Paketin yarıdan fazlası üst sınıf: biyoçeşitliliği tehdit eden etkenler (habitat kaybı/parçalanması) ve koruma yaklaşımları BİY.10.2.6 ve BİY.10.2.8 'Doğal kaynakların ve biyoçeşitliliğin korunması için alınan önlemleri sorgulayabilme' (10. sınıf Ekoloji te… |
 | biy-ad1 | BİY.9.1.2, BİY.9.1.4, BİY.9.2.4, BİY.9.2.5 | Programda + ek içerik | Soruların bir bölümü H2–H4'ün program dışı içeriğine dayanıyor: endospor (Bacillus cereus pilav), penisilin–peptidoglikan sentezi, antibiyotik eklenen kültür grafiği (direnç), sıtma gametositleri, Trypanosoma, yalancı ayakla hareket eden protist tanıma, kös… |
+| biy-h09 | BİY.9.1.1, BİY.9.1.2 | Programda | Etiketli kutu (test edilmez): PZR döngüsünün sıcaklık basamakları, primer, Taq polimeraz, kılavuz RNA. |
+| biy-h10 | BİY.9.1.3 | Programda | Etiketli kutu (test edilmez): Belmont Raporu ilkeleri ve nadir yan etki olasılığı hesabı. |
 
 Karşılanmamış çıktılar (H1–H8 sonrası): BİY.9.1.5, BİY.9.1.6, BİY.9.1.7, BİY.9.1.8, BİY.9.2.1, BİY.9.2.2, BİY.9.2.3
 
