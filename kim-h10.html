@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kimya 9 · Hafta 10 · Periyodik Özellikler: Atom Yarıçapı, İyonlaşma Enerjisi ve Elektronegatiflik</title>
+<style>
+:root{
+  --bg:#f5f7fb; --paper:#ffffff; --ink:#14213d; --ink2:#3d4a6b; --line:#d5dbe8;
+  --navy:#1b2f6e; --navy2:#2f4aa8; --sky:#dfe7ff; --gold:#c98a12; --gold2:#fff3d6;
+  --ok:#1f7a4d; --ok2:#dff5e9; --bad:#b3261e; --bad2:#fde4e2; --tip:#7a4d00;
+  --r:10px; --font:system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,sans-serif;
+}
+[data-theme="dark"]{
+  --bg:#0f1526; --paper:#182036; --ink:#e9edf7; --ink2:#b8c2dc; --line:#2b3654;
+  --navy:#9fb3ff; --navy2:#7d95f0; --sky:#1f2c55; --gold:#f0b642; --gold2:#3a2d0f;
+  --ok:#5ed39a; --ok2:#123524; --bad:#ff8a80; --bad2:#3d1613; --tip:#f0c98a;
+}
+[data-theme="light"]{--navy:#14532d;--navy2:#1f8a4c;--sky:#dcf3e4;--gold:#b45309;--gold2:#fff1dc}
+[data-theme="dark"]{--navy:#8ee6b0;--navy2:#3fbf75;--sky:#12331f;--gold:#f5b35a;--gold2:#3a2610}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.55;font-size:17px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+[data-motion="off"] *{animation:none!important;transition:none!important}
+
+/* üst şerit */
+.top{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff;padding:10px 14px}
+[data-theme="dark"] .top{background:#101a3d}
+.top .row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;max-width:1040px;margin:0 auto}
+.top .crumb{font-size:14px;opacity:.9;flex:1;min-width:200px}
+.top .crumb b{font-size:16px;display:block;opacity:1}
+.top button{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:20px;padding:5px 11px;font:inherit;font-size:13px;cursor:pointer}
+.top button:focus-visible,button:focus-visible,[tabindex]:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.prog{height:6px;background:rgba(255,255,255,.25);border-radius:3px;margin-top:8px;max-width:1040px;margin-left:auto;margin-right:auto;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--gold);transition:width .4s}
+
+/* sekmeler */
+nav.tabs{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:64px;z-index:19}
+nav.tabs .in{display:flex;gap:4px;overflow-x:auto;padding:8px 10px;max-width:1040px;margin:0 auto;scrollbar-width:thin}
+nav.tabs button{flex:0 0 auto;border:1px solid transparent;background:none;color:var(--ink2);padding:7px 12px;border-radius:20px;font:inherit;font-size:14px;cursor:pointer;white-space:nowrap;display:flex;gap:6px;align-items:center}
+nav.tabs button[aria-selected="true"]{background:var(--sky);color:var(--navy);border-color:var(--navy2);font-weight:600}
+nav.tabs button .n{width:20px;height:20px;border-radius:50%;background:var(--line);color:var(--ink);font-size:12px;display:inline-flex;align-items:center;justify-content:center;font-weight:600}
+nav.tabs button.done .n{background:var(--ok);color:#fff}
+
+main{max-width:1040px;margin:0 auto;padding:18px 14px 60px}
+section.tab{display:none}
+section.tab.active{display:block}
+h1{font-size:clamp(26px,5vw,38px);line-height:1.15;margin:8px 0 6px;color:var(--navy)}
+h2{font-size:clamp(22px,4vw,28px);margin:0 0 12px;color:var(--navy)}
+h3{font-size:19px;margin:26px 0 8px}
+p{margin:8px 0;max-width:72ch}
+.lead{font-size:19px;color:var(--ink2)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin:14px 0}
+.box{border-left:5px solid var(--navy2);background:var(--sky);padding:12px 14px;border-radius:0 var(--r) var(--r) 0;margin:14px 0}
+.box.def{border-color:var(--navy2)}
+.box.warn{border-color:var(--gold);background:var(--gold2)}
+.box.life{border-color:var(--ok);background:var(--ok2)}
+.box .t{font-weight:700;margin-bottom:4px}
+.formula{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;margin:10px 0;display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center}
+.formula .m{font-size:21px;font-variant-numeric:tabular-nums}
+.formula .why{font-size:14px;color:var(--ink2);max-width:36ch}
+@media(max-width:560px){.formula{grid-template-columns:1fr}}
+sup{font-size:.7em;vertical-align:.5em}
+.rad{white-space:nowrap}
+.rad::before{content:"√";font-size:1.05em}
+.rad>i{font-style:normal;border-top:1.5px solid currentColor;padding:0 2px}
+.rad.n3::before{content:"∛"} .rad.n4::before{content:"∜"}
+.rad.nx{position:relative} .rad.nx::before{content:"√"} .rad.nx>small{position:absolute;left:-2px;top:-8px;font-size:.55em}
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:.9em;margin:0 2px}
+.frac>span:first-child{border-bottom:1.5px solid currentColor;padding:0 3px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.steps li{margin:6px 0}
+.steps .why{color:var(--ink2);font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:10px 0}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:var(--sky);color:var(--navy)}
+kbd{background:var(--line);padding:1px 6px;border-radius:4px;font-size:.85em}
+
+/* etkileşim */
+.sim{background:var(--paper);border:2px solid var(--navy2);border-radius:var(--r);padding:14px;margin:16px 0}
+.sim h3{margin-top:0}
+.sim .hint{font-size:14px;color:var(--ink2);background:var(--bg);padding:8px 10px;border-radius:6px;margin-bottom:10px}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.ctrl button,.btn{background:var(--navy2);color:#fff;border:0;border-radius:8px;padding:8px 14px;font:inherit;font-size:15px;cursor:pointer;min-height:40px}
+.ctrl button.alt,.btn.alt{background:var(--paper);color:var(--navy);border:1.5px solid var(--navy2)}
+.ctrl label{display:flex;align-items:center;gap:6px;font-size:14px}
+input[type=range]{width:160px;accent-color:var(--navy2)}
+input[type=number],input[type=text]{font:inherit;padding:7px 9px;border:1.5px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);width:110px}
+.readout{font-size:18px;font-variant-numeric:tabular-nums;margin:8px 0;padding:8px 10px;background:var(--sky);border-radius:8px;display:inline-block}
+svg{max-width:100%;height:auto;display:block}
+.svgwrap{background:var(--bg);border-radius:8px;padding:6px}
+
+/* test */
+.q{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:14px;margin:12px 0}
+.q .stem{font-weight:600;margin-bottom:8px}
+.q .tag{font-size:12px;color:var(--navy);background:var(--sky);padding:2px 8px;border-radius:10px;margin-left:6px;font-weight:600}
+.opts{display:grid;gap:6px}
+.opts label{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border:1.5px solid var(--line);border-radius:8px;cursor:pointer}
+.opts label:has(input:checked){border-color:var(--navy2);background:var(--sky)}
+.q.right .opts label:has(input:checked){border-color:var(--ok);background:var(--ok2)}
+.q.wrong .opts label:has(input:checked){border-color:var(--bad);background:var(--bad2)}
+.fb{display:none;margin-top:10px;padding:10px;border-radius:8px;font-size:15px}
+.q.right .fb{display:block;background:var(--ok2);border-left:4px solid var(--ok)}
+.q.wrong .fb{display:block;background:var(--bad2);border-left:4px solid var(--bad)}
+.q.shown .fb{display:block;background:var(--sky);border-left:4px solid var(--navy2)}
+.score{font-size:20px;font-weight:700;margin:14px 0}
+.nextbtn{margin:24px 0 0;display:flex;gap:10px;flex-wrap:wrap}
+.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.summary .card{margin:0}
+.summary .card b{display:block;color:var(--navy);margin-bottom:4px}
+@media(max-width:600px){.top{position:static;padding:8px 12px}.top .crumb{font-size:12px}.top .crumb b{font-size:14px}.top button{padding:4px 9px;font-size:12px}nav.tabs{top:0}}
+footer{max-width:1040px;margin:0 auto;padding:10px 14px 40px;font-size:13px;color:var(--ink2);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.sr{position:absolute;left:-9999px}
+section table{display:block;max-width:100%;overflow-x:auto}
+</style>
+</head>
+<body data-theme="light" data-motion="on">
+
+<header class="top">
+  <div class="row">
+    <div class="crumb">Kimya · Tema 1 Etkileşim · Hafta 10 · KİM.9.1.8, KİM.9.1.4<b>Etmenler, izoelektronik tanecikler, küresel simetri, ardışık iyonlaşma enerjisi, Pauling elektronegatifliği ve veriye dayalı tahmin</b></div>
+    <a href="index.html" style="color:#fff;font-size:13px;text-decoration:none;border:1px solid rgba(255,255,255,.35);border-radius:20px;padding:5px 11px">← Ana sayfa</a><button id="themeBtn" aria-label="Koyu/açık tema">☾ Koyu tema</button>
+    <button id="motionBtn" aria-label="Animasyonları durdur/başlat">⏸ Animasyonları durdur</button>
+  </div>
+  <div class="prog" aria-hidden="true"><i id="progBar"></i></div>
+  <span class="sr" id="progText" aria-live="polite"></span>
+</header>
+
+<nav class="tabs" aria-label="Bölümler"><div class="in" role="tablist" id="tabbar"></div></nav>
+
+<main>
+
+<div id="noLogin" class="box warn" style="display:none;margin-top:0"><div class="t">Giriş yapılmadı</div>İlerlemen yalnızca bu cihazda kalır ve puan kazanmazsın. <a href="index.html">Ana sayfadan giriş yap</a>, sonra bu sayfaya dön.</div>
+
+<section class="tab" id="t1" role="tabpanel" aria-labelledby="tab1">
+  <h1>Aynı 10 elektron, beş farklı boyut: periyodik özellikleri ne belirler?</h1>
+  <p class="lead">O²⁻, F⁻, Na⁺, Mg²⁺ ve Al³⁺ taneciklerinin hepsinde tam 10 elektron var; hepsi neonla izoelektronik. Ama O²⁻ iyonunun yarıçapı (≈ 140 pm) Al³⁺ iyonununkinin (≈ 54 pm) yaklaşık 2,6 katı. Elektron sayısı aynıysa boyutu ne değiştiriyor? Aynı soru periyodik tablonun her yerinde karşımıza çıkar: Flor bağdaki elektronları neden bu kadar güçlü çeker? Potasyum elektronunu neden bu kadar kolay verir? Berilyumun iyonlaşma enerjisi neden sağındaki borunkinden büyüktür?</p>
+  <div class="card">
+    <p><b>Bu haftanın yolculuğu:</b> Son haftalarda periyodik özellikleri tek tek tanıdık. Bu hafta programın üç periyodik özelliğini, yani <b>atom yarıçapını</b>, <b>iyonlaşma enerjisini</b> ve <b>elektronegatifliği</b> yan yana koyacağız ve üçünün arkasındaki ortak etmenleri bulacağız. Ayrıca bir bilim insanı gibi veriyle akıl yürüteceğiz: Bir orbital enerji diyagramından ya da bir ölçüm tablosundan hangi önerme gerçekten çıkar, hangisi çıkmaz?</p>
+  </div>
+  <div class="box life"><div class="t">Merak sorusu</div>Telefonundaki pilin adı lityum iyon pil. Pil çalışırken lityum atomları değerlik elektronlarını verip Li⁺ iyonuna dönüşür. Oysa potasyum elektronunu lityumdan daha kolay verir: İE₁ potasyumda ≈ 419, lityumda ≈ 520 kJ/mol. Öyleyse pillerde neden potasyum değil de lityum kullanılıyor? Cevabın bir kısmı atom yarıçapında ve atomun kütlesinde saklı. Cevap 4. sekmede.</div>
+  <div class="card"><b>Program çıktıları</b>
+    <ul>
+      <li><b>KİM.9.1.8</b> Elementlerin periyodik özelliklerinin periyodik tablodaki değişimini çözümleyebilme · a) periyodik özellikleri etkileyen etmenleri belirler; b) bu etmenler ile periyodik tablodaki değişimler arasındaki ilişkiyi belirler. İçerik çerçevesi: atom yarıçapı, iyonlaşma enerjisi ve elektronegatiflik; anahtar kavramlar: küresel simetri, izoelektronik.</li>
+      <li><b>KİM.9.1.4</b> Atom orbitallerinin bağıl enerjilerine ilişkin bilimsel veriye dayalı tahminde bulunabilme · a) verilere dayalı önermeler oluşturur; b) veriye dayalı olan ve olmayan önermeleri karşılaştırır; c) bağıl enerji diyagramlarından elde ettiği verilerle geçersiz çıkarımları ayıklar; ç) geçerli tahminler temelinde yargıya varır.</li>
+    </ul>
+  </div>
+  <div class="box def"><div class="t">Bu haftanın hedefleri (Tema 1 Etkileşim · Atomdan Periyodik Tabloya)</div>Periyodik özellikleri etkileyen etmenleri (katman sayısı, çekirdekteki proton sayısı, elektronlar arası itme ve küresel simetri) belirlemek · atom yarıçapının, iyonlaşma enerjisinin ve elektronegatifliğin periyotta ve grupta değişimini bu etmenlerle açıklamak · izoelektronik taneciklerin yarıçaplarını proton sayısıyla karşılaştırmak · iyonlaşma enerjisindeki 2A &gt; 3A ve 5A &gt; 6A düzensizliklerini küresel simetriyle açıklamak · ardışık iyonlaşma enerjilerindeki büyük sıçramadan değerlik elektronu sayısını, grubu ve kararlı iyonu bulmak · ilk 20 elementin Pauling elektronegatifliklerini yorumlamak · orbital bağıl enerji verilerinden önerme oluşturmak, veriye dayalı olan ve olmayan önermeleri ayırmak, geçersiz çıkarımları ayıklamak ve geçerli tahminlerle yargıya varmak.</div>
+  <div class="card"><b>Önerilen akış (2 ders saati, 80 dk)</b><p>1. ders (40 dk): hatırlatma 8 dk · etmenler ve atom yarıçapı 12 dk · iyonlaşma enerjisi ve küresel simetri simülasyonu 20 dk.<br>2. ders (40 dk): ardışık iyonlaşma enerjisi ve elektronegatiflik 12 dk · etkileşim sekmesi (önerme ayıklayıcı dahil) 18 dk · kendini sına 10 dk. Çözümlü örnekler ve günlük yaşam evde.</p></div>
+  <div class="nextbtn"><button class="btn" data-done="1" data-go="2">Anladım, hatırlatmaya geç →</button></div>
+</section>
+<section class="tab" id="t2" role="tabpanel" aria-labelledby="tab2">
+  <h2>Hatırlatma ve aralıklı tekrar</h2>
+  <div class="grid2">
+    <div class="card"><b>Geçen hafta: iyonlar ve izoelektronik tanecikler</b><p>Atomlar elektron vererek ya da alarak iyon oluşturur; ilk 20 elementte iyonlar çoğunlukla en yakın soy gazın dizilimine ulaşır: ₁₁Na → Na⁺ (10 e⁻, [Ne]), ₈O → O²⁻ (10 e⁻, [Ne]), ₁₇Cl → Cl⁻ (18 e⁻, [Ar]). Elektron sayıları (ve dizilimleri) aynı olan taneciklere <b>izoelektronik</b> denir. Bu hafta izoelektronik taneciklerin <b>boyutlarını</b> karşılaştıracağız.</p></div>
+    <div class="card"><b>2 hafta önceden: elektronegatiflik</b><p>Elektronegatiflik, bağdaki bir atomun ortak elektron çiftini kendine çekme yeteneğidir; birimsizdir ve soy gazlara değer verilmez. Hafta 8'de ders kitaplarında yaygın olan tek ondalıklı değerleri kullandık (F 4,0, O 3,5, N ve Cl 3,0). Bu hafta Pauling ölçeğinin güncel iki ondalıklı değerleriyle çalışıyoruz (F 3,98, O 3,44, Cl 3,16, N 3,04): sıralamalar değişmez, yalnız tek ondalıkta eşit görünen N ile Cl arasındaki küçük fark görünür hâle gelir. Hafta 8'deki elektron ilgisi ve metalik özellik kavramları 9. sınıf programında yer almıyor; bu hafta programın üç periyodik özelliğiyle çalışıyoruz.</p></div>
+    <div class="card"><b>3 hafta önceden: yarıçap ve iyonlaşma enerjisi</b><p>Atom yarıçapı periyotta sağa küçülür, grupta aşağı büyür; iyonlaşma enerjisi bunun tersi yönde değişir. Ardışık iyonlaşma enerjilerinde büyük sıçrama iç katmana geçildiğini gösterir. Hafta 7'de metallerin yarıçapı için metalik yarıçap (Na ≈ 186 pm), ametaller için kovalent yarıçap kullanılmıştı. Bu hafta karşılaştırmalar adil olsun diye bütün elementlerde tek tür veri kullanıyoruz: <b>kovalent yarıçap</b> (Na ≈ 166 pm).</p></div>
+    <div class="card"><b>6 hafta önceden: orbitallerin bağıl enerjileri</b><p>Çok elektronlu atomlarda alt kabukların enerji sırası n + l kuralıyla bulunur: 1s &lt; 2s &lt; 2p &lt; 3s &lt; 3p &lt; 4s &lt; 3d. Aynı alt kabuktaki orbitaller eşit enerjilidir. Son alt kabuğu s¹, s², p³ ya da p⁶ ile biten dizilimler <b>küresel simetriktir</b> ve görece kararlıdır. Bu hafta bu iki bilgiyi iyonlaşma enerjisi verileriyle sınayacağız.</p></div>
+    <div class="card"><b>Dersler arası köprü</b><p>Fizik: zıt yüklü iki tanecik arasındaki çekim, yükler büyüdükçe artar, aralarındaki uzaklık arttıkça azalır. Periyodik özelliklerin bütün mantığı bu iki cümlededir: çekirdeğin yükü ve değerlik elektronunun çekirdeğe uzaklığı. Biyoloji H13: suyun polarlığı, O–H bağındaki elektronegatiflik farkından (≈ 1,24) gelir.</p></div>
+  </div>
+  <h3>Aralıklı tekrar (3 soru, anında geri bildirim)</h3>
+  <div id="miniQuiz"></div>
+  <div class="nextbtn"><button class="btn" data-done="2" data-go="3">Konu anlatımına geç →</button></div>
+</section>
+<section class="tab" id="t3" role="tabpanel" aria-labelledby="tab3">
+  <h2>Konu anlatımı</h2>
+  <h3>3.1 Periyodik özellikleri etkileyen etmenler</h3>
+  <p><b>Bilgi:</b> Bir atomun değerlik elektronları çekirdek tarafından çekilir, diğer elektronlar tarafından itilir. Atom yarıçapı, iyonlaşma enerjisi ve elektronegatiflik aynı sorunun üç farklı cevabıdır: <b>Değerlik elektronları çekirdeğe ne kadar yakın ve ne kadar güçlü çekiliyor?</b></p>
+  <ol class="steps">
+    <li><b>Katman sayısı (enerji düzeyi).</b> Değerlik elektronlarının bulunduğu en yüksek enerji düzeyi periyot numarasına eşittir. Grupta aşağı inildikçe her adımda bir katman eklenir ve değerlik elektronları çekirdekten uzaklaşır.<div class="why">Uzaklık arttıkça çekim zayıflar. İç katmanlardaki elektronlar da çekirdek ile değerlik elektronlarının arasında kalır ve çekirdeğin çekimini kısmen perdeler.</div></li>
+    <li><b>Çekirdek yükü (proton sayısı).</b> Periyotta soldan sağa her adımda çekirdeğe bir proton eklenir; katman sayısı değişmez. Değerlik elektronları aynı katmanda kalırken giderek daha büyük bir yükle çekilir.<div class="why">Aynı katmana eklenen elektronlar birbirini çok az perdeler; bu yüzden proton sayısındaki artış değerlik elektronlarına etkiyen net çekimi artırır. Bazı kaynaklar bu net çekime "etkin çekirdek yükü" der; biz bu kavramı yalnız nitel olarak kullanıyoruz.</div></li>
+    <li><b>Elektronlar arası itme ve küresel simetri.</b> Aynı orbitaldeki iki elektron birbirini iter; tam dolu ya da yarı dolu alt kabuklar (küresel simetrik dizilimler) görece kararlıdır.<div class="why">Bu etmen genel eğilimi değiştirmez ama komşu elementler arasındaki küçük düzensizlikleri açıklar. İyonlaşma enerjisindeki 2A &gt; 3A ve 5A &gt; 6A düzensizlikleri bu etmenden gelir.</div></li>
+  </ol>
+  <div class="formula"><div class="m">Katman sayısı ↑ → değerlik e⁻ uzak → çekim zayıf<br>Proton sayısı ↑ (aynı katman) → çekim güçlü</div><div class="why">Grupta aşağı inerken birinci etmen, periyotta sağa giderken ikinci etmen baskındır. Üç özelliğin değişimi bu iki cümleden çıkar.</div></div>
+
+  <h3>3.2 Atom yarıçapı</h3>
+  <p><b>Bilgi:</b> Bir atomun keskin bir sınırı yoktur; yarıçapı, bağ yapmış atomların çekirdekleri arasındaki uzaklıktan bulunur. <b>Kovalent yarıçap</b>, aynı türden iki atom tekli kovalent bağ yaptığında çekirdekler arası uzaklığın yarısıdır. Bu paketteki bütün atom yarıçapları tek bir veri türündendir: çok sayıda bileşikteki bağ uzunluklarından derlenmiş kovalent yarıçaplar (Cordero ve ark., 2008).</p>
+  <table>
+    <tr><th>Kovalent yarıçap (pm)</th><th>1A</th><th>2A</th><th>3A</th><th>4A</th><th>5A</th><th>6A</th><th>7A</th><th>8A</th></tr>
+    <tr><td>1. periyot</td><td>H 31</td><td></td><td></td><td></td><td></td><td></td><td></td><td>He —</td></tr>
+    <tr><td>2. periyot</td><td>Li 128</td><td>Be 96</td><td>B 84</td><td>C 76</td><td>N 71</td><td>O 66</td><td>F 57</td><td>Ne —</td></tr>
+    <tr><td>3. periyot</td><td>Na 166</td><td>Mg 141</td><td>Al 121</td><td>Si 111</td><td>P 107</td><td>S 105</td><td>Cl 102</td><td>Ar —</td></tr>
+    <tr><td>4. periyot</td><td>K 203</td><td>Ca 176</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+  </table>
+  <p style="font-size:15px;color:var(--ink2)">Değerler pm cinsinden ve yaklaşıktır (1 pm = 10⁻¹² m). He, Ne ve Ar kararlı bileşik oluşturmadığı için kovalent yarıçap karşılaştırmasına katılmaz (—).</p>
+  <div class="box warn"><div class="t">Veriyi karşılaştırırken: aynı tür veriyi kullan</div>Hafta 7'de metaller için metalik yarıçap kullanılmıştı (Na ≈ 186 pm). Bu haftaki tabloda Na'nın kovalent yarıçapı ≈ 166 pm. İkisi de geçerli ölçümlerdir ama farklı yöntemlerle bulunmuştur; farklı türden yarıçaplar birbiriyle karşılaştırılmaz. Eğilimler iki veri türünde de aynıdır.</div>
+  <ol class="steps">
+    <li><b>Periyotta soldan sağa yarıçap küçülür.</b> 2. periyot: Li 128 → F 57 pm; 3. periyot: Na 166 → Cl 102 pm.<div class="why">Katman sayısı aynı kalır, proton sayısı artar (Li'de 3, F'de 9): değerlik elektronları çekirdeğe daha çok yaklaşır. Elektron sayısı da artar ama aynı katmandaki elektronlar birbirini az perdelediği için çekim baskın gelir.</div></li>
+    <li><b>Grupta yukarıdan aşağıya yarıçap büyür.</b> 1A: H 31 → Li 128 → Na 166 → K 203 pm.<div class="why">Her adımda bir katman eklenir. Proton sayısı da artar ama yeni katman, değerlik elektronlarını çekirdekten belirgin biçimde uzaklaştırır; katman etkisi baskındır.</div></li>
+  </ol>
+  <div class="formula"><div class="m">En küçük: H (31 pm) · ilk 20'de en büyük: K (203 pm)</div><div class="why">Yarıçap tablonun sol altına doğru büyür, sağ üstüne doğru küçülür. 2. periyodun en küçüğü F (57 pm).</div></div>
+  <h3>İzoelektronik taneciklerde yarıçap</h3>
+  <p><b>Bilgi:</b> İzoelektronik taneciklerde elektron sayısı ve dizilim aynıdır; fark yalnız çekirdekteki proton sayısındadır. Proton sayısı arttıkça aynı elektron bulutu daha güçlü çekilir ve tanecik küçülür.</p>
+  <table>
+    <tr><th>Dizi</th><th colspan="5">Tanecik · proton sayısı · iyon yarıçapı (büyükten küçüğe)</th></tr>
+    <tr><td>10 elektronlu</td><td>O²⁻<br>8 p⁺ · ≈ 140 pm</td><td>F⁻<br>9 p⁺ · ≈ 133 pm</td><td>Na⁺<br>11 p⁺ · ≈ 102 pm</td><td>Mg²⁺<br>12 p⁺ · ≈ 72 pm</td><td>Al³⁺<br>13 p⁺ · ≈ 54 pm</td></tr>
+    <tr><td>18 elektronlu</td><td>S²⁻<br>16 p⁺ · ≈ 184 pm</td><td>Cl⁻<br>17 p⁺ · ≈ 181 pm</td><td>K⁺<br>19 p⁺ · ≈ 138 pm</td><td>Ca²⁺<br>20 p⁺ · ≈ 100 pm</td><td></td></tr>
+  </table>
+  <p style="font-size:15px;color:var(--ink2)">İyon yarıçapları pm cinsinden, yaklaşık (Shannon, 6 koordinasyon; Hafta 7 ile aynı veri). İyon yarıçapları kovalent yarıçaplarla aynı türden veri olmadığı için iki tablo birbiriyle sayı sayı karşılaştırılmaz.</p>
+  <div class="formula"><div class="m">Aynı elektron sayısında: proton sayısı ↑ → yarıçap ↓</div><div class="why">O²⁻ &gt; F⁻ &gt; Na⁺ &gt; Mg²⁺ &gt; Al³⁺ ve S²⁻ &gt; Cl⁻ &gt; K⁺ &gt; Ca²⁺. Anyonda proton sayısı elektron sayısından az, katyonda fazladır.</div></div>
+  <div class="box warn"><div class="t">Tuzak: "Na atomu F atomundan büyük, öyleyse Na⁺ da F⁻'den büyüktür"</div>Hayır. Na⁺ iyonu 10 elektronludur ve iki katmanı vardır; F⁻ ile aynı elektron dizilimine sahiptir. Na⁺ bu 10 elektronu 11 protonla, F⁻ ise 9 protonla tutar. İzoelektronik taneciklerde atomun boyutuna değil proton sayısına bakılır: F⁻ (≈ 133 pm) &gt; Na⁺ (≈ 102 pm).</div>
+
+  <h3>3.3 İyonlaşma enerjisi</h3>
+  <p><b>Bilgi:</b> <b>İyonlaşma enerjisi (İE)</b>, gaz hâlindeki bir atomdan en gevşek bağlı elektronu koparmak için gereken enerjidir; 1 mol atom için kJ/mol birimiyle verilir. Birinci iyonlaşma: X(g) + İE₁ → X⁺(g) + e⁻.</p>
+  <table>
+    <tr><th>İE₁ (kJ/mol)</th><th>1A</th><th>2A</th><th>3A</th><th>4A</th><th>5A</th><th>6A</th><th>7A</th><th>8A</th></tr>
+    <tr><td>1. periyot</td><td>H 1312</td><td></td><td></td><td></td><td></td><td></td><td></td><td>He 2372</td></tr>
+    <tr><td>2. periyot</td><td>Li 520</td><td>Be 899</td><td>B 801</td><td>C 1086</td><td>N 1402</td><td>O 1314</td><td>F 1681</td><td>Ne 2081</td></tr>
+    <tr><td>3. periyot</td><td>Na 496</td><td>Mg 738</td><td>Al 578</td><td>Si 787</td><td>P 1012</td><td>S 1000</td><td>Cl 1251</td><td>Ar 1521</td></tr>
+    <tr><td>4. periyot</td><td>K 419</td><td>Ca 590</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+  </table>
+  <ol class="steps">
+    <li><b>Grupta yukarıdan aşağıya İE₁ azalır.</b> 1A: H 1312 → Li 520 → Na 496 → K 419; 8A: He 2372 → Ne 2081 → Ar 1521 kJ/mol.<div class="why">Katman eklendikçe değerlik elektronu çekirdekten uzaklaşır, daha zayıf çekilir; koparmak kolaylaşır.</div></li>
+    <li><b>Periyotta soldan sağa İE₁ genel olarak artar.</b> Her periyotta en küçük değer 1A'da, en büyük değer soy gazdadır. İlk 20 elementte en büyük He (2372), en küçük K (419 kJ/mol).<div class="why">Proton sayısı artar, aynı katmandaki elektron daha güçlü çekilir. Yarıçapın küçülmesiyle iyonlaşma enerjisinin artması aynı nedenin iki sonucudur.</div></li>
+    <li><b>Genel artışı bozan iki düzensizlik vardır:</b> 2A &gt; 3A (Be &gt; B, Mg &gt; Al) ve 5A &gt; 6A (N &gt; O, P &gt; S).<div class="why">Bu düzensizlikleri programın anahtar kavramı olan küresel simetri açıklar (aşağıda).</div></li>
+  </ol>
+  <h3>Küresel simetri ve iyonlaşma enerjisindeki düzensizlik</h3>
+  <p><b>Bilgi:</b> Hafta 4'te gördüğün gibi son alt kabuğu s¹, s², p³ ya da p⁶ ile biten dizilimler küresel simetriktir; tam dolu ve yarı dolu alt kabuklar görece kararlıdır. Küresel simetrik dizilimli bir atomun İE₁'i, sağındaki küresel simetrik olmayan komşusununkinden büyüktür:</p>
+  <ul>
+    <li><b>₄Be</b> 1s² 2s² (2s tam dolu, küresel simetrik) ve <b>₅B</b> 1s² 2s² 2p¹ (küresel simetrik değil): B'den koparılan elektron 2p'de tek başınadır ve 2p orbitalleri 2s'den yüksek enerjilidir; bu elektron daha kolay kopar. Be 899 &gt; B 801 kJ/mol. Aynı durum 3. periyotta: Mg 738 &gt; Al 578.</li>
+    <li><b>₇N</b> 1s² 2s² 2p³ (2p yarı dolu, küresel simetrik) ve <b>₈O</b> 1s² 2s² 2p⁴: O'da bir 2p orbitalinde iki elektron eşleşmiştir; birbirini iten bu elektronlardan biri daha kolay kopar. N 1402 &gt; O 1314 kJ/mol. Aynı durum 3. periyotta: P 1012 &gt; S 1000.</li>
+  </ul>
+  <div class="box def"><div class="t">Veriden orbitale (KİM.9.1.4 ile bağ)</div>B'nin İE₁'inin Be'ninkinden küçük olması, "çok elektronlu atomlarda 2p orbitalleri 2s'den yüksek enerjilidir" önermesini destekleyen bir <b>ölçüm verisidir</b>. Bilim insanları orbitallerin bağıl enerji diyagramlarını bu tür ölçümlerle kurar ve sınar. 5. sekmedeki önerme ayıklayıcıda veri ile önerme arasındaki ilişkiyi sen sınayacaksın.</div>
+  <div class="sim">
+    <h3>İE₁ grafiği ve küresel simetri</h3>
+    <div class="hint">Kaydırıcıyla ₁H'den ₂₀Ca'ya kadar bir element seç ya da grafikteki bir noktaya dokun. Üstte ilk 20 elementin İE₁ değerleri, altta seçilen atomun değerlik katmanındaki orbital kutuları görünür; kutular enerjiye göre dizilmiştir (np, ns'nin üstünde). Kırmızı ok ilk koparılacak elektrondur. "Düşüşleri göster" ile grafikteki bütün düşüşleri renklendir: hangileri yeni katmandan, hangileri küresel simetriden kaynaklanıyor? Be ile B'yi, N ile O'yu karşılaştır.</div>
+    <div class="ctrl"><label>Atom numarası <input type="range" id="ksZ" min="1" max="20" value="5"><output id="ksZo">₅B</output></label><button class="alt" id="ksKink">Düşüşleri göster</button></div>
+    <div class="svgwrap"><svg id="ksSvg" viewBox="0 0 640 340" role="img" aria-label="İlk 20 elementin birinci iyonlaşma enerjisi grafiği ve seçilen atomun değerlik orbital kutuları"></svg></div>
+    <div class="readout" id="ksOut" style="display:block"></div>
+  </div>
+  <div class="box def"><div class="t">Bu simülasyon neyi gösteriyor?</div>İE₁'in periyotta genel olarak arttığını, yeni bir periyoda geçerken (He → Li, Ne → Na, Ar → K) yeni katman yüzünden büyük düşüş olduğunu ve periyot içindeki iki küçük düşüşün (Be → B, N → O, Mg → Al, P → S) küresel simetrik bir dizilimden küresel simetrik olmayana geçerken görüldüğünü. Kutu diyagramı nedenini gösterir: B'de koparılan elektron daha yüksek enerjili 2p'de tek başınadır; O'da ise eşleşmiş iki elektrondan biridir. Küresel simetri yalnız komşu elementleri karşılaştırırken belirleyicidir: Li de 2s¹ ile küresel simetriktir ama katman sayısı ve proton sayısı daha baskın etmenlerdir.</div>
+  <h3>Ardışık iyonlaşma enerjileri ve kararlı iyon</h3>
+  <p><b>Bilgi:</b> Bir atomdan elektronlar birer birer koparılabilir: İE₁, İE₂, İE₃ … Her elektron, yükü giderek artan bir iyondan koparıldığı için ardışık değerler hep büyür (İE₁ &lt; İE₂ &lt; İE₃ …). Değerlik elektronları bitip soy gaz dizilimindeki dolu iç katmandan elektron koparılmaya başlanınca <b>büyük bir sıçrama</b> görülür.</p>
+  <table>
+    <tr><th>Element</th><th>İE₁</th><th>İE₂</th><th>İE₃</th><th>İE₄</th><th>Büyük sıçrama</th><th>Değerlik e⁻</th><th>Grup</th><th>Kararlı iyon</th></tr>
+    <tr><td>Na</td><td>496</td><td>4562</td><td></td><td></td><td>İE₁ → İE₂: ×9,2</td><td>1</td><td>1A</td><td>Na⁺</td></tr>
+    <tr><td>Mg</td><td>738</td><td>1451</td><td>7733</td><td></td><td>İE₂ → İE₃: ×5,3</td><td>2</td><td>2A</td><td>Mg²⁺</td></tr>
+    <tr><td>Al</td><td>578</td><td>1817</td><td>2745</td><td>11577</td><td>İE₃ → İE₄: ×4,2</td><td>3</td><td>3A</td><td>Al³⁺</td></tr>
+  </table>
+  <p style="font-size:15px;color:var(--ink2)">Değerler kJ/mol, yaklaşık. Sıçramadan sonraki değerler (iç katman) tabloda sıçramayı gösterecek kadar verildi.</p>
+  <div class="formula"><div class="m">Büyük sıçrama İE<sub>n</sub> → İE<sub>n+1</sub> arasındaysa: n değerlik elektronu → nA grubu → Xⁿ⁺</div><div class="why">Sıçramayı bulmak için ardışık değerlerin oranına bak; oranın en büyük olduğu yerde iç katmana geçilmiştir. Na⁺, Mg²⁺ ve Al³⁺ iyonlarının üçü de neonla izoelektroniktir.</div></div>
+  <div class="box warn"><div class="t">Tuzak: "En büyük değerden önceki elektron sayısı değerlik elektronudur"</div>Ardışık değerler hep artar; listedeki son değer her zaman en büyüktür. Önemli olan en büyük değer değil, en büyük <b>sıçramadır</b>. Al için İE₁ → İE₂ artışı ×3,1 kat; ama bu iç katmana geçiş değildir. Asıl sıçrama İE₃ → İE₄ arasında, ×4,2 kat: dördüncü elektron 2p'den, yani iç katmandan koparılır.</div>
+
+  <h3>3.4 Elektronegatiflik</h3>
+  <p><b>Bilgi:</b> <b>Elektronegatiflik</b>, bir bağdaki atomun bağı oluşturan ortak elektron çiftini kendine çekme yeteneğinin ölçüsüdür. Ölçülen bir enerji değil, atomları karşılaştıran <b>birimsiz</b> bir ölçektir. En yaygın ölçek Linus Pauling'in ölçeğidir; en elektronegatif element flordur.</p>
+  <table>
+    <tr><th>Elektronegatiflik</th><th>1A</th><th>2A</th><th>3A</th><th>4A</th><th>5A</th><th>6A</th><th>7A</th><th>8A</th></tr>
+    <tr><td>1. periyot</td><td>H 2,20</td><td></td><td></td><td></td><td></td><td></td><td></td><td>He —</td></tr>
+    <tr><td>2. periyot</td><td>Li 0,98</td><td>Be 1,57</td><td>B 2,04</td><td>C 2,55</td><td>N 3,04</td><td>O 3,44</td><td>F 3,98</td><td>Ne —</td></tr>
+    <tr><td>3. periyot</td><td>Na 0,93</td><td>Mg 1,31</td><td>Al 1,61</td><td>Si 1,90</td><td>P 2,19</td><td>S 2,58</td><td>Cl 3,16</td><td>Ar —</td></tr>
+    <tr><td>4. periyot</td><td>K 0,82</td><td>Ca 1,00</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+  </table>
+  <p style="font-size:15px;color:var(--ink2)">Pauling ölçeği, güncel iki ondalıklı değerler, birimsiz. He, Ne ve Ar bileşik oluşturmadığı için değer verilmez (—); bu, değerin sıfır olduğu anlamına gelmez, tanımsızdır.</p>
+  <ol class="steps">
+    <li><b>Periyotta soldan sağa elektronegatiflik artar.</b> Li 0,98 → F 3,98; Na 0,93 → Cl 3,16.<div class="why">Proton sayısı artar, atom küçülür; bağdaki ortak elektronlar çekirdeğe daha yakında ve daha güçlü çekilir. İE₁'deki 2A-3A ve 5A-6A düzensizlikleri elektronegatiflikte görülmez.</div></li>
+    <li><b>Grupta yukarıdan aşağıya elektronegatiflik azalır.</b> F 3,98 → Cl 3,16; H 2,20 → Li 0,98 → Na 0,93 → K 0,82.<div class="why">Katman eklendikçe bağdaki elektronlar çekirdekten uzaklaşır ve daha zayıf çekilir.</div></li>
+    <li><b>Çapraz konumda karar veriyi verir.</b> N (3,04) ile Cl (3,16): Cl biraz büyük. C (2,55) ile S (2,58), H (2,20) ile P (2,19) ise neredeyse eşittir.<div class="why">Biri daha sağda, öbürü daha aşağıda olan iki elementte iki etmen birbirine ters etki eder. Bu durumda eğilim karar veremez; ölçülmüş değerlere bakılır.</div></li>
+  </ol>
+  <div class="formula"><div class="m">F (3,98) &gt; O (3,44) &gt; Cl (3,16) &gt; N (3,04) · ilk 20'de en küçük: K (0,82)</div><div class="why">Elektronegatiflik tablonun sağ üstüne doğru artar (soy gazlar hariç), yani atom yarıçapının tersi yönünde.</div></div>
+  <div class="box def"><div class="t">Tema 2'ye köprü: ortak elektronlar nereye kayar?</div>İki farklı atom bağ yaptığında ortak elektron çifti elektronegatifliği büyük olan atoma kayar. H–Cl bağında fark 3,16 − 2,20 = 0,96, O–H bağında 1,24, H–H bağında 0'dır. Bu kayma, Tema 2'de işleyeceğimiz polar ve apolar bağların temelidir.</div>
+  <div class="box warn"><div class="t">Fen lisesi derinliği (program dışı)</div>Pauling elektronegatiflik ölçeğini 1932'de bağ enerjilerinden türetti: İki farklı atom arasındaki bir bağ, aynı atomlar arasındaki bağlardan beklenenden daha sağlamsa bu fazlalığı iki atomun elektronegatiflik farkına bağladı. Bugün kullanılan iki ondalıklı değerler, A. L. Allred'in 1961'de daha fazla veriyle yaptığı güncellemeden gelir. Mulliken ve Allen ölçekleri gibi başka ölçekler de vardır; değerler biraz farklıdır ama genel sıralama benzerdir.</div>
+
+  <h3>3.5 Üç özellik bir arada</h3>
+  <table>
+    <tr><th>Özellik</th><th>Periyotta soldan sağa</th><th>Grupta yukarıdan aşağıya</th><th>Baskın etmen</th><th>Dikkat</th></tr>
+    <tr><td>Atom yarıçapı</td><td>küçülür</td><td>büyür</td><td>periyotta proton sayısı, grupta katman sayısı</td><td>aynı tür veri karşılaştırılır; izoelektroniklerde proton sayısı belirler</td></tr>
+    <tr><td>1. iyonlaşma enerjisi</td><td>genel olarak artar</td><td>azalır</td><td>aynı iki etmen</td><td>2A &gt; 3A ve 5A &gt; 6A (küresel simetri); ardışık İE'de büyük sıçrama</td></tr>
+    <tr><td>Elektronegatiflik</td><td>artar</td><td>azalır</td><td>aynı iki etmen</td><td>birimsiz; soy gazlara değer verilmez; çaprazda veriye bak</td></tr>
+  </table>
+  <p>Üç özellik aynı hikâyenin parçasıdır. Değerlik elektronları çekirdeğe yakın ve güçlü çekiliyorsa atom <b>küçüktür</b>, elektron koparmak <b>zordur</b> (İE büyük) ve atom bağdaki elektronları <b>güçlü çeker</b> (elektronegatiflik büyük). Bu yüzden aynı periyotta ya da aynı grupta yarıçap küçüldükçe İE₁ ve elektronegatiflik büyür. İlk 20 elementte bu ilişki elektronegatiflikte istisnasızdır; İE₁'de yalnız küresel simetriden gelen dört küçük düzensizlik vardır.</p>
+  <div class="sim">
+    <h3>Üç özellik haritası ve ilişki grafiği</h3>
+    <div class="hint">İlk 20 element periyodik tablodaki yerlerinde gösterilir. Üstteki düğmelerle haritayı kovalent yarıçapa, İE₁'e ya da elektronegatifliğe göre boya: koyu renk büyük değer demektir. Bir hücreye dokun, sonra ikinci bir hücreye dokun: iki element karşılaştırılır ve farkı hangi etmenin yarattığı yazılır. "Eğilim okları" seçili özelliğin genel yönünü çizer. "İlişki grafiği" yatay eksende yarıçapı, dikey eksende İE₁'i ya da elektronegatifliği gösterir: noktalar hangi yöne diziliyor? Be-B, N-O, N-Cl ve Li-Na çiftlerini dene.</div>
+    <div class="ctrl"><button id="pmR">Kovalent yarıçap</button><button class="alt" id="pmIE">İE₁</button><button class="alt" id="pmEN">Elektronegatiflik</button></div>
+    <div class="ctrl"><button class="alt" id="pmArr">Eğilim okları</button><button class="alt" id="pmRel">İlişki grafiği</button><button class="alt" id="pmClr">Seçimi temizle</button></div>
+    <div class="svgwrap"><svg id="pmSvg" viewBox="0 0 640 340" role="img" aria-label="İlk 20 elementin yarıçap, iyonlaşma enerjisi ve elektronegatiflik haritası"></svg></div>
+    <div class="readout" id="pmOut" style="display:block"></div>
+  </div>
+  <div class="box def"><div class="t">Bu simülasyon neyi gösteriyor?</div>Üç haritanın aynı iki etmenin farklı yüzleri olduğunu: yarıçap sol alta doğru, İE₁ ve elektronegatiflik sağ üste doğru büyür. İlişki grafiğinde her periyodun noktaları sağdan sola doğru yükselen bir çizgi oluşturur: atom küçüldükçe İE₁ ve elektronegatiflik artar. İE₁ grafiğinde bu çizgiyi bozan iki küçük kırılma (Be-B, N-O ve Mg-Al, P-S) küresel simetriden gelir; elektronegatiflik grafiğinde kırılma yoktur. Soy gazlar yarıçap ve elektronegatiflik karşılaştırmasına katılmaz.</div>
+  <div class="nextbtn"><button class="btn" data-done="3" data-go="4">Günlük yaşam örneklerine geç →</button></div>
+</section>
+<section class="tab" id="t4" role="tabpanel" aria-labelledby="tab4">
+  <h2>Günlük yaşamdan örnekler</h2>
+  <div class="card"><h3 style="margin-top:0">1 · Telefonun pili: neden lityum?</h3>
+    <p><b>Durum:</b> Telefonlarda, dizüstü bilgisayarlarda ve elektrikli bisikletlerde lityum iyon piller kullanılır. Pil çalışırken lityum atomları değerlik elektronlarını verir ve Li⁺ iyonları pilin içinde bir elektrottan ötekine geçer.</p>
+    <p><b>Kavramla bağ:</b> 1A grubunda aşağı inildikçe atom büyür (kovalent yarıçap Li 128, Na 166, K 203 pm), değerlik elektronu daha kolay kopar (İE₁ Li 520, Na 496, K 419 kJ/mol) ve elektronegatiflik azalır (Li 0,98, Na 0,93, K 0,82). Potasyum elektronunu en kolay verir; ama lityumun atomu en hafif, iyonu en küçüktür: Li⁺ ≈ 76 pm, K⁺ ≈ 138 pm.</p>
+    <p><b>Hesap:</b> Her atom bir elektron verir. 1 g Li ≈ 1 / 6,94 ≈ 0,144 mol atom, yani ≈ 0,144 mol elektron verir. 1 g Na ≈ 0,0435 mol, 1 g K ≈ 0,0256 mol elektron verir. Gram başına lityum, sodyumun ≈ 3,3, potasyumun ≈ 5,6 katı elektron sağlar.</p>
+    <p><b>Sonuç:</b> Lityum elektronunu yeterince kolay verir, atomu çok hafif, iyonu da küçüktür; bu yüzden hafif ve güçlü pillere uygundur. Pil seçiminde başka etkenler de vardır, ama bu üç periyodik özellik seçimin önemli bir parçasını açıklar.</p></div>
+  <div class="card"><h3 style="margin-top:0">2 · Mutfakta salata sosu: su ve yağ neden ayrılır?</h3>
+    <p><b>Durum:</b> Zeytinyağı ile limon suyu (büyük kısmı su) bir kavanozda çalkalanınca karışmış gibi görünür, ama birkaç dakika içinde yağ üstte, su altta iki katmana ayrılır.</p>
+    <p><b>Kavramla bağ:</b> Su moleküllerinde O–H bağları, yağ moleküllerinde ise çoğunlukla C–H bağları vardır. Ortak elektron çifti elektronegatifliği büyük olan atoma kayar. Pauling değerleri: H 2,20, C 2,55, O 3,44.</p>
+    <p><b>Hesap:</b> O–H bağında fark 3,44 − 2,20 = 1,24; C–H bağında 2,55 − 2,20 = 0,35. O–H bağındaki fark yaklaşık 3,5 kat büyüktür.</p>
+    <p><b>Sonuç:</b> Suyun O–H bağlarında elektronlar belirgin biçimde oksijene kayar; yağın C–H bağlarında kayma çok azdır. Bu fark su ile yağın davranışlarının neden bu kadar farklı olduğunun anahtarıdır; polar ve apolar maddeleri ve karışıp karışmamalarını Tema 2'de bu farktan yola çıkarak inceleyeceğiz.</p></div>
+  <div class="card"><h3 style="margin-top:0">3 · Bisikletin alüminyum kadrosu: neden hep Al³⁺?</h3>
+    <p><b>Durum:</b> Alüminyum bisiklet kadroları ve jantları havayla temas edince yüzeyleri çok ince, koruyucu bir alüminyum oksit tabakasıyla kaplanır. Bu bileşikte alüminyum her zaman Al³⁺ iyonu hâlindedir; Al⁺, Al²⁺ ya da Al⁴⁺ görülmez.</p>
+    <p><b>Kavramla bağ:</b> Ardışık iyonlaşma enerjilerinde büyük sıçrama, iç katmana geçildiğini gösterir. ₁₃Al: 1s² 2s² 2p⁶ 3s² 3p¹; üç değerlik elektronu vardır. Üç elektron verince neonla izoelektronik Al³⁺ oluşur.</p>
+    <p><b>Hesap:</b> İE₁ 578, İE₂ 1817, İE₃ 2745, İE₄ 11577 kJ/mol. Üç elektron için toplam 578 + 1817 + 2745 = 5140 kJ/mol. İE₃ → İE₄ oranı ≈ 4,2: dördüncü elektron iç katmandan (2p) koparılacağı için çok daha fazla enerji ister.</p>
+    <p><b>Sonuç:</b> Alüminyum bileşiklerinde üç elektron verir, dördüncüyü vermez. Kadronun yüzeyindeki oksit tabakası Al³⁺ iyonlarından oluşur ve alttaki metali korur.</p></div>
+  <div class="card"><h3 style="margin-top:0">4 · Deprem çantası ve su arıtma tableti: klor neden elektron çeker?</h3>
+    <p><b>Durum:</b> Kocaeli gibi deprem kuşağındaki bölgelerde afet hazırlığının bir parçası da içme suyunu güvenli hâle getirme yollarını bilmektir; depremden sonra şebeke suyu bir süre güvenilir olmayabilir. Su arıtma tabletlerinin birçoğu klor bileşikleri içerir.</p>
+    <p><b>Kavramla bağ:</b> Klor 3. periyotta soy gazdan hemen önceki elementtir: 17 protonu vardır, atomu küçüktür (kovalent yarıçap ≈ 102 pm; aynı periyottaki Na ≈ 166 pm). Değerlik elektronları güçlü çekilir: İE₁ ≈ 1251 kJ/mol ve elektronegatiflik ≈ 3,16, 3. periyodun en büyüğü. Klor elektron vermek yerine elektron çeker; bir elektron alınca argonla izoelektronik Cl⁻ olur.</p>
+    <p><b>Hesap:</b> Klorun İE₁'i sodyumunkinin 1251 / 496 ≈ 2,5 katıdır. Elektronegatiflik farkı 3,16 − 0,93 = 2,23.</p>
+    <p><b>Sonuç:</b> Klor bileşikleri, mikroorganizmaların yapısındaki bazı maddelerden elektron çekerek onları bozar; su içilebilir hâle gelir. Tabletler mutlaka paketteki talimata uygun miktarda kullanılmalıdır.</p></div>
+  <div class="nextbtn"><button class="btn" data-done="4" data-go="5">Etkileşimli materyale geç →</button></div>
+</section>
+<section class="tab" id="t5" role="tabpanel" aria-labelledby="tab5">
+  <h2>Etkileşimli materyal</h2>
+  <div class="sim">
+    <h3>Ardışık iyonlaşma: sıçramayı bul, iyonu söyle</h3>
+    <div class="hint">Bir element seç ya da "Gizemli element" ile adı gizli bir element getir. Çubuklar ardışık iyonlaşma enerjileridir; dikey eksen logaritmiktir (her çizgi 10 kat). Çubukların arasındaki "×" sayıları ardışık iki değerin oranıdır. En büyük oranın nerede olduğunu bul ve alttaki düğmelerden değerlik elektronu sayısını seç. Geri bildirim grubu ve kararlı iyonu söyler. Al'de İE₁ → İE₂ oranına da dikkat et: büyük görünüyor ama en büyüğü değil.</div>
+    <div class="ctrl" id="aiEls"></div>
+    <div class="svgwrap"><svg id="aiSvg" viewBox="0 0 640 320" role="img" aria-label="Seçilen elementin ardışık iyonlaşma enerjileri çubuk grafiği"></svg></div>
+    <div class="ctrl"><span style="font-size:14px">Değerlik elektronu:</span><button class="alt" id="aiA1">1</button><button class="alt" id="aiA2">2</button><button class="alt" id="aiA3">3</button><button class="alt" id="aiA4">4</button></div>
+    <div class="readout" id="aiOut" style="display:block"></div>
+  </div>
+  <div class="box def"><div class="t">Bu simülasyon neyi gösteriyor?</div>Ardışık iyonlaşma enerjilerinin hep arttığını ama bir yerde çok büyük bir sıçrama yaptığını: sıçramadan önceki elektronlar değerlik elektronlarıdır, sonrası iç katmandandır. Değerlik elektronu sayısı A grubunun numarasını ve kararlı iyonun yükünü verir (Na⁺, Mg²⁺, Al³⁺, K⁺, Ca²⁺). 4A elementleri (C, Si) dört elektronunu vererek kararlı iyon oluşturmaz; bağ yaparak elektron paylaşırlar (Tema 2).</div>
+  <div class="sim">
+    <h3>Veriye dayalı mı? Önerme ayıklayıcı</h3>
+    <div class="hint">Üç veri setinden birini seç: çok elektronlu bir atomun bağıl orbital enerji diyagramı, hidrojen atomunun diyagramı ya da 2. periyodun İE₁ verisi. Her veri setinin altında altı önerme var. Her önerme için bir karar ver. <b>Geçerli:</b> veri bu önermeyi destekliyor. <b>Geçersiz:</b> önerme veriyle çelişiyor. <b>Dayanaksız:</b> veri bu konuda bilgi vermiyor; önerme gerçekte doğru da olabilir, yanlış da, ama bu veriden çıkmaz. Diyagramlar ölçeksizdir: yalnız sırayı gösterir.</div>
+    <div class="ctrl"><button id="vdR0">Veri 1: çok elektronlu atom</button><button class="alt" id="vdR1">Veri 2: hidrojen atomu</button><button class="alt" id="vdR2">Veri 3: İE₁ ölçümleri</button></div>
+    <div class="svgwrap"><svg id="vdSvg" viewBox="0 0 640 330" role="img" aria-label="Seçilen veri seti: bağıl orbital enerji diyagramı ya da iyonlaşma enerjisi verisi"></svg></div>
+    <div id="vdList"></div>
+    <div class="readout" id="vdOut" style="display:block"></div>
+  </div>
+  <div class="box def"><div class="t">Bu simülasyon neyi gösteriyor?</div>Bir verinin her söylenene kanıt olmadığını: bağıl enerji diyagramı yalnız enerji <b>sırasını</b> verir; orbitalin çekirdeğe uzaklığını ya da iki enerji farkının büyüklüğünü vermez. Hidrojen gibi tek elektronlu bir atomun verisi çok elektronlu atomlara genellenemez. Ölçüm verileri (İE₁) ise orbitallerin bağıl enerjileri hakkındaki önermeleri destekleyebilir ya da çürütebilir. Bu, KİM.9.1.4'ün istediği beceridir: veriye dayalı önerme kurmak, dayanaksız ve geçersiz olanları ayıklamak.</div>
+  <div class="sim">
+    <h3>İzoelektronik sıralayıcı</h3>
+    <div class="hint">Bir dizi seç. Taneciklerin proton ve elektron sayıları verilmiştir. Taneciklere <b>en büyükten en küçüğe</b> doğru sırayla dokun. Hepsini seçince sıran kontrol edilir ve tanecikler gerçek iyon yarıçaplarıyla aynı ölçekte çizilir. "Karma dizi" izoelektronik değildir: önce katman sayısına, sonra proton sayısına bak.</div>
+    <div class="ctrl"><button id="izS0">10 elektronlu dizi</button><button class="alt" id="izS1">18 elektronlu dizi</button><button class="alt" id="izS2">Karma dizi</button></div>
+    <div class="ctrl" id="izBtns"></div>
+    <div class="ctrl"><button class="alt" id="izReset">Sıfırla</button><button class="alt" id="izShow">Cevabı göster</button></div>
+    <div class="svgwrap"><svg id="izSvg" viewBox="0 0 640 260" role="img" aria-label="İzoelektronik taneciklerin iyon yarıçaplarına göre ölçekli çizimi"></svg></div>
+    <div class="readout" id="izOut" style="display:block"></div>
+  </div>
+  <div class="box def"><div class="t">Bu simülasyon neyi gösteriyor?</div>İzoelektronik bir dizide elektron sayısı ve dizilim aynı kaldığı hâlde proton sayısı arttıkça taneciğin küçüldüğünü: 10 elektronlu dizide O²⁻ (8 proton) en büyük, Al³⁺ (13 proton) en küçüktür. Elektron sayısı farklı taneciklerde ise önce katman sayısı belirleyicidir: 3 katmanlı Cl⁻ ve K⁺, 2 katmanlı F⁻ ve Na⁺'dan büyüktür.</div>
+  <div class="box def"><div class="t">Gözlem soruları</div>1) Ardışık iyonlaşma simülasyonunda Be ve Ca için en büyük oran hangi iki değer arasında? İki elementin grubu ve iyonu hakkında ne söylüyor? &nbsp; 2) Önerme ayıklayıcıda "dayanaksız" işaretlediğin önermelerden biri gerçekte doğru muydu? Gerçekte doğru bir önerme neden yine de "bu veriden çıkmaz" olabilir? &nbsp; 3) 18 elektronlu dizide S²⁻ ile Cl⁻ arasındaki fark, K⁺ ile Ca²⁺ arasındaki farktan neden daha küçük? &nbsp; 4) Konu anlatımındaki ilişki grafiğinde elektronegatiflik modunda bir periyodun noktaları hiç geri dönüyor mu? İE₁ modunda?</div>
+  <div class="nextbtn"><button class="btn" data-done="5" data-go="6">Çözümlü örneklere geç →</button></div>
+</section>
+<section class="tab" id="t6" role="tabpanel" aria-labelledby="tab6">
+  <h2>Çözümlü örnekler</h2>
+  <div class="card"><h3 style="margin-top:0">Temel · ₃Li, ₉F, ₁₁Na ve ₁₇Cl atomlarını kovalent yarıçapa göre büyükten küçüğe sırala</h3>
+    <ol class="steps">
+      <li>Li ile F aynı periyotta (2.): <b>Li &gt; F</b>. Na ile Cl aynı periyotta (3.): <b>Na &gt; Cl</b>.<div class="why">Periyotta sağa katman sayısı aynı kalır, proton sayısı artar; değerlik elektronları çekirdeğe yaklaşır.</div></li>
+      <li>Li ile Na aynı grupta (1A): <b>Na &gt; Li</b>. F ile Cl aynı grupta (7A): <b>Cl &gt; F</b>.<div class="why">Grupta aşağı her adımda bir katman eklenir; katman etkisi proton artışından baskındır.</div></li>
+      <li>Li ile Cl ne aynı periyotta ne aynı grupta; veriye bakılır: Li 128 &gt; Cl 102 pm. Sıra: <b>Na &gt; Li &gt; Cl &gt; F</b> (166 &gt; 128 &gt; 102 &gt; 57 pm).<div class="why">Çapraz konumda iki etmen ters yönde etki eder (Cl'de bir katman fazla ama 14 proton fazla); hangisinin baskın olduğunu ölçüm söyler.</div></li>
+    </ol></div>
+  <div class="card"><h3 style="margin-top:0">Temel · ₇N, ₈O, ₁₅P ve ₁₇Cl atomlarını elektronegatifliğe göre büyükten küçüğe sırala</h3>
+    <ol class="steps">
+      <li>N ile O aynı periyotta: <b>O &gt; N</b>. P ile Cl aynı periyotta: <b>Cl &gt; P</b>.<div class="why">Periyotta sağa proton sayısı artar, atom küçülür; bağdaki elektronlar daha güçlü çekilir.</div></li>
+      <li>N ile P aynı grupta (5A): <b>N &gt; P</b>.<div class="why">Grupta aşağı katman sayısı artar; bağdaki elektronlar çekirdekten uzaklaşır.</div></li>
+      <li>O ile Cl ve N ile Cl çapraz konumda; değerlere bakılır: O 3,44 &gt; Cl 3,16 &gt; N 3,04 &gt; P 2,19. Sıra: <b>O &gt; Cl &gt; N &gt; P</b>.<div class="why">Hafta 8'deki tek ondalıklı değerlerde N ile Cl eşit görünüyordu (3,0). İki ondalıklı veride Cl'nin biraz büyük olduğu görülür: daha ayrıntılı veri, daha kesin yargı sağlar.</div></li>
+    </ol></div>
+  <div class="card"><h3 style="margin-top:0">Orta · ₃Li, ₄Be, ₅B, ₆C, ₇N ve ₈O atomlarını İE₁'e göre küçükten büyüğe sırala</h3>
+    <ol class="steps">
+      <li>Genel eğilime göre ilk tahmin: Li &lt; Be &lt; B &lt; C &lt; N &lt; O.<div class="why">Aynı periyotta sağa proton sayısı artar, değerlik elektronu daha güçlü çekilir.</div></li>
+      <li>Küresel simetriyle düzelt: Be (2s², küresel simetrik) &gt; B (2p¹); N (2p³, küresel simetrik) &gt; O (2p⁴). Yeni sıra: Li &lt; B &lt; Be &lt; C &lt; O &lt; N.<div class="why">B'nin elektronu daha yüksek enerjili 2p orbitalinden kopar; O'da eşleşmiş iki 2p elektronu birbirini iter.</div></li>
+      <li>Veriyle sına: 520 &lt; 801 &lt; 899 &lt; 1086 &lt; 1314 &lt; 1402 kJ/mol. Tahmin doğrulandı.<div class="why">Önce etmenlerle tahmin, sonra ölçümle sınama: KİM.9.1.4'ün "geçerli tahmin temelinde yargıya varma" basamağı.</div></li>
+    </ol></div>
+  <div class="card"><h3 style="margin-top:0">Orta · ₁₁Na⁺, ₉F⁻, ₁₃Al³⁺, ₈O²⁻ ve ₁₂Mg²⁺ taneciklerini yarıçapa göre büyükten küçüğe sırala</h3>
+    <ol class="steps">
+      <li>Elektron sayıları: Na⁺ 11 − 1 = 10; F⁻ 9 + 1 = 10; Al³⁺ 13 − 3 = 10; O²⁻ 8 + 2 = 10; Mg²⁺ 12 − 2 = 10. Hepsi izoelektroniktir (Ne).<div class="why">Katyonda elektron sayısı = proton sayısı − yük; anyonda proton sayısı + yük.</div></li>
+      <li>Proton sayıları 8 (O), 9 (F), 11 (Na), 12 (Mg), 13 (Al). Sıra: <b>O²⁻ &gt; F⁻ &gt; Na⁺ &gt; Mg²⁺ &gt; Al³⁺</b>.<div class="why">Aynı 10 elektron, artan proton sayısıyla daha güçlü çekilir; tanecik küçülür.</div></li>
+      <li>Veri: 140 &gt; 133 &gt; 102 &gt; 72 &gt; 54 pm. O²⁻ yaklaşık 2,6 kat Al³⁺ kadardır.<div class="why">5 protonluk fark, aynı elektron bulutunu yarıçapça iki buçuk katından fazla küçültür.</div></li>
+    </ol></div>
+  <div class="card"><h3 style="margin-top:0">Fen lisesi · Gizemli X ve Y (ikisi de 3. periyotta): X: 738, 1451, 7733, 10543 · Y: 578, 1817, 2745, 11577 kJ/mol</h3>
+    <ol class="steps">
+      <li>Oranlar: X için ×2,0, ×5,3, ×1,4 → en büyük sıçrama İE₂ → İE₃: 2 değerlik elektronu, <b>X 2A (Mg)</b>. Y için ×3,1, ×1,5, ×4,2 → en büyük İE₃ → İE₄: <b>Y 3A (Al)</b>.<div class="why">En büyük oran iç katmana geçilen yerdir; mutlak farka değil orana bakılır.</div></li>
+      <li>Y, X'in sağında olduğu hâlde İE₁(X) = 738 &gt; İE₁(Y) = 578. Kural çiğnenmedi: X'in 3s² dizilimi küresel simetrik; Y'nin koparılan elektronu tek başına, daha yüksek enerjili 3p'de.<div class="why">Genel eğilim ile küresel simetri birlikte kullanılır; düzensizlik açıklanabiliyorsa veri eğilimi çürütmez.</div></li>
+      <li>Kararlı iyonlar X²⁺ ve Y³⁺; ikisi de 10 elektronlu. Y³⁺ (13 proton) daha küçük: 72 &gt; 54 pm. Oluşum enerjileri: X²⁺ için 738 + 1451 = 2189, Y³⁺ için 5140 kJ/mol.<div class="why">Daha çok elektron koparmak daha çok enerji ister; izoelektronik iyonlarda proton sayısı büyük olan küçüktür.</div></li>
+    </ol></div>
+  <div class="card"><h3 style="margin-top:0">Fen lisesi · 2. periyot verisinden 3. periyot için tahmin: önerme kur, ayıkla, sına</h3>
+    <ol class="steps">
+      <li>Veri: Be 899 &gt; B 801; N 1402 &gt; O 1314. Önerme A: "2p orbitalleri 2s'den yüksek enerjilidir; küresel simetrik dizilimler görece kararlıdır." Önerme B: "B ve O atomları Be ve N'den büyük olduğu için elektronlarını kolay verir." Kovalent yarıçaplar: B 84 &lt; Be 96, O 66 &lt; N 71 pm. Önerme B veriyle çelişir, <b>geçersizdir</b>; A geçerlidir.<div class="why">Bir önermeyi kabul etmeden önce eldeki bütün verilerle çelişip çelişmediğine bakılır.</div></li>
+      <li>Tahmin: 3. periyotta aynı dizilim desenleri tekrarlanır (3s², 3p¹, 3p³, 3p⁴). Önerme A'ya göre <b>Mg &gt; Al</b> ve <b>P &gt; S</b> beklenir.<div class="why">Geçerli bir tahmin geçerli bir önermeye dayanır; tahmin sınanmadan yargı kesinleşmez.</div></li>
+      <li>Sınama: Mg 738 &gt; Al 578; P 1012 &gt; S 1000. Tahmin doğrulandı. Ama farklar eşit değil: Be − B = 98, Mg − Al = 160, N − O = 88, P − S = 12 kJ/mol. "Fark her yerde aynı büyüklüktedir" demek veriye dayanmayan bir ek iddia olurdu.<div class="why">Yargı yalnız verinin desteklediği kadar ileri gider: düzensizliğin <b>yönü</b> doğrulandı, <b>büyüklüğü</b> için ayrı veri gerekir.</div></li>
+    </ol></div>
+  <div class="nextbtn"><button class="btn" data-done="6" data-go="7">Kendini sına →</button></div>
+</section>
+<section class="tab" id="t7" role="tabpanel" aria-labelledby="tab7">
+  <h2>Kendini sına</h2>
+  <p>12 soru: 4 temel, 5 orta, 3 fen lisesi; ardından 2 açık uçlu soru. Cevaplarını işaretle ve sonunda kaydet; değerlendirme öğretmenine iletilir. Yarıçaplar kovalent yarıçap, elektronegatiflikler Pauling değeridir.</p>
+  <div id="quiz"></div><div class="score" id="scoreBox"></div>
+  <div class="nextbtn"><button class="btn" id="quizCheck">Cevapları kaydet</button><button class="btn alt" id="quizReset">Testi temizle</button><button class="btn" data-done="7" data-go="8">Özete geç →</button></div>
+</section>
+<section class="tab" id="t8" role="tabpanel" aria-labelledby="tab8">
+  <h2>Özet ve tuzaklar</h2>
+  <div class="summary">
+    <div class="card"><b>Etmenler</b>Katman sayısı (grupta aşağı artar), çekirdekteki proton sayısı (periyotta sağa artar), elektronlar arası itme ve küresel simetri. Soru hep aynı: değerlik elektronları çekirdeğe ne kadar yakın, ne kadar güçlü çekiliyor?</div>
+    <div class="card"><b>Atom yarıçapı ve izoelektronik</b>Periyotta sağa küçülür, grupta aşağı büyür (H 31 … K 203 pm, kovalent). Aynı tür veri karşılaştırılır. İzoelektronik taneciklerde proton sayısı arttıkça küçülür: O²⁻ &gt; F⁻ &gt; Na⁺ &gt; Mg²⁺ &gt; Al³⁺.</div>
+    <div class="card"><b>İyonlaşma enerjisi</b>Grupta aşağı azalır, periyotta sağa genel olarak artar; 2A &gt; 3A ve 5A &gt; 6A düzensizlikleri küresel simetriden gelir. Ardışık İE'de en büyük oran (sıçrama) değerlik elektronu sayısını, grubu ve kararlı iyonu verir.</div>
+    <div class="card"><b>Elektronegatiflik ve veriyle akıl yürütme</b>Birimsiz Pauling ölçeği; sağ üste artar (F 3,98), sol alta azalır (K 0,82); soy gazlara değer verilmez. Çaprazda veri karar verir. Bir önerme veriyle desteklenebilir, çelişebilir ya da veriden hiç çıkmayabilir (dayanaksız).</div>
+  </div>
+  <h3>Sık yapılan 5 hata</h3>
+  <ol>
+    <li>Periyotta soldan sağa elektron eklendiği için atomun büyüdüğünü sanmak. Katman sayısı aynı kalır, proton sayısı artar; atom küçülür.</li>
+    <li>İzoelektronik taneciklerde atomların boyutuna bakmak (Na⁺ &gt; F⁻ sanmak). Aynı elektron sayısında proton sayısı büyük olan küçüktür: F⁻ &gt; Na⁺.</li>
+    <li>İE₁'in periyotta her adımda arttığını sanmak. Be &gt; B, N &gt; O, Mg &gt; Al ve P &gt; S düzensizlikleri küresel simetriyle açıklanır.</li>
+    <li>Ardışık iyonlaşma enerjilerinde en büyük değere ya da ilk büyük artışa bakmak. Değerlik elektronunu en büyük <b>oran</b> (sıçrama) gösterir.</li>
+    <li>Veriden çıkmayan bir önermeyi veriye dayalı sanmak: bağıl enerji diyagramından uzaklık ya da fark büyüklüğü okumak, hidrojen verisini çok elektronlu atomlara genellemek, farklı türden yarıçapları karşılaştırmak.</li>
+  </ol>
+  <div class="box life"><div class="t">Gelecek haftaya köprü</div>Hafta 11: <b>Kimya Hayattır II</b>. Evde, laboratuvarda, sanayide ve tarımda kimyasal madde kullanımından doğan problemleri çözmeyi çalışacak ve Tema 1'i bütünleştireceğiz. Bu haftaki klor örneği iyi bir başlangıç: bir maddenin özelliklerini bilmek, onu güvenli kullanmanın ilk adımıdır. Hazırlık: evinde etiketinde tehlike işareti olan iki ürün bul ve içindeki etken maddeyi not et. <b>AD-2 (Ara Değerlendirme 2)</b> Hafta 12'den sonra yapılacak ve Hafta 5–12'yi kapsayacak; bu haftanın "Üç özellik bir arada" tablosu ve "Sık yapılan 5 hata" listesi iyi bir tekrar kaynağıdır.</div>
+  <div class="nextbtn"><button class="btn" data-done="8" data-go="1">Haftayı tamamladım ✓</button></div>
+</section>
+</main>
+<footer><span>Fen Lisesi 9 · Kimya · Tema 1 · Hafta 10 · MEB Türkiye Yüzyılı Maarif Modeli'ne göre hazırlandı · <b>s4.0</b></span><button class="btn alt" id="resetAll" style="min-height:32px;padding:4px 10px;font-size:13px">İlerlemeyi sıfırla</button></footer>
+<script>
+(function(){
+"use strict";
+const S=JSON.parse(localStorage.getItem('ah9-student')||'null');
+const PAKET='kim-h10', HAFTA=10;
+const BASEKEY='ah9-kim-h10';
+const KEY=BASEKEY+(S?'-'+S.id:'');
+/* ==== VELİ RAPORU AYARI: Apps Script web uygulaması URL'sini tırnak içine yapıştır ==== */
+let WEBHOOK=localStorage.getItem('ah9-webhook')||'https://script.google.com/macros/s/AKfycbw8VTyagXZXHCfXm4SAO73OP6yTJWAshco_J7Yhiptx7QrNQC-NFwAMXmG-ELhO2PLpuQ/exec';
+const STUDENT='Öğrenci', PACKAGE='Kimya 9 · Tema 1 · Hafta 10 · Periyodik özellikler: atom yarıçapı, iyonlaşma enerjisi, elektronegatiflik';
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+let state={done:[],quiz:{},mini:{},theme:'light',motion:'on',session:null};
+try{const s=JSON.parse(localStorage.getItem(KEY));if(s)state=Object.assign(state,s);}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}};
+const TABS=['Neden?','Hatırlatma','Konu','Günlük yaşam','Etkileşim','Çözümlü','Kendini sına','Özet'];
+
+/* tema / hareket */
+const body=document.body;
+function applyTheme(){body.dataset.theme=state.theme;$('#themeBtn').textContent=state.theme==='dark'?'☀ Açık tema':'☾ Koyu tema';}
+function applyMotion(){body.dataset.motion=state.motion;$('#motionBtn').textContent=state.motion==='on'?'⏸ Animasyonları durdur':'▶ Animasyonları aç';if(state.motion==='off'){stopAll();}}
+$('#themeBtn').onclick=()=>{state.theme=state.theme==='dark'?'light':'dark';save();applyTheme();};
+$('#motionBtn').onclick=()=>{state.motion=state.motion==='on'?'off':'on';save();applyMotion();};
+const motionOn=()=>state.motion==='on'&&!matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* sekmeler */
+const bar=$('#tabbar');
+TABS.forEach((t,i)=>{const b=document.createElement('button');b.role='tab';b.id='tab'+(i+1);b.innerHTML='<span class="n">'+(i+1)+'</span>'+t;b.onclick=()=>go(i+1);bar.appendChild(b);});
+function go(i){$$('section.tab').forEach(s=>s.classList.remove('active'));$('#t'+i).classList.add('active');
+  $$('#tabbar button').forEach((b,j)=>{b.setAttribute('aria-selected',j===i-1);b.classList.toggle('done',state.done.includes(j+1));});
+  window.scrollTo({top:0,behavior:motionOn()?'smooth':'auto'});location.hash='b'+i;renderProg();}
+function markDone(i){if(!state.done.includes(i))state.done.push(i);save();syncProgress();}
+let syncT=null;
+function syncProgress(){if(!S||!WEBHOOK)return;clearTimeout(syncT);syncT=setTimeout(()=>{const mini=MINI.reduce((a,q,i)=>a+(state.mini['m'+i]!=null&&+state.mini['m'+i]===q.a?1:0),0);
+  const d={action:'progress',id:S.id,pin:S.pin,paket:PAKET,hafta:HAFTA,done:state.done,mini,miniOf:MINI.length,activeSec:state.session?state.session.activeSec:0};
+  const cb='cb'+Date.now();const sc=document.createElement('script');window[cb]=r=>{delete window[cb];sc.remove();try{const p=r&&r.progress&&r.progress[PAKET];if(p){if(!p.locked&&state.quiz.submitted){state.quiz.submitted='';save();renderQuiz();$('#scoreBox').textContent='Öğretmenin testi yeniden açtı; cevaplarını düzenleyip tekrar kaydedebilirsin.';}else if(p.locked&&!state.quiz.submitted){state.quiz.submitted=p.quizSubmitted||new Date().toISOString();save();renderQuiz();}}}catch(e){}};sc.onerror=()=>{delete window[cb];sc.remove();};sc.src=WEBHOOK+'?cb='+cb+'&d='+encodeURIComponent(JSON.stringify(d));document.body.appendChild(sc);},800);}
+function renderProg(){const p=Math.round(state.done.length/8*100);$('#progBar').style.width=p+'%';$('#progText').textContent='İlerleme %'+p;
+  $$('#tabbar button').forEach((b,j)=>b.classList.toggle('done',state.done.includes(j+1)));}
+$$('[data-go]').forEach(b=>b.onclick=()=>{markDone(+b.dataset.done);go(+b.dataset.go);});
+$('#resetAll').onclick=()=>{if(confirm('Tüm ilerleme ve test sonuçları silinsin mi?')){state.done=[];state.quiz={};state.mini={};state.session.resets=(state.session.resets||0)+1;save();renderQuiz();renderMini();go(1);}};
+
+/* mini test */
+const MINI=[{"s": "<span class=\"tag\">Geçen hafta</span> Aşağıdaki taneciklerden hangisi ₁₀Ne atomu ile izoelektroniktir?", "o": ["₁₂Mg²⁺", "₁₇Cl⁻", "₁₉K⁺", "₁₁Na"], "a": 0, "e": "Mg²⁺: 12 − 2 = 10 elektron, neonla aynı (1s² 2s² 2p⁶). Cl⁻ (17 + 1) ve K⁺ (19 − 1) 18 elektronludur, argonla izoelektroniktir; nötr Na atomunda 11 elektron vardır. Bu hafta: izoelektronik taneciklerde proton sayısı arttıkça yarıçap küçülür."}, {"s": "<span class=\"tag\">2 hafta önce</span> Aşağıdaki elementlerden hangisinin elektronegatifliği en büyüktür?", "o": ["F", "Cl", "O", "Ne"], "a": 0, "e": "Elektronegatiflik sağ üste doğru artar; en büyük değer flordadır (Pauling 3,98). Cl (3,16) F'nin altında, O (3,44) F'nin solundadır. Ne soy gazdır, bileşik oluşturmadığı için elektronegatiflik değeri verilmez."}, {"s": "<span class=\"tag\">6 hafta önce</span> Çok elektronlu atomlarda n + l kuralına göre aşağıdaki orbitallerden hangisi 3d orbitallerinden <b>önce</b> dolar?", "o": ["4s", "4p", "4d", "5s"], "a": 0, "e": "n + l: 4s = 4 + 0 = 4, 3d = 3 + 2 = 5 → 4s önce dolar. 4p (4 + 1 = 5) ve 5s (5 + 0 = 5) 3d ile eşit toplamlıdır; eşitlikte n'si küçük olan (3d) önce dolar. 4d (4 + 2 = 6) daha sonradır. Bu hafta: bu bağıl enerji sırası iyonlaşma enerjisi verileriyle sınanır."}];
+function renderMini(){const box=$('#miniQuiz');box.innerHTML='';MINI.forEach((q,i)=>box.appendChild(makeQ(q,'m'+i,state.mini,true)));}
+/* ana test */
+const QUIZ=[{"s": "Periyodik özellikleri etkileyen etmenlerle ilgili aşağıdakilerden hangisi doğrudur?", "o": ["Grupta aşağı inildikçe katman sayısı artar; değerlik elektronları çekirdekten uzaklaşır", "Periyotta soldan sağa katman sayısı artar; bu yüzden atom yarıçapı küçülür", "Periyotta soldan sağa proton sayısı azalır; elektronlar giderek daha zayıf çekilir", "Grupta aşağı inildikçe proton sayısı azaldığı için iyonlaşma enerjisi azalır"], "a": 0, "e": "Grupta aşağı her adımda bir katman eklenir; değerlik elektronları çekirdekten uzaklaşır, yarıçap büyür, İE ve elektronegatiflik azalır. Periyotta sağa katman sayısı değişmez, proton sayısı artar (azalmaz). Grupta aşağı proton sayısı artar; İE'nin azalmasının nedeni katman sayısının artmasıdır."}, {"s": "<b>Bilgi:</b> Pauling elektronegatiflikleri: Na 0,93 · Mg 1,31 · Cl 3,16 · F 3,98.<br>Bu bilgilere göre aşağıdakilerden hangisi doğrudur?", "o": ["Elektronegatiflik sırası F &gt; Cl &gt; Mg &gt; Na'dır", "Grupta aşağı arttığı için Cl'nin elektronegatifliği F'ninkinden büyüktür", "Elektronegatifliğin birimi kJ/mol'dür", "Ar, Cl'nin sağında olduğu için 3. periyodun en elektronegatif elementidir"], "a": 0, "e": "Verilen değerlere göre F (3,98) &gt; Cl (3,16) &gt; Mg (1,31) &gt; Na (0,93). Elektronegatiflik grupta aşağı azalır; birimsizdir; Ar soy gazdır ve bileşik oluşturmadığı için değer verilmez. 3. periyodun en elektronegatif elementi Cl'dir."}, {"s": "₈O²⁻, ₉F⁻, ₁₁Na⁺ ve ₁₂Mg²⁺ taneciklerinin hepsinde 10 elektron vardır. Bu taneciklerden yarıçapı en büyük olan hangisidir?", "o": ["O²⁻", "Mg²⁺", "Na⁺", "F⁻"], "a": 0, "e": "İzoelektronik taneciklerde proton sayısı arttıkça aynı elektron bulutu daha güçlü çekilir, tanecik küçülür. En az protonlu O²⁻ (8) en büyüktür: ≈ 140 pm. F⁻ ≈ 133, Na⁺ ≈ 102, Mg²⁺ ≈ 72 pm. Na atomunun büyük olması Na⁺ iyonunu büyük yapmaz."}, {"s": "X elementinin ardışık iyonlaşma enerjileri (kJ/mol): 590 · 1145 · 4912 · 6491.<br>X ile ilgili aşağıdakilerden hangisi doğrudur?", "o": ["2 değerlik elektronu vardır; kararlı iyonu X²⁺'dır", "4 değerlik elektronu vardır; kararlı iyonu X⁴⁺'dır", "1 değerlik elektronu vardır; kararlı iyonu X⁺'dır", "3 değerlik elektronu vardır; kararlı iyonu X³⁺'tür"], "a": 0, "e": "Oranlar: 1145/590 ≈ 1,9, 4912/1145 ≈ 4,3, 6491/4912 ≈ 1,3. En büyük sıçrama İE₂ → İE₃ arasında: üçüncü elektron iç katmandan koparılır. X'in 2 değerlik elektronu vardır, 2A grubundadır, kararlı iyonu X²⁺'dır (değerler Ca'nınkilerdir). Dört değer verilmesi dört değerlik elektronu demek değildir."}, {"s": "<b>Bilgi:</b> İE₁ (kJ/mol): ₄Be 899, ₅B 801. Periyotta soldan sağa İE₁ genel olarak artar; ama B'ninki Be'ninkinden küçüktür.<br>Bunun en iyi açıklaması aşağıdakilerden hangisidir?", "o": ["Be'nin 2s² dizilimi küresel simetriktir; B'nin elektronu daha yüksek enerjili 2p'den kopar", "B'nin proton sayısı Be'ninkinden küçük olduğu için elektronunu daha zayıf çeker", "B atomu Be atomundan büyük olduğu için değerlik elektronu çekirdekten uzaktır", "B'nin değerlik elektron sayısı Be'ninkinden az olduğu için elektronu kolay kopar"], "a": 0, "e": "Be: 1s² 2s² (küresel simetrik); B: 1s² 2s² 2p¹. B'den koparılan elektron tek başına, 2s'den yüksek enerjili 2p orbitalindedir; daha kolay kopar. B'nin proton sayısı (5) Be'ninkinden (4) büyüktür; B atomu Be'den küçüktür (kovalent yarıçap 84 &lt; 96 pm); B'nin 3, Be'nin 2 değerlik elektronu vardır."}, {"tag": "bağlam", "s": "<b>Bilgi:</b> Telefonlardaki lityum iyon pillerde lityum atomları değerlik elektronunu vererek Li⁺ iyonuna dönüşür. 1A grubundaki üç element için kovalent yarıçap, İE₁ ve elektronegatiflik:<br>Li: 128 pm · 520 kJ/mol · 0,98<br>Na: 166 pm · 496 kJ/mol · 0,93<br>K: 203 pm · 419 kJ/mol · 0,82<br>Bu verilerden aşağıdaki sonuçlardan hangisi çıkarılabilir?", "o": ["Grupta aşağı atom büyüdükçe İE₁ ve elektronegatiflik azalır", "Li en küçük atom olduğu için değerlik elektronunu en kolay verir", "K atomu en büyük olduğu için elektronegatifliği en büyüktür", "İE₁ değerleri farklı olduğu için değerlik elektron sayıları da farklıdır"], "a": 0, "e": "Yarıçap Li → Na → K büyürken İE₁ ve elektronegatiflik azalır: değerlik elektronu çekirdekten uzaklaştıkça zayıf çekilir. Elektronunu en kolay veren K'dir (İE₁ en küçük); K'nin elektronegatifliği en küçüktür; üçü de 1A'dadır ve birer değerlik elektronu vardır."}, {"s": "Aynı periyottaki X, Y ve Z elementlerinin kovalent yarıçapları sırasıyla 166, 111 ve 102 pm'dir.<br>Bu elementlerle ilgili aşağıdakilerden hangisi doğrudur?", "o": ["Elektronegatifliği en büyük olan Z, İE₁'i en küçük olan X'tir", "Proton sayısı en büyük olan X, elektronegatifliği en küçük olan Z'dir", "İE₁'i en büyük olan X, atomu en büyük olan ise Z'dir", "Katman sayıları aynı olduğu için üçünün elektronegatifliği eşittir"], "a": 0, "e": "Aynı periyotta yarıçap sağa küçülür: X en solda, Z en sağdadır. Z'nin proton sayısı en büyüktür, değerlik elektronları en güçlü çekilir: elektronegatifliği ve İE₁'i en büyüktür. X'in İE₁'i en küçüktür (değerler Na, Si ve Cl'ninkilerdir: İE₁ 496, 787, 1251 kJ/mol). Aynı katman sayısı eşit elektronegatiflik anlamına gelmez."}, {"tag": "bağlam", "s": "<b>Bilgi:</b> Bazı hafif bisiklet parçalarında magnezyum alaşımları kullanılır. Magnezyumun ardışık iyonlaşma enerjileri: 738 · 1451 · 7733 kJ/mol.<br>Magnezyum bileşiklerinde hangi iyon hâlinde bulunur ve bunun nedeni nedir?", "o": ["Mg²⁺; üçüncü elektron iç katmandan koparılacağı için gereken enerji yaklaşık 5 kat artar", "Mg⁺; yalnız birinci iyonlaşma enerjisi küçük olduğu için tek elektron verir", "Mg³⁺; üç iyonlaşma enerjisi verildiği için üç elektron verir", "Mg²⁻; 2A grubunda olduğu için iki elektron alarak soy gaz dizilimine ulaşır"], "a": 0, "e": "İE₂/İE₁ ≈ 2,0, İE₃/İE₂ ≈ 5,3: en büyük sıçrama ikinci ve üçüncü elektron arasında. Mg iki değerlik elektronunu (3s²) verir, neonla izoelektronik Mg²⁺ oluşur; üçüncü elektron 2p'den, iç katmandan gelir. İE₂ İE₁'in yaklaşık iki katı olsa da sıçrama değildir. Metaller elektron alarak anyon oluşturmaz."}, {"tag": "bağlam", "s": "<b>Bilgi:</b> Suyun moleküllerinde O–H bağları, yemeklik yağların moleküllerinde ise çoğunlukla C–H bağları bulunur. Pauling elektronegatiflikleri: H 2,20 · C 2,55 · O 3,44.<br>Bu bağlarla ilgili aşağıdakilerden hangisi doğrudur?", "o": ["O–H bağında ortak elektronlar belirgin biçimde O'ya kayar; C–H bağında kayma çok azdır", "C–H bağında ortak elektron çifti H atomuna daha yakındır", "O–H bağında ortak elektronlar H'ye kayar; çünkü H atomu daha küçüktür", "İki bağda da elektronegatiflik farkı aynı olduğu için kayma aynıdır"], "a": 0, "e": "Ortak elektron çifti elektronegatifliği büyük olan atoma kayar. O–H: 3,44 − 2,20 = 1,24, çift O'ya belirgin kayar. C–H: 2,55 − 2,20 = 0,35, C biraz daha elektronegatiftir, kayma çok azdır ve C'ye doğrudur. Atomun küçük olması tek başına karar vermez; karar elektronegatiflik değerlerindedir."}, {"s": "Aynı periyottaki X, Y ve Z elementlerinin ardışık iyonlaşma enerjileri (kJ/mol):<br>X: 496 · 4562<br>Y: 738 · 1451 · 7733<br>Z: 578 · 1817 · 2745 · 11577<br>Buna göre aşağıdakilerden hangisi doğrudur?", "o": ["Kararlı iyonları X⁺, Y²⁺ ve Z³⁺ olup bunların en büyüğü X⁺'dır", "İE₁'i en küçük olan X'in atom yarıçapı üçü arasında en küçüktür", "Y'nin İE₁'i Z'ninkinden büyük olduğu için Y, Z'nin sağındadır", "Z³⁺ iyonu, kendisiyle aynı elektron sayısına sahip X⁺'dan büyüktür"], "a": 0, "e": "En büyük oranlar: X'te İE₁ → İE₂ (×9,2), Y'de İE₂ → İE₃ (×5,3), Z'de İE₃ → İE₄ (×4,2): X 1A, Y 2A, Z 3A; iyonlar X⁺, Y²⁺, Z³⁺. Üçü de 10 elektronludur; proton sayısı en küçük olan X⁺ en büyüktür (değerler Na⁺ 102, Mg²⁺ 72, Al³⁺ 54 pm). X en solda olduğu için atomu en büyüktür. Y'nin İE₁'inin büyük olması küresel simetriden (3s²) gelir; Y, Z'nin solundadır."}, {"tag": "bağlam", "s": "<b>Bilgi:</b> Vücudumuzda sinir iletiminde K⁺, kas kasılmasında Ca²⁺ iyonları görev alır; mide özsuyundaki asit ise Cl⁻ iyonu içerir. ₁₆S²⁻, ₁₇Cl⁻, ₁₉K⁺ ve ₂₀Ca²⁺ iyonlarının hepsinde 18 elektron vardır.<br>Bu iyonların yarıçaplarının büyükten küçüğe sıralanışı hangisidir?", "o": ["S²⁻ &gt; Cl⁻ &gt; K⁺ &gt; Ca²⁺", "Ca²⁺ &gt; K⁺ &gt; Cl⁻ &gt; S²⁻", "K⁺ &gt; Ca²⁺ &gt; S²⁻ &gt; Cl⁻", "Cl⁻ &gt; S²⁻ &gt; Ca²⁺ &gt; K⁺"], "a": 0, "e": "Dört iyon da argonla izoelektroniktir; proton sayısı 16 → 20 arttıkça aynı 18 elektron daha güçlü çekilir. Yarıçaplar ≈ 184, 181, 138, 100 pm. K ve Ca atomlarının 4 katmanlı olması iyonlarına geçmez: K⁺ ve Ca²⁺ 4s elektronlarını vermiştir, 3 katmanlıdır."}, {"s": "<b>Bilgi:</b> Çok elektronlu atomlarda orbitallerin bağıl enerji sırası: 1s &lt; 2s &lt; 2p &lt; 3s &lt; 3p &lt; 4s &lt; 3d. Aynı alt kabuktaki orbitallerin enerjileri eşittir. Bu bilgi yalnız sırayı verir; enerji değerlerini vermez.<br>Bu bağıl enerji verisine dayanarak yapılan aşağıdaki çıkarımlardan hangisi <b>geçersizdir</b>?", "o": ["3s ile 3p arasındaki enerji farkı, 1s ile 2s arasındaki farka eşittir", "₂₀Ca atomunun son iki elektronu 3d yerine 4s orbitaline yerleşir", "Aynı katmandaki 3s ve 3p orbitallerinin enerjileri birbirinden farklıdır", "2s orbitalindeki bir elektronun enerjisi 3s'dekinden düşüktür"], "a": 0, "e": "Veri yalnız enerji sırasını verir; iki farkın büyüklüğünü karşılaştırmak için sayısal değer gerekir. Bu çıkarım veriye dayanmaz (gerçekte de 1s-2s farkı çok daha büyüktür). Diğer üçü sıradan doğrudan çıkar: 4s, 3d'den düşüktür (Ca: [Ar] 4s²); 3s &lt; 3p; 2s &lt; 3s."}, {"open": true, "s": "<b>Veri:</b> İE₁ (kJ/mol) · 2. periyot: Li 520, Be 899, B 801, C 1086, N 1402, O 1314, F 1681, Ne 2081 · 3. periyot: Na 496, Mg 738, Al 578, Si 787, P 1012, S 1000, Cl 1251, Ar 1521.<br>(a) İki periyotta da genel artışı bozan düşüşleri yaz. (b) Bu düşüşleri küresel simetri kavramıyla açıkla. (c) Bu veriler orbitallerin bağıl enerjileri hakkında hangi önermeyi destekler? Bu verilerden <b>çıkmayan</b> (dayanaksız) bir önerme örneği de yaz.", "ans": "(a) Be → B (899 → 801), N → O (1402 → 1314), Mg → Al (738 → 578), P → S (1012 → 1000). (b) Be ve Mg'nin son alt kabuğu ns² (tam dolu), N ve P'nin np³ (yarı dolu): küresel simetrik ve görece kararlı. B ve Al'de koparılan elektron tek başına np'dedir; O ve S'de np⁴'teki eşleşmiş iki elektron birbirini iter; bu elektronlar daha kolay kopar. (c) Destekler: aynı katmanda np orbitalleri ns'den yüksek enerjilidir (B'nin İE₁'i Be'ninkinden küçük). Dayanaksız örnek: 'P ile S arasındaki fark Be ile B arasındaki farka eşittir' (veri tersini gösterir: 12 ve 98 kJ/mol) ya da 'orbitallerin çekirdeğe uzaklıkları şöyledir' gibi uzaklık iddiaları; veri yalnız koparma enerjisini verir."}, {"open": true, "s": "<b>Veri:</b> Na: kovalent yarıçap 166 pm, İE₁ 496 kJ/mol, elektronegatiflik 0,93 · Mg: 141 pm, 738 kJ/mol, 1,31 · Cl: 102 pm, 1251 kJ/mol, 3,16.<br>(a) Yarıçap ile İE₁ ve elektronegatiflik arasındaki ilişkiyi yaz. (b) Bu ilişkinin nedenini etmenlerle (katman sayısı, proton sayısı) açıkla. (c) Na⁺ ve Cl⁻ iyonları hangi soy gazlarla izoelektroniktir? Na⁺ ile Mg²⁺ iyonlarından hangisi daha büyüktür, neden?", "ans": "(a) Aynı periyotta yarıçap küçüldükçe (Na → Mg → Cl) İE₁ ve elektronegatiflik büyür: ters ilişki. (b) Üçü de 3 katmanlıdır; proton sayısı 11 → 12 → 17 artar ve değerlik elektronları aynı katmanda giderek daha güçlü çekilir: atom küçülür, elektron koparmak zorlaşır, bağdaki elektronlar daha güçlü çekilir. (c) Na⁺ (10 e⁻) neonla, Cl⁻ (18 e⁻) argonla izoelektroniktir. Na⁺ ile Mg²⁺ izoelektroniktir (10 e⁻); Mg²⁺'nın proton sayısı (12) büyük olduğu için daha küçüktür: Na⁺ ≈ 102 &gt; Mg²⁺ ≈ 72 pm."}];
+function makeQ(q,id,store,instant){
+  const d=document.createElement('div');d.className='q';d.dataset.id=id;
+  let h='<div class="stem">'+q.s+(q.tag?'<span class="tag">Maarif tarzı · bağlam</span>':'')+'</div>';
+  if(q.open){h+='<input type="text" placeholder="Cevabın" value="'+(store[id]||'')+'" style="width:100%;max-width:320px">';}
+  else{const order=shuf([0,1,2,3],id);h+='<div class="opts">'+order.map(k=>'<label><input type="radio" name="'+id+'" value="'+k+'"'+(store[id]==k?' checked':'')+'> <span>'+q.o[k]+'</span></label>').join('')+'</div><div class="fb"></div>';}
+  d.innerHTML=h;
+  if(q.open){d.querySelector('input').oninput=e=>{store[id]=e.target.value;save();};}
+  else{d.querySelectorAll('input').forEach(r=>r.onchange=()=>{store[id]=+r.value;save();if(instant)grade(d,q);});if(instant&&store[id]!=null)grade(d,q);}
+  return d;
+}
+function shuf(arr,seed){let h=2166136261;for(const c of seed)h=Math.imul(h^c.charCodeAt(0),16777619)>>>0;const a=arr.slice();for(let i=a.length-1;i>0;i--){h=(Math.imul(h,1103515245)+12345)>>>0;const j=h%(i+1);[a[i],a[j]]=[a[j],a[i]];}return a;}
+function grade(d,q){const v=d.querySelector('input:checked');if(!v){d.classList.remove('right','wrong');return false;}
+  const ok=+v.value===q.a;d.classList.toggle('right',ok);d.classList.toggle('wrong',!ok);
+  d.querySelector('.fb').innerHTML=(ok?'<b>Doğru.</b> ':'<b>Yanlış.</b> Doğru cevap: '+q.o[q.a]+'. ')+q.e;return ok;}
+function lockQuiz(){const on=!!state.quiz.submitted;$$('#quiz input').forEach(i=>i.disabled=on);$('#quizCheck').disabled=on;$('#quizCheck').textContent=on?'Kaydedildi · kilitli 🔒':'Cevapları kaydet';$('#quizReset').style.display=on?'none':'';}
+function renderQuiz(){const box=$('#quiz');box.innerHTML='';QUIZ.forEach((q,i)=>box.appendChild(makeQ(q,'q'+i,state.quiz,false)));lockQuiz();$('#scoreBox').textContent=state.quiz.submitted?'Cevapların '+new Date(state.quiz.submitted).toLocaleString('tr-TR')+' tarihinde kaydedildi.':'';}
+$('#quizCheck').onclick=()=>{const empty=QUIZ.filter((q,i)=>state.quiz['q'+i]==null||state.quiz['q'+i]==='').length;
+  if(empty&&!confirm(empty+' soru boş. Yine de kaydedilsin mi?'))return;
+  state.quiz.submitted=new Date().toISOString();save();report('quiz');lockQuiz();$('#scoreBox').textContent='Cevapların kaydedildi ve kilitlendi. Konuyu yeniden çalışabilir, cevaplarını görebilirsin; değiştirmek için öğretmenin testi yeniden açması gerekir.';};
+$('#quizReset').onclick=()=>{if(state.quiz.submitted)return;state.quiz={};save();renderQuiz();};
+
+/* SVG yardımcıları */
+const NS='http://www.w3.org/2000/svg';
+function el(t,a,txt){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;return e;}
+const css=v=>getComputedStyle(body).getPropertyValue(v).trim();
+
+
+
+/* --- yardımcılar --- */
+const SUBD={'0':'₀','1':'₁','2':'₂','3':'₃','4':'₄','5':'₅','6':'₆','7':'₇','8':'₈','9':'₉'};
+const subz=s=>String(s).split('').map(c=>SUBD[c]||c).join('');
+const tr1=v=>v.toFixed(1).replace('.',',');
+const tr2=v=>v.toFixed(2).replace('.',',');
+const E10={"H": {"z": 1, "p": 1, "g": 1, "ad": "Hidrojen", "r": 31, "ie": 1312, "en": 2.2, "conf": "1s¹", "val": [["1s", 1]], "ks": true}, "He": {"z": 2, "p": 1, "g": 18, "ad": "Helyum", "r": null, "ie": 2372, "en": null, "conf": "1s²", "val": [["1s", 2]], "ks": true}, "Li": {"z": 3, "p": 2, "g": 1, "ad": "Lityum", "r": 128, "ie": 520, "en": 0.98, "conf": "1s² 2s¹", "val": [["2s", 1], ["2p", 0]], "ks": true}, "Be": {"z": 4, "p": 2, "g": 2, "ad": "Berilyum", "r": 96, "ie": 899, "en": 1.57, "conf": "1s² 2s²", "val": [["2s", 2], ["2p", 0]], "ks": true}, "B": {"z": 5, "p": 2, "g": 13, "ad": "Bor", "r": 84, "ie": 801, "en": 2.04, "conf": "1s² 2s² 2p¹", "val": [["2s", 2], ["2p", 1]], "ks": false}, "C": {"z": 6, "p": 2, "g": 14, "ad": "Karbon", "r": 76, "ie": 1086, "en": 2.55, "conf": "1s² 2s² 2p²", "val": [["2s", 2], ["2p", 2]], "ks": false}, "N": {"z": 7, "p": 2, "g": 15, "ad": "Azot", "r": 71, "ie": 1402, "en": 3.04, "conf": "1s² 2s² 2p³", "val": [["2s", 2], ["2p", 3]], "ks": true}, "O": {"z": 8, "p": 2, "g": 16, "ad": "Oksijen", "r": 66, "ie": 1314, "en": 3.44, "conf": "1s² 2s² 2p⁴", "val": [["2s", 2], ["2p", 4]], "ks": false}, "F": {"z": 9, "p": 2, "g": 17, "ad": "Flor", "r": 57, "ie": 1681, "en": 3.98, "conf": "1s² 2s² 2p⁵", "val": [["2s", 2], ["2p", 5]], "ks": false}, "Ne": {"z": 10, "p": 2, "g": 18, "ad": "Neon", "r": null, "ie": 2081, "en": null, "conf": "1s² 2s² 2p⁶", "val": [["2s", 2], ["2p", 6]], "ks": true}, "Na": {"z": 11, "p": 3, "g": 1, "ad": "Sodyum", "r": 166, "ie": 496, "en": 0.93, "conf": "1s² 2s² 2p⁶ 3s¹", "val": [["3s", 1], ["3p", 0]], "ks": true}, "Mg": {"z": 12, "p": 3, "g": 2, "ad": "Magnezyum", "r": 141, "ie": 738, "en": 1.31, "conf": "1s² 2s² 2p⁶ 3s²", "val": [["3s", 2], ["3p", 0]], "ks": true}, "Al": {"z": 13, "p": 3, "g": 13, "ad": "Alüminyum", "r": 121, "ie": 578, "en": 1.61, "conf": "1s² 2s² 2p⁶ 3s² 3p¹", "val": [["3s", 2], ["3p", 1]], "ks": false}, "Si": {"z": 14, "p": 3, "g": 14, "ad": "Silisyum", "r": 111, "ie": 787, "en": 1.9, "conf": "1s² 2s² 2p⁶ 3s² 3p²", "val": [["3s", 2], ["3p", 2]], "ks": false}, "P": {"z": 15, "p": 3, "g": 15, "ad": "Fosfor", "r": 107, "ie": 1012, "en": 2.19, "conf": "1s² 2s² 2p⁶ 3s² 3p³", "val": [["3s", 2], ["3p", 3]], "ks": true}, "S": {"z": 16, "p": 3, "g": 16, "ad": "Kükürt", "r": 105, "ie": 1000, "en": 2.58, "conf": "1s² 2s² 2p⁶ 3s² 3p⁴", "val": [["3s", 2], ["3p", 4]], "ks": false}, "Cl": {"z": 17, "p": 3, "g": 17, "ad": "Klor", "r": 102, "ie": 1251, "en": 3.16, "conf": "1s² 2s² 2p⁶ 3s² 3p⁵", "val": [["3s", 2], ["3p", 5]], "ks": false}, "Ar": {"z": 18, "p": 3, "g": 18, "ad": "Argon", "r": null, "ie": 1521, "en": null, "conf": "1s² 2s² 2p⁶ 3s² 3p⁶", "val": [["3s", 2], ["3p", 6]], "ks": true}, "K": {"z": 19, "p": 4, "g": 1, "ad": "Potasyum", "r": 203, "ie": 419, "en": 0.82, "conf": "1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹", "val": [["4s", 1]], "ks": true}, "Ca": {"z": 20, "p": 4, "g": 2, "ad": "Kalsiyum", "r": 176, "ie": 590, "en": 1.0, "conf": "1s² 2s² 2p⁶ 3s² 3p⁶ 4s²", "val": [["4s", 2]], "ks": true}},SYM20=["H", "He", "Li", "Be", "B", "C", "N", "O", "F", "Ne", "Na", "Mg", "Al", "Si", "P", "S", "Cl", "Ar", "K", "Ca"];
+const GAD=g=>g<=2?g+'A':(g-10)+'A';
+function stopAll(){}
+function arrowTo(svg,x1,y1,x2,y2,col){svg.appendChild(el('line',{x1,y1,x2,y2,stroke:col,'stroke-width':4,'stroke-opacity':.85}));const a=Math.atan2(y2-y1,x2-x1),c=Math.cos(a),sn=Math.sin(a);
+  svg.appendChild(el('polygon',{points:[x2+','+y2,(x2-14*c+7*sn)+','+(y2-14*sn-7*c),(x2-14*c-7*sn)+','+(y2-14*sn+7*c)].join(' '),fill:col}));}
+/* --- Üç özellik haritası ve ilişki grafiği --- */
+const PMCOL={1:0,2:1,13:2,14:3,15:4,16:5,17:6,18:7};
+const PMN={r:'Kovalent yarıçap',ie:'İE₁',en:'Elektronegatiflik'},PMU={r:' pm',ie:' kJ/mol',en:''};
+const PMB={r:'#pmR',ie:'#pmIE',en:'#pmEN'};
+let PM={mode:'r',sel:[],arr:false,rel:false};
+function pmV(s,k){const e=E10[s];k=k||PM.mode;return k==='r'?e.r:(k==='ie'?e.ie:e.en);}
+function pmF(v,k){k=k||PM.mode;return v==null?'—':(k==='en'?tr2(v):String(v));}
+function pmClick(s){if(PM.sel.length>=2)PM.sel=[];if(!PM.sel.includes(s))PM.sel.push(s);pmDraw();}
+function pmDraw(){const svg=$('#pmSvg');svg.innerHTML='';
+  for(const k in PMB)$(PMB[k]).className=PM.mode===k?'':'alt';
+  $('#pmArr').className=PM.arr?'':'alt';$('#pmRel').className=PM.rel?'':'alt';$('#pmRel').textContent=PM.rel?'Haritaya dön':'İlişki grafiği';
+  if(PM.rel)pmRelDraw(svg);else pmMapDraw(svg);pmText();}
+function pmMapDraw(svg){const ink=css('--ink'),ink2=css('--ink2'),gd=css('--gold'),nv=css('--navy2'),ln=css('--line'),bad=css('--bad');
+  const base=PM.mode==='r'?gd:nv;const vals=SYM20.map(s=>pmV(s)).filter(v=>v!=null);const lo=Math.min(...vals),hi=Math.max(...vals);
+  ['1A','2A','3A','4A','5A','6A','7A','8A'].forEach((t,k)=>svg.appendChild(el('text',{x:40+k*70+33,y:20,'text-anchor':'middle','font-size':'12','font-weight':'700',fill:ink2},t)));
+  for(let p=1;p<=4;p++)svg.appendChild(el('text',{x:20,y:28+(p-1)*62+34,'text-anchor':'middle','font-size':'12','font-weight':'700',fill:ink2},String(p)));
+  SYM20.forEach(s=>{const e=E10[s],v=pmV(s),x=40+PMCOL[e.g]*70,y=28+(e.p-1)*62;const t=v==null?0:(v-lo)/(hi-lo);const sel=PM.sel.includes(s);
+    const r=el('rect',{x:x,y:y,width:66,height:58,rx:6,fill:v==null?ln:base,'fill-opacity':v==null?.35:(.12+.8*t),stroke:sel?ink:ln,'stroke-width':sel?3:1,style:'cursor:pointer','data-s':s});
+    r.addEventListener('click',()=>pmClick(s));svg.appendChild(r);const dark=v!=null&&t>.55;
+    svg.appendChild(el('text',{x:x+33,y:y+14,'text-anchor':'middle','font-size':'10',fill:dark?'#fff':ink2,'pointer-events':'none'},subz(e.z)));
+    svg.appendChild(el('text',{x:x+33,y:y+33,'text-anchor':'middle','font-size':'16','font-weight':'700',fill:dark?'#fff':ink,'pointer-events':'none'},s));
+    svg.appendChild(el('text',{x:x+33,y:y+50,'text-anchor':'middle','font-size':'11',fill:dark?'#fff':ink2,'pointer-events':'none'},pmF(v)));});
+  if(PM.arr){const up=PM.mode!=='r';
+    if(up){arrowTo(svg,60,302,560,302,bad);arrowTo(svg,618,262,618,40,bad);}else{arrowTo(svg,560,302,60,302,bad);arrowTo(svg,618,40,618,262,bad);}
+    svg.appendChild(el('text',{x:310,y:295,'text-anchor':'middle','font-size':'12','font-weight':'700',fill:bad},up?'periyotta sağa: artar →':'← periyotta sola: büyür'));
+    svg.appendChild(el('text',{x:0,y:0,transform:'translate(634,150) rotate(-90)','text-anchor':'middle','font-size':'11','font-weight':'700',fill:bad},up?'grupta yukarı: artar':'grupta aşağı: büyür'));}
+  const leg={r:'Kovalent yarıçap, pm · soy gazlar karşılaştırmaya katılmaz',ie:'1. iyonlaşma enerjisi, kJ/mol',en:'Elektronegatiflik (Pauling, birimsiz) · soy gazlara değer verilmez'}[PM.mode];
+  svg.appendChild(el('text',{x:40,y:330,'font-size':'11',fill:ink2},leg+' · koyu = büyük değer'));}
+function pmRelDraw(svg){const ink=css('--ink'),ink2=css('--ink2'),gd=css('--gold'),nv=css('--navy2'),ln=css('--line'),bad=css('--bad');
+  const yk=PM.mode==='en'?'en':'ie';const ymax=yk==='en'?4.4:1800;
+  const X=r=>60+r/220*550,Y=v=>285-v/ymax*255;
+  svg.appendChild(el('line',{x1:60,y1:285,x2:615,y2:285,stroke:ink2}));svg.appendChild(el('line',{x1:60,y1:285,x2:60,y2:25,stroke:ink2}));
+  for(let r=0;r<=200;r+=50)svg.appendChild(el('text',{x:X(r),y:300,'text-anchor':'middle','font-size':'10',fill:ink2},String(r)));
+  const st=yk==='en'?1:500;for(let v=st;v<ymax;v+=st){svg.appendChild(el('line',{x1:60,y1:Y(v),x2:615,y2:Y(v),stroke:ln,'stroke-dasharray':'2 4'}));svg.appendChild(el('text',{x:55,y:Y(v)+4,'text-anchor':'end','font-size':'10',fill:ink2},String(v)));}
+  svg.appendChild(el('text',{x:612,y:318,'text-anchor':'end','font-size':'11',fill:ink2},'kovalent yarıçap (pm) →'));
+  svg.appendChild(el('text',{x:64,y:16,'font-size':'11',fill:ink2},(yk==='en'?'↑ elektronegatiflik':'↑ İE₁ (kJ/mol)')+(PM.mode==='r'?' · yarıçap modunda dikey eksen İE₁':'')));
+  const PC={1:ink2,2:nv,3:gd,4:bad};
+  [1,2,3,4].forEach(p=>{const pts=SYM20.filter(s=>E10[s].p===p&&E10[s].r!=null);if(pts.length>1)svg.appendChild(el('polyline',{points:pts.map(s=>X(E10[s].r)+','+Y(E10[s][yk])).join(' '),fill:'none',stroke:PC[p],'stroke-width':1.5,'stroke-opacity':.6}));});
+  SYM20.filter(s=>E10[s].r!=null).forEach(s=>{const e=E10[s],x=X(e.r),y=Y(e[yk]),sel=PM.sel.includes(s);
+    const c=el('circle',{cx:x,cy:y,r:sel?9:6,fill:PC[e.p],stroke:sel?ink:'#fff','stroke-width':sel?2.5:1,style:'cursor:pointer','data-s':s});c.addEventListener('click',()=>pmClick(s));svg.appendChild(c);
+    svg.appendChild(el('text',{x:x+8,y:y-7,'font-size':'11','font-weight':sel?'700':'400',fill:ink,'pointer-events':'none'},s));});
+  [1,2,3,4].forEach((p,k)=>{svg.appendChild(el('circle',{cx:420+k*50,cy:34,r:5,fill:PC[p]}));svg.appendChild(el('text',{x:428+k*50,y:38,'font-size':'10',fill:ink2},p+'. per.'));});}
+function pmWhy(a,b){const A=E10[a],B=E10[b],k=PM.mode;
+  if(k!=='ie'&&(pmV(a)==null||pmV(b)==null))return 'Soy gazlar (He, Ne, Ar) kararlı bileşik oluşturmadığı için kovalent yarıçap ve elektronegatiflik karşılaştırmasına katılmaz. İE₁ modunda karşılaştırabilirsin.';
+  const va=pmV(a),vb=pmV(b);let m=PMN[k]+': '+a+' '+pmF(va)+PMU[k]+' · '+b+' '+pmF(vb)+PMU[k]+' → ';
+  if(va===vb)return m+'<b>eşit</b>.';
+  const big=va>vb?a:b;m+='<b>'+big+'</b> daha büyük. ';
+  const up=k!=='r';
+  if(A.g===B.g){const top=A.p<B.p?a:b,bot=top===a?b:a;
+    m+='Aynı grup: '+bot+' atomunda '+E10[bot].p+', '+top+' atomunda '+E10[top].p+' katman var. '+(k==='r'?'Katman eklendikçe değerlik elektronları çekirdekten uzaklaşır, atom büyür.':'Değerlik elektronları çekirdekten uzaklaştıkça daha zayıf çekilir; '+(k==='ie'?'koparmak kolaylaşır.':'bağdaki elektronları çekme yeteneği azalır.'));}
+  else if(A.p===B.p){const rt=A.z>B.z?a:b,lf=rt===a?b:a;const normal=up?big===rt:big===lf;
+    if(normal)m+='Aynı periyot, aynı katman sayısı: '+rt+' çekirdeğinde '+E10[rt].z+', '+lf+' çekirdeğinde '+E10[lf].z+' proton var. Proton sayısı arttıkça değerlik elektronları daha güçlü çekilir'+(k==='r'?', atom küçülür.':(k==='ie'?', koparmak zorlaşır.':', bağdaki elektronlar daha güçlü çekilir.'));
+    else{const g=E10[lf].g;
+      if(g===2)m+='<span style="color:var(--bad)">Beklenenin tersi (2A &gt; 3A):</span> '+lf+' atomunun ns² dizilimi küresel simetrik; '+rt+' atomunun elektronu daha yüksek enerjili np orbitalinden, tek başına kopar.';
+      else m+='<span style="color:var(--bad)">Beklenenin tersi (5A &gt; 6A):</span> '+lf+' atomunun np³ dizilimi yarı dolu, küresel simetrik; '+rt+' atomunda eşleşmiş iki np elektronu birbirini iter.';}}
+  else m+='Ne aynı grup ne aynı periyot: katman sayısı ile proton sayısı ters yönde etki edebilir; kesin karşılaştırma için ölçülmüş değerlere bakılır.';
+  return m;}
+function pmText(){let m;const s0=PM.sel;
+  if(!s0.length)m='Bir hücreye (ilişki grafiğinde bir noktaya) dokun; ikinci dokunuşla iki elementi karşılaştır.';
+  else if(s0.length===1){const s=s0[0],e=E10[s];m='<b>'+subz(e.z)+s+' '+e.ad+'</b> · '+e.p+'. periyot, '+GAD(e.g)+' · '+e.conf+'<br>katman sayısı '+e.p+' · proton sayısı '+e.z+' · kovalent yarıçap '+(e.r?'≈ '+e.r+' pm':'— (soy gaz)')+' · İE₁ ≈ '+e.ie+' kJ/mol · elektronegatiflik '+(e.en!=null?'≈ '+tr2(e.en):'verilmez')+'<br>Karşılaştırmak için ikinci bir elemente dokun.';}
+  else m=pmWhy(s0[0],s0[1]);
+  m+='<span id="pmRes" data-mode="'+PM.mode+'" data-sel="'+s0.join(',')+'" data-rel="'+(PM.rel?1:0)+'"></span>';
+  $('#pmOut').innerHTML=m;}
+for(const k in PMB)$(PMB[k]).onclick=()=>{PM.mode=k;pmDraw();};
+$('#pmArr').onclick=()=>{PM.arr=!PM.arr;pmDraw();};
+$('#pmRel').onclick=()=>{PM.rel=!PM.rel;pmDraw();};
+$('#pmClr').onclick=()=>{PM.sel=[];pmDraw();};
+/* --- İE₁ grafiği ve küresel simetri --- */
+const KSD=[{"drop": false, "why": "", "txt": "İlk element: bir proton, bir elektron. İE₁ ≈ 1312 kJ/mol."}, {"drop": false, "why": "", "txt": "H → He: artış (1312 → 2372). Aynı katman, proton sayısı 1 → 2: değerlik elektronu daha güçlü çekiliyor."}, {"drop": true, "why": "yeni", "txt": "He → Li: büyük düşüş (2372 → 520). Yeni katman: Li atomunun değerlik elektronu 2. katmanda, çekirdekten çok daha uzakta."}, {"drop": false, "why": "", "txt": "Li → Be: artış (520 → 899). Aynı katman, proton sayısı 3 → 4: değerlik elektronu daha güçlü çekiliyor."}, {"drop": true, "why": "ks", "txt": "Be → B: düşüş (899 → 801). Be atomunun ns² dizilimi küresel simetrik; B atomundan koparılan elektron tek başına, daha yüksek enerjili np orbitalinde."}, {"drop": false, "why": "", "txt": "B → C: artış (801 → 1086). Aynı katman, proton sayısı 5 → 6: değerlik elektronu daha güçlü çekiliyor."}, {"drop": false, "why": "", "txt": "C → N: artış (1086 → 1402). Aynı katman, proton sayısı 6 → 7: değerlik elektronu daha güçlü çekiliyor."}, {"drop": true, "why": "ks", "txt": "N → O: düşüş (1402 → 1314). N atomunun np³ dizilimi yarı dolu, küresel simetrik; O atomunda bir np orbitalindeki eşleşmiş iki elektron birbirini itiyor, biri daha kolay kopuyor."}, {"drop": false, "why": "", "txt": "O → F: artış (1314 → 1681). Aynı katman, proton sayısı 8 → 9: değerlik elektronu daha güçlü çekiliyor."}, {"drop": false, "why": "", "txt": "F → Ne: artış (1681 → 2081). Aynı katman, proton sayısı 9 → 10: değerlik elektronu daha güçlü çekiliyor."}, {"drop": true, "why": "yeni", "txt": "Ne → Na: büyük düşüş (2081 → 496). Yeni katman: Na atomunun değerlik elektronu 3. katmanda, çekirdekten çok daha uzakta."}, {"drop": false, "why": "", "txt": "Na → Mg: artış (496 → 738). Aynı katman, proton sayısı 11 → 12: değerlik elektronu daha güçlü çekiliyor."}, {"drop": true, "why": "ks", "txt": "Mg → Al: düşüş (738 → 578). Mg atomunun ns² dizilimi küresel simetrik; Al atomundan koparılan elektron tek başına, daha yüksek enerjili np orbitalinde."}, {"drop": false, "why": "", "txt": "Al → Si: artış (578 → 787). Aynı katman, proton sayısı 13 → 14: değerlik elektronu daha güçlü çekiliyor."}, {"drop": false, "why": "", "txt": "Si → P: artış (787 → 1012). Aynı katman, proton sayısı 14 → 15: değerlik elektronu daha güçlü çekiliyor."}, {"drop": true, "why": "ks", "txt": "P → S: düşüş (1012 → 1000). P atomunun np³ dizilimi yarı dolu, küresel simetrik; S atomunda bir np orbitalindeki eşleşmiş iki elektron birbirini itiyor, biri daha kolay kopuyor."}, {"drop": false, "why": "", "txt": "S → Cl: artış (1000 → 1251). Aynı katman, proton sayısı 16 → 17: değerlik elektronu daha güçlü çekiliyor."}, {"drop": false, "why": "", "txt": "Cl → Ar: artış (1251 → 1521). Aynı katman, proton sayısı 17 → 18: değerlik elektronu daha güçlü çekiliyor."}, {"drop": true, "why": "yeni", "txt": "Ar → K: büyük düşüş (1521 → 419). Yeni katman: K atomunun değerlik elektronu 4. katmanda, çekirdekten çok daha uzakta."}, {"drop": false, "why": "", "txt": "K → Ca: artış (419 → 590). Aynı katman, proton sayısı 19 → 20: değerlik elektronu daha güçlü çekiliyor."}];
+let KS={z:5,kink:false};
+function ksDraw(){const z=KS.z,s=SYM20[z-1],e=E10[s];const svg=$('#ksSvg');svg.innerHTML='';
+  const ink=css('--ink'),ink2=css('--ink2'),gd=css('--gold'),nv=css('--navy2'),ln=css('--line'),bad=css('--bad');
+  $('#ksZ').value=z;$('#ksZo').value=subz(z)+s;$('#ksKink').className=KS.kink?'':'alt';
+  const X=k=>40+(k-1)*30,Y=v=>170-v/2500*150;
+  for(let v=500;v<=2500;v+=500){svg.appendChild(el('line',{x1:34,y1:Y(v),x2:616,y2:Y(v),stroke:ln,'stroke-dasharray':'2 4'}));svg.appendChild(el('text',{x:30,y:Y(v)+4,'text-anchor':'end','font-size':'9',fill:ink2},String(v)));}
+  svg.appendChild(el('text',{x:36,y:12,'font-size':'10',fill:ink2},'İE₁ (kJ/mol)'));
+  svg.appendChild(el('polyline',{points:SYM20.map((t,k)=>X(k+1)+','+Y(E10[t].ie)).join(' '),fill:'none',stroke:nv,'stroke-width':2}));
+  if(KS.kink){SYM20.forEach((t,k)=>{const d=KSD[k];if(!d.drop)return;const a=E10[SYM20[k-1]];const c=d.why==='yeni'?bad:gd;
+      svg.appendChild(el('line',{x1:X(k),y1:Y(a.ie),x2:X(k+1),y2:Y(E10[t].ie),stroke:c,'stroke-width':5,'stroke-opacity':.9}));});
+    svg.appendChild(el('rect',{x:300,y:4,width:12,height:5,fill:bad}));svg.appendChild(el('text',{x:316,y:10,'font-size':'10',fill:ink2},'yeni katman'));
+    svg.appendChild(el('rect',{x:390,y:4,width:12,height:5,fill:gd}));svg.appendChild(el('text',{x:406,y:10,'font-size':'10',fill:ink2},'küresel simetri düşüşü'));}
+  SYM20.forEach((t,k)=>{const sel=k+1===z;const c=el('circle',{cx:X(k+1),cy:Y(E10[t].ie),r:sel?7:4,fill:sel?gd:nv,stroke:'#fff','stroke-width':1,style:'cursor:pointer'});c.addEventListener('click',()=>{KS.z=k+1;ksDraw();});svg.appendChild(c);
+    svg.appendChild(el('text',{x:X(k+1),y:186,'text-anchor':'middle','font-size':'10','font-weight':sel?'700':'400',fill:sel?gd:ink2},t));});
+  /* kutu diyagramı */
+  svg.appendChild(el('line',{x1:30,y1:200,x2:610,y2:200,stroke:ln}));
+  svg.appendChild(el('line',{x1:60,y1:325,x2:60,y2:220,stroke:ink2}));
+  svg.appendChild(el('text',{x:0,y:0,transform:'translate(50,272) rotate(-90)','text-anchor':'middle','font-size':'10',fill:ink2},'enerji →'));
+  const core={1:'',2:'[He]',3:'[Ne]',4:'[Ar]'}[e.p];
+  svg.appendChild(el('text',{x:70,y:216,'font-size':'12','font-weight':'700',fill:ink},subz(z)+s+'  '+(core?core+' + ':'')+'değerlik katmanı (n = '+e.p+')'));
+  const lastIdx=e.val.reduce((a,v,i)=>v[1]>0?i:a,0);
+  e.val.forEach((v,i)=>{const o=v[0],k=v[1],isP=o[1]==='p',n=isP?3:1,y=isP?240:290,x0=120;
+    svg.appendChild(el('text',{x:x0-12,y:y+20,'text-anchor':'end','font-size':'13','font-weight':'700',fill:ink},o+(k?String(k).split('').map(c=>'⁰¹²³⁴⁵⁶'[+c]).join(''):'⁰')));
+    let rem=-1,remDown=false;
+    if(i===lastIdx){if(isP){if(k<=3)rem=k-1;else{rem=k-4;remDown=true;}}else{rem=0;remDown=k===2;}}
+    for(let b=0;b<n;b++){const bx=x0+b*40;svg.appendChild(el('rect',{x:bx,y:y,width:34,height:30,rx:3,fill:'none',stroke:k?ink:ln,'stroke-width':1.5,'stroke-dasharray':k?'':'4 3'}));
+      const upA=isP?(b<k):(k>=1),dnA=isP?(b+3<k):(k===2);
+      if(upA)svg.appendChild(el('text',{x:bx+(dnA?10:17),y:y+23,'text-anchor':'middle','font-size':'20','font-weight':'700',fill:(b===rem&&!remDown)?bad:nv},'↑'));
+      if(dnA)svg.appendChild(el('text',{x:bx+24,y:y+23,'text-anchor':'middle','font-size':'20','font-weight':'700',fill:(b===rem&&remDown)?bad:nv},'↓'));}});
+  if(e.p===4)svg.appendChild(el('text',{x:120,y:262,'font-size':'11',fill:ink2},'(3d ve 4p boş; çizilmedi)'));
+  if(e.p===1&&false)return;
+  const lv=e.val[lastIdx];
+  svg.appendChild(el('text',{x:300,y:250,'font-size':'13',fill:ink},'son alt kabuk: '+lv[0]+String(lv[1]).split('').map(c=>'⁰¹²³⁴⁵⁶'[+c]).join('')));
+  svg.appendChild(el('text',{x:300,y:272,'font-size':'13','font-weight':'700',fill:e.ks?css('--ok'):bad},e.ks?'küresel simetrik ✓':'küresel simetrik değil'));
+  svg.appendChild(el('text',{x:300,y:294,'font-size':'12',fill:bad},'kırmızı ok: ilk koparılacak elektron'));
+  svg.appendChild(el('text',{x:300,y:316,'font-size':'12',fill:ink2},'İE₁ ≈ '+e.ie+' kJ/mol'));
+  let m='<b>'+subz(z)+s+' '+e.ad+'</b> · '+e.conf+' · İE₁ ≈ <b>'+e.ie+' kJ/mol</b> · '+(e.ks?'küresel simetrik':'küresel simetrik değil')+'<br>'+KSD[z-1].txt;
+  m+='<span id="ksRes" data-z="'+z+'" data-ie="'+e.ie+'" data-kink="'+(KS.kink?1:0)+'"></span>';
+  $('#ksOut').innerHTML=m;}
+$('#ksZ').addEventListener('input',ev=>{KS.z=+ev.target.value;ksDraw();});
+$('#ksKink').onclick=()=>{KS.kink=!KS.kink;ksDraw();};
+/* --- Ardışık iyonlaşma: sıçramayı bul --- */
+const AID={"Li": {"v": [520, 7298, 11815], "j": 1, "ion": "Li⁺", "grp": "1A"}, "Be": {"v": [899, 1757, 14849, 21007], "j": 2, "ion": "Be²⁺", "grp": "2A"}, "B": {"v": [801, 2427, 3660, 25026], "j": 3, "ion": "B³⁺", "grp": "3A"}, "C": {"v": [1086, 2353, 4621, 6223, 37831], "j": 4, "ion": null, "grp": "4A"}, "Na": {"v": [496, 4562, 6910, 9543], "j": 1, "ion": "Na⁺", "grp": "1A"}, "Mg": {"v": [738, 1451, 7733, 10543], "j": 2, "ion": "Mg²⁺", "grp": "2A"}, "Al": {"v": [578, 1817, 2745, 11577], "j": 3, "ion": "Al³⁺", "grp": "3A"}, "Si": {"v": [787, 1577, 3232, 4356, 16091], "j": 4, "ion": null, "grp": "4A"}, "K": {"v": [419, 3052, 4420], "j": 1, "ion": "K⁺", "grp": "1A"}, "Ca": {"v": [590, 1145, 4912, 6491], "j": 2, "ion": "Ca²⁺", "grp": "2A"}},AIORD=["Li", "Be", "B", "C", "Na", "Mg", "Al", "Si", "K", "Ca"],AIMYS=["Al", "Ca", "B", "Na", "Si", "Be", "K", "Mg", "C", "Li"];
+let AI={s:'Mg',mys:-1,ans:0};
+function aiBtns(){const box=$('#aiEls');box.innerHTML='';AIORD.forEach(s=>{const b=document.createElement('button');b.className=(AI.mys<0&&AI.s===s)?'':'alt';b.textContent=s;b.dataset.s=s;
+    b.onclick=()=>{AI.s=s;AI.mys=-1;AI.ans=0;aiBtns();aiDraw();};box.appendChild(b);});
+  const b=document.createElement('button');b.className=AI.mys>=0?'':'alt';b.id='aiMys';b.textContent=AI.mys>=0?'Sonraki gizemli element':'Gizemli element';
+  b.onclick=()=>{AI.mys=(AI.mys+1)%AIMYS.length;AI.s=AIMYS[AI.mys];AI.ans=0;aiBtns();aiDraw();};box.appendChild(b);}
+function aiDraw(){const s=AI.s,d=AID[s],v=d.v,n=v.length,e=E10[s];const svg=$('#aiSvg');svg.innerHTML='';
+  const ink=css('--ink'),ink2=css('--ink2'),gd=css('--gold'),nv=css('--navy2'),ln=css('--line'),bad=css('--bad'),ok=css('--ok');
+  const show=AI.ans>0;const rat=v.slice(1).map((x,i)=>x/v[i]);
+  const lg=x=>Math.log10(x),Y=x=>250-(lg(x)-2)/(lg(60000)-2)*215;
+  [100,1000,10000].forEach(t=>{svg.appendChild(el('line',{x1:56,y1:Y(t),x2:620,y2:Y(t),stroke:ln,'stroke-dasharray':'2 4'}));svg.appendChild(el('text',{x:52,y:Y(t)+4,'text-anchor':'end','font-size':'10',fill:ink2},t===10000?'10 000':String(t)));});
+  svg.appendChild(el('text',{x:60,y:16,'font-size':'13','font-weight':'700',fill:ink},(AI.mys>=0&&!show)?'Gizemli element':(subz(e.z)+s+' '+e.ad)));
+  svg.appendChild(el('text',{x:620,y:16,'text-anchor':'end','font-size':'10',fill:ink2},'kJ/mol · logaritmik eksen'));
+  const W=560/n,bw=Math.min(64,W*0.58);
+  v.forEach((x,i)=>{const cx=60+W*(i+0.5);const inner=show&&i>=d.j;
+    svg.appendChild(el('rect',{x:cx-bw/2,y:Y(x),width:bw,height:250-Y(x),rx:3,fill:inner?bad:nv,'fill-opacity':.75}));
+    svg.appendChild(el('text',{x:cx,y:Y(x)-5,'text-anchor':'middle','font-size':'11','font-weight':'700',fill:ink},String(x)));
+    svg.appendChild(el('text',{x:cx,y:266,'text-anchor':'middle','font-size':'12',fill:ink2},'İE'+subz(i+1)));});
+  rat.forEach((r,i)=>{const cx=60+W*(i+1);const big=show&&i===d.j-1;
+    svg.appendChild(el('text',{x:cx,y:292,'text-anchor':'middle','font-size':big?'15':'12','font-weight':big?'700':'400',fill:big?bad:ink2},'×'+tr1(r)));});
+  svg.appendChild(el('text',{x:60,y:312,'font-size':'10.5',fill:ink2},'Alt satır: ardışık iki değerin oranı (İE'+subz('n+1').replace('n','ₙ').replace('+','₊')+' / İEₙ)'));
+  for(let k=1;k<=4;k++){const b=$('#aiA'+k);b.className=AI.ans===k?'':'alt';}
+  let m;
+  if(!show)m='Oranlara bak: en büyük sıçrama hangi iki elektron arasında? Değerlik elektronu sayısını seç.';
+  else{const okk=AI.ans===d.j;m=(okk?'✔ <b>Doğru.</b> ':'✘ Seçtiğin '+AI.ans+'; doğrusu <b>'+d.j+'</b>. ');
+    m+='En büyük oran İE'+subz(d.j)+' → İE'+subz(d.j+1)+': ×'+tr1(rat[d.j-1])+'. '+(d.j+1)+'. elektron iç katmandan koparılır. → <b>'+d.j+' değerlik elektronu</b> → <b>'+d.grp+'</b> grubu → ';
+    m+=d.ion?'kararlı iyon <b>'+d.ion+'</b>.':'4A elementleri dört elektron vererek kararlı iyon oluşturmaz; bağ yaparak elektron paylaşır (Tema 2).';
+    if(AI.mys>=0)m+='<br>Gizemli element: <b>'+subz(e.z)+s+' '+e.ad+'</b> ('+e.conf+').';}
+  m+='<span id="aiRes" data-s="'+s+'" data-ans="'+AI.ans+'" data-j="'+d.j+'"></span>';
+  $('#aiOut').innerHTML=m;}
+for(let k=1;k<=4;k++)$('#aiA'+k).onclick=()=>{AI.ans=k;aiDraw();};
+/* --- Veriye dayalı mı? Önerme ayıklayıcı --- */
+const VDR=[{"title": "Veri 1 · Çok elektronlu bir atomda (ör. ₁₉K) orbitallerin bağıl enerjileri (ölçeksiz)", "kind": "multi", "st": [{"t": "2p orbitallerinin enerjisi 2s orbitalininkinden yüksektir.", "k": "g", "why": "Diyagramda 2p, 2s'nin üstündedir."}, {"t": "₁₉K atomunun 19. elektronu 3d yerine 4s orbitaline yerleşir.", "k": "g", "why": "Diyagramda 4s, 3d'nin altındadır; elektronlar önce düşük enerjili orbitale yerleşir (Aufbau). K: [Ar] 4s¹."}, {"t": "Üç 2p orbitalinin enerjileri birbirinden farklıdır.", "k": "x", "why": "Üç 2p kutusu diyagramda aynı yüksekliktedir: aynı alt kabuktaki orbitaller eşit enerjilidir."}, {"t": "Bu atomda bir orbitalin enerjisi yalnız katman numarasına (n) bağlıdır.", "k": "x", "why": "Aynı n'deki 3s, 3p ve 3d farklı yüksekliktedir; üstelik 4s, 3d'nin altındadır. Veri bu önermeyle çelişir."}, {"t": "3d orbitalindeki bir elektron çekirdeğe 4s'deki bir elektrondan daha uzaktır.", "k": "d", "why": "Diyagram enerji sırasını verir, uzaklığı vermez. (Gerçekte 3d elektronları ortalamada 4s'dekilerden çekirdeğe daha yakındır; yani önerme yanlıştır da.)"}, {"t": "3p ile 4s arasındaki enerji farkı, 2s ile 2p arasındakinin iki katıdır.", "k": "d", "why": "Diyagram ölçeksizdir; yalnız sırayı gösterir. Farkların büyüklüğü için sayısal veri gerekir."}]}, {"title": "Veri 2 · Hidrojen atomunda (tek elektron) orbitallerin bağıl enerjileri (ölçeksiz)", "kind": "h", "st": [{"t": "Hidrojen atomunda 2s ve 2p orbitalleri aynı enerjidedir.", "k": "g", "why": "Diyagramda 2s ve 2p aynı yüksekliktedir."}, {"t": "Hidrojen atomunda 3d orbitali 3s orbitalinden yüksek enerjilidir.", "k": "x", "why": "Hidrojende 3s, 3p ve 3d aynı yüksekliktedir; enerji yalnız n'ye bağlıdır."}, {"t": "Temel hâldeki hidrojen atomunun elektronu 1s orbitalindedir; çünkü en düşük enerjili orbital 1s'dir.", "k": "g", "why": "Diyagramda 1s en alttadır; tek elektron en düşük enerjili orbitali seçer."}, {"t": "Hidrojende 2s ile 2p eşit enerjili olduğuna göre çok elektronlu atomlarda da 2s ile 2p eşit enerjilidir.", "k": "d", "why": "Veri yalnız tek elektronlu hidrojen atomuna aittir; çok elektronlu atomlara genellenemez. (Veri 1 bunun tersini gösterir: elektronlar arası itme 2s ile 2p'yi ayırır.)"}, {"t": "Hidrojen atomunda 2p orbitali 2s orbitalinden daha düşük enerjilidir.", "k": "x", "why": "Diyagramda ikisi aynı yüksekliktedir; 2p daha düşük değildir."}, {"t": "Hidrojenin 1s elektronunu koparmak, helyumunkini koparmaktan daha az enerji ister.", "k": "d", "why": "Bu veri yalnız hidrojen atomunu gösterir; helyum hakkında bilgi vermez. (Önerme gerçekte doğrudur: İE₁ H 1312, He 2372 kJ/mol. Ama bu veriden çıkmaz.)"}]}, {"title": "Veri 3 · 2. periyot İE₁ ölçümleri (kJ/mol) ve dizilimler", "kind": "ie", "els": ["Li", "Be", "B", "C", "N", "O"], "st": [{"t": "B'nin İE₁'inin Be'ninkinden küçük olması, 2p orbitallerinin 2s'den yüksek enerjili olduğu önermesini destekler.", "k": "g", "why": "B'den koparılan elektron 2p'de, Be'den koparılan 2s'dedir; 2p elektronu daha az enerjiyle kopuyor: 801 &lt; 899."}, {"t": "N'nin İE₁'inin O'nunkinden büyük olması, yarı dolu (küresel simetrik) 2p³ dizilimiyle uyumludur.", "k": "g", "why": "1402 &gt; 1314: yarı dolu 2p³ görece kararlıdır; O'daki eşleşmiş 2p elektronlarından biri kolay kopar."}, {"t": "B'nin İE₁'i Be'ninkinden küçük olduğuna göre B'nin proton sayısı Be'ninkinden azdır.", "k": "x", "why": "Dizilimlerden B'nin 5, Be'nin 4 elektronu (nötr atomda proton sayısı kadar) olduğu görülür: B'nin proton sayısı daha büyüktür."}, {"t": "Bu periyotta İE₁ soldan sağa her adımda artar.", "k": "x", "why": "Be → B ve N → O adımlarında İE₁ azalır; veri önermeyle çelişir."}, {"t": "Tablodaki elementler arasında değerlik elektronunu en kolay veren Li'dir.", "k": "g", "why": "İE₁ en küçük olan Li'dir (520 kJ/mol)."}, {"t": "Bu veriler, F ve Ne'nin İE₁ değerlerinin 1500 kJ/mol'den küçük olduğunu gösterir.", "k": "d", "why": "Tabloda F ve Ne yok; veri bu konuda bilgi vermez. (Gerçekte F 1681, Ne 2081 kJ/mol: önerme yanlıştır da.)"}], "ie": {"Li": 520, "Be": 899, "B": 801, "C": 1086, "N": 1402, "O": 1314}, "conf": {"Li": "1s² 2s¹", "Be": "1s² 2s²", "B": "1s² 2s² 2p¹", "C": "1s² 2s² 2p²", "N": "1s² 2s² 2p³", "O": "1s² 2s² 2p⁴"}}];
+const VDK={g:'Geçerli',x:'Geçersiz',d:'Dayanaksız'};
+let VD={r:0,ans:{}};
+function vdLevels(svg,lv,ink,ink2,nv,ln){
+  svg.appendChild(el('line',{x1:60,y1:315,x2:60,y2:40,stroke:ink2}));
+  svg.appendChild(el('polygon',{points:'60,32 54,44 66,44',fill:ink2}));
+  svg.appendChild(el('text',{x:0,y:0,transform:'translate(46,180) rotate(-90)','text-anchor':'middle','font-size':'11',fill:ink2},'enerji (ölçeksiz) →'));
+  const ys={};lv.forEach(l=>{ys[l[2]]=(ys[l[2]]||0)+1;});
+  Object.keys(ys).forEach(y=>{if(ys[y]>1)svg.appendChild(el('line',{x1:70,y1:+y+8,x2:620,y2:+y+8,stroke:ln,'stroke-dasharray':'4 4'}));});
+  lv.forEach(l=>{const [o,n,y,x]=l;svg.appendChild(el('text',{x:x-8,y:y+14,'text-anchor':'end','font-size':'13','font-weight':'700',fill:ink},o));
+    for(let b=0;b<n;b++)svg.appendChild(el('rect',{x:x+b*24,y:y,width:20,height:18,rx:2,fill:nv,'fill-opacity':.15,stroke:nv,'stroke-width':1.5}));});}
+function vdDraw(){const R=VDR[VD.r];[0,1,2].forEach(i=>$('#vdR'+i).className=VD.r===i?'':'alt');
+  const svg=$('#vdSvg');svg.innerHTML='';const ink=css('--ink'),ink2=css('--ink2'),gd=css('--gold'),nv=css('--navy2'),ln=css('--line'),bad=css('--bad');
+  svg.appendChild(el('text',{x:10,y:18,'font-size':'12.5','font-weight':'700',fill:ink},R.title));
+  if(R.kind==='multi')vdLevels(svg,[['1s',1,290,110],['2s',1,240,110],['2p',3,214,110],['3s',1,170,110],['3p',3,146,110],['4s',1,104,110],['3d',5,82,260]],ink,ink2,nv,ln);
+  else if(R.kind==='h')vdLevels(svg,[['1s',1,290,110],['2s',1,190,110],['2p',3,190,200],['3s',1,90,110],['3p',3,90,200],['3d',5,90,330]],ink,ink2,nv,ln);
+  else{const els=R.els,X=i=>90+i*90,Y=v=>280-v/1600*230;
+    svg.appendChild(el('line',{x1:50,y1:280,x2:620,y2:280,stroke:ink2}));
+    [500,1000,1500].forEach(t=>{svg.appendChild(el('line',{x1:50,y1:Y(t),x2:620,y2:Y(t),stroke:ln,'stroke-dasharray':'2 4'}));svg.appendChild(el('text',{x:46,y:Y(t)+4,'text-anchor':'end','font-size':'10',fill:ink2},String(t)));});
+    els.forEach((s,i)=>{const v=R.ie[s];svg.appendChild(el('rect',{x:X(i)-26,y:Y(v),width:52,height:280-Y(v),rx:3,fill:nv,'fill-opacity':.7}));
+      svg.appendChild(el('text',{x:X(i),y:Y(v)-5,'text-anchor':'middle','font-size':'12','font-weight':'700',fill:ink},String(v)));
+      svg.appendChild(el('text',{x:X(i),y:298,'text-anchor':'middle','font-size':'13','font-weight':'700',fill:ink},subz(E10[s].z)+s));
+      svg.appendChild(el('text',{x:X(i),y:316,'text-anchor':'middle','font-size':'9.5',fill:ink2},R.conf[s].replace('1s² ','')));});
+    svg.appendChild(el('text',{x:620,y:36,'text-anchor':'end','font-size':'10',fill:ink2},'İE₁, kJ/mol · dizilimlerde 1s² yazılmadı'));}
+  const box=$('#vdList');box.innerHTML='';let done=0,good=0;
+  R.st.forEach((q,i)=>{const a=VD.ans[VD.r+'-'+i];if(a){done++;if(a===q.k)good++;}
+    const d=document.createElement('div');d.className='card';d.style.margin='8px 0';d.style.padding='10px 12px';
+    let h='<div style="font-size:15px"><b>'+(i+1)+')</b> '+q.t+'</div><div class="ctrl" style="margin:6px 0 0">';
+    ['g','x','d'].forEach(k=>{h+='<button class="'+(a===k?'':'alt')+'" data-i="'+i+'" data-k="'+k+'">'+VDK[k]+'</button>';});h+='</div>';
+    if(a)h+='<div style="font-size:14px;margin-top:6px">'+(a===q.k?'✔ <b>Doğru.</b> ':'✘ Doğrusu: <b>'+VDK[q.k]+'</b>. ')+q.why+'</div>';
+    d.innerHTML=h;d.querySelectorAll('button').forEach(b=>b.onclick=()=>{VD.ans[VD.r+'-'+b.dataset.i]=b.dataset.k;vdDraw();});box.appendChild(d);});
+  let m='<b>'+['Veri 1','Veri 2','Veri 3'][VD.r]+'</b> · karar verilen: '+done+'/6 · doğru: '+good;
+  if(done===6)m+=good===6?' · 🎉 Hepsi doğru! Başka bir veri setine geç.':' · Yanlışların açıklamasını oku, sonra kararını değiştir.';
+  m+='<span id="vdRes" data-r="'+VD.r+'" data-done="'+done+'" data-good="'+good+'"></span>';
+  $('#vdOut').innerHTML=m;}
+[0,1,2].forEach(i=>$('#vdR'+i).onclick=()=>{VD.r=i;vdDraw();});
+/* --- İzoelektronik sıralayıcı --- */
+const IZS=[{"t": "10 elektronlu dizi (Ne ile izoelektronik)", "items": [{"n": "Na⁺", "p": 11, "e": 10, "r": 102}, {"n": "O²⁻", "p": 8, "e": 10, "r": 140}, {"n": "Al³⁺", "p": 13, "e": 10, "r": 54}, {"n": "F⁻", "p": 9, "e": 10, "r": 133}, {"n": "Mg²⁺", "p": 12, "e": 10, "r": 72}], "note": "Hepsinde 10 elektron (2 katman) var; proton sayısı 8 → 13 arttıkça aynı elektron bulutu daha güçlü çekilir, tanecik küçülür."}, {"t": "18 elektronlu dizi (Ar ile izoelektronik)", "items": [{"n": "K⁺", "p": 19, "e": 18, "r": 138}, {"n": "S²⁻", "p": 16, "e": 18, "r": 184}, {"n": "Ca²⁺", "p": 20, "e": 18, "r": 100}, {"n": "Cl⁻", "p": 17, "e": 18, "r": 181}], "note": "Hepsinde 18 elektron (3 katman) var; proton sayısı 16 → 20 arttıkça tanecik küçülür. K⁺ ve Ca²⁺ 4s elektronlarını verdiği için 3 katmanlıdır."}, {"t": "Karma dizi (izoelektronik değil)", "items": [{"n": "Na⁺", "p": 11, "e": 10, "r": 102}, {"n": "Cl⁻", "p": 17, "e": 18, "r": 181}, {"n": "F⁻", "p": 9, "e": 10, "r": 133}, {"n": "K⁺", "p": 19, "e": 18, "r": 138}], "note": "Cl⁻ ve K⁺ 18 elektronlu (3 katman), F⁻ ve Na⁺ 10 elektronlu (2 katman). Önce katman sayısı: 3 katmanlılar büyük. Sonra aynı elektron sayılılar arasında proton sayısı: Cl⁻ &gt; K⁺, F⁻ &gt; Na⁺."}];
+let IZ={s:0,pick:[],rev:false};
+function izDraw(){const S_=IZS[IZ.s];[0,1,2].forEach(i=>$('#izS'+i).className=IZ.s===i?'':'alt');
+  const ok_=S_.items.slice().sort((a,b)=>b.r-a.r).map(t=>t.n);const full=IZ.pick.length===S_.items.length;const show=full||IZ.rev;
+  const box=$('#izBtns');box.innerHTML='<span style="font-size:14px">Büyükten küçüğe dokun:</span>';
+  S_.items.forEach(t=>{const b=document.createElement('button');const k=IZ.pick.indexOf(t.n);b.className=k>=0?'':'alt';b.textContent=(k>=0?(k+1)+'. ':'')+t.n;b.disabled=k>=0||full;b.dataset.n=t.n;
+    b.onclick=()=>{IZ.pick.push(t.n);izDraw();};box.appendChild(b);});
+  const svg=$('#izSvg');svg.innerHTML='';const ink=css('--ink'),ink2=css('--ink2'),gd=css('--gold'),nv=css('--navy2'),ln=css('--line'),bad=css('--bad');
+  const arr=show?S_.items.slice().sort((a,b)=>b.r-a.r):S_.items;const n=arr.length,W=640/n;
+  arr.forEach((t,i)=>{const cx=W*(i+0.5),cy=105,an=t.n.includes('⁻');const rr=show?t.r*0.3:30;
+    svg.appendChild(el('circle',{cx,cy,r:rr,fill:an?gd:nv,'fill-opacity':show?.3:.12,stroke:an?gd:nv,'stroke-width':2,'stroke-dasharray':show?'':'5 4'}));
+    svg.appendChild(el('text',{x:cx,y:cy+6,'text-anchor':'middle','font-size':'17','font-weight':'700',fill:ink},t.n));
+    svg.appendChild(el('text',{x:cx,y:188,'text-anchor':'middle','font-size':'11.5',fill:ink2},t.p+' p⁺ · '+t.e+' e⁻'));
+    svg.appendChild(el('text',{x:cx,y:206,'text-anchor':'middle','font-size':'12','font-weight':'700',fill:show?ink:ink2},show?'≈ '+t.r+' pm':'? pm'));});
+  svg.appendChild(el('text',{x:320,y:240,'text-anchor':'middle','font-size':'11',fill:ink2},show?'Çizim ölçekli: iyon yarıçapları (Shannon), soldan sağa büyükten küçüğe':'Sıralamayı tamamlayınca tanecikler gerçek boyutlarıyla çizilir'));
+  let m='<b>'+S_.t+'</b>';
+  if(IZ.pick.length)m+='<br>Sıran: '+IZ.pick.join(' &gt; ');
+  if(full){const okk=IZ.pick.join()===ok_.join();m+=okk?' · ✔ <b>Doğru!</b>':' · ✘ Doğrusu: <b>'+ok_.join(' &gt; ')+'</b>';m+='<br>'+S_.note;}
+  else if(IZ.rev)m+='<br>Doğru sıra: <b>'+ok_.join(' &gt; ')+'</b><br>'+S_.note;
+  m+='<span id="izRes" data-s="'+IZ.s+'" data-pick="'+IZ.pick.join(',')+'" data-full="'+(full?1:0)+'"></span>';
+  $('#izOut').innerHTML=m;}
+[0,1,2].forEach(i=>$('#izS'+i).onclick=()=>{IZ={s:i,pick:[],rev:false};izDraw();});
+$('#izReset').onclick=()=>{IZ.pick=[];IZ.rev=false;izDraw();};
+$('#izShow').onclick=()=>{IZ.rev=true;izDraw();};
+
+
+
+/* --- oturum takibi (öğrenciye gösterilmez) --- */
+function curTab(){const a=$('section.tab.active');return a?+a.id.slice(1):1;}
+if(!state.session)state.session={start:new Date().toISOString(),activeSec:0,tabs:{},visits:0,ua:navigator.userAgent.slice(0,120)};
+state.session.visits++;state.session.lastOpen=new Date().toISOString();save();
+let lastTick=Date.now();
+function tick(){if(document.visibilityState!=='visible')return;const now=Date.now(),dt=Math.min(60,Math.round((now-lastTick)/1000));lastTick=now;
+  if(dt<=0)return;state.session.activeSec+=dt;const t=curTab();state.session.tabs[t]=(state.session.tabs[t]||0)+dt;state.session.lastActive=new Date().toISOString();save();if(!(state.session.activeSec%120))syncProgress();}
+setInterval(tick,5000);
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')lastTick=Date.now();else tick();});
+function fmt(sec){const h=Math.floor(sec/3600),m=Math.round(sec%3600/60);return (h?h+' sa ':'')+m+' dk';}
+function plain(h){return h.replace(/<svg[\s\S]*?<\/svg>/g,'[şekil]').replace(/<sup>(.*?)<\/sup>/g,'^$1').replace(/<span class="rad[^"]*"><i>/g,'√(').replace(/<\/i><\/span>/g,')').replace(/<span class="frac"><span>(.*?)<\/span><span>(.*?)<\/span><\/span>/g,'($1)/($2)').replace(/&lt;/g,'<').replace(/&gt;/g,'>');}
+function buildReport(ev){const ans=QUIZ.map((q,i)=>{const v=state.quiz['q'+i];
+  return q.open?{n:i+1,soru:plain(q.s),cevap:v||'',dogru:plain(q.ans),tip:'açık uçlu'}
+  :{n:i+1,soru:plain(q.s),cevap:v==null?'':plain(q.o[v]),dogru:plain(q.o[q.a]),puan:v==null?0:(+v===q.a?1:0),tip:q.tag||'standart'};});
+  const mini=MINI.map((q,i)=>{const v=state.mini['m'+i];return {n:i+1,cevap:v==null?'':plain(q.o[v]),puan:v==null?0:(+v===q.a?1:0)};});
+  return {event:ev,student:S?S.ad:STUDENT,studentId:S?S.id:'',studentPin:S?S.pin:'',paket:PAKET,hafta:HAFTA,package:PACKAGE,sent:new Date().toISOString(),
+    session:{start:state.session.start,lastActive:state.session.lastActive,activeSec:state.session.activeSec,active:fmt(state.session.activeSec),visits:state.session.visits,
+      tabs:TABS.map((t,i)=>({tab:(i+1)+' '+t,sec:state.session.tabs[i+1]||0,dk:Math.round((state.session.tabs[i+1]||0)/60)})),done:state.done.slice().sort(),ua:state.session.ua},
+    mini:{score:mini.reduce((a,b)=>a+b.puan,0),of:MINI.length,items:mini},
+    quiz:{submitted:state.quiz.submitted||null,score:ans.reduce((a,b)=>a+(b.puan||0),0),of:QUIZ.filter(q=>!q.open).length,items:ans}};}
+function report(ev){const payload=buildReport(ev);const box=JSON.parse(localStorage.getItem(KEY+'-outbox')||'[]');box.push(payload);localStorage.setItem(KEY+'-outbox',JSON.stringify(box.slice(-20)));flush();}
+async function flush(){if(!WEBHOOK||!navigator.onLine)return;let box=JSON.parse(localStorage.getItem(KEY+'-outbox')||'[]');if(!box.length)return;
+  const rest=[];for(const p of box){try{await fetch(WEBHOOK,{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'text/plain'},body:JSON.stringify(p)});}catch(e){rest.push(p);}}
+  localStorage.setItem(KEY+'-outbox',JSON.stringify(rest));}
+window.addEventListener('online',flush);
+document.querySelector('[data-done="8"]').addEventListener('click',()=>setTimeout(()=>report('week_done'),50));
+/* gizli kurulum ekranı: adres çubuğuna #kurulum ekle */
+function setupScreen(){
+  const d=document.createElement('div');
+  d.style.cssText='position:fixed;inset:0;z-index:99;background:var(--paper);padding:20px;overflow:auto';
+  d.innerHTML='<h2>Veli raporu kurulumu</h2><p style="max-width:60ch">Apps Script\'ten aldığın <b>Web uygulaması URL</b>\'sini aşağıya yapıştır ve kaydet. Bu bilgi yalnızca bu cihazda saklanır; öğrenci ekranında görünmez.</p>'+
+    '<input type="text" id="whIn" placeholder="https://script.google.com/macros/s/.../exec" style="width:100%;max-width:520px;margin:10px 0">'+
+    '<div class="ctrl"><button class="btn" id="whSave">Kaydet</button><button class="btn alt" id="whTest">Deneme raporu gönder</button><button class="btn alt" id="whClose">Kapat</button></div>'+
+    '<div id="whMsg" class="readout" style="display:none"></div>'+
+    '<p style="font-size:14px;color:var(--ink2);max-width:60ch">Kurulumu <b>öğrencinin kullanacağı cihazda</b> bir kez yapman gerekir. Bu ekrana her zaman adresin sonuna <b>#kurulum</b> yazarak dönebilirsin.</p>';
+  document.body.appendChild(d);
+  const msg=t=>{const m=d.querySelector('#whMsg');m.style.display='inline-block';m.textContent=t;};
+  d.querySelector('#whIn').value=WEBHOOK;
+  d.querySelector('#whSave').onclick=()=>{const v=d.querySelector('#whIn').value.trim();
+    if(v&&!/^https:\/\/script\.google\.com\/macros\/s\/.+\/exec$/.test(v)){msg('URL beklenen biçimde değil; ".../exec" ile bitmeli. Yine de kaydedildi.');}
+    WEBHOOK=v;localStorage.setItem('ah9-webhook',v);msg(v?'Kaydedildi. Raporlar bu adrese gönderilecek.':'Adres silindi; rapor gönderilmeyecek.');};
+  d.querySelector('#whTest').onclick=()=>{if(!WEBHOOK)return msg('Önce adresi kaydet.');report('kurulum_denemesi');msg('Deneme raporu gönderildi. Bir dakika içinde e-postana bak.');};
+  d.querySelector('#whClose').onclick=()=>{d.remove();location.hash='b1';};
+}
+if(location.hash==='#kurulum')setTimeout(setupScreen,100);
+window.addEventListener('hashchange',()=>{if(location.hash==='#kurulum')setupScreen();});
+/* başlat */
+if(!S)$('#noLogin').style.display='';setTimeout(syncProgress,1500);applyTheme();applyMotion();renderMini();renderQuiz();pmDraw();ksDraw();aiBtns();aiDraw();vdDraw();izDraw();flush();
+const h=+(location.hash.replace('#b',''))||1;go(h>=1&&h<=8?h:1);
+document.addEventListener('keydown',e=>{if(e.target.matches('input,select,textarea'))return;const cur=+$('section.tab.active').id.slice(1);if(e.key==='ArrowRight'&&cur<8)go(cur+1);if(e.key==='ArrowLeft'&&cur>1)go(cur-1);});
+})();
+</script>
+</body>
+</html>
