@@ -222,14 +222,14 @@ SEC=r'''
   </ol>
   <div class="formula"><div class="m">Metal: yük = + değerlik e⁻ · Ametal: yük = −(8 − değerlik e⁻)</div><div class="why">Genelleme ilk 20 elementin A grupları içindir. He'nin değerlik elektronu 2, dizilimi 1s²'dir.</div></div>
   __GRP_TABLE__
-  <div class="box warn"><div class="t">Genellemenin sınırları</div><b>H:</b> 1A'da yer alır ama bir ametaldir. Tek elektronunu verip H⁺ (elektronu olmayan bir proton) ya da bir elektron alıp H⁻ (dizilimi 1s², He ile aynı) oluşturabilir. <b>B, C, Si:</b> Soy gaz dizilimine ulaşmak için 3 ya da 4 elektron vermeleri veya almaları gerekir; bileşiklerinde genellikle elektron paylaşırlar (Tema 2). <b>Soy gazlar</b> iyon oluşturmaz. Bir genelleme, ancak veri setindeki örneklerin kapsadığı yerde güvenilirdir: yeni örneklerde sınanmalıdır.</div>
+  <div class="box warn"><div class="t">Genellemenin sınırları</div><b>H:</b> 1A'da yer alır ama bir ametaldir. Tek elektronunu verip H⁺ (elektronu olmayan bir proton) ya da bir elektron alıp H⁻ (dizilimi 1s², He ile aynı) oluşturabilir. <b>B, C, Si:</b> B (3A), C ve Si (4A) bileşiklerinde genellikle elektron paylaşır; basit iyonlar hâlinde bulunmazlar (Tema 2). Bu, grup kuralının her elemente uygulanamayacağını gösterir. <b>Soy gazlar</b> iyon oluşturmaz. Bir genelleme, ancak veri setindeki örneklerin kapsadığı yerde güvenilirdir: yeni örneklerde sınanmalıdır.</div>
 
   <h3>3.3 Elektron hangi orbitalden çıkar, hangi orbitale girer?</h3>
   <p><b>Bilgi (katyon):</b> Elektronlar <b>en dış katmandan</b> (en büyük n) ayrılır; aynı katmanda önce p, sonra s elektronları ayrılır. Katyon en dış katmanını tamamen kaybeder; katman sayısı bir azalır.</p>
   <ul>
     <li>[[z:Na]]: [[c:Na]] ([[s:Na]]) → [[l:Na:1]]: [[c:Na:1]] ([[s:Na:1]]): 3s'deki tek elektron ayrıldı.</li>
     <li>[[z:Al]]: [[c:Al]] ([[s:Al]]) → [[l:Al:3]]: [[c:Al:3]] ([[s:Al:3]]): önce 3p'deki 1 elektron, sonra 3s'deki 2 elektron ayrıldı.</li>
-    <li>[[z:K]]: [[c:K]] ([[s:K]]) → [[l:K:1]]: [[c:K:1]] ([[s:K:1]]): 4s'deki elektron ayrıldı; 3d boş olduğu için bir şey değişmez.</li>
+    <li>[[z:K]]: [[c:K]] ([[s:K]]) → [[l:K:1]]: [[c:K:1]] ([[s:K:1]]): 4s'deki tek elektron ayrıldı; n = 4 katmanı boşaldı.</li>
   </ul>
   <p><b>Bilgi (anyon):</b> Alınan elektronlar Aufbau sırasıyla kaldığı yerden, <b>aynı katmanın</b> yarı dolu ya da boş orbitallerine girer; Pauli ve Hund kurallarına uyar. Katman sayısı değişmez; yeni bir katman açılmaz.</p>
   <ul>
@@ -676,7 +676,7 @@ function ikDraw(){const d=ELJ[IK.z],z=IK.z,e=IK.e,q=z-e,svg=$('#ikSvg');svg.inne
   if(d.s==='H')msg+='<br><b>H:</b> 1A\'da yer alır ama bir ametaldir: H⁺ (elektronu olmayan bir proton) ya da H⁻ (1s², He dizilimi) oluşturabilir.';
   else if(d.q!=null)msg+='<br>Grup kuralı ('+d.g+(d.gad?', '+d.gad:'')+'): '+(d.q>0?d.q+' değerlik elektronunu verir':(-d.q)+' elektron alır (8 − '+d.v+')')+' → <b>'+ionLab(d.s,d.q)+'</b>.'+(q===d.q?' ✔ Şu an bu iyondasın.':'');
   else if(d.c==='soy')msg+='<br>'+d.s+' bir soy gazdır: dizilimi zaten tam dolu, iyon oluşturmaz.';
-  else msg+='<br>'+d.s+' ('+d.g+'): soy gaz dizilimi için 3-4 elektron alıp vermesi gerekir; bileşiklerinde genellikle elektron paylaşır (Tema 2).';
+  else msg+='<br>'+d.s+' ('+d.g+'): bileşiklerinde genellikle elektron paylaşır; basit iyon hâlinde bulunmaz (Tema 2). Grup kuralı bu element için iyon öngörmez.';
   msg+='<span id="ikRes" data-z="'+z+'" data-e="'+e+'" data-nob="'+(nob?1:0)+'"></span>';
   $('#ikOut').innerHTML=msg;}
 $('#ikZ').addEventListener('input',ev=>{IK.z=+ev.target.value;IK.e=IK.z;ikDraw();});
