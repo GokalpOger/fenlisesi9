@@ -45,6 +45,7 @@ table{width:100%;border-collapse:collapse;font-size:15px}td,th{padding:8px 6px;b
 .goal{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center}
 .topbar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px}.topbar .r{display:flex;gap:6px}
 .note{font-size:13px;color:var(--ink2)}
+.prog{font-size:11.5px;color:var(--ink2);margin:3px 0 2px;line-height:1.5}.chip{display:inline-block;padding:0 7px;border-radius:9px;font-size:11px;font-weight:600;border:1px solid var(--line)}.chip.ok{color:#1f7a4d;border-color:#9fd3b5}.chip.mix{color:#8a5a00;border-color:#e3c27a}.chip.up{color:#a12a1e;border-color:#eea89f}
 .spin{display:inline-block;width:16px;height:16px;border:2px solid var(--line);border-top-color:var(--acc2);border-radius:50%;animation:sp 1s linear infinite;vertical-align:middle}@keyframes sp{to{transform:rotate(360deg)}}
 @media(max-width:560px){.hero{grid-template-columns:1fr}}
 </style>
@@ -111,6 +112,7 @@ table{width:100%;border-collapse:collapse;font-size:15px}td,th{padding:8px 6px;b
   <div class="card goal"><div><b id="goalT">Bugünün hedefi</b><div class="note" id="goalD"></div></div><a class="btn sm" id="goalBtn" href="#">Başla →</a></div>
 
   <h2>Haftalık paketler</h2>
+  <p class="note">Her paketin altındaki kod, resmî 2026 öğretim programındaki öğrenme çıktısıdır. <b>Programda + ek içerik</b>: programın ötesinde fen lisesi derinliği de var. <b>Üst sınıf konusu</b>: programda 10. ya da 11. sınıfta; okulda bu yıl sorulmaz, ön çalışma olarak kalabilir.</p>
   <div id="weeks"></div>
 
   <h2>Rozetler</h2>
@@ -129,55 +131,57 @@ const API='https://script.google.com/macros/s/AKfycbw8VTyagXZXHCfXm4SAO73OP6yTJW
 /* ==== Paket kataloğu: yeni hafta ekleyince buraya satır ekle ==== */
 const CATALOG=[
  {hafta:1,baslik:'1. Hafta · Giriş ve temeller',paketler:[
-   {id:'mat-h01',ders:'Matematik',c:'var(--mat)',konu:'Üslü ve köklü gösterimler',dosya:'mat-h01.html',dk:240},
-   {id:'fiz-h01',ders:'Fizik',c:'var(--fiz)',konu:'Fizik bilimi ve kariyer keşfi',dosya:'fiz-h01.html',dk:80},
-   {id:'kim-h01',ders:'Kimya',c:'var(--kim)',konu:'Kimya hayattır · güvenlik',dosya:'kim-h01.html',dk:80},
-   {id:'biy-h01',ders:'Biyoloji',c:'var(--biy)',konu:'Yaşam · bilimin doğası',dosya:'biy-h01.html',dk:80}]},
+   {id:'mat-h01',prog:'MAT.9.1.1',durum:'programda',ders:'Matematik',c:'var(--mat)',konu:'Üslü ve köklü gösterimler',dosya:'mat-h01.html',dk:240},
+   {id:'fiz-h01',prog:'FİZ.9.1.1, FİZ.9.1.2, FİZ.9.1.3, FİZ.9.1.4',durum:'kısmen',ders:'Fizik',c:'var(--fiz)',konu:'Fizik bilimi ve kariyer keşfi',dosya:'fiz-h01.html',dk:80},
+   {id:'kim-h01',prog:'KİM.9.1.1, KİM.9.1.2',durum:'programda',ders:'Kimya',c:'var(--kim)',konu:'Kimya hayattır · güvenlik',dosya:'kim-h01.html',dk:80},
+   {id:'biy-h01',prog:'BİY.9.1.1, BİY.9.1.2, BİY.9.1.3, BİY.9.1.4',durum:'programda',ders:'Biyoloji',c:'var(--biy)',konu:'Yaşam · bilimin doğası',dosya:'biy-h01.html',dk:80}]},
  {hafta:2,baslik:'2. Hafta · Aralıklar, ölçme, atom, sınıflandırma',paketler:[
-   {id:'mat-h02',ders:'Matematik',c:'var(--mat)',konu:'Gerçek sayı aralıkları',dosya:'mat-h02.html',dk:240},
-   {id:'fiz-h02',ders:'Fizik',c:'var(--fiz)',konu:'Ölçme, birimler, hata',dosya:'fiz-h02.html',dk:80},
-   {id:'kim-h02',ders:'Kimya',c:'var(--kim)',konu:'Atom teorileri I',dosya:'kim-h02.html',dk:80},
-   {id:'biy-h02',ders:'Biyoloji',c:'var(--biy)',konu:'Canlıların sınıflandırılması',dosya:'biy-h02.html',dk:80}]},
+   {id:'mat-h02',prog:'MAT.9.1.2',durum:'kısmen',ders:'Matematik',c:'var(--mat)',konu:'Gerçek sayı aralıkları',dosya:'mat-h02.html',dk:240},
+   {id:'fiz-h02',prog:'FİZ.9.2.1',durum:'kısmen',ders:'Fizik',c:'var(--fiz)',konu:'Ölçme, birimler, hata',dosya:'fiz-h02.html',dk:80},
+   {id:'kim-h02',prog:'KİM.9.1.3',durum:'kısmen',ders:'Kimya',c:'var(--kim)',konu:'Atom teorileri I',dosya:'kim-h02.html',dk:80},
+   {id:'biy-h02',prog:'BİY.9.2.4',durum:'kısmen',ders:'Biyoloji',c:'var(--biy)',konu:'Canlıların sınıflandırılması',dosya:'biy-h02.html',dk:80}]},
  {hafta:3,baslik:'3. Hafta · Sayı kümeleri, vektörler, Bohr, bakteriler',paketler:[
-   {id:'mat-h03',ders:'Matematik',c:'var(--mat)',konu:'Sayı kümeleri ve işlem özellikleri',dosya:'mat-h03.html',dk:240},
-   {id:'fiz-h03',ders:'Fizik',c:'var(--fiz)',konu:'Skaler ve vektörel nicelikler',dosya:'fiz-h03.html',dk:80},
-   {id:'kim-h03',ders:'Kimya',c:'var(--kim)',konu:'Atom teorileri II, atom altı parçacıklar',dosya:'kim-h03.html',dk:80},
-   {id:'biy-h03',ders:'Biyoloji',c:'var(--biy)',konu:'Üç üst âlem ve bakteriler',dosya:'biy-h03.html',dk:80}]},
+   {id:'mat-h03',prog:'MAT.9.1.3, MAT.9.1.4',durum:'kısmen',ders:'Matematik',c:'var(--mat)',konu:'Sayı kümeleri ve işlem özellikleri',dosya:'mat-h03.html',dk:240},
+   {id:'fiz-h03',prog:'FİZ.9.2.2, FİZ.9.2.3, FİZ.9.2.6',durum:'programda',ders:'Fizik',c:'var(--fiz)',konu:'Skaler ve vektörel nicelikler',dosya:'fiz-h03.html',dk:80},
+   {id:'kim-h03',prog:'KİM.9.1.3, KİM.9.1.7',durum:'kısmen',ders:'Kimya',c:'var(--kim)',konu:'Atom teorileri II, atom altı parçacıklar',dosya:'kim-h03.html',dk:80},
+   {id:'biy-h03',prog:'BİY.9.2.5',durum:'kısmen',ders:'Biyoloji',c:'var(--biy)',konu:'Üç üst âlem ve bakteriler',dosya:'biy-h03.html',dk:80}]},
  {hafta:4,baslik:'4. Hafta · Özdeşlikler, vektör işlemleri, orbitaller, protistler',paketler:[
-   {id:'mat-h04',ders:'Matematik',c:'var(--mat)',konu:'Özdeşlikler: iki kare farkı ve tam kare',dosya:'mat-h04.html',dk:240},
-   {id:'fiz-h04',ders:'Fizik',c:'var(--fiz)',konu:'Vektörlerde işlemler',dosya:'fiz-h04.html',dk:80},
-   {id:'kim-h04',ders:'Kimya',c:'var(--kim)',konu:'Orbitaller ve elektron dizilimi',dosya:'kim-h04.html',dk:80},
-   {id:'biy-h04',ders:'Biyoloji',c:'var(--biy)',konu:'Arkeler ve protistler',dosya:'biy-h04.html',dk:80}],
+   {id:'mat-h04',prog:'MAT.9.1.4, MAT.9.1.1',durum:'kısmen',ders:'Matematik',c:'var(--mat)',konu:'Özdeşlikler: iki kare farkı ve tam kare',dosya:'mat-h04.html',dk:240},
+   {id:'fiz-h04',prog:'FİZ.9.2.4, FİZ.9.2.3',durum:'kısmen',ders:'Fizik',c:'var(--fiz)',konu:'Vektörlerde işlemler',dosya:'fiz-h04.html',dk:80},
+   {id:'kim-h04',prog:'KİM.9.1.4, KİM.9.1.5, KİM.9.1.7',durum:'programda',ders:'Kimya',c:'var(--kim)',konu:'Orbitaller ve elektron dizilimi',dosya:'kim-h04.html',dk:80},
+   {id:'biy-h04',prog:'BİY.9.2.5',durum:'kısmen',ders:'Biyoloji',c:'var(--biy)',konu:'Arkeler ve protistler',dosya:'biy-h04.html',dk:80}],
   ad:{baslik:'Ara Değerlendirme 1 · H1–4',kapsam:[1,2,3,4],paketler:[
    {id:'mat-ad1',ders:'Matematik',c:'var(--mat)',onek:'mat',dosya:'mat-ad1.html',dk:60,soru:20},
    {id:'fiz-ad1',ders:'Fizik',c:'var(--fiz)',onek:'fiz',dosya:'fiz-ad1.html',dk:40,soru:15},
    {id:'kim-ad1',ders:'Kimya',c:'var(--kim)',onek:'kim',dosya:'kim-ad1.html',dk:40,soru:15},
    {id:'biy-ad1',ders:'Biyoloji',c:'var(--biy)',onek:'biy',dosya:'biy-ad1.html',dk:40,soru:15}]}},
  {hafta:5,baslik:'5. Hafta · Doğrusal fonksiyon, kuvvet, periyodik tablo, mantar ve bitkiler',paketler:[
-   {id:'mat-h05',ders:'Matematik',c:'var(--mat)',konu:'Doğrusal fonksiyon kavramı',dosya:'mat-h05.html',dk:240},
-   {id:'fiz-h05',ders:'Fizik',c:'var(--fiz)',konu:'Kuvvet ve doğadaki temel kuvvetler',dosya:'fiz-h05.html',dk:80},
-   {id:'kim-h05',ders:'Kimya',c:'var(--kim)',konu:'Periyodik tabloda yer bulma',dosya:'kim-h05.html',dk:80},
-   {id:'biy-h05',ders:'Biyoloji',c:'var(--biy)',konu:'Mantarlar ve bitkiler âlemi',dosya:'biy-h05.html',dk:80}]},
+   {id:'mat-h05',prog:'MAT.9.2.1',durum:'kısmen',ders:'Matematik',c:'var(--mat)',konu:'Doğrusal fonksiyon kavramı',dosya:'mat-h05.html',dk:240},
+   {id:'fiz-h05',prog:'FİZ.9.2.5, FİZ.9.2.4',durum:'kısmen',ders:'Fizik',c:'var(--fiz)',konu:'Kuvvet ve doğadaki temel kuvvetler',dosya:'fiz-h05.html',dk:80},
+   {id:'kim-h05',prog:'KİM.9.1.6',durum:'programda',ders:'Kimya',c:'var(--kim)',konu:'Periyodik tabloda yer bulma',dosya:'kim-h05.html',dk:80},
+   {id:'biy-h05',prog:'BİY.9.2.4, BİY.9.2.5',durum:'kısmen',ders:'Biyoloji',c:'var(--biy)',konu:'Mantarlar ve bitkiler âlemi',dosya:'biy-h05.html',dk:80}]},
  {hafta:6,baslik:'6. Hafta · Doğrusal fonksiyon özellikleri, Newton yasaları, periyodik tablonun düzeni, hayvanlar',paketler:[
-   {id:'mat-h06',ders:'Matematik',c:'var(--mat)',konu:'Doğrusal fonksiyonların nitel özellikleri',dosya:'mat-h06.html',dk:240},
-   {id:'fiz-h06',ders:'Fizik',c:'var(--fiz)',konu:'Newton\'un hareket yasaları',dosya:'fiz-h06.html',dk:80},
-   {id:'kim-h06',ders:'Kimya',c:'var(--kim)',konu:'Periyodik tablonun gelişimi ve düzeni',dosya:'kim-h06.html',dk:80},
-   {id:'biy-h06',ders:'Biyoloji',c:'var(--biy)',konu:'Hayvanlar âlemi',dosya:'biy-h06.html',dk:80}]},
+   {id:'mat-h06',prog:'MAT.9.2.1, MAT.9.2.3',durum:'kısmen',ders:'Matematik',c:'var(--mat)',konu:'Doğrusal fonksiyonların nitel özellikleri',dosya:'mat-h06.html',dk:240},
+   {id:'fiz-h06',prog:'FİZ.11.1.4, FİZ.11.1.5, FİZ.10.1.2',durum:'üst sınıf',ders:'Fizik',c:'var(--fiz)',konu:'Newton\'un hareket yasaları',dosya:'fiz-h06.html',dk:80},
+   {id:'kim-h06',prog:'KİM.9.1.6',durum:'kısmen',ders:'Kimya',c:'var(--kim)',konu:'Periyodik tablonun gelişimi ve düzeni',dosya:'kim-h06.html',dk:80},
+   {id:'biy-h06',prog:'BİY.9.2.4, BİY.9.2.5',durum:'kısmen',ders:'Biyoloji',c:'var(--biy)',konu:'Hayvanlar âlemi',dosya:'biy-h06.html',dk:80}]},
  {hafta:7,baslik:'7. Hafta · Mutlak değer, hareket, periyodik özellikler, virüsler',paketler:[
-   {id:'mat-h07',ders:'Matematik',c:'var(--mat)',konu:'Mutlak değer fonksiyonu',dosya:'mat-h07.html',dk:240},
-   {id:'fiz-h07',ders:'Fizik',c:'var(--fiz)',konu:'Hareket: konum, yer değiştirme, hız, sürat',dosya:'fiz-h07.html',dk:80},
-   {id:'kim-h07',ders:'Kimya',c:'var(--kim)',konu:'Periyodik özellikler I: atom yarıçapı ve iyonlaşma enerjisi',dosya:'kim-h07.html',dk:80},
-   {id:'biy-h07',ders:'Biyoloji',c:'var(--biy)',konu:'Virüsler ve biyoçeşitlilik kavramı',dosya:'biy-h07.html',dk:80}]},
+   {id:'mat-h07',prog:'MAT.9.2.2, MAT.9.2.3',durum:'kısmen',ders:'Matematik',c:'var(--mat)',konu:'Mutlak değer fonksiyonu',dosya:'mat-h07.html',dk:240},
+   {id:'fiz-h07',prog:'FİZ.9.2.6, FİZ.10.1.1',durum:'kısmen',ders:'Fizik',c:'var(--fiz)',konu:'Hareket: konum, yer değiştirme, hız, sürat',dosya:'fiz-h07.html',dk:80},
+   {id:'kim-h07',prog:'KİM.9.1.8, KİM.9.1.7',durum:'programda',ders:'Kimya',c:'var(--kim)',konu:'Periyodik özellikler I: atom yarıçapı ve iyonlaşma enerjisi',dosya:'kim-h07.html',dk:80},
+   {id:'biy-h07',prog:'BİY.9.1.4, BİY.9.2.6',durum:'kısmen',ders:'Biyoloji',c:'var(--biy)',konu:'Virüsler ve biyoçeşitlilik kavramı',dosya:'biy-h07.html',dk:80}]},
  {hafta:8,baslik:'8. Hafta · Denklem ve eşitsizlikler, ivmeli hareket, elektronegatiflik, biyoçeşitliliğin korunması',paketler:[
-   {id:'mat-h08',ders:'Matematik',c:'var(--mat)',konu:'Doğrusal denklem ve eşitsizlikler',dosya:'mat-h08.html',dk:240},
-   {id:'fiz-h08',ders:'Fizik',c:'var(--fiz)',konu:'Düzgün doğrusal ve ivmeli hareket',dosya:'fiz-h08.html',dk:80},
-   {id:'kim-h08',ders:'Kimya',c:'var(--kim)',konu:'Periyodik özellikler II: elektron ilgisi, elektronegatiflik, metalik özellik',dosya:'kim-h08.html',dk:80},
-   {id:'biy-h08',ders:'Biyoloji',c:'var(--biy)',konu:'Biyoçeşitliliğin önemi ve korunması',dosya:'biy-h08.html',dk:80}]},
+   {id:'mat-h08',prog:'MAT.9.2.3, MAT.9.1.2',durum:'kısmen',ders:'Matematik',c:'var(--mat)',konu:'Doğrusal denklem ve eşitsizlikler',dosya:'mat-h08.html',dk:240},
+   {id:'fiz-h08',prog:'FİZ.10.1.1, FİZ.10.1.2, FİZ.10.1.3, FİZ.11.1.2',durum:'üst sınıf',ders:'Fizik',c:'var(--fiz)',konu:'Düzgün doğrusal ve ivmeli hareket',dosya:'fiz-h08.html',dk:80},
+   {id:'kim-h08',prog:'KİM.9.1.8, KİM.9.2.5',durum:'kısmen',ders:'Kimya',c:'var(--kim)',konu:'Periyodik özellikler II: elektron ilgisi, elektronegatiflik, metalik özellik',dosya:'kim-h08.html',dk:80},
+   {id:'biy-h08',prog:'BİY.9.2.6',durum:'kısmen',ders:'Biyoloji',c:'var(--biy)',konu:'Biyoçeşitliliğin önemi ve korunması',dosya:'biy-h08.html',dk:80}]},
  {hafta:9,baslik:'9. Hafta · Yakında',paketler:[
-   {id:'mat-h09',ders:'Matematik',c:'var(--mat)',konu:'Mutlak değerli denklem ve eşitsizlikler',dosya:'',dk:240},
-   {id:'fiz-h09',ders:'Fizik',c:'var(--fiz)',konu:'Sürtünme kuvveti',dosya:'',dk:80},
-   {id:'kim-h09',ders:'Kimya',c:'var(--kim)',konu:'Kimyasal türler arası etkileşim ve iyonik bağ',dosya:'',dk:80},
-   {id:'biy-h09',ders:'Biyoloji',c:'var(--biy)',konu:'Canlıların temel bileşenleri: inorganik moleküller',dosya:'',dk:80}]}];
+   {id:'mat-h09',prog:'MAT.9.1.4, MAT.9.1.2',ders:'Matematik',c:'var(--mat)',konu:'Kümeler ve önermeler',dosya:'',dk:240},
+   {id:'fiz-h09',prog:'FİZ.9.2.7',ders:'Fizik',c:'var(--fiz)',konu:'Hareket türleri: öteleme, dönme, titreşim',dosya:'',dk:80},
+   {id:'kim-h09',prog:'KİM.9.1.7, KİM.9.1.5',ders:'Kimya',c:'var(--kim)',konu:'İyon oluşumu ve izoelektronik tanecikler',dosya:'',dk:80},
+   {id:'biy-h09',prog:'BİY.9.1.1, BİY.9.1.2',ders:'Biyoloji',c:'var(--biy)',konu:'Biyolojide dönüm noktaları ve bilimsel araştırma',dosya:'',dk:80}]}];
+const DURUM={'programda':['Programda','ok'],'kısmen':['Programda + ek içerik','mix'],'üst sınıf':['Üst sınıf konusu','up'],'program dışı':['Program dışı','up']};
+function progLine(pk){if(!pk.prog)return '';const d=DURUM[pk.durum];return '<div class="prog">'+(d?'<span class="chip '+d[1]+'" title="Resmî 2026 programına göre">'+d[0]+'</span> ':'')+'<span>'+pk.prog+'</span></div>';}
 const ALLBADGES=[['ilk-adim','İlk Adım'],['tuzak-avcisi','Tuzak Avcısı'],['dort-dortluk','Dört Dörtlük'],['seri','Seri Çalışan'],['maratoncu','Maratoncu'],['sinav-kurdu','Sınav Kurdu'],['unite-ustasi','Ünite Ustası']];
 const $=s=>document.querySelector(s);
 let S=JSON.parse(localStorage.getItem('ah9-student')||'null'), P=null, mode='login';
@@ -253,12 +257,12 @@ function render(){$('#hName').textContent=P.ad;$('#hLevel').textContent=P.level+
     const body=d.querySelector('.body');
     w.paketler.forEach(pk=>{const p=P.progress[pk.id];const pc=pct(pk);const t=document.createElement('div');t.className='tile'+(pk.dosya?'':' locked');t.style.setProperty('--c',pk.c);
       const sc=p&&p.quizSubmitted?'<span class="score">Test: '+p.quizScore+'/'+p.quizOf+' 🔒</span>':'<span class="m">Test: kaydedilmedi</span>';
-      t.innerHTML='<div class="t">'+pk.ders+'</div><div class="m">'+pk.konu+' · ~'+pk.dk+' dk</div><div class="bar"><i style="width:'+pc+'%"></i></div><div class="m">%'+pc+' · '+(p?p.xp:0)+' puan</div>'+sc+
+      t.innerHTML='<div class="t">'+pk.ders+'</div><div class="m">'+pk.konu+' · ~'+pk.dk+' dk</div>'+progLine(pk)+'<div class="bar"><i style="width:'+pc+'%"></i></div><div class="m">%'+pc+' · '+(p?p.xp:0)+' puan</div>'+sc+
         (pk.dosya?'<a class="btn sm" href="'+pk.dosya+'">'+(pc===0?'Başla':pc===100?'Tekrar et':'Devam et')+' →</a>':'<span class="m">Yakında</span>');
       body.appendChild(t);});
     if(w.ad){const ab=document.createElement('div');ab.className='adbox';
       ab.innerHTML='<div class="h">📝 '+w.ad.baslik+'</div><div class="note">Tek oturum, süreli; kaydedince kilitlenir. Puan sonra öğretmenden gelir; kaydedince "yeniden çalış" haritanı görürsün.</div><div class="grid"></div>';
-      w.ad.paketler.forEach(pk=>{const p=P.progress[pk.id];const fin=w.ad.kapsam.filter(h=>{const q=P.progress[pk.onek+'-h0'+h];return q&&q.done.length>=8;}).length;
+      w.ad.paketler.forEach(pk=>{const p=P.progress[pk.id];const fin=w.ad.kapsam.filter(h=>{const q=P.progress[pk.onek+'-h'+String(h).padStart(2,'0')];return q&&q.done.length>=8;}).length;
         const t=document.createElement('div');t.className='tile'+(pk.dosya?'':' locked');t.style.setProperty('--c',pk.c);
         const st=p&&p.quizSubmitted?'<span class="score">Kaydedildi 🔒</span>':fin<3?'<span class="m">⚠ Önerilmez: kapsamdaki haftaların '+fin+'/'+w.ad.kapsam.length+' tanesi bitti (en az 3)</span>':'<span class="m">Hazırsın: '+fin+'/'+w.ad.kapsam.length+' hafta bitti</span>';
         t.innerHTML='<div class="t">'+pk.ders+'</div><div class="m">'+pk.soru+' soru · '+pk.dk+' dk</div>'+st+(pk.dosya?'<a class="btn sm'+(p&&p.quizSubmitted?' alt':'')+'" href="'+pk.dosya+'">'+(p&&p.quizSubmitted?'Haritamı gör':'Sınava git')+' →</a>':'<span class="m">Yakında</span>');

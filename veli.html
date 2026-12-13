@@ -12,7 +12,7 @@ input{font:inherit;padding:10px;border:1.5px solid var(--line);border-radius:8px
 .seg{display:flex;border:1.5px solid var(--line);border-radius:10px;overflow:hidden;margin:8px 0;max-width:340px}.seg button{flex:1;border:0;background:none;padding:9px;font:inherit;cursor:pointer;color:var(--ink2)}.seg button.on{background:var(--acc2);color:#fff}
 table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:7px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{background:#eef2ff;color:var(--acc)}
 .pill{display:inline-block;padding:2px 8px;border-radius:10px;font-size:12px;background:#eef2ff;color:var(--acc)}.ok{background:var(--ok2)}.bad{background:var(--bad2)}
-.st{cursor:pointer}.st:hover td{background:#f6f8ff}.note{font-size:13px;color:var(--ink2)}.err{color:var(--bad);min-height:18px;font-size:14px}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}.scroll table{min-width:560px}#detail table{display:block;overflow-x:auto}.st{cursor:pointer}.st:hover td{background:#f6f8ff}.note{font-size:13px;color:var(--ink2)}.err{color:var(--bad);min-height:18px;font-size:14px}
 @media(max-width:600px){table{font-size:12px}td,th{padding:5px 3px}}
 </style>
 </head>
@@ -48,12 +48,12 @@ table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:7px 6px;b
 
 <div id="panel" style="display:none">
   <div class="card"><div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;align-items:center"><b id="who">Öğrenciler</b><div><button class="btn alt sm" id="refresh">Yenile</button> <button class="btn alt sm" id="logout">Çıkış</button></div></div>
-    <table id="students"></table><p class="note">Bir öğrenciye dokununca paket detayı ve test cevapları açılır. 🔒 = test kaydedilip kilitlenmiş. 📝 = ara değerlendirme (açık uçlu sorular elle değerlendirilir).</p></div>
+    <div class="scroll"><table id="students"></table></div><p class="note">Bir öğrenciye dokununca paket detayı ve test cevapları açılır. 🔒 = test kaydedilip kilitlenmiş. 📝 = ara değerlendirme (açık uçlu sorular elle değerlendirilir).</p></div>
+  <div id="detail"></div>
   <div class="card" id="tpinBox" style="display:none"><b>Öğretmen PIN'ini değiştir</b>
     <label>Yeni PIN (8-12 rakam)</label><input id="tp1" type="password" inputmode="numeric" maxlength="12">
     <label>Tekrar</label><input id="tp2" type="password" inputmode="numeric" maxlength="12">
     <div class="err" id="tperr"></div><button class="btn sm" id="tpGo">PIN'i değiştir</button></div>
-  <div id="detail"></div>
 </div>
 <p class="note" style="text-align:center;margin:26px 0 0">Gönüllü olarak hazırlanmış, ücretsiz, okul dışı bir çalışma aracıdır. Millî Eğitim Bakanlığı ya da herhangi bir okulla bağlantılı değildir. · <a href="hakkinda.html" style="color:var(--acc)">Hakkında ve gizlilik</a></p>
 </div>

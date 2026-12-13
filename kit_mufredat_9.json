@@ -1,0 +1,3545 @@
+{
+ "surum": "1.0",
+ "tarih": "2026-12-13",
+ "aciklama": "9. sınıf müfredat omurgası: Türkiye Yüzyılı Maarif Modeli 2026 ortaöğretim programlarından tema, ders saati ve öğrenme çıktıları; yayımlanmış paketlerin programa eşlemesi; H9–H36 haftalık plan. Program metinleri MEB tymm.meb.gov.tr yayınlarından alınmıştır. Branş öğretmeni teyidi bekliyor.",
+ "ad_takvimi": [
+  {
+   "ad": "ad2",
+   "kapsam": "H5–H12",
+   "sonra": 12
+  },
+  {
+   "ad": "ad3",
+   "kapsam": "H13–H18",
+   "sonra": 18
+  },
+  {
+   "ad": "ad4",
+   "kapsam": "H19–H24",
+   "sonra": 24
+  },
+  {
+   "ad": "ad5",
+   "kapsam": "H25–H30",
+   "sonra": 30
+  },
+  {
+   "ad": "ad6",
+   "kapsam": "H31–H36 + yıl geneli",
+   "sonra": 36
+  }
+ ],
+ "etiketler": {
+  "programda": "Programda",
+  "kısmen": "Programda + ek içerik",
+  "program dışı": "Program dışı",
+  "üst sınıf": "Üst sınıf konusu"
+ },
+ "dersler": {
+  "mat": {
+   "ders": "Matematik",
+   "kod_on_eki": "MAT",
+   "kaynak": "dl_tymm/matematik-dersi.txt (matematik-dersi.pdf'in pdftotext çıktısı): 'Ortaöğretim Matematik Dersi Öğretim Programı (Hazırlık, 9, 10, 11 ve 12. Sınıflar)', Türkiye Yüzyılı Maarif Modeli, 2026; 9. sınıf tablosu §1.3, temalar s. 43–83",
+   "haftalik_ders_saati": 6,
+   "yillik_ders_saati": 216,
+   "fen_lisesi_notu": "Programda fen lisesi için ayrı saat ya da ek öğrenme çıktısı yok: 9–12. sınıflar için haftalık 6 saat, 9. sınıf 216 saat (206 tema + 10 okul temelli planlama). Fen lisesine özgü tek hüküm 'Uygulanmaya İlişkin Esaslar' madde 12: 'Farklılaştırma kapsamında zenginleştirme bölümünde yer alan öneri niteliğindeki uygulamalardan “*” ile başlayan paragrafların fen liselerinde gerçekleştirilmesi zorunludur. Zorunlu olan zenginleştirme uygulamalarına yıllık planlarda yer verilir.' 9. sınıftaki (*) paragraflar şunlar. T1: bilimsel gösterim sunumları (astronomi, biyoloji, fizik, Avogadro); gerçek sayıların tamlık ve sıralama özelliği araştırması; üslü ve köklü gösterimlerde tanımsızlık grup çalışması. T2: etkileşimli ve elektronik tablo etkinlikleri, doğrusal ilişki projeleri; elektronik tablo, sözde kod, yazılım uygulamaları. T3: ispat araştırması; iç açılar toplamı her zaman 180° mi (Öklid dışı geometri). T4: Pisagor'un görsel ve farklı ispatları; homoteti; Tusi ve Ebu Cafer Hazin'in 5. postulat çalışmaları, Öklid dışı geometriler. T5: Öklid algoritması ve özyineleme; şifre çözme ve asal test algoritmaları; sıralama algoritmalarının avantajları; ikili arama ağacı; çizge kuramı (Euler karakteristiği, Euler/Hamilton turu, gezgin satıcı, programlama). T6: farklı örnekleme yöntemleri (sistematik, tabakalı, küme); istatistiğin doğası araştırması. T7: dört olaylı gerçek yaşam olasılıkları; büyük sayılar yasası araştırması, düzgün çok yüzlülerle olasılık.",
+   "temalar": [
+    {
+     "no": 1,
+     "ad": "Sayılar",
+     "ders_saati": 38,
+     "cikti_sayisi": 4,
+     "ciktilar": [
+      {
+       "kod": "MAT.9.1.1",
+       "metin": "Gerçek sayıların üslü ve köklü gösterimleriyle yapılan işlemlere dair muhakeme yapabilme",
+       "alt": [
+        "a) Üslü ve köklü gösterimlerle yapılan işlemlere ilişkin varsayımlarda bulunur.",
+        "b) Örüntüleri listeleyerek varsayımlarına yönelik genellemeler yapar.",
+        "c) Varsayımları ile genellemelerini karşılaştırır.",
+        "ç) Genellemelerden üslü ve köklü gösterimlerle ilgili önermeler sunar.",
+        "d) Önermelerin kullanışlılığını problem durumlarında değerlendirir.",
+        "e) Üslü ve köklü gösterimlerle ilgili matematiksel doğrulama yöntemlerini kullanır.",
+        "f) Doğrulama yöntemlerini kullanışlılık açısından değerlendirir.",
+        "Not (uygulama): üs rasyonel sayı seçilir; kareköklü ifadeler için eşlenik; bilimsel gösterim; irrasyonel sayıların yaklaşık değeri ve hata payı."
+       ],
+       "anahtar_kavramlar": [
+        "alt küme",
+        "ancak ve ancak",
+        "aralık",
+        "bazı",
+        "bilimsel gösterim",
+        "birleşim işlemi",
+        "boş küme",
+        "eşitsizlik",
+        "eşlenik",
+        "evrensel küme",
+        "fark işlemi",
+        "her",
+        "ise",
+        "ispat",
+        "kapalılık",
+        "kesişim işlemi",
+        "köklü gösterim",
+        "küme",
+        "kümenin elemanı",
+        "mutlak değer",
+        "önerme",
+        "önermenin değili",
+        "özdeşlik",
+        "sayı kümesi",
+        "tümleme",
+        "üslü gösterim",
+        "ve",
+        "veya",
+        "ya da"
+       ]
+      },
+      {
+       "kod": "MAT.9.1.2",
+       "metin": "Gerçek sayı aralıklarının gösteriminde ve aralıklarla ilgili işlemlerde küme sembol ve işlemlerinden yararlanabilme",
+       "alt": [
+        "a) Aralıklar ve bunlarla yapılan işlemlerde kullanılan küme sembol ve işlemlerini bağlamlarındaki anlamı ile tanır.",
+        "b) Matematiksel durum veya probleme uygun olanı belirler.",
+        "c) Matematiksel durum veya probleme uygun şekilde kullanır.",
+        "Not (uygulama): formel tanıma girilmeden küme temelleri (eleman olma, eleman sayısı, listeleme ve ortak özellik yöntemleri, alt küme, boş küme, birleşim, kesişim, fark, tümleme); evrensel küme ℝ; aralığın mutlak değerle gösterimi (|x – 3| < 1), denklem/eşitsizlik çözümüne değinilmeden."
+       ],
+       "anahtar_kavramlar": [
+        "alt küme",
+        "ancak ve ancak",
+        "aralık",
+        "bazı",
+        "bilimsel gösterim",
+        "birleşim işlemi",
+        "boş küme",
+        "eşitsizlik",
+        "eşlenik",
+        "evrensel küme",
+        "fark işlemi",
+        "her",
+        "ise",
+        "ispat",
+        "kapalılık",
+        "kesişim işlemi",
+        "köklü gösterim",
+        "küme",
+        "kümenin elemanı",
+        "mutlak değer",
+        "önerme",
+        "önermenin değili",
+        "özdeşlik",
+        "sayı kümesi",
+        "tümleme",
+        "üslü gösterim",
+        "ve",
+        "veya",
+        "ya da"
+       ]
+      },
+      {
+       "kod": "MAT.9.1.3",
+       "metin": "Farklı sayı kümelerinin özellikleri hakkında muhakeme yapabilme",
+       "alt": [
+        "a) Doğal, tam, rasyonel ve gerçek sayılara dair temel özelliklere (sıralama, arada olma ve işlem özellikleri) ilişkin varsayımlarda bulunur.",
+        "b) Örüntüleri listeleyerek genellemeler yapar.",
+        "c) Varsayımları ile genellemelerini karşılaştırır.",
+        "ç) Sayı kümelerinin özellikleri hakkında önermeler sunar.",
+        "d) Önermelerin kullanışlılığını problem durumlarında değerlendirir.",
+        "e) Önermeleri ispatlamak ya da çürütmek için matematiksel ispat yöntemlerini kullanır.",
+        "f) İspat yöntemlerini kullanışlılık açısından değerlendirir.",
+        "Not (uygulama): kapalılık; doğrudan ispat ve aksine (karşıt) örnek; 'İki rasyonel sayı arasında her zaman bir rasyonel sayı vardır', 'İki irrasyonel sayının çarpımı irrasyoneldir' örnekleri."
+       ],
+       "anahtar_kavramlar": [
+        "alt küme",
+        "ancak ve ancak",
+        "aralık",
+        "bazı",
+        "bilimsel gösterim",
+        "birleşim işlemi",
+        "boş küme",
+        "eşitsizlik",
+        "eşlenik",
+        "evrensel küme",
+        "fark işlemi",
+        "her",
+        "ise",
+        "ispat",
+        "kapalılık",
+        "kesişim işlemi",
+        "köklü gösterim",
+        "küme",
+        "kümenin elemanı",
+        "mutlak değer",
+        "önerme",
+        "önermenin değili",
+        "özdeşlik",
+        "sayı kümesi",
+        "tümleme",
+        "üslü gösterim",
+        "ve",
+        "veya",
+        "ya da"
+       ]
+      },
+      {
+       "kod": "MAT.9.1.4",
+       "metin": "Gerçek sayıların işlem özelliklerini cebirsel olarak ifade etmede analojik akıl yürütebilme",
+       "alt": [
+        "a) İşlem özellikleri ile olası cebirsel karşılıklarını gözlemler.",
+        "b) İşlem özellikleri ile cebirsel karşılıklarını tespit eder.",
+        "c) Tespit ettiği özelliklerden çıkarımlar yapar.",
+        "Not (uygulama): önerme kavramı; sözel↔sembolik dil; niceleyiciler (her, bazı), bağlaçlar (ve, veya, ya da, ise, ancak ve ancak), önermenin değili; özdeşlikler (iki terimin toplamının/farkının karesi, iki kare farkı) ve geometrik modelleri; a·b = 0 çıkarımı; çarpanlara ayırma."
+       ],
+       "anahtar_kavramlar": [
+        "alt küme",
+        "ancak ve ancak",
+        "aralık",
+        "bazı",
+        "bilimsel gösterim",
+        "birleşim işlemi",
+        "boş küme",
+        "eşitsizlik",
+        "eşlenik",
+        "evrensel küme",
+        "fark işlemi",
+        "her",
+        "ise",
+        "ispat",
+        "kapalılık",
+        "kesişim işlemi",
+        "köklü gösterim",
+        "küme",
+        "kümenin elemanı",
+        "mutlak değer",
+        "önerme",
+        "önermenin değili",
+        "özdeşlik",
+        "sayı kümesi",
+        "tümleme",
+        "üslü gösterim",
+        "ve",
+        "veya",
+        "ya da"
+       ]
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "ad": "Nicelikler ve Değişimler",
+     "ders_saati": 38,
+     "cikti_sayisi": 3,
+     "ciktilar": [
+      {
+       "kod": "MAT.9.2.1",
+       "metin": "Gerçek sayılarda f(x) = x şeklinde tanımlı doğrusal referans fonksiyonun nitel özellikleri ile bu fonksiyondan türetilen g(x) = a ∙ f(x ± r) ± k, (a, r, k ∈ ℝ, a ≠ 0) doğrusal fonksiyonların nitel özelliklerine ilişkin matematiksel muhakeme yapabilme",
+       "alt": [
+        "a) Referans fonksiyonun nitel özelliklerini (tanım kümesi, görüntü kümesi, işareti, artanlığı-azalanlığı, maksimum-minimum noktaları, sıfırları, bire birliği) temsillerle belirler.",
+        "b) Nitel özellikler ile temsiller arasındaki ilişkileri belirler.",
+        "c) Referans fonksiyonu grafik veya cebirsel temsil üzerindeki işlemlerle diğer doğrusal fonksiyonlara dönüştürür.",
+        "ç) Grafik ve cebirsel temsiller arasındaki ilişkiyi ifade eder.",
+        "d) Diğer doğrusal fonksiyonların nitel özelliklerine ilişkin varsayımlarda bulunur.",
+        "e) Örüntüleri (cebirsel, sayısal, grafiksel) geneller.",
+        "f) Genellemelerinin varsayımları karşılayıp karşılamadığını kontrol eder.",
+        "g) Önermeleri sözel veya sembolik dille sunar.",
+        "ğ) Önermelerin gerçek yaşamdaki kullanışlılığını değerlendirir.",
+        "h) Önermelerini grafiksel olarak doğrular veya cebirsel olarak ispatlar.",
+        "ı) Doğrulama/ispat yöntemlerinin kullanışlılığını değerlendirir.",
+        "Not (uygulama): soyut fonksiyon tanımı yapılmaz, 8. sınıf grafiklerinden hareket edilir; örtenlik ve teklik-çiftlik ele alınmaz; işaret tablosu (x = −b/a); açık aralıkta max-min; artanlık ve bire birlik ispatı; sabit fonksiyon; parçalı gösterimli fonksiyon (buz ısıtma verisi)."
+       ],
+       "anahtar_kavramlar": [
+        "artanlık-azalanlık",
+        "bağımlı-bağımsız değişken",
+        "bire birlik",
+        "doğrusal denklem ve eşitsizlik",
+        "doğrusal fonksiyon",
+        "doğrusal ilişki",
+        "eğim",
+        "fonksiyonların parçalı gösterimi",
+        "fonksiyonun işareti",
+        "fonksiyonun sıfırı",
+        "katsayı",
+        "kök",
+        "maksimum-minimum noktaları",
+        "mutlak değer fonksiyonu",
+        "sabit fonksiyon",
+        "sabit terim"
+       ]
+      },
+      {
+       "kod": "MAT.9.2.2",
+       "metin": "Gerçek sayılarda m(x) = ± |ax ± b| ± c (a, b, c ∈ℝ, a ≠ 0) şeklinde tanımlı mutlak değer fonksiyonlarının nitel özelliklerini incelemek için doğrusal fonksiyonlara bağlı analojik akıl yürütebilme",
+       "alt": [
+        "a) f(x) = x ile n(x) = ± |x| arasındaki ve h doğrusal fonksiyonu ile m(x) = ± |h(x)| ± c arasındaki cebirsel ve grafiksel benzerlikleri, farklılıkları gözlemler.",
+        "b) m(x) = ± |ax ± b| ± c fonksiyonunun nitel özelliklerini tespit eder.",
+        "c) Bu fonksiyonun parçalı gösterimine yönelik çıkarımlarda bulunur."
+       ],
+       "anahtar_kavramlar": [
+        "artanlık-azalanlık",
+        "bağımlı-bağımsız değişken",
+        "bire birlik",
+        "doğrusal denklem ve eşitsizlik",
+        "doğrusal fonksiyon",
+        "doğrusal ilişki",
+        "eğim",
+        "fonksiyonların parçalı gösterimi",
+        "fonksiyonun işareti",
+        "fonksiyonun sıfırı",
+        "katsayı",
+        "kök",
+        "maksimum-minimum noktaları",
+        "mutlak değer fonksiyonu",
+        "sabit fonksiyon",
+        "sabit terim"
+       ]
+      },
+      {
+       "kod": "MAT.9.2.3",
+       "metin": "Doğrusal fonksiyonlarla ifade edilebilen denklem ve eşitsizlikler içeren problem çözebilme",
+       "alt": [
+        "a) Denklem ve eşitsizliklere ilişkin bileşenleri (fonksiyonların nitel özellikleri, cebirsel ve grafik temsilleri) belirler.",
+        "b) Bileşenler arasındaki ilişkileri belirler.",
+        "c) Problem bağlamındaki temsilleri farklı temsillere dönüştürür.",
+        "ç) Dönüştürdüğü temsillerin problem bağlamındaki anlamını ifade eder.",
+        "d) Çözüm için strateji oluşturur.",
+        "e) Stratejiyi kullanarak problemi çözer.",
+        "f) Çözümü uygun yöntemlerle doğrular.",
+        "g) Olası çözüm stratejilerini gözden geçirir.",
+        "ğ) Stratejilere dayalı çıkarımlar yapar.",
+        "h) Çıkarımların geçerliliğini sözel, cebirsel ve grafiksel argümanlarla değerlendirir.",
+        "Not (uygulama): f(x) = g(x), f(x) ≤ g(x), f(x) < 0, |f(x)| = g(x), |f(x)| ≤ g(x), |f(x)| < k, |f(x)| = k gibi biçimler; grafik kesişimi ↔ çözüm kümesi; işaret tablosu; arz-talep denge fiyatı; elektronik tablo/yazılım."
+       ],
+       "anahtar_kavramlar": [
+        "artanlık-azalanlık",
+        "bağımlı-bağımsız değişken",
+        "bire birlik",
+        "doğrusal denklem ve eşitsizlik",
+        "doğrusal fonksiyon",
+        "doğrusal ilişki",
+        "eğim",
+        "fonksiyonların parçalı gösterimi",
+        "fonksiyonun işareti",
+        "fonksiyonun sıfırı",
+        "katsayı",
+        "kök",
+        "maksimum-minimum noktaları",
+        "mutlak değer fonksiyonu",
+        "sabit fonksiyon",
+        "sabit terim"
+       ]
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "ad": "Geometrik Şekiller",
+     "ders_saati": 12,
+     "cikti_sayisi": 1,
+     "ciktilar": [
+      {
+       "kod": "MAT.9.3.1",
+       "metin": "Üçgende açı ve kenarla ilgili özellikleri, üçgenin açıları ve kenarları arasındaki ilişkileri doğrulayabilme veya ispatlayabilme",
+       "alt": [
+        "a) İç ve dış açıların ölçülerinin toplamına, açılara karşılık gelen kenarlarla ilgili özelliklere ve kenar uzunlukları arasındaki ilişkilere dair farklı doğrulama veya ispatları kullanır.",
+        "b) Doğrulama veya ispatları yeni durumlara uyarlayarak değerlendirir.",
+        "Not (uygulama): iç açılar 180°, dış açılar 360°, dış açı = komşu olmayan iki iç açının toplamı; en uzun kenar karşısında en büyük açı; üçgen eşitsizliği; Öklid'in aksiyomatik yapısı; Atatürk'ün Geometri kitabı."
+       ],
+       "anahtar_kavramlar": [
+        "açı",
+        "dış açı",
+        "iç açı",
+        "kenar",
+        "üçgen",
+        "üçgen eşitsizliği"
+       ]
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "ad": "Eşlik ve Benzerlik",
+     "ders_saati": 36,
+     "cikti_sayisi": 5,
+     "ciktilar": [
+      {
+       "kod": "MAT.9.4.1",
+       "metin": "Geometrik dönüşümlerle ilgili çıkarım yapabilme",
+       "alt": [
+        "a) Dönüşümlerin (yansıma, öteleme, dönme) özelliklerine ve görüntüye ilişkin varsayımlarda bulunur.",
+        "b) Varsayımlara dayalı örüntüleri geneller.",
+        "c) Varsayımları ile genellemelerini karşılaştırır.",
+        "ç) Önermeler sunar.",
+        "d) Önermeleri başka çıkarımlar için kullanarak değerlendirir.",
+        "Not (uygulama): öteleme = paralel iki doğruya göre ardışık iki yansıma; dönme = kesişen iki doğruya göre ardışık iki yansıma; dönme merkezi ve açısı; kilim-halı motifleri."
+       ],
+       "anahtar_kavramlar": [
+        "benzerlik",
+        "dönme dönüşümü",
+        "eşlik",
+        "Öklid teoremi",
+        "Pisagor teoremi",
+        "Tales teoremi"
+       ]
+      },
+      {
+       "kod": "MAT.9.4.2",
+       "metin": "İki üçgenin eş veya benzer olması için gerekli olan asgari koşullarla ilgili çıkarım yapabilme",
+       "alt": [
+        "a) Eş veya benzer olma koşullarına ilişkin varsayımlarda bulunur.",
+        "b) Örüntüleri geneller.",
+        "c) Varsayımları ile genellemeleri karşılaştırır.",
+        "ç) Önermeler sunar.",
+        "d) Önermelerin yeni durumları anlamlandırmaya katkısını değerlendirir.",
+        "Not (uygulama): KKK eşliği/benzerliği, AA benzerliği, AKA eşliği gibi."
+       ],
+       "anahtar_kavramlar": [
+        "benzerlik",
+        "dönme dönüşümü",
+        "eşlik",
+        "Öklid teoremi",
+        "Pisagor teoremi",
+        "Tales teoremi"
+       ]
+      },
+      {
+       "kod": "MAT.9.4.3",
+       "metin": "Bir üçgenden hareketle ona benzer üçgenler oluşturma ile ilgili yansıtma yapabilme",
+       "alt": [
+        "a) Benzer üçgenler oluştururken eşlik ve benzerlik deneyimlerini gözden geçirir.",
+        "b) Deneyimlerine dayalı çıkarımlar yapar.",
+        "c) Çıkarımları farklı problem durumlarında değerlendirir.",
+        "Not (uygulama): bir kenara paralel çizerek benzer üçgen; dik üçgende hipotenüse ait yükseklikle oluşan benzer üçgenler."
+       ],
+       "anahtar_kavramlar": [
+        "benzerlik",
+        "dönme dönüşümü",
+        "eşlik",
+        "Öklid teoremi",
+        "Pisagor teoremi",
+        "Tales teoremi"
+       ]
+      },
+      {
+       "kod": "MAT.9.4.4",
+       "metin": "Tales, Öklid ve Pisagor teoremlerini ispatlayabilme",
+       "alt": [
+        "a) Tales, Öklid ve Pisagor teoremlerine ilişkin farklı ispatları kullanır.",
+        "b) İspat ve teoremleri yeni durumlara uyarlayarak değerlendirir.",
+        "Not (uygulama): Pisagor'un Öklid teoremiyle ispatı; dar/geniş açılı üçgenlerde Pisagor sonuçları."
+       ],
+       "anahtar_kavramlar": [
+        "benzerlik",
+        "dönme dönüşümü",
+        "eşlik",
+        "Öklid teoremi",
+        "Pisagor teoremi",
+        "Tales teoremi"
+       ]
+      },
+      {
+       "kod": "MAT.9.4.5",
+       "metin": "Eşlik ve benzerlikle ilgili çıkarım ve teoremleri içeren problemleri çözebilme",
+       "alt": [
+        "a) Problemin verilen ve istenenlerine ilişkin parçaları belirler.",
+        "b) Verilenler, istenenler ve gerekli işlemler arasındaki ilişkileri belirler.",
+        "c) Parçalar arasındaki ilişkileri problem bağlamına uygun dönüştürür.",
+        "ç) Matematiksel temsillere dönüştürdüğü problemi kendi ifadeleriyle açıklar.",
+        "d) Çözüm için stratejiler oluşturur.",
+        "e) Stratejiyi uygulayarak problemi çözer.",
+        "f) Çözümü kontrol eder.",
+        "g) Kısa yolları ve çözüme ulaştırmayan stratejileri belirleyerek deneyimini gözden geçirir.",
+        "ğ) Stratejilerin hangi tür problemlere uygulanabileceğine ilişkin çıkarım yapar.",
+        "h) Çıkarımların geçerliliğini matematiksel örneklerle değerlendirir."
+       ],
+       "anahtar_kavramlar": [
+        "benzerlik",
+        "dönme dönüşümü",
+        "eşlik",
+        "Öklid teoremi",
+        "Pisagor teoremi",
+        "Tales teoremi"
+       ]
+      }
+     ]
+    },
+    {
+     "no": 5,
+     "ad": "Algoritma ve Bilişim",
+     "ders_saati": 30,
+     "cikti_sayisi": 3,
+     "ciktilar": [
+      {
+       "kod": "MAT.9.5.1",
+       "metin": "Algoritma temelli yaklaşımlarla problem çözebilme",
+       "alt": [
+        "a) Algoritmik yaklaşımla ele alınabilecek problemdeki işlem ve süreç bileşenlerini belirler.",
+        "b) Temsiller (liste, tablo, çizge, akış şeması, algoritmik doğal dil, sözde kod) ile matematiksel yapılar arasındaki ilişkileri belirler.",
+        "c) Sözel, görsel veya cebirsel ifadeleri algoritmik dile dönüştürür.",
+        "ç) Algoritmik dili sözel, görsel veya cebirsel olarak açıklar.",
+        "d) Algoritma temelli çözüm stratejisi oluşturur.",
+        "e) Stratejiyi kullanır.",
+        "f) Stratejiyi kontrol eder.",
+        "g) Olası çözüm stratejilerini gözden geçirir.",
+        "ğ) Çözüme ulaştıran stratejilere yönelik çıkarımlar yapar.",
+        "h) Bu çıkarımları değerlendirir.",
+        "Not (uygulama): Harizmi; asal çarpanlara ayırma, aralarında asallık, Eratosthenes kalburu, bölme algoritması, bölünebilme kuralları; en az tartım/en az soru (arama) problemleri; ikili sistemle şifreleme; çizge (ayrıt, düğüm; teorem ve sınıflandırma yok), Königsberg, tokalaşma, en kısa yol; algoritma testi (VKİ örneği)."
+       ],
+       "anahtar_kavramlar": [
+        "akış şeması",
+        "algoritma",
+        "çizge",
+        "mantık bağlaçları",
+        "niceleyiciler",
+        "sözde kod",
+        "şifreleme"
+       ]
+      },
+      {
+       "kod": "MAT.9.5.2",
+       "metin": "Algoritmik yapılar içerisindeki mantık bağlaçlarını ve niceleyicileri çözümleyebilme",
+       "alt": [
+        "a) Algoritmik yapılar içinde kullanılan mantık bağlaçlarını ve niceleyicileri belirler.",
+        "b) Algoritmik yapılar ile bağlaçlar ve niceleyiciler arasındaki ilişkileri belirler."
+       ],
+       "anahtar_kavramlar": [
+        "akış şeması",
+        "algoritma",
+        "çizge",
+        "mantık bağlaçları",
+        "niceleyiciler",
+        "sözde kod",
+        "şifreleme"
+       ]
+      },
+      {
+       "kod": "MAT.9.5.3",
+       "metin": "Mantık bağlaçları ve niceleyicilerin algoritmalarda kullanımına yönelik edindiği deneyimi farklı matematiksel görev ve problemlere yansıtabilme",
+       "alt": [
+        "a) Algoritmalardaki bağlaç ve niceleyici kullanımını gözden geçirir.",
+        "b) Problem çözme, doğrulama ve ispat süreçlerinde kullanımlarına yönelik çıkarımlar yapar.",
+        "c) Matematiksel dil ve sembolizmin yalınlık ve kesinliğindeki rollerini değerlendirir.",
+        "Not (uygulama): 'Her tek sayının karesi de tektir' önermesinin hem algoritma hem cebirsel ispatla gösterilmesi."
+       ],
+       "anahtar_kavramlar": [
+        "akış şeması",
+        "algoritma",
+        "çizge",
+        "mantık bağlaçları",
+        "niceleyiciler",
+        "sözde kod",
+        "şifreleme"
+       ]
+      }
+     ]
+    },
+    {
+     "no": 6,
+     "ad": "İstatistiksel Araştırma Süreci",
+     "ders_saati": 34,
+     "cikti_sayisi": 2,
+     "ciktilar": [
+      {
+       "kod": "MAT.9.6.1",
+       "metin": "Tek nicel değişkenli veri dağılımları ile çalışabilme ve tek nicel değişken içeren veriye dayalı karar verebilme",
+       "alt": [
+        "a) Nicel veriye dayalı istatistiksel araştırma gerektiren gerçek yaşam durumlarını belirler.",
+        "b) Nicel veri dağılımlarını betimleyen ve karşılaştıran araştırma soruları oluşturur.",
+        "c) Veri toplamak için plan yapar.",
+        "ç) Verileri toplayarak analize hazırlar.",
+        "d) Görselleştirme (nokta grafiği, histogram, kutu grafiği) ve/veya özetleme [aritmetik ortalama, ortanca, tepe değer, açıklık, çeyrekler açıklığı, standart sapma] araçlarından uygun olanı seçer.",
+        "e) Verileri belirlediği araçlarla analiz eder.",
+        "f) Verilerin arasını ve ötesini yorumlayarak sonuç çıkarır.",
+        "g) Sonuçları araştırma sorusu bağlamında değerlendirir.",
+        "Not (uygulama): standart sapma formülle hesaplanmaz, kavramsal ele alınır (yazılımla bulunur); dört değişebilirlik türü; evren-örneklem, rastgelelik."
+       ],
+       "anahtar_kavramlar": [
+        "çeyrekler açıklığı",
+        "değişebilirlik",
+        "evren",
+        "histogram",
+        "kutu grafiği",
+        "nicel veri dağılımı",
+        "örneklem",
+        "standart sapma"
+       ]
+      },
+      {
+       "kod": "MAT.9.6.2",
+       "metin": "Başkaları tarafından oluşturulan tek nicel değişkenli veri dağılımlarına ilişkin istatistiksel sonuç veya yorumları tartışabilme",
+       "alt": [
+        "a) Bu sonuç veya yorumlara yönelik istatistiksel temellendirme yapar.",
+        "b) Hataları ya da yanlılıkları tespit eder.",
+        "c) Sonuç veya yorumları çürütür ya da kabul eder."
+       ],
+       "anahtar_kavramlar": [
+        "çeyrekler açıklığı",
+        "değişebilirlik",
+        "evren",
+        "histogram",
+        "kutu grafiği",
+        "nicel veri dağılımı",
+        "örneklem",
+        "standart sapma"
+       ]
+      }
+     ]
+    },
+    {
+     "no": 7,
+     "ad": "Veriden Olasılığa",
+     "ders_saati": 18,
+     "cikti_sayisi": 2,
+     "ciktilar": [
+      {
+       "kod": "MAT.9.7.1",
+       "metin": "Olayların olasılığını gözleme dayalı tahmin edebilme",
+       "alt": [
+        "a) Olayların olasılığını deney yoluyla veri toplayarak göreli sıklıklarla ilişkilendirir.",
+        "b) Tekrar sayısı ile göreli sıklıkların ilişkisine yönelik çıkarım yapar.",
+        "c) Çıkarımlardan hareketle yargıda bulunur.",
+        "Not (uygulama): en çok üç olaylı deneyler; simülasyonla 500-1500 tekrar; büyük sayılar yasasına formülsüz değinilir."
+       ],
+       "anahtar_kavramlar": [
+        "ayrık olay",
+        "ayrık olmayan olay",
+        "çıktı",
+        "deney",
+        "deneysel olasılık",
+        "olay",
+        "örnek uzay",
+        "teorik olasılık"
+       ]
+      },
+      {
+       "kod": "MAT.9.7.2",
+       "metin": "Olayların olasılığına ilişkin tümevarımsal akıl yürütebilme",
+       "alt": [
+        "a) Tüm olası durumları farklı gösterimlerle (sistematik liste, tablo, ağaç şeması) gözlemler.",
+        "b) Teorik olasılığa yönelik matematiksel ilişkilere ulaşır.",
+        "c) Deneysel olasılık ile teorik olasılık arasındaki ilişkiye yönelik genelleme yapar.",
+        "Not (uygulama): ayrık olaylar için P(A ∪ B) = P(A) + P(B), ayrık olmayanlar için P(A ∪ B) = P(A) + P(B) − P(A ∩ B); koşullu olasılığa değinilmez; Kindi ve ağaç şeması."
+       ],
+       "anahtar_kavramlar": [
+        "ayrık olay",
+        "ayrık olmayan olay",
+        "çıktı",
+        "deney",
+        "deneysel olasılık",
+        "olay",
+        "örnek uzay",
+        "teorik olasılık"
+       ]
+      }
+     ]
+    }
+   ],
+   "paket_esleme": [
+    {
+     "paket": "mat-h01",
+     "baslik": "Matematik 9 · Hafta 1 · Üslü ve Köklü Gösterimler",
+     "ciktilar": [
+      "MAT.9.1.1"
+     ],
+     "durum": "programda",
+     "gerekce": "Üslü ifade kuralları, sıfır/negatif üs, bilimsel gösterim, köklü ifadeler, rasyonel üs (üslü↔köklü köprüsü), kök dışına çıkarma, paydayı rasyonel yapma (eşlenik), kökü sayı doğrusunda sıkıştırma: MAT.9.1.1'in içerik çerçevesi ve uygulama notlarıyla örtüşüyor. Bilimsel gösterim–fen dersleri bağı programın önerdiği bağlamla aynı.",
+     "program_disi": "Önemli bir program dışı içerik yok. 'Üstel büyüme: bakteri bölünmesi' etkileşimi üstel fonksiyon fikrine dokunuyor (üstel referans fonksiyon MAT.11.3.3), ama yalnız bağlam olarak kullanılmış. Programın istediği 'irrasyonel sayının yaklaşık değeri ve hata payı / yuvarlama' vurgusu pakette taramada bulunamadı."
+    },
+    {
+     "paket": "mat-h02",
+     "baslik": "Matematik 9 · Hafta 2 · Gerçek Sayı Aralıkları",
+     "ciktilar": [
+      "MAT.9.1.2"
+     ],
+     "durum": "kısmen",
+     "gerekce": "Açık, kapalı, yarı açık ve sonsuz aralıklar; sayı doğrusu, eşitsizlik ve aralık gösterimi; kesişim, birleşim, fark, boş aralık: MAT.9.1.2'nin aralık kısmı karşılanıyor. Çıktının uygulama notundaki küme temelleri (listeleme ve ortak özellik yöntemleri, alt küme, eleman sayısı s(A), evrensel küme, tümleme) ve aralığın mutlak değerle gösterimi (|x – 3| < 1) pakette taramada bulunamadı.",
+     "program_disi": "'3 ≤ 2x − 1 < 9 eşitsizliğinin çözüm aralığı' çözümlü örneği eşitsizlik çözmeyi içeriyor; program MAT.9.1.2'de denklem/eşitsizlik çözümüne değinilmemesini istiyor, bu içerik MAT.9.2.3'e ait (erken giriş). 'En büyük eleman meselesi' tartışması programda yok ama zararsız bir derinlik."
+    },
+    {
+     "paket": "mat-h03",
+     "baslik": "Matematik 9 · Hafta 3 · Sayı Kümeleri ve İşlem Özellikleri",
+     "ciktilar": [
+      "MAT.9.1.3",
+      "MAT.9.1.4"
+     ],
+     "durum": "kısmen",
+     "gerekce": "Sayı kümelerinin gerekçesi, sıralama ve arada olma (yoğunluk), kapalılık, işlem özellikleri ve karşı örnek avcısı, 'iki rasyonel arasında rasyonel vardır' gerekçesi: MAT.9.1.3 ile birebir örtüşüyor. İşlem özellikleri (değişme, birleşme, dağılma, ters eleman) MAT.9.1.4'ün bir kısmını karşılıyor.",
+     "program_disi": "(1) Devirli ondalık ↔ kesir dönüşümü (3.3 bölümü ve dönüştürücü): 9. sınıf çıktılarında bulunamadı; programda devirli ondalık yalnız 12. sınıf limit temasında köprü örneği olarak geçiyor (MAT.12.4). Ortaokul içeriği olabilir; ortaokul programı elde yok. (2) √2'nin irrasyonelliğinin çelişkiyle ispatı: program 9.1.3'te 'doğrudan ispat veya aksine örnek verme' yöntemlerini adlandırıyor; çelişkiyle (olmayana ergi) ispat adı programda bulunamadı. Fen lisesi derinliği sayılabilir."
+    },
+    {
+     "paket": "mat-h04",
+     "baslik": "Matematik 9 · Hafta 4 · Özdeşlikler: İki Kare Farkı ve Tam Kare",
+     "ciktilar": [
+      "MAT.9.1.4",
+      "MAT.9.1.1"
+     ],
+     "durum": "kısmen",
+     "gerekce": "Toplamın/farkın karesi ve iki kare farkı, alan modeliyle geometrik temsil, çarpanlara ayırma ve köklü ifadelerde eşlenik: MAT.9.1.4'ün özdeşlik ve çarpanlara ayırma kısmı ve MAT.9.1.1'in eşlenik kısmı. MAT.9.1.4'ün diğer yarısı olan önerme kavramı, sözel↔sembolik dil, niceleyiciler (her, bazı), bağlaçlar (ve, veya, ya da, ise, ancak ve ancak) ve önermenin değili hiçbir pakette yok ('önerme' ve 'niceleyici' sözcükleri 9 paketin hiçbirinde geçmiyor).",
+     "program_disi": "(a + b)³ açılımı ('küpü parçala'): program yalnız üç özdeşliği sayıyor (iki terimin toplamının/farkının karesi ve iki kare farkı); küp açılımı 9. sınıfta bulunamadı."
+    },
+    {
+     "paket": "mat-h05",
+     "baslik": "Matematik 9 · Hafta 5 · Doğrusal Fonksiyon Kavramı",
+     "ciktilar": [
+      "MAT.9.2.1"
+     ],
+     "durum": "kısmen",
+     "gerekce": "f(x) = ax + b, temsiller arası geçiş (formül, tablo, grafik, sözel), a ve b'nin bağlamdaki anlamı, sabit fonksiyon: MAT.9.2.1'in giriş kısmı. Ancak bunun büyük bölümü programın 'temel kabuller'inde 8. sınıftan bilindiği varsayılan içerik. 9. sınıfa özgü çekirdek, yani f(x) = x referans fonksiyonu ve g(x) = a·f(x ± r) ± k dönüşümleri, pakette yok ('referans' ve 'öteleme' sözcükleri geçmiyor).",
+     "program_disi": "'İlişki ve fonksiyon: her girdiye tek çıktı', 'Dikey doğru testi', 'Fonksiyon = kural + tanım kümesi' bölümleri fonksiyon olma şartlarını işliyor. Bu MAT.10.4.1'in ('Gerçek sayılarda fonksiyon olma şartları…') konusu; 9. sınıf programı fonksiyonun keyfî kümeler üzerinden soyut tanımlanmamasını, 8. sınıf grafiklerinden hareket edilmesini açıkça istiyor. 'f(2x + 1) = 6x + 5 ise f(x)' fen lisesi örneği bileşke fikrine yaklaşıyor (bileşke MAT.11.3.7)."
+    },
+    {
+     "paket": "mat-h06",
+     "baslik": "Matematik 9 · Hafta 6 · Doğrusal Fonksiyonların Nitel Özellikleri",
+     "ciktilar": [
+      "MAT.9.2.1",
+      "MAT.9.2.3"
+     ],
+     "durum": "kısmen",
+     "gerekce": "Artan, azalan ve sabit fonksiyon, eksenleri kestiği noktalar (sıfır), gerçek yaşam modelleri: MAT.9.2.1'in nitel özellik kısmı. İki doğrunun kesişimi ve tarife karşılaştırma, grafik kesişimi ile denklem çözümü ilişkisi olarak MAT.9.2.3'e giriyor. Eksikler: bire birlik, işaret tablosu (x = −b/a), aralıkta maksimum-minimum, artanlığın cebirsel ispatı, referans fonksiyondan dönüşüm.",
+     "program_disi": "'Paralel ve dik doğrular' (3.4 ve kurucu simülasyon; dik doğruların eğimleri çarpımı −1) programda MAT.10.6.2'de ('…doğruların birbirlerine göre konumlarını belirlemede…') yer alıyor. Üst sınıf içeriği. 'Parametreli doğrular' fen lisesi derinliği."
+    },
+    {
+     "paket": "mat-h07",
+     "baslik": "Matematik 9 · Hafta 7 · Mutlak Değer Fonksiyonu",
+     "ciktilar": [
+      "MAT.9.2.2",
+      "MAT.9.2.3"
+     ],
+     "durum": "kısmen",
+     "gerekce": "|x| = uzaklık, parçalı tanım, f(x) = |x| grafiği, a|x − h| + k dönüşümleri (tepe, kollar, ters V), |x − 2| = 3 gibi kesişimler: MAT.9.2.2 (parçalı gösterim dâhil) ve MAT.9.2.3'ün |f(x)| = k kısmı karşılanıyor.",
+     "program_disi": "(1) Cebirsel üçgen eşitsizliği |a + b| ≤ |a| + |b| ve alt sınır ||a| − |b|| ≤ |a + b|: programda 'üçgen eşitsizliği' yalnız geometrik anlamda (MAT.9.3.1) geçiyor; mutlak değer eşitsizliği olarak bulunamadı. (2) Uzaklıklar toplamı f(x) = |x − 1| + |x − 5|: programdaki m(x) = ± |ax ± b| ± c ailesinin dışında, bulunamadı. (3) V ile doğru arasındaki alan: programda yok, zararsız uygulama. Fen lisesi derinliği olarak etiketlenebilir."
+    },
+    {
+     "paket": "mat-h08",
+     "baslik": "Matematik 9 · Hafta 8 · Doğrusal Denklem ve Eşitsizlikler",
+     "ciktilar": [
+      "MAT.9.2.3",
+      "MAT.9.1.2"
+     ],
+     "durum": "kısmen",
+     "gerekce": "Denklem çözme stratejileri, çözüm sayısı, eşitsizlikte yön değişimi, çift taraflı eşitsizlikler, 've' kesişim/'veya' birleşim sistemleri: MAT.9.2.3'ün f(x) = g(x), f(x) ≤ g(x) türü kısmı (aralık işlemleriyle MAT.9.1.2 tekrarı; 'her x için' bölümü niceleyicilere dokunuyor). Program bu çıktıyı fonksiyon temsilleri, grafik kesişimi ve işaret tablosu üzerinden ve gerçek yaşam modellemesiyle (arz-talep) istiyor; paket ağırlıkla cebirsel. Mutlak değerli denklem/eşitsizlikler (|f(x)| = g(x), |f(x)| ≤ g(x), |f(x)| < k) henüz işlenmedi.",
+     "program_disi": "Parametreli denklem/eşitsizlik tartışması ('(a² − 9)x = a + 3', 'her x için sağlanıyorsa m') programda bulunamadı. Fen lisesi derinliği."
+    },
+    {
+     "paket": "mat-ad1",
+     "baslik": "Matematik 9 · Ara Değerlendirme 1 (H1–4)",
+     "ciktilar": [
+      "MAT.9.1.1",
+      "MAT.9.1.2",
+      "MAT.9.1.3",
+      "MAT.9.1.4"
+     ],
+     "durum": "kısmen",
+     "gerekce": "20 soru, H1–H4'e dengeli dağıtılmış; Sayılar teması (Tema 1) ölçülüyor. MAT.9.1.4'ün önerme/niceleyici/bağlaç kısmı paketlerde olmadığı için ölçülmüyor.",
+     "program_disi": "Paketlerdeki program dışı ekleri devralıyor: devirli ondalık içeren soru(lar) var (taramada 'devirli' 4 kez geçiyor). Bu soruların 9. sınıf çıktısı karşılığı bulunamadı."
+    }
+   ],
+   "karsilanmayan_ciktilar": [
+    "MAT.9.3.1",
+    "MAT.9.4.1",
+    "MAT.9.4.2",
+    "MAT.9.4.3",
+    "MAT.9.4.4",
+    "MAT.9.4.5",
+    "MAT.9.5.1",
+    "MAT.9.5.2",
+    "MAT.9.5.3",
+    "MAT.9.6.1",
+    "MAT.9.6.2",
+    "MAT.9.7.1",
+    "MAT.9.7.2"
+   ],
+   "plan": [
+    {
+     "hafta": 9,
+     "tema": 1,
+     "konu": "Kümeler ve önermeler: küme dili (listeleme, ortak özellik, alt küme, s(A), evrensel küme, tümleme), aralığın mutlak değerle gösterimi; önerme, değil, bağlaçlar (ve, veya, ya da, ise, ancak ve ancak), niceleyiciler (her, bazı) sayı kümeleri ve işlem özellikleri üzerinde",
+     "ciktilar": [
+      "MAT.9.1.4",
+      "MAT.9.1.2"
+     ],
+     "not": "Tema 1'in yayımlanmamış kısmını kapatan telafi haftası. Hafta 10'daki 'her a > 0 için h artandır' türü sembolik önermeler ve ispatlar bu dile dayanıyor. Kesin olmayan bağlaç–niceleyici tekrarını Tema 5'e bırak (MAT.9.5.2-3)."
+    },
+    {
+     "hafta": 10,
+     "tema": 2,
+     "konu": "Doğrusal referans fonksiyon f(x) = x ve dönüşümler g(x) = a·f(x ± r) ± k; nitel özellikler: bire birlik, işaret tablosu (x = −b/a), aralıkta (açık/kapalı) maksimum-minimum; artanlık ve bire birlik ispatı",
+     "ciktilar": [
+      "MAT.9.2.1"
+     ],
+     "not": "H5–H6'nın eksik çekirdeği. H5'teki fonksiyon tanımı kısmını programın istediği referans fonksiyon çerçevesine bağla. Örtenlik ve teklik-çiftlik yok (program açıkça dışarıda bırakıyor)."
+    },
+    {
+     "hafta": 11,
+     "tema": 2,
+     "konu": "Mutlak değerli denklem ve eşitsizlikler: |f(x)| = g(x), |f(x)| ≤ g(x), |f(x)| < k, |f(x)| > k; grafikle ve cebirle çözüm, çözüm kümesi aralık gösterimi",
+     "ciktilar": [
+      "MAT.9.2.3",
+      "MAT.9.2.2"
+     ],
+     "not": "Eski haritanın 9. haftasıyla aynı konu, programla uyumlu. H7'deki 'V ile doğru' ve H8'deki eşitsizliklerin devamı."
+    },
+    {
+     "hafta": 12,
+     "tema": 2,
+     "konu": "Doğrusal modelleme ve problem çözme: parçalı gösterimli fonksiyonlar (ısıtılan buz verisi, tarifeler), arz-talep denge fiyatı, grafik kesişimi ile çözüm kümesi, çözüm stratejilerinin karşılaştırılması, elektronik tablo",
+     "ciktilar": [
+      "MAT.9.2.3",
+      "MAT.9.2.1"
+     ],
+     "not": "Tema 2'yi kapatır. Program MAT.9.2.3'ü modelleme ve strateji değerlendirme olarak istiyor, H8 ağırlıkla cebirsel kaldı."
+    },
+    {
+     "hafta": 13,
+     "tema": 3,
+     "konu": "Üçgende açılar: iç açılar toplamı 180° ispatı (paralel aksiyomu), dış açılar toplamı 360°, dış açı = komşu olmayan iki iç açının toplamı; farklı ispatların karşılaştırılması",
+     "ciktilar": [
+      "MAT.9.3.1"
+     ],
+     "not": "Tema 3 (12 saat ≈ 2 hafta). Öklid dışı geometri (*) fen lisesi zenginleştirme notu olarak eklenebilir."
+    },
+    {
+     "hafta": 14,
+     "tema": 3,
+     "konu": "Üçgende kenar–açı ilişkileri: en uzun kenarın karşısındaki açı en büyük; üçgen eşitsizliği ve üçgen oluşturma koşulu; Öklid'in aksiyomatik yapısı ve tarihî bağlam (Ebülvefa, Kuşyar, Kadızade-i Rumi, Tusi; Atatürk'ün Geometri kitabı)",
+     "ciktilar": [
+      "MAT.9.3.1"
+     ],
+     "not": "H7'deki cebirsel üçgen eşitsizliği ile geometrik üçgen eşitsizliği arasında köprü kurulabilir."
+    },
+    {
+     "hafta": 15,
+     "tema": 4,
+     "konu": "Geometrik dönüşümler: yansıma, öteleme, dönme; öteleme = paralel iki doğruya göre iki yansıma, dönme = kesişen iki doğruya göre iki yansıma; dönme merkezi ve açısı; motif ve süsleme",
+     "ciktilar": [
+      "MAT.9.4.1"
+     ],
+     "not": "Tema 4 (36 saat = 6 hafta). Homoteti (*) fen lisesi zenginleştirmesi."
+    },
+    {
+     "hafta": 16,
+     "tema": 4,
+     "konu": "Üçgenlerde eşlik koşulları: KKK, KAK, AKA; dönüşümlerle eş üçgen üretme",
+     "ciktilar": [
+      "MAT.9.4.2"
+     ],
+     "not": "Program koşulları 'KKK, AA, AKA gibi' örnekliyor; KAK'nin açık adı programda geçmiyor ama 'asgari koşullar' kapsamında."
+    },
+    {
+     "hafta": 17,
+     "tema": 4,
+     "konu": "Üçgenlerde benzerlik koşulları: AA, KKK, KAK benzerliği; benzerlik oranı (eş üçgenlerde 1)",
+     "ciktilar": [
+      "MAT.9.4.2"
+     ],
+     "not": ""
+    },
+    {
+     "hafta": 18,
+     "tema": 4,
+     "konu": "Bir üçgenden benzer üçgenler oluşturma: kenara paralel çizme, dik üçgende hipotenüse ait yükseklik; orantılı doğru parçaları",
+     "ciktilar": [
+      "MAT.9.4.3"
+     ],
+     "not": ""
+    },
+    {
+     "hafta": 19,
+     "tema": 4,
+     "konu": "Tales, Öklid ve Pisagor teoremlerinin ispatları; Pisagor'un Öklid'den ispatı; dar ve geniş açılı üçgenlerde kenar karşılaştırması",
+     "ciktilar": [
+      "MAT.9.4.4"
+     ],
+     "not": "Görsel Pisagor ispatları ve Tusi/Ebu Cafer Hazin–5. postulat (*) fen lisesi zenginleştirmesi."
+    },
+    {
+     "hafta": 20,
+     "tema": 4,
+     "konu": "Eşlik ve benzerlik problemleri: gerçek yaşam ölçümleri (gölge, yükseklik, harita), strateji geliştirme ve genelleme",
+     "ciktilar": [
+      "MAT.9.4.5"
+     ],
+     "not": "Tema 4'ü kapatır."
+    },
+    {
+     "hafta": 21,
+     "tema": 5,
+     "konu": "Algoritma temelli problem çözme I: algoritmanın kökeni (Harizmi), doğal dil, akış şeması, sözde kod; bölme algoritması, bölünebilme kuralları, asal çarpanlar, Eratosthenes kalburu; algoritma testi (tablo ile)",
+     "ciktilar": [
+      "MAT.9.5.1"
+     ],
+     "not": "Tema 5 (30 saat = 5 hafta). Eski harita bu temayı 10. haftaya koymuştu; programda Eşlik ve Benzerlik'ten sonra 5. sırada."
+    },
+    {
+     "hafta": 22,
+     "tema": 5,
+     "konu": "Algoritma temelli problem çözme II: arama algoritmaları (en az tartımla sahte para, evet/hayır ile sayı bulma), sıralama, doğrusal fonksiyonun sıfırını bulan algoritma, VKİ hesaplayan program",
+     "ciktilar": [
+      "MAT.9.5.1"
+     ],
+     "not": "Öklid algoritması ve ikili arama ağacı (*) fen lisesi zenginleştirmesi."
+    },
+    {
+     "hafta": 23,
+     "tema": 5,
+     "konu": "Çizgeler: düğüm ve ayrıt, Königsberg köprüleri, el kaldırmadan çizim, tokalaşma sayısı, en kısa yol (çöp arabası), sosyal ağlarda yayılım",
+     "ciktilar": [
+      "MAT.9.5.1"
+     ],
+     "not": "Çizge teoremleri ve sınıflandırması yok. Euler karakteristiği, Euler/Hamilton turu, gezgin satıcı (*) fen lisesi zenginleştirmesi."
+    },
+    {
+     "hafta": 24,
+     "tema": 5,
+     "konu": "Şifreleme: metin ve sayıların ikili sisteme dönüştürülmesi, basit şifreleme kuralını bulma, kişisel verilerin korunması",
+     "ciktilar": [
+      "MAT.9.5.1"
+     ],
+     "not": "Asal sayı test algoritmaları (*) fen lisesi zenginleştirmesi."
+    },
+    {
+     "hafta": 25,
+     "tema": 5,
+     "konu": "Algoritmalarda mantık bağlaçları ve niceleyiciler; algoritma ve cebirsel ispat yan yana ('her tek sayının karesi tektir'); matematiksel dilin yalınlığı ve kesinliği",
+     "ciktilar": [
+      "MAT.9.5.2",
+      "MAT.9.5.3"
+     ],
+     "not": "Hafta 9'daki önerme diline geri döner. Tema 5'i kapatır."
+    },
+    {
+     "hafta": 26,
+     "tema": 6,
+     "konu": "İstatistiksel araştırma süreci: bağlam, istatistiksel araştırma sorusu ölçütleri, değişebilirlik türleri (doğal, ölçüm, müdahale, örneklem), evren-örneklem, veri toplama planı ve rastgelelik",
+     "ciktilar": [
+      "MAT.9.6.1"
+     ],
+     "not": "Tema 6 (34 saat ≈ 5,7 hafta → 6 hafta)."
+    },
+    {
+     "hafta": 27,
+     "tema": 6,
+     "konu": "Tek nicel değişkenli veriyi görselleştirme: nokta grafiği ve histogram; dağılımın şekli",
+     "ciktilar": [
+      "MAT.9.6.1"
+     ],
+     "not": ""
+    },
+    {
+     "hafta": 28,
+     "tema": 6,
+     "konu": "Merkezi eğilim: aritmetik ortalama, ortanca, tepe değer; hangi ölçü ne zaman uygun",
+     "ciktilar": [
+      "MAT.9.6.1"
+     ],
+     "not": ""
+    },
+    {
+     "hafta": 29,
+     "tema": 6,
+     "konu": "Yayılım: açıklık, çeyrekler, çeyrekler açıklığı, kutu grafiği (alt/üst uç değer)",
+     "ciktilar": [
+      "MAT.9.6.1"
+     ],
+     "not": ""
+    },
+    {
+     "hafta": 30,
+     "tema": 6,
+     "konu": "Standart sapma (kavramsal, yazılımla hesaplanır) ve iki dağılımı karşılaştırma; verinin arasını ve ötesini okuma, belirsizliği dikkate alan sonuç cümleleri",
+     "ciktilar": [
+      "MAT.9.6.1"
+     ],
+     "not": "Program standart sapmanın formülle hesaplanmamasını istiyor. Fen lisesi derinliği eklenecekse etiketlenmeli."
+    },
+    {
+     "hafta": 31,
+     "tema": 6,
+     "konu": "Başkalarının istatistiksel iddialarını tartışma: hata ve yanlılık tespiti, örneklem yanlılığı, haber ve grafik okuma (radar hızları örneği)",
+     "ciktilar": [
+      "MAT.9.6.2"
+     ],
+     "not": "Farklı örnekleme yöntemleri (sistematik, tabakalı, küme) (*) fen lisesi zenginleştirmesi. Tema 6'yı kapatır."
+    },
+    {
+     "hafta": 32,
+     "tema": 7,
+     "konu": "Deneysel olasılık: deney, çıktı, olay; göreli sıklık; tekrar sayısı arttıkça değişebilirliğin azalması (simülasyon 500–1500 tekrar), büyük sayılar yasasına formülsüz değinme",
+     "ciktilar": [
+      "MAT.9.7.1"
+     ],
+     "not": "Tema 7 (18 saat = 3 hafta). En çok üç olaylı deneyler."
+    },
+    {
+     "hafta": 33,
+     "tema": 7,
+     "konu": "Teorik olasılık: örnek uzay; sistematik liste, tablo, ağaç şeması (Kindi); eş olasılıklı çıktılar",
+     "ciktilar": [
+      "MAT.9.7.2"
+     ],
+     "not": ""
+    },
+    {
+     "hafta": 34,
+     "tema": 7,
+     "konu": "Ayrık ve ayrık olmayan olaylar: P(A ∪ B) kuralları; deneysel ve teorik olasılığın karşılaştırılması",
+     "ciktilar": [
+      "MAT.9.7.2"
+     ],
+     "not": "Koşullu olasılık yok (10. sınıf, MAT.10.7.1). Tema 7'yi kapatır."
+    },
+    {
+     "hafta": 35,
+     "tema": 0,
+     "konu": "Yıl sonu bütünleştirici tekrar I: Sayılar, Nicelikler ve Değişimler, Geometrik Şekiller, Eşlik ve Benzerlik (karma problemler, disiplinler arası proje)",
+     "ciktilar": [
+      "MAT.9.1.1",
+      "MAT.9.1.2",
+      "MAT.9.1.3",
+      "MAT.9.1.4",
+      "MAT.9.2.1",
+      "MAT.9.2.2",
+      "MAT.9.2.3",
+      "MAT.9.3.1",
+      "MAT.9.4.1",
+      "MAT.9.4.2",
+      "MAT.9.4.3",
+      "MAT.9.4.4",
+      "MAT.9.4.5"
+     ],
+     "not": "Programın 'okul temelli planlama' payına (10 saat ≈ 1,7 hafta) karşılık gelir. Tema 0 = tema dışı tekrar haftası."
+    },
+    {
+     "hafta": 36,
+     "tema": 0,
+     "konu": "Yıl sonu bütünleştirici tekrar II: Algoritma ve Bilişim, İstatistiksel Araştırma Süreci, Veriden Olasılığa (veri projesi + algoritma görevi)",
+     "ciktilar": [
+      "MAT.9.5.1",
+      "MAT.9.5.2",
+      "MAT.9.5.3",
+      "MAT.9.6.1",
+      "MAT.9.6.2",
+      "MAT.9.7.1",
+      "MAT.9.7.2"
+     ],
+     "not": "Okul temelli planlama payı."
+    }
+   ],
+   "yayimlanmis_paketler_icin_oneri": [
+    {
+     "paket": "mat-h01",
+     "oneri": "Bırak. Programla uyumlu. İstersen yaklaşık değer ve hata payı için tek bir kutu ekle (MAT.9.1.1 uygulama notu)."
+    },
+    {
+     "paket": "mat-h02",
+     "oneri": "Bırak. Eksik küme temelleri ve |x − a| < r gösterimi Hafta 9'da tamamlanacak. '3 ≤ 2x − 1 < 9' örneğine 'MAT.9.2.3 önizleme' notu düşülebilir."
+    },
+    {
+     "paket": "mat-h03",
+     "oneri": "Bırak. 'Devirli ondalık ↔ kesir' (3.3) ve 'çelişkiyle ispat' (3.5) bölümlerini 'fen lisesi derinliği' diye etiketle. Devirli ondalık 9. sınıf çıktısı değil."
+    },
+    {
+     "paket": "mat-h04",
+     "oneri": "Bırak. '(a + b)³ sezgisi' (3.6) bölümünü 'fen lisesi derinliği' diye etiketle. MAT.9.1.4'ün önerme/bağlaç/niceleyici kısmı Hafta 9'da işlenecek."
+    },
+    {
+     "paket": "mat-h05",
+     "oneri": "'İlişki ve fonksiyon / dikey doğru testi / fonksiyon = kural + tanım kümesi' bölümlerini 'üst sınıf önizleme (MAT.10.4.1)' diye etiketle. Referans fonksiyon f(x) = x ve dönüşümlerle Hafta 10'da yeniden çerçevele."
+    },
+    {
+     "paket": "mat-h06",
+     "oneri": "'Paralel ve dik doğrular' (3.4) bölümünü 'üst sınıf önizleme (MAT.10.6.2)', 'parametreli doğrular'ı 'fen lisesi derinliği' diye etiketle. Bire birlik, işaret tablosu ve maksimum-minimum Hafta 10'da."
+    },
+    {
+     "paket": "mat-h07",
+     "oneri": "Bırak. 'Özellikler ve üçgen eşitsizliği' (3.6, cebirsel kısım) ve 'uzaklıklar toplamı' (3.7) bölümlerini 'fen lisesi derinliği' diye etiketle. Üçgen eşitsizliği Hafta 14'te geometrik anlamıyla tekrar edilir. |f(x)| denklem/eşitsizlikleri Hafta 11'de."
+    },
+    {
+     "paket": "mat-h08",
+     "oneri": "Bırak. Parametreli bölümü (3.8) 'fen lisesi derinliği' diye etiketle. Grafik ve işaret tablosu yaklaşımı ve modelleme Hafta 11–12'de tekrar edilir."
+    },
+    {
+     "paket": "mat-ad1",
+     "oneri": "Bırak. Devirli ondalık içeren soru(lar)ı 'fen lisesi derinliği' diye işaretle ya da yeniden çalış haritasında 9. sınıf çıktısı olarak sayma."
+    }
+   ],
+   "belirsizlikler": [
+    "Paket eşlemesi başlıklar, blok başlıkları ve anahtar sözcük taramasına dayanıyor. Paketlerin test soruları tek tek okunmadı. 'Bulunamadı' denen öğeler (ör. h01'de hata payı, h02'de küme temelleri) küçük bir yerde geçiyor olabilir.",
+    "Anahtar kavramlar programda tema düzeyinde veriliyor. Her çıktıya temanın tam listesi yazıldı, çıktı bazında dağıtım yapılmadı.",
+    "Alt maddeler kısaltıldı; 'Not (uygulama)' satırları programın öğrenme-öğretme uygulamalarından özet, çıktı metni değil.",
+    "Devirli ondalık ↔ kesir dönüşümü 9. sınıf matematik programında bulunamadı (yalnız 12. sınıf limit temasında köprü örneği). Ortaokul programında olup olmadığı kontrol edilemedi (dosya elde yok).",
+    "Çelişkiyle (olmayana ergi) ispat programda adıyla geçmiyor. 9.1.3 'doğrudan ispat veya aksine örnek verme' diyor. h03'teki √2 ispatının programa göre sınıflandırması (fen lisesi derinliği) yorumdur.",
+    "h05'teki 'f(2x + 1) = 6x + 5 ise f(x)' örneği bileşke (MAT.11.3.7) mi yoksa doğrusal fonksiyonda yerine koyma mı: yorum farkı olabilir.",
+    "h07'deki a|x − h| + k biçimi programdaki ± |ax ± b| ± c biçiminden farklı yazılıyor. a > 0 için eşdeğer kabul edildi.",
+    "Plan, haftalık bir site paketini 6 ders saatine denk sayarak ders saati oranlarına göre kuruldu (T3 2, T4 6, T5 5, T6 6, T7 3 hafta). T1–T2'ye fiilen 4+4 hafta ayrılmış, telafi için 4 hafta (H9–H12) eklendi. Programın 10 saatlik 'okul temelli planlama' payı H35–H36 yıl sonu tekrarına karşılık getirildi.",
+    "Eski yol haritası AD-2'yi H5–H8 için H8 sonrasına koymuştu. Bu planda ad2, Tema 2 tamamlanınca (H12 sonrası) öneriliyor. AD-2 H5–H8 için zaten üretimdeyse numaralandırma bir kayar.",
+    "Eski yol haritası 'Algoritma ve Bilişim'i 10. haftaya koymuştu (hazırlık sınıfı sırasına benziyor). 9. sınıf programında bu tema 5. sırada, Eşlik ve Benzerlik'ten sonra.",
+    "Fen lisesine özgü zorunlu zenginleştirmeler (* paragraflar) plan notlarında yalnız anıldı. Her birinin hangi pakette nasıl yer alacağı ayrıca kararlaştırılmalı.",
+    "Programdaki tema saatleri toplamı 206 + okul temelli planlama 10 = 216 saat (36 hafta × 6). yillik_ders_saati alanına 216 yazıldı; tema saatlerinin yalın toplamı 206."
+   ]
+  },
+  "fiz": {
+   "ders": "Fizik",
+   "kod_on_eki": "FİZ",
+   "kaynak": "fizik-dersi.txt (pdftotext; fizik-dersi.pdf) · Ortaöğretim Fizik Dersi Öğretim Programı (9, 10, 11 ve 12. Sınıflar), Türkiye Yüzyılı Maarif Modeli, 2026 · 9. sınıf: Bölüm 1.3 süre tablosu ve 2. bölüm '9. SINIF ÜNİTELERİ' (s. 14–35)",
+   "haftalik_ders_saati": 2,
+   "yillik_ders_saati": 68,
+   "fen_lisesi_notu": "Programda fen lisesine özgü ayrı ders saati ya da ek öğrenme çıktısı yok; 9. sınıf tablosu tek (4 ünite, 24 çıktı, 68 saat + 4 saat okul temelli planlama = 72 saat). Fen lisesine özgü tek hüküm (Bölüm 1.2.5 Farklılaştırma): zenginleştirme bölümünde '*' ile işaretlenen uygulamaların fen liselerinde yapılması zorunludur ve yıllık planlarda yer verilir; ders kitabına girmez, e-içeriği hazırlanır. 9. sınıftaki '*' uygulamalar: Ü1 — (1) bilim insanları ve fizik bilimine katkılarını içeren kitapçık, (2) yapay zekâ, nanoteknoloji, mikroelektronik gibi uygulamalarda fizik biliminin kullanımına dair dijital bilgi görseli/afiş/poster; Ü2 — (3) drama/performans senaryolarına üçten fazla hareket kavramı katılması, (4) arabaların sürat göstergesini hız göstergesine dönüştürmek için teknolojik model önerisi; Ü3 — (5) balıkların hava keselerinin işlevini tartışıp bu ilkeyle çalışan aygıt tasarlama, (6) Bernoulli İlkesi ile motorsuz model uçak tasarımı ve menzil yarışması (ya da Bernoulli temelli oyuncak); Ü4 — (7) pasif ısıtma sistemleri ve ısı pompaları hakkında araştırma raporu, (8) STEM yaklaşımıyla 'ısının yayılma yolları' ile ilişkili ürün/model. Bu sekiz uygulama plandaki ilgili haftalara yerleştirildi. Haftalık ders saati programda yazmıyor; 72 saat / 36 hafta = 2 saat olarak hesaplandı (fen lisesi haftalık çizelgesi bu dosyada yok).",
+   "temalar": [
+    {
+     "no": 1,
+     "ad": "Fizik Bilimi ve Kariyer Keşfi",
+     "ders_saati": 8,
+     "cikti_sayisi": 4,
+     "ciktilar": [
+      {
+       "kod": "FİZ.9.1.1",
+       "metin": "Fizik biliminin tanımına yönelik tümevarımsal akıl yürütebilme",
+       "alt": [
+        "a) Fizik biliminin diğer disiplinlerle arasındaki ilişkileri belirler.",
+        "b) Fizik bilimini belirlediği ilişkilerden yararlanarak tanımlar."
+       ],
+       "anahtar_kavramlar": [
+        "fizik bilimi"
+       ]
+      },
+      {
+       "kod": "FİZ.9.1.2",
+       "metin": "Fizik biliminin alt dallarını sınıflandırabilme",
+       "alt": [
+        "a) Fizik biliminin alt dallarının niteliklerini belirler.",
+        "b) Fizik biliminin alt dallarını niteliklerine göre ayrıştırır.",
+        "c) Fizik biliminin alt dallarını niteliklerine göre gruplandırır.",
+        "ç) Fizik biliminin alt dallarını çalışma alanlarıyla ilişkilendirerek etiketler."
+       ],
+       "anahtar_kavramlar": [
+        "fizik bilimi"
+       ]
+      },
+      {
+       "kod": "FİZ.9.1.3",
+       "metin": "Fizik bilimine katkıda bulunmuş bilim insanlarının deneyimlerini yansıtabilme",
+       "alt": [
+        "a) Bilim insanlarının bilime bakış açılarını, çalışma biçimlerini ve çalışmalarının bilime etkilerini inceler.",
+        "b) Bunlar hakkında deneyimlerine dayalı çıkarım yapar.",
+        "c) Ulaşılan çıkarımları değerlendirir."
+       ],
+       "anahtar_kavramlar": []
+      },
+      {
+       "kod": "FİZ.9.1.4",
+       "metin": "Bilim ve teknoloji alanında faaliyet gösteren kurum veya kuruluşlarda fizik bilimi ile ilişkili kariyer olanaklarını sorgulayabilme",
+       "alt": [
+        "a) Bu kurum/kuruluşlarda fizik bilimi ile ilişkili çalışmalara ve mesleklere yönelik merak ettiği konuları belirler.",
+        "b) Bunlara yönelik sorular sorar.",
+        "c) Bunlar hakkında bilgi toplar.",
+        "ç) Topladığı bilgilerin doğru olup olmadığını değerlendirir.",
+        "d) Fizik biliminin çalışma alanlarından yararlanan meslekler hakkında çıkarım yapar."
+       ],
+       "anahtar_kavramlar": [
+        "bilimsel araştırma merkezi"
+       ]
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "ad": "Kuvvet ve Hareket",
+     "ders_saati": 24,
+     "cikti_sayisi": 7,
+     "ciktilar": [
+      {
+       "kod": "FİZ.9.2.1",
+       "metin": "Birimleri SI birim sisteminde verilen temel ve türetilmiş nicelikleri sınıflandırabilme",
+       "alt": [
+        "a) Temel ve türetilmiş niceliklerin niteliklerini tanımlar.",
+        "b) Niteliklerine göre ayrıştırır.",
+        "c) Niteliklerine göre gruplandırır.",
+        "ç) SI birim sisteminde birimleri verilen nicelikleri temel ve türetilmiş nicelikler olarak adlandırır."
+       ],
+       "anahtar_kavramlar": [
+        "temel nicelik",
+        "türetilmiş nicelik"
+       ]
+      },
+      {
+       "kod": "FİZ.9.2.2",
+       "metin": "Skaler ve vektörel nicelikleri karşılaştırabilme",
+       "alt": [
+        "a) Skaler ve vektörel niceliklerin özelliklerini belirler.",
+        "b) Skaler ve vektörel niceliklerin benzerliklerini listeler.",
+        "c) Skaler ve vektörel niceliklerin farklılıklarını listeler."
+       ],
+       "anahtar_kavramlar": [
+        "skaler nicelik",
+        "vektörel nicelik"
+       ]
+      },
+      {
+       "kod": "FİZ.9.2.3",
+       "metin": "Aynı doğrultu üzerinde yer alan farklı vektörlerin yön ve büyüklüklerine yönelik bilimsel çıkarım yapabilme",
+       "alt": [
+        "a) Aynı doğrultudaki farklı vektörlerin yön ve büyüklüklerini tanımlar.",
+        "b) Bunlarla ilgili verileri toplayarak kaydeder.",
+        "c) Verileri yorumlayarak eşit vektör, zıt vektör ve gerçek sayıyla çarpılmış vektörlere ilişkin değerlendirmeler yapar."
+       ],
+       "anahtar_kavramlar": [
+        "vektörel nicelik"
+       ]
+      },
+      {
+       "kod": "FİZ.9.2.4",
+       "metin": "Vektörlerin toplanmasında kullanılan uç uca ekleme ve paralelkenar yöntemi ile bileşenlerine ayırma işlemine ilişkin tümevarımsal akıl yürütebilme",
+       "alt": [
+        "a) Uç uca ekleme, paralelkenar yöntemi ve bileşenlerine ayırma işlemini inceleyerek toplama yöntemlerindeki örüntüleri bulur.",
+        "b) Bu yöntemlere ilişkin genelleme yapar.",
+        "Sınır (öğrenme-öğretme uygulamaları): trigonometrik hesaplamalardan kaçınılır; bileşenlerine ayırmada dik kartezyen koordinat sistemi ile sınırlı kalınır."
+       ],
+       "anahtar_kavramlar": [
+        "bileşke vektör"
+       ]
+      },
+      {
+       "kod": "FİZ.9.2.5",
+       "metin": "Doğadaki temel kuvvetleri karşılaştırabilme",
+       "alt": [
+        "a) Doğadaki temel kuvvetlere ilişkin özellikleri belirler.",
+        "b) Benzerlikleri listeler.",
+        "c) Farklılıkları listeler.",
+        "Sınır: dört temel kuvvet matematiksel model kullanmadan karşılaştırılır."
+       ],
+       "anahtar_kavramlar": [
+        "kuvvet"
+       ]
+      },
+      {
+       "kod": "FİZ.9.2.6",
+       "metin": "Hareketin temel kavramlarının tanımlarına yönelik tümevarımsal akıl yürütebilme",
+       "alt": [
+        "a) Hareketin temel kavramlarına yönelik örnekleri gözlemleyerek görseller arasındaki benzerlikleri bulur.",
+        "b) Hareketin temel kavramlarına ilişkin genellemeler yapar.",
+        "Kapsam: referans noktası, konum, alınan yol, yer değiştirme, sürat, anlık sürat, ortalama sürat, hız, anlık hız, ortalama hız, ivme. Sınır: matematiksel işlemler yapılır ama hareketin temel kavramlarına yönelik grafiklerden ve ivmeli hareketle ilgili matematiksel işlemlerden kaçınılır."
+       ],
+       "anahtar_kavramlar": [
+        "referans noktası",
+        "konum",
+        "alınan yol",
+        "yer değiştirme",
+        "sürat",
+        "anlık sürat",
+        "ortalama sürat",
+        "hız",
+        "anlık hız",
+        "ortalama hız",
+        "ivme"
+       ]
+      },
+      {
+       "kod": "FİZ.9.2.7",
+       "metin": "Hareket türlerini sınıflandırabilme",
+       "alt": [
+        "a) Hareket türlerinin niteliklerini belirler.",
+        "b) Ortak özelliklerine göre ayrıştırır.",
+        "c) Ortak özelliklerine göre gruplandırır.",
+        "ç) Oluşturduğu grupları adlandırır.",
+        "Kapsam: öteleme, dönme, titreşim; matematiksel modellerden kaçınılır."
+       ],
+       "anahtar_kavramlar": [
+        "öteleme hareketi",
+        "dönme hareketi",
+        "titreşim hareketi"
+       ]
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "ad": "Akışkanlar",
+     "ders_saati": 18,
+     "cikti_sayisi": 7,
+     "ciktilar": [
+      {
+       "kod": "FİZ.9.3.1",
+       "metin": "Basınca yönelik bilimsel çıkarımlarda bulunabilme",
+       "alt": [
+        "a) Basınca etki eden etmenleri tanımlar.",
+        "b) Basınç ile ilgili topladığı verileri kaydeder.",
+        "c) Verilerden ulaştığı matematiksel modeli kullanarak basınca ilişkin çıkarımlar yapar."
+       ],
+       "anahtar_kavramlar": [
+        "basınç"
+       ]
+      },
+      {
+       "kod": "FİZ.9.3.2",
+       "metin": "Durgun sıvılarda basınca yönelik bilimsel çıkarımlarda bulunabilme",
+       "alt": [
+        "a) Durgun sıvılarda basınca etki eden etmenleri tanımlar.",
+        "b) Topladığı verileri kaydeder.",
+        "c) Ulaştığı matematiksel modeli kullanarak çıkarımlar yapar.",
+        "Sınır: kabın yan yüzeylerine etki eden basınç kuvvetiyle ilgili matematiksel işlemlerden kaçınılır."
+       ],
+       "anahtar_kavramlar": [
+        "basınç"
+       ]
+      },
+      {
+       "kod": "FİZ.9.3.3",
+       "metin": "Sıvılarda basıncın kullanıldığı günlük hayat örneklerine ilişkin sorgulama yapabilme",
+       "alt": [
+        "a) Merak ettiği konuyu belirler.",
+        "b) Sorular sorar.",
+        "c) Bilgi toplar.",
+        "ç) Topladığı bilgilerin doğruluğunu değerlendirir.",
+        "d) Topladığı bilgiler üzerinden çıkarımda bulunur.",
+        "Örnekler: su cendereleri, hidrolik sistemler."
+       ],
+       "anahtar_kavramlar": [
+        "basınç"
+       ]
+      },
+      {
+       "kod": "FİZ.9.3.4",
+       "metin": "Açık hava basıncına ilişkin çıkarım yapabilme",
+       "alt": [
+        "a) Sıvı basıncı bilgisinden yararlanarak açık hava basıncına yönelik hipotez kurar.",
+        "b) Sıvı basıncıyla açık hava basıncı arasındaki ilişkileri listeler.",
+        "c) İkisini karşılaştırır.",
+        "ç) Açık hava basıncına ilişkin önermeler sunar.",
+        "d) Bilgilerini farklı durumlarda değerlendirir.",
+        "Deney: Torricelli deneyi; atm birimi."
+       ],
+       "anahtar_kavramlar": [
+        "basınç"
+       ]
+      },
+      {
+       "kod": "FİZ.9.3.5",
+       "metin": "Kaldırma kuvvetini etkileyen değişkenleri belirlemeye yönelik deney yapabilme",
+       "alt": [
+        "a) Kaldırma kuvvetini etkileyen değişkenleri belirlemeye yönelik bir deney tasarlar.",
+        "b) Deney düzeneğinden veri toplayarak kaldırma kuvvetinin bağlı olduğu değişkenleri analiz eder."
+       ],
+       "anahtar_kavramlar": [
+        "kaldırma kuvveti"
+       ]
+      },
+      {
+       "kod": "FİZ.9.3.6",
+       "metin": "Kaldırma kuvveti ile sıvılardaki basınca neden olan kuvvet arasındaki ilişkiye yönelik çıkarım yapabilme",
+       "alt": [
+        "a) Kaldırma kuvveti ile yer değiştiren sıvının ağırlığı arasındaki ilişkiye dair hipotez kurar.",
+        "b) Deney verileriyle matematiksel modeli bulur.",
+        "c) Kaldırma kuvveti ve sıvı basıncına ait matematiksel modelleri karşılaştırır.",
+        "ç) İkisi arasındaki ilişkiye dair önermede bulunur.",
+        "d) Bu ilişkiye dair değerlendirme yapar.",
+        "Sınır: orantısal ilişkilerle ve sıvılardaki kaldırma kuvveti ile sınırlı kalınır."
+       ],
+       "anahtar_kavramlar": [
+        "kaldırma kuvveti",
+        "basınç"
+       ]
+      },
+      {
+       "kod": "FİZ.9.3.7",
+       "metin": "Akışkanın geçtiği borunun kesit alanı ile akışkanın sürati ve boru çeperlerine yaptığı basınç arasındaki ilişkiye yönelik tümevarımsal akıl yürütebilme",
+       "alt": [
+        "a) Akışkanların sürati ile basıncı arasındaki ilişkiyi gözlemleyerek tespit eder.",
+        "b) Bu ilişkiyi günlük hayat örnekleri üzerinden geneller.",
+        "İlke: Bernoulli İlkesi; kavramsal verilir, matematiksel modelden kaçınılır."
+       ],
+       "anahtar_kavramlar": [
+        "basınç"
+       ]
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "ad": "Enerji",
+     "ders_saati": 18,
+     "cikti_sayisi": 6,
+     "ciktilar": [
+      {
+       "kod": "FİZ.9.4.1",
+       "metin": "İç enerjinin ısı ve sıcaklık ile arasındaki ilişki hakkında tümevarımsal akıl yürütebilme",
+       "alt": [
+        "a) Isı, sıcaklık ve iç enerji ile ilgili görselleri inceler.",
+        "b) İç enerjinin ısı ve sıcaklık ile ilişkisini bulur.",
+        "c) Bu ilişkiyi geneller."
+       ],
+       "anahtar_kavramlar": [
+        "ısı",
+        "sıcaklık",
+        "iç enerji"
+       ]
+      },
+      {
+       "kod": "FİZ.9.4.2",
+       "metin": "Isı, öz ısı, ısı sığası ve sıcaklık farkı arasındaki matematiksel modele ilişkin tümevarımsal akıl yürütebilme",
+       "alt": [
+        "a) İlişkiyi deney yoluyla keşfederek matematiksel modeline ulaşır.",
+        "b) Modeli farklı durumlar için hesaplamalar yaparak geneller.",
+        "Sınır: termometre ölçekleri Kelvin, Celsius, Fahrenheit ile sınırlı ve nitel; termometre dönüşüm hesaplarından kaçınılır."
+       ],
+       "anahtar_kavramlar": [
+        "ısı",
+        "öz ısı",
+        "ısı sığası",
+        "sıcaklık"
+       ]
+      },
+      {
+       "kod": "FİZ.9.4.3",
+       "metin": "Hâl değiştirme sıcaklığında bulunan saf bir maddenin hâl değiştirmesi için alınan veya verilen ısı miktarının bağlı olduğu değişkenler hakkında bilimsel çıkarım yapabilme",
+       "alt": [
+        "a) Hâl değişimini etkileyen nitelikleri tespit eder.",
+        "b) Bunlarla ilgili veri toplayıp kaydeder.",
+        "c) Verileri yorumlayarak matematiksel model aracılığıyla değerlendirir.",
+        "Uygulamada: sıcaklık–verilen ısı grafiği çizilir, grafik üzerinden hesap yapılır."
+       ],
+       "anahtar_kavramlar": [
+        "hâl değişimi",
+        "ısı"
+       ]
+      },
+      {
+       "kod": "FİZ.9.4.4",
+       "metin": "Isıl denge durumu hakkında bilimsel gözlem yapabilme",
+       "alt": [
+        "a) Isıl dengede olma durumu ile ilgili nitelikleri tanımlar.",
+        "b) Farklı sıcaklıktaki maddelerin ısıl dengeye ulaşma sürecine ilişkin veri toplayarak kaydeder.",
+        "c) Elde ettiği verileri açıklar."
+       ],
+       "anahtar_kavramlar": [
+        "ısıl denge"
+       ]
+      },
+      {
+       "kod": "FİZ.9.4.5",
+       "metin": "Isı aktarım yollarını sınıflayabilme",
+       "alt": [
+        "a) Isı aktarım yollarının niteliklerini belirler.",
+        "b) Benzerlik ve farklılıklarına göre ayrıştırır.",
+        "c) Benzerliklerine göre gruplandırır.",
+        "ç) Gruplandırdığı ısı aktarım yollarını adlandırır."
+       ],
+       "anahtar_kavramlar": [
+        "ısı aktarımı"
+       ]
+      },
+      {
+       "kod": "FİZ.9.4.6",
+       "metin": "Günlük hayattaki deneyimlerinden yola çıkarak katı maddelerdeki ısı iletim hızını etkileyen etmenlere yönelik yansıtma yapabilme",
+       "alt": [
+        "a) Katı maddelerde ısı iletim hızı ile ilgili deneyimlerini gözden geçirir.",
+        "b) Isı iletim hızını etkileyen etmenlere ilişkin çıkarım yapar.",
+        "c) Çıkarımlarını değerlendirir."
+       ],
+       "anahtar_kavramlar": [
+        "ısı aktarımı"
+       ]
+      }
+     ]
+    }
+   ],
+   "paket_esleme": [
+    {
+     "paket": "fiz-h01",
+     "baslik": "Fizik 9 · Hafta 1 · Fizik Bilimi ve Kariyer Keşfi",
+     "ciktilar": [
+      "FİZ.9.1.1",
+      "FİZ.9.1.2",
+      "FİZ.9.1.3",
+      "FİZ.9.1.4"
+     ],
+     "durum": "kısmen",
+     "gerekce": "Ünite 1'in dört çıktısının hepsine değiniyor (fizik ve diğer disiplinler, alt dallar haritası, öncüler zaman çizelgesi, kariyer). Ama programın 8 saatini (4 hafta) tek pakete sıkıştırıyor. Kurum araştırmasıyla sorgulama (9.1.4 b–ç) ve bilim insanlarının deneyimlerini yansıtma (9.1.3 b–c) yüzeysel kalıyor.",
+     "program_disi": "Program alt dalları 'mekanik, elektromanyetizma, termodinamik, optik, katı hâl fiziği, atom fiziği, nükleer fizik, yüksek enerji ve plazma fiziği' ile sınırlıyor. Paket 'Dalgalar ve akustik' diye ayrı bir dal ekliyor, 'atom fiziği' yerine 'Atom ve molekül fiziği' diyor ve plazma fiziğini anmıyor. Ünite 1'in içerik çerçevesinde yasa–teori ayrımı da serbest düşme 'model sınama' simülasyonu da (g≈9,8 m/s², kütleden bağımsız düşme; bu içerik FİZ.11.1.1'de) geçmiyor. Programın örnek verdiği Hazini, MTA, TENMAK, ESA ve NASA pakette yok; programın sınırladığı kurum listesine ek olarak Ford Otosan, TÜPRAŞ, AFAD gibi kurumlar anılıyor."
+    },
+    {
+     "paket": "fiz-h02",
+     "baslik": "Fizik 9 · Hafta 2 · Fizikte Ölçme ve Birimler",
+     "ciktilar": [
+      "FİZ.9.2.1"
+     ],
+     "durum": "kısmen",
+     "gerekce": "SI'nın 7 temel büyüklüğü ve türetilmiş büyüklükler FİZ.9.2.1'i karşılıyor. Eski yol haritası bu konuyu Ünite 1'e koymuş; programda ise Ünite 2'nin (Kuvvet ve Hareket) ilk çıktısı.",
+     "program_disi": "Fizik programının hiçbir sınıf düzeyinde bulunamayanlar: ölçüm hatası (sistematik/rastgele, doğruluk/hassasiyet, bağıl hata, ±belirsizlikle yazım), anlamlı basamak kuralları, katlar ve askatlar (giga…nano) ile birim çevirme ve boyut analizi. Program yalnız 'nicelikleri ve birimlerini tablo üzerinde listeleme' ve temel/türetilmiş sınıflandırma istiyor."
+    },
+    {
+     "paket": "fiz-h03",
+     "baslik": "Fizik 9 · Hafta 3 · Skaler ve Vektörel Nicelikler",
+     "ciktilar": [
+      "FİZ.9.2.2",
+      "FİZ.9.2.3",
+      "FİZ.9.2.6"
+     ],
+     "durum": "programda",
+     "gerekce": "Skaler ve vektörel nicelik karşılaştırması (9.2.2) ile eşit vektör, zıt vektör, sayıyla çarpılmış vektör ve aynı doğrultudaki vektörler (9.2.3) tam karşılanıyor. Yol–yer değiştirme ve sürat–hız ayrımı ile ortalama sürat ve ortalama hız hesapları 9.2.6'ya önden giriş; 9.2.6 matematiksel işleme izin veriyor. Dik iki yer değiştirmenin Pisagor ile toplanması 9.2.4 sınırında (trigonometri yok).",
+     "program_disi": "Önemli bir sapma yok. Ortalama sürat problemleri (gidiş-dönüş) 9.2.6 kapsamına giriyor ama bu çıktıdan önce işlenmiş."
+    },
+    {
+     "paket": "fiz-h04",
+     "baslik": "Fizik 9 · Hafta 4 · Vektörlerde İşlemler",
+     "ciktilar": [
+      "FİZ.9.2.4",
+      "FİZ.9.2.3"
+     ],
+     "durum": "kısmen",
+     "gerekce": "Uç uca ekleme, paralelkenar ve dik kartezyen bileşenlere ayırma FİZ.9.2.4'ü karşılıyor.",
+     "program_disi": "Program 9.2.4 için 'Trigonometrik hesaplamalardan kaçınılır' diyor. Paket 'trigonometri kullanmayacağız' dese de 30-60-90 ve 45-45-90 özel üçgenleriyle açılı vektörlerin bileşenlerini hesaplıyor (20 N, 30°). 60°, 90° ve 120° açıda bileşke hesaplıyor ve R² = a² ± 2ab + b² üzerinden kosinüs teoremine yaklaşıyor. Bunlar fiilen trigonometrik hesap; programda trigonometrik bileşen hesabı farkındalığı FİZ.11.1.3'te geçiyor. Vektör çıkarma ve Δv⃗ hesabı açıkça bir çıktı değil (9.2.3'teki zıt vektörden türetilebilir; Ü2 zenginleştirmesindeki 'gerçek sayıyla çarpılmış vektörlerin toplanması'na yakın). Üç ve daha fazla vektörde en küçük bileşke fen lisesi derinliği."
+    },
+    {
+     "paket": "fiz-h05",
+     "baslik": "Fizik 9 · Hafta 5 · Kuvvet ve Doğadaki Temel Kuvvetler",
+     "ciktilar": [
+      "FİZ.9.2.5",
+      "FİZ.9.2.4"
+     ],
+     "durum": "kısmen",
+     "gerekce": "Dört temel kuvvetin özelliklerinin karşılaştırılması FİZ.9.2.5'i karşılıyor. Net kuvvetin vektörel toplamı 9.2.4'ün kuvvete uygulanması. Kuvvetin birimi ve dinamometre ortaokul fen bilimlerinden tekrar; 9.2.5 uygulamasında 'kuvvetin harekete etkilerini hatırlatma' olarak geçiyor.",
+     "program_disi": "Denge (ΣF=0, ΣFx=0 ve ΣFy=0) ve 'net kuvvet sıfırsa hareket durumu değişmez' yorumu, bileşke kuvvet ile hareket ilişkisi olarak FİZ.11.1.4'e giriyor; denge kavramı ayrıca FİZ.12.1.2'de var. İki iple asılı tabela gibi açılı denge problemleri 30-60-90 üçgeniyle trigonometrik hesap gerektiriyor; 9.2.4'teki trigonometri yasağına takılıyor. 'Temas kuvvetleri ve alan kuvvetleri' sınıflaması ve normal kuvvet programda bulunamadı. Temel kuvvetlerin sayısal ölçek karşılaştırması (proton itmesi ~230 N ile kütle çekimi) program sınırına yakın; program 'matematiksel model kullanmadan' karşılaştırma istiyor, paket sayıları yalnız veri olarak veriyor."
+    },
+    {
+     "paket": "fiz-h06",
+     "baslik": "Fizik 9 · Hafta 6 · Newton'un Hareket Yasaları",
+     "ciktilar": [
+      "FİZ.11.1.4",
+      "FİZ.11.1.5",
+      "FİZ.10.1.2"
+     ],
+     "durum": "üst sınıf",
+     "gerekce": "Konu metinden doğrulandı. Eylemsizlik, F=m·a ve etki-tepki FİZ.11.1.4'te (Newton'ın Hareket Yasaları ile ilgili tümevarımsal akıl yürütebilme), serbest cisim diyagramı FİZ.11.1.5'te. Pakette ivme ilk kez a=Δv/Δt ile hesaplatılıyor; bu FİZ.10.1.2'ye (ivme ve hız değişimi) karşılık geliyor. 9.2.6 ivmeyi yalnız kavram olarak alıyor ve 'ivmeli hareket ile ilgili matematiksel işlemlerden kaçınılır' diyor. 9. sınıf programında Newton yasaları geçmiyor.",
+     "program_disi": "Sürtünme kuvvetinin veri olarak verildiği problemler (80 N sürtünmeli koli) FİZ.11.1.6–7'ye dokunuyor. Asansörde görünür ağırlık ve 60° açılı iple çekilen kızak (trigonometrik bileşen ve normal kuvvet) 11. sınıf düzeyinde. Kütle–ağırlık ayrımı ve g'nin yere göre değişimi 9. sınıf programında ayrı çıktı olarak bulunamadı; 11. sınıf 'temel kabuller'inde ağırlığın bilindiği varsayılıyor. Sıra sorunu: paket, hızın tanımlandığı H7'den önce ivmeyi işliyor."
+    },
+    {
+     "paket": "fiz-h07",
+     "baslik": "Fizik 9 · Hafta 7 · Hareket: konum, yer değiştirme, hız, sürat",
+     "ciktilar": [
+      "FİZ.9.2.6",
+      "FİZ.10.1.1"
+     ],
+     "durum": "kısmen",
+     "gerekce": "Referans noktası, konum, alınan yol, yer değiştirme, ortalama ve anlık sürat ile hız FİZ.9.2.6'nın kavram listesini karşılıyor ve programda.",
+     "program_disi": "9.2.6 açıkça 'Hareketin temel kavramlarına yönelik grafiklerden … kaçınılır' diyor. Paketin merkezindeki konum-zaman grafiği (eğim = hız, kiriş/teğet ile anlık hız, grafikten hareket öyküsü) ve iki aracın karşılaşma problemleri FİZ.10.1.1'de (sabit hızlı hareketin grafiklerle matematiksel modeli; karşılaştırma 10.1 zenginleştirmesinde). Kalkan arabanın eğri x-t grafiği nitel ivme yorumu taşıyor (FİZ.10.1.3'e yakın). Programın 9.2.6 için önerdiği trafik bağlamı (sürat cezaları, yeşil dalga, drama senaryosu, sürat sınırı ile can güvenliği) kısmen var (ortalama hız denetimi); drama ve yeşil dalga yok."
+    },
+    {
+     "paket": "fiz-h08",
+     "baslik": "Fizik 9 · Hafta 8 · Düzgün doğrusal ve ivmeli hareket",
+     "ciktilar": [
+      "FİZ.10.1.1",
+      "FİZ.10.1.2",
+      "FİZ.10.1.3",
+      "FİZ.11.1.2"
+     ],
+     "durum": "üst sınıf",
+     "gerekce": "Konu metinden doğrulandı. Sabit hızlı hareketin denklemi ve grafiği FİZ.10.1.1'de, ivme ile hız değişimi FİZ.10.1.2'de, v-t grafiğinde eğim = ivme, alan = yer değiştirme ve x-t ↔ v-t dönüşümü FİZ.10.1.3'te. 9.2.6 bu konuda 'grafiklerden ve ivmeli hareket ile ilgili matematiksel işlemlerden kaçınılır' diyor.",
+     "program_disi": "Yukarı atılan topun v-t grafiği ve tepe noktası (g = 10 m/s²) FİZ.11.1.1–11.1.2'de (serbest düşme). Program 'düşey atış hareketi' adlandırmasından kaçınılmasını istiyor; paket 'yukarı atış' diyor. Durma mesafesinde frenleme ivmesi verilen değer olarak kullanılıyor. Δx = v₀t + ½at² fen lisesi kutusunda geçiyor (10. sınıf modeli)."
+    },
+    {
+     "paket": "fiz-ad1",
+     "baslik": "Fizik 9 · Ara Değerlendirme 1 (H1–4)",
+     "ciktilar": [
+      "FİZ.9.1.1",
+      "FİZ.9.1.2",
+      "FİZ.9.1.4",
+      "FİZ.9.2.1",
+      "FİZ.9.2.2",
+      "FİZ.9.2.3",
+      "FİZ.9.2.4",
+      "FİZ.9.2.6"
+     ],
+     "durum": "kısmen",
+     "gerekce": "H1–H4 kapsamını ölçüyor: alt dal eşleştirme (mikrodalga fırın), fizik/kariyer, SI temel büyüklük ve birim, skaler/vektörel ayrımı, eşit ve zıt vektör, aynı doğrultuda 2a⃗−½b⃗, ızgarada vektör toplama, Δv⃗ hata bulma, ortalama sürat/hız (9.2.6, tablodan), drone ile göreli hız (dik vektör toplamı, 6-8-10). Deney tasarlama soruları (değişken kontrolü) programın genel fen becerileriyle uyumlu.",
+     "program_disi": "Anlamlı basamak ile yoğunluk hata bulma sorusu ve sensörde yanlış çevre değeri (sistematik hata) sorusu fizik programında bulunamadı (H2'nin program dışı kısmı). Birim çevirme (mm yağış → litre, ışık hızı tahmini deneyi) programda ayrı çıktı değil. Vektör çıkarma ve Δv⃗ açıkça çıktıda yok (bkz. H4)."
+    }
+   ],
+   "karsilanmayan_ciktilar": [
+    "FİZ.9.2.7",
+    "FİZ.9.3.1",
+    "FİZ.9.3.2",
+    "FİZ.9.3.3",
+    "FİZ.9.3.4",
+    "FİZ.9.3.5",
+    "FİZ.9.3.6",
+    "FİZ.9.3.7",
+    "FİZ.9.4.1",
+    "FİZ.9.4.2",
+    "FİZ.9.4.3",
+    "FİZ.9.4.4",
+    "FİZ.9.4.5",
+    "FİZ.9.4.6"
+   ],
+   "plan": [
+    {
+     "hafta": 9,
+     "tema": 2,
+     "konu": "Hareket türleri: öteleme, dönme, titreşim",
+     "ciktilar": [
+      "FİZ.9.2.7"
+     ],
+     "not": "Hiç karşılanmamış Ü2 çıktısı. Matematiksel modelden kaçınılır; birden fazla hareket türünü aynı anda yapan cisimler (tekerlek, salıncak, rüzgâr gülü); sınıflandırma etkileşimi. Eski yol haritasındaki H9 'Sürtünme' (FİZ.11.1.6–7) yerine."
+    },
+    {
+     "hafta": 10,
+     "tema": 2,
+     "konu": "Hareketin temel kavramları: program sınırında yeniden (grafiksiz)",
+     "ciktilar": [
+      "FİZ.9.2.6"
+     ],
+     "not": "H7'nin programda kalan çekirdeği yeniden ve grafiksiz işlenir: kavramları görsellerden tümevarımla tanımlama, sürat sınırları/sürat cezası, trafikte yeşil dalga ve yakıt tasarrufu, ivmenin yalnız kavram olarak tanımı (ivmeli hesap yok). Fen lisesi zorunlu (*) uygulamaları: üçten fazla kavram içeren drama senaryosu; sürat göstergesini hız göstergesine dönüştüren teknolojik model önerisi."
+    },
+    {
+     "hafta": 11,
+     "tema": 2,
+     "konu": "Kuvvet ve vektör pekiştirme: trigonometrisiz bileşke ve temel kuvvetler",
+     "ciktilar": [
+      "FİZ.9.2.4",
+      "FİZ.9.2.5"
+     ],
+     "not": "H4–H5'teki trigonometrik kısımları dengelemek için kareli düzlemde, dik kartezyen bileşenlerle bileşke bulma (gerçek sayıyla çarpılmış vektörlerin toplanması, zenginleştirme). Dört temel kuvvetin benzerlik ve farkları matematiksel modelsiz çıkış kartlarıyla."
+    },
+    {
+     "hafta": 12,
+     "tema": 2,
+     "konu": "Ünite 2 sentezi: nicelikler, vektörler, kuvvet, hareket",
+     "ciktilar": [
+      "FİZ.9.2.1",
+      "FİZ.9.2.2",
+      "FİZ.9.2.3",
+      "FİZ.9.2.4",
+      "FİZ.9.2.5",
+      "FİZ.9.2.6",
+      "FİZ.9.2.7"
+     ],
+     "not": "Ünite sonu bütünleştirme ve Ü3'e köprü (yoğunluk, katı/sıvı özellikleri temel kabulleri). H6/H8 içeriği burada sınav konusu yapılmaz; isteğe bağlı 'üst sınıf önizleme' kutusunda kalır."
+    },
+    {
+     "hafta": 13,
+     "tema": 3,
+     "konu": "Basınç: basıncı etkileyen etmenler ve matematiksel model",
+     "ciktilar": [
+      "FİZ.9.3.1"
+     ],
+     "not": "Topuklu/düz ayakkabı, kar ayakkabısı gibi günlük örnekler; kuvvet ve yüzey alanı verisinden P=F/A modeline ulaşma; yorum değişken ilişkileriyle sınırlı."
+    },
+    {
+     "hafta": 14,
+     "tema": 3,
+     "konu": "Durgun sıvılarda basınç",
+     "ciktilar": [
+      "FİZ.9.3.2"
+     ],
+     "not": "Derinlik ve yoğunluk; deney verisinden P = h·d·g modeli. Serbest dalış rekoru, vurgun, su altı sporlarında güvenlik bağlamı. Kabın yan yüzeyine etki eden kuvvet hesabından kaçınılır."
+    },
+    {
+     "hafta": 15,
+     "tema": 3,
+     "konu": "Durgun sıvı basıncı: veri ve çıkarım atölyesi",
+     "ciktilar": [
+      "FİZ.9.3.2"
+     ],
+     "not": "Farklı sıvılar, farklı derinlikler, baraj duvarı; açık uçlu çıkarım soruları. Pascal ilkesi ve bileşik kaplar programda adıyla geçmiyor; yalnız fen lisesi derinliği olarak ve etiketle eklenebilir."
+    },
+    {
+     "hafta": 16,
+     "tema": 3,
+     "konu": "Sıvı basıncının günlük hayatta kullanımı: su cenderesi, hidrolik sistemler",
+     "ciktilar": [
+      "FİZ.9.3.3"
+     ],
+     "not": "Sorgulama döngüsü: merak edilen soru → bilgi toplama → güvenilirlik denetimi → çıkarım. Zenginleştirme: şırınga ve serum hortumuyla STEM hidrolik sistem tasarımı."
+    },
+    {
+     "hafta": 17,
+     "tema": 3,
+     "konu": "Açık hava basıncı ve Torricelli deneyi",
+     "ciktilar": [
+      "FİZ.9.3.4"
+     ],
+     "not": "Sıvı basıncından hipotez kurma, cıva sütunu ile denge, atm birimi ve temel birimler, yükseklikle değişim, alçak/yüksek basınç ve rüzgâr (coğrafya ve yenilenebilir enerji bağlantısı)."
+    },
+    {
+     "hafta": 18,
+     "tema": 3,
+     "konu": "Kaldırma kuvvetini etkileyen değişkenler: deney tasarımı",
+     "ciktilar": [
+      "FİZ.9.3.5"
+     ],
+     "not": "Arşimet ve Kral Hiero'nun tacı öyküsü; batan hacim, sıvı yoğunluğu ve cisim kütlesi değişkenleri; sanal deney ve araştırma raporu."
+    },
+    {
+     "hafta": 19,
+     "tema": 3,
+     "konu": "Kaldırma kuvveti ve sıvı basıncı ilişkisi (Arşimet İlkesi)",
+     "ciktilar": [
+      "FİZ.9.3.6"
+     ],
+     "not": "Fk = V·d·g modeline deney verisinden ulaşma (orantısal ilişkilerle sınırlı); sıvı basıncı modeliyle karşılaştırma; gemi, denizaltı, plastik adalar bağlamı. Fen lisesi zorunlu (*): balıkların hava kesesi ve bu ilkeyle çalışan aygıt tasarımı."
+    },
+    {
+     "hafta": 20,
+     "tema": 3,
+     "konu": "Yüzme, batma ve askıda kalma: kaldırma kuvveti uygulamaları",
+     "ciktilar": [
+      "FİZ.9.3.5",
+      "FİZ.9.3.6"
+     ],
+     "not": "Pekiştirme haftası: yüzen bardağa madenî para ekleme (destekleme etkinliği), yoğunluk karşılaştırma, çok adımlı problemler. Yalnız sıvılarda kaldırma kuvveti."
+    },
+    {
+     "hafta": 21,
+     "tema": 3,
+     "konu": "Akışkanın sürati ve basıncı: Bernoulli İlkesi",
+     "ciktilar": [
+      "FİZ.9.3.7"
+     ],
+     "not": "Hortum ucu, saç kurutma makinesiyle top, çatı uçması, sprey, yelkenli. Kavramsal genelleme; matematiksel modelden kaçınılır; uçuşta yalnız Bernoulli'nin etkili olmadığı vurgulanır. Fen lisesi zorunlu (*): motorsuz model uçak ve menzil yarışması."
+    },
+    {
+     "hafta": 22,
+     "tema": 3,
+     "konu": "Ünite 3 sentezi: akışkanlar",
+     "ciktilar": [
+      "FİZ.9.3.1",
+      "FİZ.9.3.2",
+      "FİZ.9.3.3",
+      "FİZ.9.3.4",
+      "FİZ.9.3.5",
+      "FİZ.9.3.6",
+      "FİZ.9.3.7"
+     ],
+     "not": "Bütünleştirme, Bernoulli zihin haritası performans görevi ve Ü4'e köprü."
+    },
+    {
+     "hafta": 23,
+     "tema": 4,
+     "konu": "İç enerji, ısı ve sıcaklık",
+     "ciktilar": [
+      "FİZ.9.4.1"
+     ],
+     "not": "'Sıcaklık ile ısı aynı şey' kavram yanılgısı (programın Bölüm 1.2.4'ünde de anılıyor); sınıflama tabloları ve Sokratik sorgulama."
+    },
+    {
+     "hafta": 24,
+     "tema": 4,
+     "konu": "Isı, öz ısı, ısı sığası: Q = m·c·ΔT modeline deneyle ulaşma",
+     "ciktilar": [
+      "FİZ.9.4.2"
+     ],
+     "not": "Kelvin, Celsius ve Fahrenheit ölçekleri nitel (dönüşüm hesabı yok). Özdeş ısıtıcıyla farklı kütleli su deneyi (sanal)."
+    },
+    {
+     "hafta": 25,
+     "tema": 4,
+     "konu": "Isı ve sıcaklık değişimi hesapları: modeli genelleme",
+     "ciktilar": [
+      "FİZ.9.4.2"
+     ],
+     "not": "Farklı kütle, madde ve sıcaklık değişimleri; ısı sığası = m·c; çok adımlı hesaplar."
+    },
+    {
+     "hafta": 26,
+     "tema": 4,
+     "konu": "Hâl değişimi ve alınan/verilen ısı",
+     "ciktilar": [
+      "FİZ.9.4.3"
+     ],
+     "not": "Buzulların erimesi bağlamı; kütle ve madde cinsinin etkisi; Q = m·L modeli. Basınç ve saflığın etkisi nitel tartışma."
+    },
+    {
+     "hafta": 27,
+     "tema": 4,
+     "konu": "Sıcaklık–ısı grafiği: hâl değişimini grafikle okuma",
+     "ciktilar": [
+      "FİZ.9.4.3"
+     ],
+     "not": "Grafik çizme ve grafikten hesap (9.4.3 uygulaması bunu açıkça istiyor; Ü2'deki grafik yasağı burada yok)."
+    },
+    {
+     "hafta": 28,
+     "tema": 4,
+     "konu": "Isıl denge",
+     "ciktilar": [
+      "FİZ.9.4.4"
+     ],
+     "not": "Sıcak su–oda sıcaklığı gözlemi; kütle, cins ve ilk sıcaklık değişkenleriyle sanal deney; son sıcaklık çıkarımı; kısa rapor."
+    },
+    {
+     "hafta": 29,
+     "tema": 4,
+     "konu": "Isı aktarım yolları: iletim, konveksiyon, ışıma",
+     "ciktilar": [
+      "FİZ.9.4.5"
+     ],
+     "not": "Programın soru listesi (soba yanan oda, metal ve tahta bank, havası boşaltılmış oda); maddesel/akışkan/maddesel olmayan ortam nitelikleri; sera etkisi ve ışıma."
+    },
+    {
+     "hafta": 30,
+     "tema": 4,
+     "konu": "Katılarda ısı iletim hızı ve ısı yalıtımı",
+     "ciktilar": [
+      "FİZ.9.4.6"
+     ],
+     "not": "Tahta ve metal kaşık, ısı iletim maşası, bina yalıtımı, iletim katsayısı tablosu; enerji tasarrufu ve sürdürülebilirlik."
+    },
+    {
+     "hafta": 31,
+     "tema": 4,
+     "konu": "Isı yalıtımı ve ısıtma teknolojileri: STEM proje haftası",
+     "ciktilar": [
+      "FİZ.9.4.5",
+      "FİZ.9.4.6"
+     ],
+     "not": "Fen lisesi zorunlu (*): pasif ısıtma sistemleri ve ısı pompaları araştırma raporu; 'ısının yayılma yolları' ile ilgili STEM ürün/model (örn. termos)."
+    },
+    {
+     "hafta": 32,
+     "tema": 4,
+     "konu": "Ünite 4 sentezi: enerji",
+     "ciktilar": [
+      "FİZ.9.4.1",
+      "FİZ.9.4.2",
+      "FİZ.9.4.3",
+      "FİZ.9.4.4",
+      "FİZ.9.4.5",
+      "FİZ.9.4.6"
+     ],
+     "not": "Bütünleştirme; ısı–sıcaklık kavramlarının haberlerde doğru/yanlış kullanımı (zenginleştirme)."
+    },
+    {
+     "hafta": 33,
+     "tema": null,
+     "konu": "Okul temelli planlama 1: Ünite 1 tamamlama, bilim insanları ve kurumlar",
+     "ciktilar": [
+      "FİZ.9.1.3",
+      "FİZ.9.1.4"
+     ],
+     "not": "Program 4 saat okul temelli planlama ayırıyor. Ü1 bir haftaya sıkıştığı için burada tamamlanır. Fen lisesi zorunlu (*): bilim insanları kitapçığı; yapay zekâ, nanoteknoloji ve mikroelektronikte fizik bilgi görseli. İbnülheysem, Hazini, Cezeri; ASELSAN, MTA, TENMAK, TUA, TÜBİTAK, CERN, ESA, NASA (programın sınırladığı kurumlar)."
+    },
+    {
+     "hafta": 34,
+     "tema": null,
+     "konu": "Okul temelli planlama 2: kariyer yol haritası ve proje sunumu",
+     "ciktilar": [
+      "FİZ.9.1.4"
+     ],
+     "not": "Fizikle ilgili bir meslek için kariyer odaklı yol haritası (Ü1 performans görevi). Yılın STEM ürünlerinin (hidrolik, model uçak, termos) sunumu."
+    },
+    {
+     "hafta": 35,
+     "tema": null,
+     "konu": "Yıl sonu genel tekrar 1: Ünite 1–2",
+     "ciktilar": [
+      "FİZ.9.1.1",
+      "FİZ.9.1.2",
+      "FİZ.9.2.1",
+      "FİZ.9.2.2",
+      "FİZ.9.2.3",
+      "FİZ.9.2.4",
+      "FİZ.9.2.5",
+      "FİZ.9.2.6",
+      "FİZ.9.2.7"
+     ],
+     "not": "Aralıklı tekrar; yanlış haritasına göre yönlendirme. H6 ve H8 içeriği sınav dışı kalır."
+    },
+    {
+     "hafta": 36,
+     "tema": null,
+     "konu": "Yıl sonu genel tekrar 2: Ünite 3–4",
+     "ciktilar": [
+      "FİZ.9.3.1",
+      "FİZ.9.3.2",
+      "FİZ.9.3.4",
+      "FİZ.9.3.6",
+      "FİZ.9.3.7",
+      "FİZ.9.4.2",
+      "FİZ.9.4.3",
+      "FİZ.9.4.4",
+      "FİZ.9.4.5"
+     ],
+     "not": "Hesap ağırlıklı çıktılar ve deney yorumu."
+    }
+   ],
+   "yayimlanmis_paketler_icin_oneri": [
+    {
+     "paket": "fiz-h01",
+     "oneri": "Bırak. Alt dal listesine programdaki sınırlamayı (mekanik … yüksek enerji ve plazma fiziği) gösteren bir not eklenebilir; 'Dalgalar ve akustik' 'fen lisesi derinliği' diye etiketlenmeli. Eksik kalan 9.1.3 ve 9.1.4 sorgulaması okul temelli planlama haftalarında (H33–H34) tamamlanır."
+    },
+    {
+     "paket": "fiz-h02",
+     "oneri": "Bırak; meta verisi Ünite 1'den Ünite 2'ye (FİZ.9.2.1) taşınmalı. Ölçüm hatası, anlamlı basamak, katlar-askatlar ve boyut analizi 'fen lisesi derinliği (program dışı)' diye etiketlenmeli. ad2 ve yıl sonu değerlendirmesinde bu kısımlar puanlanmamalı."
+    },
+    {
+     "paket": "fiz-h03",
+     "oneri": "Bırak (programda). 9.2.6'ya önden girdiği not edilebilir."
+    },
+    {
+     "paket": "fiz-h04",
+     "oneri": "Bırak. Özel açılarla (30°, 60°, 120°) bileşen ve bileşke hesapları 'fen lisesi derinliği / 11. sınıfa önizleme (trigonometri; program 9.2.4'te trigonometrik hesaptan kaçınılmasını istiyor)' diye etiketlenmeli. Programdaki çekirdek (kareli düzlem, dik kartezyen bileşen) H11'de trigonometrisiz yeniden pekiştirilir."
+    },
+    {
+     "paket": "fiz-h05",
+     "oneri": "Bırak. Denge bölümü 'üst sınıf önizleme (FİZ.11.1.4; denge FİZ.12.1.2)', açılı ip/tabela problemi 'fen lisesi derinliği (trigonometri)' diye etiketlenmeli. 9.2.5 çekirdeği programda."
+    },
+    {
+     "paket": "fiz-h06",
+     "oneri": "Yayından kaldırma, ama 'Üst sınıf önizleme: FİZ.11.1.4–11.1.5 (11. sınıf)' diye açıkça etiketle. 9. sınıf ara değerlendirmelerinde puanlanmaz. 11. sınıfta Newton yasaları işlenirken yeniden kullanılabilir. 9. sınıfta tekrar edilmesin. Eski yol haritasındaki H9 'Sürtünme' (FİZ.11.1.6–7) üretilmesin."
+    },
+    {
+     "paket": "fiz-h07",
+     "oneri": "Bırak. Konum-zaman grafiği bölümleri ve karşılaşma problemleri 'üst sınıf önizleme (FİZ.10.1.1)' diye etiketlenmeli. 9.2.6'nın programdaki çekirdeği H10'da grafiksiz ve trafik/yeşil dalga bağlamıyla yeniden işlenir."
+    },
+    {
+     "paket": "fiz-h08",
+     "oneri": "Bırak ama 'Üst sınıf önizleme: FİZ.10.1.1–10.1.3 (10. sınıf); yukarı atış örneği FİZ.11.1.2' diye etiketle; puanlanan değerlendirmelere girmesin. 'Yukarı atış' ifadesi, programın 'düşey atış' adlandırmasından kaçınma uyarısı da dikkate alınarak gözden geçirilebilir. 9. sınıfta tekrar edilmez."
+    },
+    {
+     "paket": "fiz-ad1",
+     "oneri": "Bırak. Anlamlı basamak ve sistematik hata sorularını 'program dışı / fen lisesi derinliği' diye işaretle; bundan sonraki 'yeniden çalış' haritalarında bu sorular ünite başarısına sayılmasın."
+    }
+   ],
+   "belirsizlikler": [
+    "Haftalık ders saati programda yazmıyor. 2 saat, 9. sınıf toplamı 72 saatin 36 haftaya bölünmesiyle hesaplandı. Fen liselerine özgü haftalık ders çizelgesi bu kaynakta yok; fen lisesinde 9. sınıf fiziğin saati farklıysa plan ölçeklenmeli.",
+    "yillik_ders_saati şemaya uyularak tema saatleri toplamı (68) olarak yazıldı. Programın 9. sınıf TOPLAM'ı 72; aradaki 4 saat 'Okul temelli planlama' (zümrenin belirlediği proje, gezi, araştırma vb.). Planda H33–H34 buna ayrıldı.",
+    "Bölüm 1.5'teki program yapısı örnek sayfasında Ü2 zenginleştirmesi '*Bileşke vektör hesaplanırken gerçek sayı ile çarpılmış vektörlerin toplanmasına…' biçiminde yıldızlı. Ünite 2'nin kendi sayfasında aynı madde yıldızsız. Zorunlu sayılıp sayılmadığı belirsiz; ünite sayfası esas alındı (yıldızsız).",
+    "Anahtar kavramlar programda ünite düzeyinde veriliyor. Çıktılara dağıtım bu çalışmada yapıldı; Ünite 1 ('fizik bilimi, bilimsel araştırma merkezi') ve Ünite 3 ('basınç, kaldırma kuvveti') listeleri kısa.",
+    "Çıktı metinleri kelimesi kelimesine. Alt maddeler ('alt') kısaltılmış, tekrar eden özneler atılmış. 'Sınır/Kapsam' satırları alt madde değil; öğrenme-öğretme uygulamalarındaki sınırlamaların özeti.",
+    "FİZ.9.2.6 'Öğretmen hareketin temel kavramlarına ait matematiksel modelleri açıklar. Öğrenciler … matematiksel işlemler yapar' derken 'ivmeli hareket ile ilgili matematiksel işlemlerden kaçınılır' da diyor. a = Δv/Δt gibi tek adımlı bir ivme hesabının 9. sınıfta yapılıp yapılamayacağı yoruma açık. Bu çalışmada ivme hesabı 10. sınıfa (FİZ.10.1.2) bırakıldı.",
+    "Kütle–ağırlık ayrımı ve dinamometre ile kuvvet ölçme 9. sınıf fizik programında ayrı çıktı olarak bulunamadı. Ortaokul fen bilimleri programından bilindiği varsayılıyor; o program bu çalışmada incelenmedi.",
+    "Ölçüm hatası, anlamlı basamak, katlar-askatlar ve birim çevirme 9–12. sınıf fizik programının tamamında arandı, bulunamadı. Matematik veya kimya programında olup olmadığı bu çalışmada kontrol edilmedi; dersler arası eşlemede kontrol edilmeli.",
+    "Hafta numaraları ders yılı haftalarıyla birebir alındı; tatil ve sınav haftaları hesaba katılmadı. 28 haftada Ü3 ve Ü4'e 10'ar hafta verildi. Program oranı (18:18 saat) korunuyor ama her ikisi programın 9 haftalık payından birer hafta uzun: Ü1 ve Ü2'nin yayımlanmış haftaları programdan az sürdü ve kalan Ü2 içeriği 4 haftayı doldurmuyor.",
+    "Brifte not edilen ön kontrol (Newton yasaları ve sürtünme FİZ.11.1.4–7, sabit ivmeli hareket FİZ.10.1.3) metinden doğrulandı: 9. sınıf programında Newton yasaları, sürtünme ve ivmeli hareket grafikleri geçmiyor. 9.2.6 grafik ve ivmeli hareket hesabını açıkça dışarıda bırakıyor."
+   ]
+  },
+  "kim": {
+   "ders": "Kimya",
+   "kod_on_eki": "KİM",
+   "kaynak": "kimya-dersi.txt (kimya-dersi.pdf'ten pdftotext) — Ortaöğretim Kimya Dersi Öğretim Programı (9, 10, 11 ve 12. Sınıflar), Türkiye Yüzyılı Maarif Modeli, 2026 (kapakta '2O26'). 9. sınıf: tablo 1.3 ve '9. SINIF TEMALARI' bölümü (metin satır 330–345, 606–1942).",
+   "haftalik_ders_saati": 2,
+   "yillik_ders_saati": 72,
+   "fen_lisesi_notu": "Fen lisesine özgü ayrı ders saati ya da ek öğrenme çıktısı YOK (9. sınıf için tek tablo: 23 çıktı, 72 saat). Programın tek fen lisesi hükmü: farklılaştırma/zenginleştirme bölümünde '*' ile işaretlenen uygulamalar fen liselerinde zorunludur ve yıllık planda yer almalıdır (bölüm 1.2.5). 9. sınıfta 5 tane '*' uygulama var: (T1) atom modellerini kronolojik gösteren mobil uygulama/web simülasyonu projesi planı; (T1) kuantum atom modeli, Schrödinger denklemi ve orbital şekilleri ilişkisi üzerine bilgi görseli/animasyon; (T2) süperhidrofobik malzemelerde biyomimikri raporu; (T2) Newton tipi olan ve olmayan akışkanların viskozitesine ilişkin laboratuvar deneyleri; (T3) sanayi atıklarından metal nanoparçacık geri kazanımı projeleri. Ayrıca zenginleştirme uygulamaları fen lisesi öğrencileri için öğretmene kılavuzluk eder (zorunlu değil).",
+   "temalar": [
+    {
+     "no": 1,
+     "ad": "ETKİLEŞİM (bölümler: Kimya Hayattır; Atomdan Periyodik Tabloya)",
+     "ders_saati": 22,
+     "cikti_sayisi": 8,
+     "ciktilar": [
+      {
+       "kod": "KİM.9.1.1",
+       "metin": "Kimya biliminin günlük hayata katkısına ilişkin bilimsel çıkarım yapabilme",
+       "alt": [
+        "a) Evde kullanılan kimyasal ürünlerin niteliklerini gözlemleyebileceği ortamlar oluşturarak niteliklerdeki farklılıkları ortaya çıkarır.",
+        "b) Farklılıkları kimya bilimiyle ilişkilendirmek üzere topladığı verileri kaydeder.",
+        "c) Verileri yorumlayarak kimya biliminin günlük hayata katkısına ilişkin değerlendirme yapar."
+       ],
+       "anahtar_kavramlar": [
+        "kimya bilimi",
+        "kimyasal madde"
+       ]
+      },
+      {
+       "kod": "KİM.9.1.2",
+       "metin": "Farklı ortamlarda kimyasal maddelerin kullanımından kaynaklanan problemleri çözebilme",
+       "alt": [
+        "a) Problemleri yapılandırır.",
+        "b) Yapılandırdığı problemleri özetler.",
+        "c) Problemlerin çözümünü gözleme/mevcut bilgiye/veriye dayalı tahmin eder.",
+        "ç) Problemler hakkında kimyasal maddelerin kullanımı ve güvenlik konusu temelinde akıl yürütür.",
+        "d) Problemlerin çözümüne ilişkin değerlendirmede bulunur."
+       ],
+       "anahtar_kavramlar": [
+        "kimyasal madde"
+       ]
+      },
+      {
+       "kod": "KİM.9.1.3",
+       "metin": "Atom teorilerindeki varsayımları kullanarak bilimsel bilginin değişebilirliğine ilişkin bilimsel çıkarım yapabilme",
+       "alt": [
+        "a) Atom teorilerinin gelişim sürecinde atomun yapısına ilişkin niteliklerin farkını ortaya koyar.",
+        "b) Elektron, proton ve nötronun yükü, kütlesi ve keşif tarihlerine ilişkin hazır veri seti kullanır.",
+        "c) Atom ve atom altı parçacıklarla ilgili verileri inceleyerek bilimsel bilginin değişebilirliğini değerlendirir."
+       ],
+       "anahtar_kavramlar": [
+        "absorbsiyon",
+        "emisyon",
+        "orbital"
+       ]
+      },
+      {
+       "kod": "KİM.9.1.4",
+       "metin": "Atom orbitallerinin bağıl enerjilerine ilişkin bilimsel veriye dayalı tahminde bulunabilme",
+       "alt": [
+        "a) Verilere dayalı olarak bağıl enerjilere ilişkin önermeler oluşturur.",
+        "b) Veriye dayalı olan ve olmayan önermeleri karşılaştırır.",
+        "c) Bağıl enerji diyagramlarından elde ettiği verilerle geçersiz çıkarımları ayıklar.",
+        "ç) Geçerli tahminleri temelinde yargıya varır."
+       ],
+       "anahtar_kavramlar": [
+        "orbital"
+       ]
+      },
+      {
+       "kod": "KİM.9.1.5",
+       "metin": "Elektronların atom orbitallerine yerleşimine ilişkin tümevarımsal akıl yürütebilme",
+       "alt": [
+        "a) Elektronların atom orbitallerine yerleşimine ilişkin örüntü bulur.",
+        "b) Bilimsel ilkelere ulaşmak için örüntülerden genellemeler yapar."
+       ],
+       "anahtar_kavramlar": [
+        "Aufbau ilkesi",
+        "Pauli dışlama ilkesi",
+        "Hund kuralı",
+        "valans elektron",
+        "küresel simetri"
+       ]
+      },
+      {
+       "kod": "KİM.9.1.6",
+       "metin": "Elementlerin periyodik tablodaki yerlerine ilişkin tümevarımsal akıl yürütebilme",
+       "alt": [
+        "a) Elektron dizilimiyle periyodik tablodaki yer arasında bulduğu örüntüyü yeni örnekler üzerinde dener.",
+        "b) Periyodik tablodaki yeri belirlemede kullanılan kurallara ilişkin genelleme yapar."
+       ],
+       "anahtar_kavramlar": []
+      },
+      {
+       "kod": "KİM.9.1.7",
+       "metin": "İyon oluşumuna ilişkin tümevarımsal akıl yürütebilme",
+       "alt": [
+        "a) Atomların elektron dizilimiyle iyonların elektron dizilimi arasında örüntü bulur.",
+        "b) İyon oluşumuna ilişkin genelleme yapar."
+       ],
+       "anahtar_kavramlar": [
+        "izoelektronik",
+        "valans elektron"
+       ]
+      },
+      {
+       "kod": "KİM.9.1.8",
+       "metin": "Elementlerin periyodik özelliklerinin periyodik tablodaki değişimini çözümleyebilme",
+       "alt": [
+        "a) Periyodik özellikleri etkileyen etmenleri belirler.",
+        "b) Bu etmenler ile periyodik tablodaki değişimler arasındaki ilişkiyi belirler.",
+        "(İçerik çerçevesi: Periyodik Özellikler = Atom Yarıçapı, İyonlaşma Enerjisi ve Elektronegatiflik)"
+       ],
+       "anahtar_kavramlar": [
+        "atom yarıçapı",
+        "iyonlaşma enerjisi",
+        "elektronegatiflik",
+        "küresel simetri",
+        "izoelektronik"
+       ]
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "ad": "ÇEŞİTLİLİK (bölümler: Etkileşimler; Etkileşimden Maddeye)",
+     "ders_saati": 38,
+     "cikti_sayisi": 13,
+     "ciktilar": [
+      {
+       "kod": "KİM.9.2.1",
+       "metin": "Metalik bağın oluşumuna yönelik tümevarımsal akıl yürütebilme",
+       "alt": [
+        "a) Pozitif yüklü metal iyonları ile negatif yüklü elektron denizi arasında örüntü oluşturur.",
+        "b) Metalik bağın oluşumuna ilişkin genelleme yapar."
+       ],
+       "anahtar_kavramlar": [
+        "metalik bağ"
+       ]
+      },
+      {
+       "kod": "KİM.9.2.2",
+       "metin": "İyonik bağın oluşumunu bilimsel gözleme dayalı tahmin edebilme",
+       "alt": [
+        "a) Katyon-anyon elektrostatik etkileşim sürecine ilişkin gözlem temelinde önermeler oluşturur.",
+        "b) Gözleme dayalı olan ve olmayan önermeleri karşılaştırır.",
+        "c) Tahminlerini temellendirmek için gözlem verilerinden sonuç çıkarır.",
+        "ç) Gözlemlenmemiş durumlara ilişkin tahminde bulunur.",
+        "d) Tahminlerinin geçerliliğini sorgular."
+       ],
+       "anahtar_kavramlar": [
+        "iyonik bağ"
+       ]
+      },
+      {
+       "kod": "KİM.9.2.3",
+       "metin": "Kovalent bağ oluşumunu bilimsel gözleme dayalı tahmin edebilme",
+       "alt": [
+        "a) Ametal çekirdekleri ile ortak elektronlar arasındaki elektrostatik etkileşime ilişkin gözlem temelinde önermeler oluşturur.",
+        "b) Gözleme dayalı olan ve olmayan önermeleri karşılaştırır.",
+        "c) Tahminlerini temellendirmek için gözlem verilerinden sonuç çıkarır.",
+        "ç) Gözlemlenmemiş durumlara ilişkin tahminde bulunur.",
+        "d) Tahminlerinin geçerliliğini sorgular."
+       ],
+       "anahtar_kavramlar": [
+        "kovalent bağ",
+        "polar kovalent",
+        "apolar kovalent"
+       ]
+      },
+      {
+       "kod": "KİM.9.2.4",
+       "metin": "Moleküllerin Lewis nokta yapısına ilişkin çıkarımda bulunabilme",
+       "alt": [
+        "a) Lewis nokta yapısına ilişkin varsayımda bulunur.",
+        "b) Lewis yapısını kullanarak molekül yapısına ilişkin örüntüler oluşturur.",
+        "c) Örüntülerle farklı moleküllerin yapılarını karşılaştırır.",
+        "ç) Lewis yapısının oluşturulmasına ilişkin önermeler sunar.",
+        "d) Önermelerini farklı moleküllerin Lewis yapılarıyla değerlendirir."
+       ],
+       "anahtar_kavramlar": []
+      },
+      {
+       "kod": "KİM.9.2.5",
+       "metin": "Molekülleri polar ya da apolar olarak sınıflandırabilme",
+       "alt": [
+        "a) Polarlık ölçütleri (elektronegatiflik farkı, merkez atomdaki ortaklanmamış elektron çifti) oluşturur.",
+        "b) Elektronegatiflik farkı ve elektron çifti itmesiyle oluşan yapıları ayrıştırır.",
+        "c) Molekülleri dipol momentine göre gruplandırır.",
+        "ç) Molekülleri polar ya da apolar olarak adlandırır."
+       ],
+       "anahtar_kavramlar": [
+        "polar molekül",
+        "apolar molekül",
+        "dipol",
+        "dipol moment"
+       ]
+      },
+      {
+       "kod": "KİM.9.2.6",
+       "metin": "Bileşikleri adlandırma kurallarına ilişkin tümdengelimsel akıl yürütebilme",
+       "alt": [
+        "a) İyonik ve kovalent bağlı bileşikleri oluşturan atom veya iyonları belirler.",
+        "b) Atom/iyon adları ile bileşik adları arasında ilişki kurar.",
+        "c) Adlandırma kurallarına ilişkin genelleme yapar."
+       ],
+       "anahtar_kavramlar": []
+      },
+      {
+       "kod": "KİM.9.2.7",
+       "metin": "Moleküller arası etkileşimleri sınıflandırabilme",
+       "alt": [
+        "a) Sınıflandırma ölçütleri (atom, iyon, polar molekül, apolar molekül) belirler.",
+        "b) Ölçütlere göre etkileşimleri ayrıştırır.",
+        "c) Etkileşimleri gruplandırır.",
+        "ç) Grupları adlandırıp bilimsel karşılığıyla kıyaslar."
+       ],
+       "anahtar_kavramlar": [
+        "dipol-dipol etkileşimi",
+        "indüklenmiş dipol",
+        "London kuvveti",
+        "hidrojen bağı",
+        "van der Waals etkileşimi"
+       ]
+      },
+      {
+       "kod": "KİM.9.2.8",
+       "metin": "Etkileşimlerin katıların özellikleri üzerindeki etkilerine ilişkin bilimsel çıkarım yapabilme",
+       "alt": [
+        "a) Aynı/farklı etkileşimlere sahip katıların nitelik farkını ortaya koyar.",
+        "b) Gözlem verilerini veya hazır veri setini kullanır.",
+        "c) Çıkarımlarını bilim insanlarının çıkarımlarıyla karşılaştırır."
+       ],
+       "anahtar_kavramlar": [
+        "kristal katı",
+        "amorf katı",
+        "iyonik katı",
+        "metalik katı",
+        "moleküler katı"
+       ]
+      },
+      {
+       "kod": "KİM.9.2.9",
+       "metin": "Sıvıların buhar basıncını etkileyen faktörlere ilişkin hipotez oluşturabilme",
+       "alt": [
+        "a) Faktörleri belirlemek için sorular oluşturur.",
+        "b) Faktörlerin etkisini neden-sonuç ilişkisiyle belirtir.",
+        "c) Bağımlı, bağımsız ve kontrol değişkenlerini belirler.",
+        "ç) Değişkenler arası ilişki için denemeler yapar.",
+        "d) Önermelerini bilimsel kuramlarla destekler."
+       ],
+       "anahtar_kavramlar": [
+        "buhar basıncı"
+       ]
+      },
+      {
+       "kod": "KİM.9.2.10",
+       "metin": "Sıvıların kaynama sıcaklığını etkileyen faktörleri belirlemeye yönelik kanıt kullanabilme",
+       "alt": [
+        "a) Ölçütler (moleküller arası etkileşimin türü, açık hava basıncı) belirler.",
+        "b) Gözlem/hazır veri setinden seçtiği verileri düzenler.",
+        "c) İddialarını kanıtlara dayalı açıklar."
+       ],
+       "anahtar_kavramlar": [
+        "kaynama noktası",
+        "hidrojen bağı"
+       ]
+      },
+      {
+       "kod": "KİM.9.2.11",
+       "metin": "Sıvıların viskozitesini etkileyen faktörlere ilişkin bilimsel gözlem yapabilme",
+       "alt": [
+        "a) Viskoziteye ilişkin nitelik farkını ortaya koyar.",
+        "b) Nitelikler-viskozite ilişkisi için veri toplayıp kaydeder.",
+        "c) Benzer verilerden keşfettiği örüntüleri açıklar."
+       ],
+       "anahtar_kavramlar": [
+        "viskozite",
+        "akışkanlık"
+       ]
+      },
+      {
+       "kod": "KİM.9.2.12",
+       "metin": "Adezyon ve kohezyon kuvvetlerinin sıvıların özellikleri üzerindeki etkilerine ilişkin bilimsel çıkarım yapabilme",
+       "alt": [
+        "a) Aynı/farklı etkileşimlere sahip sıvıların özellik farklarını ortaya koyar.",
+        "b) Gözlem verilerini ve hazır veri setini kullanır.",
+        "c) Çıkarımlarını bilim insanlarının çıkarımlarıyla karşılaştırır."
+       ],
+       "anahtar_kavramlar": [
+        "adezyon kuvveti",
+        "kohezyon kuvveti",
+        "kılcallık (kapiler etki)",
+        "yüzey gerilimi"
+       ]
+      },
+      {
+       "kod": "KİM.9.2.13",
+       "metin": "Sıvıların yüzey gerilimini etkileyen faktörlere ilişkin bilimsel sorgulama yapabilme",
+       "alt": [
+        "a) Araştırılabilir sorular oluşturur.",
+        "b) Moleküller arası etkileşim teorileriyle önermeler sunar.",
+        "c) Planladığı araştırmayı uygular.",
+        "ç) Verileri yorumlar.",
+        "d) Sonuçları bilimsel bilgilerle karşılaştırır.",
+        "e) Yüzey geriliminden kaynaklanan günlük problemlerin çözümünü bilimsel bilgiyle ilişkilendirir."
+       ],
+       "anahtar_kavramlar": [
+        "yüzey gerilimi"
+       ]
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "ad": "SÜRDÜRÜLEBİLİRLİK (bölüm: Nanoparçacıklar ve Ekolojik Sürdürülebilirlik)",
+     "ders_saati": 8,
+     "cikti_sayisi": 2,
+     "ciktilar": [
+      {
+       "kod": "KİM.9.3.1",
+       "metin": "Evsel atıklardan metal nanoparçacık elde etmek üzere deney yapabilme",
+       "alt": [
+        "a) Evsel atıklarla gümüş ve bakır nanoparçacık elde etmek üzere deneyler planlar.",
+        "b) Farklı evsel atıklardan nanoparçacık eldesine ilişkin deney verilerini analiz eder."
+       ],
+       "anahtar_kavramlar": [
+        "metal nanoparçacık",
+        "atık önleme"
+       ]
+      },
+      {
+       "kod": "KİM.9.3.2",
+       "metin": "Metal, alaşım ve metal nanoparçacıkların ekosistemdeki etkilerine ilişkin problem çözebilme",
+       "alt": [
+        "a) Ekosistemdeki problemleri (sucul sistemde ve toprakta ağır metal birikimi, nanoparçacıkların sucul sistemden uzaklaştırılamaması vb.) belirler.",
+        "b) Problemlerin ekosisteme etkilerini özetler.",
+        "c) Çözüme yönelik veriye dayalı önermelerde bulunur.",
+        "ç) Önermelere ilişkin akıl yürütür.",
+        "d) Çözüme ilişkin değerlendirmelerde bulunur."
+       ],
+       "anahtar_kavramlar": [
+        "ağır metal",
+        "kimyasal ayak izi",
+        "ekolojik ayak izi",
+        "metal nanoparçacık"
+       ]
+      }
+     ]
+    }
+   ],
+   "paket_esleme": [
+    {
+     "paket": "kim-h01",
+     "baslik": "Kimya 9 · Hafta 1 · Kimya Hayattır",
+     "ciktilar": [
+      "KİM.9.1.1",
+      "KİM.9.1.2"
+     ],
+     "durum": "programda",
+     "gerekce": "Günlük hayatta kimya, alt disiplinler, kariyer, GHS piktogramları ve laboratuvar kuralları; T1 içerik çerçevesindeki 'Günlük Hayatta Kimya, Kimyasal Maddelerin Kullanımı ve Güvenlik, Kimyanın Alt Disiplinleri, Kimya Alanında Kariyer Olanakları' başlıklarıyla birebir örtüşüyor. KİM.9.1.2'nin problem çözme süreci (problemi yapılandırma → çözüm değerlendirme) yalnız kısa örneklerle (seyreltme, karışım tehlikesi) işlenmiş.",
+     "program_disi": "Ayrı konu bölümü yok. Rafineri simülatörü (ham petrolün ayrılması) ve Li-iyon pil örneği bağlam amaçlı; bunlar 9. sınıf programında geçmiyor. Programın önerdiği yerli örnekler (KTM, KBRN projesi, Aziz Sancar, Oktay Sinanoğlu, Türk-İslam âlimleri okuma parçası) pakette yok."
+    },
+    {
+     "paket": "kim-h02",
+     "baslik": "Kimya 9 · Hafta 2 · Atom Teorileri I",
+     "ciktilar": [
+      "KİM.9.1.3"
+     ],
+     "durum": "kısmen",
+     "gerekce": "Dalton–Thomson–Rutherford modelleri ve bilimin doğası KİM.9.1.3 a) ve c) ile uyumlu (uygulamada 'Dalton, Thomson ve Rutherford atom modellerini içeren elektronik içerik sunulur', 'keşif süreçleri'). Ancak içerik çerçevesi atom teorilerini 'Bohr Atom Teorisi, Modern Atom Teorisi' olarak sayıyor; modern teori dışındaki teoriler temel kabul (ön bilgi). Yani bir haftalık ayrıntı programın ağırlığından fazla.",
+     "program_disi": "3.1 Demokritos ve Aristo bölümü programda geçmiyor (bulunamadı). Katot ışınlarında e/m oranı, geri sekme oranından çekirdek boyutu kestirme ve Röntgen örneği programda bulunamadı (fen lisesi derinliği sayılabilir)."
+    },
+    {
+     "paket": "kim-h03",
+     "baslik": "Kimya 9 · Hafta 3 · Atom Teorileri II ve Atom Altı Parçacıklar",
+     "ciktilar": [
+      "KİM.9.1.3",
+      "KİM.9.1.7"
+     ],
+     "durum": "kısmen",
+     "gerekce": "Bohr modeli (emisyon/absorbsiyon programın anahtar kavramlarında), modern model ve Heisenberg belirsizlik ilkesi (uygulamada açıkça var), atom altı parçacıklar hazır veri seti (9.1.3 b) programda. İyon oluşumu ve izoelektronik 9.1.7'ye giriş. Atom/kütle numarası temel kabul (ön bilgi tekrarı).",
+     "program_disi": "İzotop ve ortalama atom kütlesi 9. sınıfta yok; üst sınıf: KİM.10.1.4 uygulamasında 'izotop atom, ortalama atom kütlesi ve atomik kütle biriminin sadece tanımları yapılır'. İzoton ve izobar kavramları programın hiçbir sınıfında bulunamadı. Allotrop (tuzak kutusu) üst sınıf: KİM.12.2.3 uygulamasında karbon allotropları. Klor ortalama atom kütlesi hesabı (fen lisesi örneği) → KİM.10.1.4 düzeyini de aşıyor (orada yalnız tanım)."
+    },
+    {
+     "paket": "kim-h04",
+     "baslik": "Kimya 9 · Hafta 4 · Orbitaller ve Elektron Dizilimi",
+     "ciktilar": [
+      "KİM.9.1.4",
+      "KİM.9.1.5",
+      "KİM.9.1.7"
+     ],
+     "durum": "programda",
+     "gerekce": "Orbital türleri, bağıl enerji sırası (n + l ve köşegen şema), Aufbau, Pauli, Hund, 1–36 dizilim, küresel simetri, valans elektron, iyon dizilimi: 9.1.4, 9.1.5 ve 9.1.7 a) ile örtüşüyor. 9.1.4 programda 'veriye dayalı tahmin' (önerme oluştur, geçersiz çıkarımı ayıkla) olarak isteniyor; pakette kural doğrudan veriliyor, beceri boyutu zayıf.",
+     "program_disi": "Cr/Cu istisnaları programda açıkça geçmiyor (küresel simetri–kararlılık ilişkisi geçiyor; fen lisesi derinliği). Orbital şekilleri zorunlu '*' zenginleştirmeyle (kuantum modeli, Schrödinger, orbital şekilleri) ilişkili. Hund kuralını mıknatısla ilişkilendiren örnek (manyetik özellik) programda bulunamadı."
+    },
+    {
+     "paket": "kim-h05",
+     "baslik": "Kimya 9 · Hafta 5 · Periyodik Tabloda Yer Bulma",
+     "ciktilar": [
+      "KİM.9.1.6"
+     ],
+     "durum": "programda",
+     "gerekce": "Periyot/grup, s-p-d-f blokları, 1–18 ve A/B numaralandırması, dizilimden yere ve yerden dizilime geçiş; uygulamadaki 'harf ve sayı (1A, 2B) ya da IUPAC numaraları', 'blok ile ilişkilendirme', 'd ve f blokları (lantanit ve aktinit)' ifadeleriyle örtüşüyor.",
+     "program_disi": "Ayrı konu yok. 3.6 Z > 36 yer bulma (Sn, Sr) programda açıkça istenmiyor (uygulama 'ilk 36 element' vurgusu yapıyor); pakette zaten 'fen lisesi derinliği' etiketli."
+    },
+    {
+     "paket": "kim-h06",
+     "baslik": "Kimya 9 · Hafta 6 · Periyodik Tablonun Gelişimi ve Düzeni",
+     "ciktilar": [
+      "KİM.9.1.6"
+     ],
+     "durum": "kısmen",
+     "gerekce": "Yalnız grup aileleri (alkali, toprak alkali, halojen, soy gaz) KİM.9.1.6 uygulamasındaki '1A, 2A, 3A, 7A ve 8A gruplarının özel adları ve genel özellikleri' ile örtüşüyor. Metal/ametal/yarı metal/soy gaz konumları ve özellikleri programda temel kabul (ön bilgi) olarak geçiyor, tekrar niteliğinde.",
+     "program_disi": "Paketin ana gövdesi programda bulunamadı: Döbereiner üçlüleri ve Newlands oktavları, Mendeleyev tablosu ve boşluk öngörüleri (eka-alüminyum, eka-silisyum), Moseley ve atom numarası, Kα frekansı hesabı, 3.6 yer değiştirme ve soy gaz tepkimeleri. Mendeleyev/Moseley adları programın hiçbir sınıfında geçmiyor."
+    },
+    {
+     "paket": "kim-h07",
+     "baslik": "Kimya 9 · Hafta 7 · Periyodik Özellikler I: Atom Yarıçapı ve İyonlaşma Enerjisi",
+     "ciktilar": [
+      "KİM.9.1.8",
+      "KİM.9.1.7"
+     ],
+     "durum": "programda",
+     "gerekce": "Atom yarıçapının periyot/grupta değişimi ve nedenleri, izoelektronik taneciklerde yarıçap (çekirdek yükü, e-e itmesi), 1. iyonlaşma enerjisi eğilimi, periyottaki düzensizlikler ve ardışık iyonlaşma enerjileri → kararlı iyon/valans elektron: KİM.9.1.8 uygulamasıyla birebir.",
+     "program_disi": "Ayrı konu yok. 'Perdeleme' ve 'etkin çekirdek yükü' terimleri programda geçmiyor (program 'enerji seviyeleri', 'proton-elektron sayısı', 'çekirdek yükü ve elektron-elektron itme' diyor). Program İE düzensizliğini 'küresel simetri' ile açıklatmak istiyor; pakette 'küresel simetri' ifadesi hiç geçmiyor (yarı dolu p³ kararlılığı ve p/s enerji farkıyla açıklanmış)."
+    },
+    {
+     "paket": "kim-h08",
+     "baslik": "Kimya 9 · Hafta 8 · Periyodik Özellikler II: Elektron İlgisi, Elektronegatiflik, Metalik Özellik",
+     "ciktilar": [
+      "KİM.9.1.8",
+      "KİM.9.2.5"
+     ],
+     "durum": "kısmen",
+     "gerekce": "Elektronegatiflik (Pauling ölçeği, periyot/grup eğilimi, yarıçapla ilişki) KİM.9.1.8 ile örtüşüyor; 3.3 elektronegatifliğin bağa etkisi KİM.9.1.8 uygulamasındaki 'polarlık, apolarlık için önemli kavram' vurgusuna ve KİM.9.2.5'e ön bakış.",
+     "program_disi": "Elektron ilgisi kavramı programın hiçbir sınıfında geçmiyor (doğrulandı: tire/satır kırılımları birleştirilerek arandı, 0 sonuç). Metalik/ametalik özelliğin periyodik eğilimi de geçmiyor; T1 içerik çerçevesi periyodik özellikleri yalnız 'Atom Yarıçapı, İyonlaşma Enerjisi ve Elektronegatiflik' olarak sayıyor (metal/ametal yalnız temel kabulde, ön bilgi olarak). 3.6 'iki enerjiyi birlikte kullanmak' (İE + elektron ilgisiyle aktarım enerjisi) program dışı."
+    },
+    {
+     "paket": "kim-ad1",
+     "baslik": "Kimya 9 · Ara Değerlendirme 1 (H1–4)",
+     "ciktilar": [
+      "KİM.9.1.1",
+      "KİM.9.1.2",
+      "KİM.9.1.3",
+      "KİM.9.1.4",
+      "KİM.9.1.5",
+      "KİM.9.1.7"
+     ],
+     "durum": "kısmen",
+     "gerekce": "15 soru H1–H4 kapsamında: etiket/piktogram, seyreltme güvenliği, atom modeli deney-sonuç akıl yürütmesi, enerji seviyeleri ve çizgi spektrumu, iyon tanecik sayıları, dizilim ve kutu diyagramı hata bulma. Büyük kısmı T1 çıktılarıyla uyumlu.",
+     "program_disi": "İyot izotopları (¹²⁷I/¹³¹I) sorusu üst sınıf (KİM.10.1.4, yalnız tanım). Katot ışını tüpü sorusu e/m ayrıntısına dayanıyor (programda bulunamadı). 'Yeni madde oluştu mu' sorusu kimyasal değişim kanıtları; 9. sınıfta yok, KİM.10.1.1'e yakın (ortaokul tekrarı da sayılabilir)."
+    }
+   ],
+   "karsilanmayan_ciktilar": [
+    "KİM.9.2.1",
+    "KİM.9.2.2",
+    "KİM.9.2.3",
+    "KİM.9.2.4",
+    "KİM.9.2.5",
+    "KİM.9.2.6",
+    "KİM.9.2.7",
+    "KİM.9.2.8",
+    "KİM.9.2.9",
+    "KİM.9.2.10",
+    "KİM.9.2.11",
+    "KİM.9.2.12",
+    "KİM.9.2.13",
+    "KİM.9.3.1",
+    "KİM.9.3.2"
+   ],
+   "plan": [
+    {
+     "hafta": 9,
+     "tema": 1,
+     "konu": "İyon oluşumu ve izoelektronik tanecikler: atom dizilimi → iyon dizilimi örüntüsü (ilk 20 element), hangi orbitalden elektron verilir/alınır",
+     "ciktilar": [
+      "KİM.9.1.7",
+      "KİM.9.1.5"
+     ],
+     "not": "9.1.7 şimdiye dek h03/h04/h07'ye dağınıktı; tümevarımsal (hazır veri setinden örüntü → genelleme) tek pakette toplanır. h06'nın programda olan kısmı (1A, 2A, 3A, 7A, 8A özel adları) kısa tekrar."
+    },
+    {
+     "hafta": 10,
+     "tema": 1,
+     "konu": "Periyodik özellikler programla hizalı sentez: yarıçap–iyonlaşma enerjisi–elektronegatiflik ilişkisi, küresel simetri ile İE düzensizliği, ardışık İE → kararlı iyon; veriye dayalı bağıl orbital enerjisi yargısı",
+     "ciktilar": [
+      "KİM.9.1.8",
+      "KİM.9.1.4"
+     ],
+     "not": "h08'deki program dışı kısmın (elektron ilgisi, metalik özellik) yerine programın üç özelliği bir arada. Elektronegatiflik Pauling değerleriyle (ilk 20 element), T2'deki polarlığa köprü. 9.1.4'ün 'veriye dayalı önerme → geçersiz çıkarımı ayıkla' becerisi ek etkinlikle."
+    },
+    {
+     "hafta": 11,
+     "tema": 1,
+     "konu": "Kimya Hayattır II: farklı ortamlarda (ev, laboratuvar, sanayi, tarım) kimyasal madde kullanımından doğan problemleri çözme; Tema 1 bütünleştirme",
+     "ciktilar": [
+      "KİM.9.1.2",
+      "KİM.9.1.1"
+     ],
+     "not": "Programın önerdiği örnekler: KBRN Tespit ve Teşhis Sistemi, KTM, Aziz Sancar ve Oktay Sinanoğlu (kariyer), Türk-İslam âlimleri okuma parçası, Çevre Bakanlığı düzenlemeleri. 9.1.1 performans görevi (haber yazısı/kamu spotu) önerisi. Tema 1 böylece 11 hafta = 22 saat."
+    },
+    {
+     "hafta": 12,
+     "tema": 2,
+     "konu": "Bağ oluşumuna giriş ve metalik bağ: iki atom arasında itme-çekme, net kuvvet; elektron denizi modeli, metalik bağ kuvveti",
+     "ciktilar": [
+      "KİM.9.2.1"
+     ],
+     "not": "Program kavram karikatürü ile yanılgı düzeltme öneriyor."
+    },
+    {
+     "hafta": 13,
+     "tema": 2,
+     "konu": "İyonik bağ: metal-ametal tepkimesi gözlemi, katyon-anyon elektrostatik etkileşimi, gözleme dayalı tahmin",
+     "ciktilar": [
+      "KİM.9.2.2"
+     ],
+     "not": "Deney videosu → önerme → gözleme dayalı olan/olmayan ayrımı; iyonlaşma enerjisiyle ilişki."
+    },
+    {
+     "hafta": 14,
+     "tema": 2,
+     "konu": "İyonik bileşiklerin formülleri: tek ve çok atomlu iyonlar (NH₄⁺, CO₃²⁻, NO₃⁻, PO₄³⁻, HCO₃⁻, CH₃COO⁻, SO₄²⁻, OH⁻)",
+     "ciktilar": [
+      "KİM.9.2.2"
+     ],
+     "not": "Programın verdiği çok atomlu iyon listesiyle sınırlı kalınmalı."
+    },
+    {
+     "hafta": 15,
+     "tema": 2,
+     "konu": "Kovalent bağ: iki ametal atomun yaklaşması, ortak elektron çifti, polar/apolar kovalent bağ",
+     "ciktilar": [
+      "KİM.9.2.3"
+     ],
+     "not": "Animasyon gözlemi → model çizimi → tahminin geçerliliğini sorgulama."
+    },
+    {
+     "hafta": 16,
+     "tema": 2,
+     "konu": "Lewis nokta yapıları: oktet ve dublet kuralı, merkez atomda ortaklanmamış elektron çifti, uzay-dolgu modelleri",
+     "ciktilar": [
+      "KİM.9.2.4"
+     ],
+     "not": "Oktet istisnaları programda geçmiyor; eklenirse 'fen lisesi derinliği' etiketi."
+    },
+    {
+     "hafta": 17,
+     "tema": 2,
+     "konu": "Molekül polarlığı: elektronegatiflik farkı, ortaklanmamış çift, dipol moment; polar/apolar sınıflandırma",
+     "ciktilar": [
+      "KİM.9.2.5"
+     ],
+     "not": "h08 3.3 ön bakışının devamı. VSEPR/molekül geometrisi adıyla verilmez (KİM.12.2.3 konusu)."
+    },
+    {
+     "hafta": 18,
+     "tema": 2,
+     "konu": "Bileşiklerin adlandırılması I: iyonik bileşikler (sabit değerlikli ve değişken değerlikli metaller: Cr, Mn, Cu, Pb, Sn, Fe, Co)",
+     "ciktilar": [
+      "KİM.9.2.6"
+     ],
+     "not": "Tümdengelimsel: adlardan kurala genelleme."
+    },
+    {
+     "hafta": 19,
+     "tema": 2,
+     "konu": "Bileşiklerin adlandırılması II: kovalent bileşikler, Latince ön ekler; iyonik-kovalent ad-formül eşleştirme",
+     "ciktilar": [
+      "KİM.9.2.6"
+     ],
+     "not": "Program tarsia yapboz öneriyor; etkileşimli eşleştirme oyunu. 'Etkileşimler' bölümü biter."
+    },
+    {
+     "hafta": 20,
+     "tema": 2,
+     "konu": "Moleküller arası etkileşimler I: iyon-dipol, dipol-dipol, iyon-indüklenmiş dipol, dipol-indüklenmiş dipol, London; sınıflandırma ölçütleri",
+     "ciktilar": [
+      "KİM.9.2.7"
+     ],
+     "not": "Gecko kertenkelesi ve ekrana yapışan toz bağlamı programdan."
+    },
+    {
+     "hafta": 21,
+     "tema": 2,
+     "konu": "Moleküller arası etkileşimler II: hidrojen bağı (F-H, O-H, N-H), van der Waals; DNA ikili sarmalı, biyomimikri",
+     "ciktilar": [
+      "KİM.9.2.7"
+     ],
+     "not": "Biyoloji ile disiplinler arası köprü."
+    },
+    {
+     "hafta": 22,
+     "tema": 2,
+     "konu": "Katılar I: kristal katı türleri (iyonik, metalik, moleküler) ve sertlik, erime noktası, iletkenlik",
+     "ciktilar": [
+      "KİM.9.2.8"
+     ],
+     "not": "Hazır veri setinden genelleme; çıkarımları bilim insanlarınınkiyle karşılaştırma."
+    },
+    {
+     "hafta": 23,
+     "tema": 2,
+     "konu": "Katılar II: amorf ve kristal katılar (cam, elmas, kar tanesi, kurşun kalem ucu); kristal silisyum ingot projesi",
+     "ciktilar": [
+      "KİM.9.2.8"
+     ],
+     "not": "Elmas/grafit karşılaştırması zenginleştirmede geçiyor; 'kovalent ağ katı' anahtar kavramlarda yok, adı geçerse 'fen lisesi derinliği'."
+    },
+    {
+     "hafta": 24,
+     "tema": 2,
+     "konu": "Sıvılar I: buhar basıncı ve denge buhar basıncı; değişkenler, hipotez, moleküller arası etkileşimle açıklama",
+     "ciktilar": [
+      "KİM.9.2.9"
+     ],
+     "not": "25 °C ve 1 atm'de hazır buhar basıncı verisi; sanal deney (değişken kontrolü)."
+    },
+    {
+     "hafta": 25,
+     "tema": 2,
+     "konu": "Sıvılar II: kaynama sıcaklığı; dış basınç ve etkileşim türü, hidrojen bağı sayısı, sıcaklık-buhar basıncı grafiği",
+     "ciktilar": [
+      "KİM.9.2.10"
+     ],
+     "not": "Suyun 100 °C'tan farklı sıcaklıkta kaynaması (yükseklik, düdüklü tencere) bağlamı."
+    },
+    {
+     "hafta": 26,
+     "tema": 2,
+     "konu": "Sıvılar III: viskozite; etkileşim kuvveti ve sıcaklığın akışkanlığa etkisi (su, etil alkol, propanol, glikol, gliserin)",
+     "ciktilar": [
+      "KİM.9.2.11"
+     ],
+     "not": "Programın performans görevi: viskozite deneyi tasarla, uygula, raporla. '*' zenginleştirme: Newton tipi olan/olmayan akışkanlar."
+    },
+    {
+     "hafta": 27,
+     "tema": 2,
+     "konu": "Sıvılar IV: adezyon ve kohezyon; kılcallık, içbükey/dışbükey menisküs, ıslatma/ıslatmama",
+     "ciktilar": [
+      "KİM.9.2.12"
+     ],
+     "not": "Suyun organizmalardaki rolüyle (biyoloji) ilişkilendirme."
+    },
+    {
+     "hafta": 28,
+     "tema": 2,
+     "konu": "Sıvılar V: yüzey gerilimi; araştırılabilir soru, önerme, sıcaklık ve çözünen madde etkisini dolaylı belirleme",
+     "ciktilar": [
+      "KİM.9.2.13"
+     ],
+     "not": "Bilimsel sorgulama döngüsü (a–ç)."
+    },
+    {
+     "hafta": 29,
+     "tema": 2,
+     "konu": "Sıvılar VI: yüzey gerilimi deneyinin raporlanması ve günlük hayat problemleri; süperhidrofobik/hidrofilik yüzeyler",
+     "ciktilar": [
+      "KİM.9.2.13",
+      "KİM.9.2.12"
+     ],
+     "not": "9.2.13 d–e; '*' zenginleştirme: süperhidrofobik malzemelerde biyomimikri."
+    },
+    {
+     "hafta": 30,
+     "tema": 2,
+     "konu": "Tema 2 bütünleştirme: bağdan maddeye; etkileşim türü → katı/sıvı özellikleri",
+     "ciktilar": [
+      "KİM.9.2.1",
+      "KİM.9.2.2",
+      "KİM.9.2.3",
+      "KİM.9.2.5",
+      "KİM.9.2.7",
+      "KİM.9.2.8",
+      "KİM.9.2.9",
+      "KİM.9.2.10",
+      "KİM.9.2.11",
+      "KİM.9.2.12",
+      "KİM.9.2.13"
+     ],
+     "not": "Tema 2 = 19 hafta (H12–H30) = 38 saat."
+    },
+    {
+     "hafta": 31,
+     "tema": 3,
+     "konu": "Nanoteknoloji ve nano boyut; sürdürülebilir kalkınma ve yeşil kimya; gümüş ve bakır nanoparçacık gösteri deneyi",
+     "ciktilar": [
+      "KİM.9.3.1"
+     ],
+     "not": "Gösteri deneyi (gümüş nitrat, sodyum sitrat, bakır sülfat, askorbik asit) video/simülasyonla; evde yaptırılmamalı."
+    },
+    {
+     "hafta": 32,
+     "tema": 3,
+     "konu": "Evsel atıklardan metal nanoparçacık: deney planlama ve veri analizi; atık önleme ilkesi, SKA 12",
+     "ciktilar": [
+      "KİM.9.3.1"
+     ],
+     "not": "Programın destekleme önerisi: deney videosu + hazır veri seti. Çevrim içi pakette gerçek deney yerine veri analizi."
+    },
+    {
+     "hafta": 33,
+     "tema": 3,
+     "konu": "Metal, alaşım ve metal nanoparçacıkların ekosistemdeki etkileri: sucul sistemde ve toprakta ağır metal birikimi; problemi belirleme ve özetleme",
+     "ciktilar": [
+      "KİM.9.3.2"
+     ],
+     "not": "'Alaşım' 9. sınıfta başka yerde tanımlanmıyor; pakette kısa tanım gerekir. Kanıt kartlarıyla örnek olay."
+    },
+    {
+     "hafta": 34,
+     "tema": 3,
+     "konu": "Çözüm önerileri ve değerlendirme: kimyasal ve ekolojik ayak izi, SKA 14–15, sürdürülebilir tarım, Atatürk Orman Çiftliği",
+     "ciktilar": [
+      "KİM.9.3.2"
+     ],
+     "not": "Tema 3 = 4 hafta = 8 saat. '*' zenginleştirme: sanayi atıklarından nanoparçacık geri kazanımı."
+    },
+    {
+     "hafta": 35,
+     "tema": 0,
+     "konu": "Okul temelli planlama: fen lisesi zorunlu '*' zenginleştirme projeleri (atom modelleri simülasyon planı, orbital şekilleri bilgi görseli vb.) ve proje/okuma haftası",
+     "ciktilar": [],
+     "not": "Program 4 saati (2 hafta) zümre kararına bırakıyor. 'tema: 0' = tema dışı (okul temelli planlama)."
+    },
+    {
+     "hafta": 36,
+     "tema": 0,
+     "konu": "Yıl sonu genel tekrar: Tema 1–3 bütünleştirici sorular",
+     "ciktilar": [],
+     "not": "Okul temelli planlamanın ikinci haftası."
+    }
+   ],
+   "yayimlanmis_paketler_icin_oneri": [
+    {
+     "paket": "kim-h01",
+     "oneri": "Bırak. H11'de KİM.9.1.2 problem çözme ve programın önerdiği yerli örneklerle (KBRN, KTM, Aziz Sancar, Oktay Sinanoğlu) tekrar et."
+    },
+    {
+     "paket": "kim-h02",
+     "oneri": "Bırak. 3.1 (Demokritos-Aristo), e/m oranı ve saçılma hesabını 'fen lisesi derinliği' diye etiketle; programın ağırlığı Bohr ve modern teoride olduğu için ana sayfada kısa uyarı yeter. '*' zenginleştirmeye (atom modelleri simülasyon projesi) bağlantı verilebilir."
+    },
+    {
+     "paket": "kim-h03",
+     "oneri": "Bırak. İzotop ve ortalama atom kütlesi bölümlerini 'üst sınıf (KİM.10.1.4) · fen lisesi derinliği' diye, izoton/izobarı 'program dışı' diye etiketle; allotrop tuzak kutusu 'üst sınıf (KİM.12.2.3)'. Bu kavramları sonraki haftaların tekrar sorularında kullanma."
+    },
+    {
+     "paket": "kim-h04",
+     "oneri": "Bırak. Orbital şekillerini fen lisesinde zorunlu '*' zenginleştirmeyle ilişkilendir; Cr/Cu istisnalarını 'fen lisesi derinliği' diye etiketle. 9.1.4'ün veriye dayalı tahmin becerisini H10'da ek etkinlikle tamamla."
+    },
+    {
+     "paket": "kim-h05",
+     "oneri": "Bırak (programda). 3.6 zaten 'fen lisesi derinliği' etiketli."
+    },
+    {
+     "paket": "kim-h06",
+     "oneri": "'Fen lisesi derinliği / tarihçe (program dışı)' diye etiketle, isteğe bağlı paket yap. Programda olan tek parça (1A, 2A, 3A, 7A, 8A özel adları ve genel özellikleri) H9'da kısa tekrar edilsin. Mendeleyev/Moseley içeriğini ara değerlendirmelerde sorma."
+    },
+    {
+     "paket": "kim-h07",
+     "oneri": "Bırak (programda). İE düzensizliğini programın istediği 'küresel simetri' kavramıyla açıklayan küçük bir not ekle ya da H10'da bu bağlantıyı kur; 'perdeleme' ve 'etkin çekirdek yükü' terimlerini 'fen lisesi derinliği' diye işaretle."
+    },
+    {
+     "paket": "kim-h08",
+     "oneri": "Elektron ilgisi (3.1, 3.6) ile metalik/ametalik özellik (3.4) bölümlerini 'program dışı · fen lisesi derinliği' diye etiketle. Elektronegatiflik H10'da programla hizalı tekrar edilsin (Pauling, ilk 20 element, yarıçapla ilişki). 3.3 polarlık ön bakışı H17'ye (KİM.9.2.5) köprü olarak kalsın. ad2'de elektron ilgisi ve metalik özellik sorulmasın."
+    },
+    {
+     "paket": "kim-ad1",
+     "oneri": "Bırak. İyot izotopu sorusunu 'üst sınıf (KİM.10.1.4)' diye, katot ışını e/m sorusunu 'fen lisesi derinliği' diye işaretle; 'yeniden çalış' haritasında bu sorular 9. sınıf program açığı gibi gösterilmesin."
+    }
+   ],
+   "belirsizlikler": [
+    "Haftalık ders saati programda açıkça yazmıyor; yalnız yıllık 72 saat (T1 22 + T2 38 + T3 8 + okul temelli planlama 4) veriliyor. 72 ÷ 36 hafta = 2 saat/hafta varsayıldı. 11–12. sınıfta 144 saat (4 saat/hafta) olması bununla tutarlı. Fen lisesi haftalık ders çizelgesi programda yok.",
+    "Öğretim yılı 36 hafta varsayıldı (H1–H36). Gerçek takvim (tatiller, sınav haftaları) bilinmiyor.",
+    "'yillik_ders_saati' = 72; buna 4 saatlik okul temelli planlama dâhil. Yalnız tema saatleri toplamı 68.",
+    "Anahtar kavramlar programda çıktı düzeyinde değil tema düzeyinde veriliyor ('Genellemeler/İlkeler/Anahtar Kavramlar'). Çıktılara dağıtım benim yorumum; kavramların kendisi programdaki listeden kelimesi kelimesine alındı. KİM.9.1.6, 9.2.4, 9.2.6 için listede doğrudan karşılık yok, bu yüzden boş bırakıldı.",
+    "'alt' maddeleri programdaki süreç bileşenlerinin kısaltılmış hâlidir (brief 'kısa olarak' dediği için); ana 'metin' kelimesi kelimesine.",
+    "Elektron ilgisi ve metalik özellik: önceki kontrol doğrulandı. Program metninin tamamında (9–12) 'elektron ilgi' ve 'metalik özellik/ametalik/metalik karakter' 0 sonuç verdi (satır sonu tireleri birleştirilerek, Türkçe büyük/küçük harf duyarsız aranarak). KİM.9.1.8'in kendi cümlesi özellikleri saymıyor; sayan T1 içerik çerçevesi: 'Periyodik Özellikler (Atom Yarıçapı, İyonlaşma Enerjisi ve Elektronegatiflik)'.",
+    "h02 sınıflandırması tartışmalı: Dalton/Thomson/Rutherford uygulamada e-içerik olarak geçiyor ama temel kabulde ön bilgi sayılıyor ve içerik çerçevesinde yalnız Bohr ile modern teori adlandırılıyor. 'kısmen' dendi; 'programda' da savunulabilir.",
+    "Cr/Cu istisnaları, Z > 36 yer bulma, perdeleme/etkin çekirdek yükü programda adıyla geçmiyor ama ilgili çıktının kapsamında derinleştirme. 'Program dışı' değil 'fen lisesi derinliği' sayıldı; yorum farklı olabilir.",
+    "Metal/ametal/yarı metal/soy gaz konumları ve özellikleri T1 temel kabulünde (ön bilgi). h06 3.4 bu yüzden program dışı sayılmadı.",
+    "Plan, Tema 1'e programdaki orana uymak için 3 hafta daha veriyor (toplam 11 hafta). Tema 1 çıktılarının hepsine en az bir kez dokunulduğu için bu 3 haftanın 1–2'si Tema 2'ye kaydırılabilir; o zaman oran bozulur.",
+    "KİM.9.2.8: anahtar kavramlarda 'kovalent ağ/kovalent kristal katı' yok, ama uygulamada elmas örneği geçiyor. H22–H23'te kovalent ağ katının adıyla verilip verilmeyeceği belirsiz.",
+    "KİM.9.3.1 bir deney çıktısı. Çevrim içi pakette gerçek deney yapılamaz ve gümüş nitrat gibi maddeler evde kullanılmamalı. Program destekleme önerisi (video + hazır veri seti) esas alındı.",
+    "'Alaşım' kavramı 9. sınıf programında yalnız Tema 3'te geçiyor ve önceden tanımlanmıyor (temel kabul: metallerin özellikleri çeşitlilik temasından biliniyor).",
+    "Ara değerlendirme sıklığı: 4 haftalık ritim (ad1'deki gibi) tema sonlarıyla birleştirildi, toplam 7 yeni AD. Daha az AD istenirse yalnız tema/bölüm sonları (H11, H19, H30, H34) yeterli.",
+    "Okul temelli planlama (4 saat) zümre kararına bırakılmış. Plandaki H35–H36 kullanımı (zorunlu '*' zenginleştirme projeleri + yıl sonu tekrar) öneri niteliğinde; plan kaydında 'tema: 0' tema dışı anlamına geliyor.",
+    "Paket eşlemesi HTML başlıkları, metin taraması ve AD üretim betiğindeki soru gövdeleriyle yapıldı; paketlerin her satırı okunmadı. Kapak yılı pdftotext'te '2O26' çıkıyor, 2026 diye okundu. Süre tablosu metinde temiz çıktığı için PDF'e bakılmadı."
+   ]
+  },
+  "biy": {
+   "ders": "Biyoloji",
+   "kod_on_eki": "BİY",
+   "kaynak": "biy.txt (biy.pdf'in pdftotext çıktısı) — Ortaöğretim Biyoloji Dersi Öğretim Programı (9, 10, 11 ve 12. Sınıflar), Türkiye Yüzyılı Maarif Modeli, 2026; 9. sınıf: s. 14–27, süre tablosu s. 10",
+   "haftalik_ders_saati": 2,
+   "yillik_ders_saati": 72,
+   "fen_lisesi_notu": "Fen lisesine özgü farklı ders saati ya da ek öğrenme çıktısı yok (9. sınıf her okul türü için 2 saat, 14 çıktı). Tek fark: Uygulama esaslarına göre (biy.txt s. 5, satır 160–162) Farklılaştırma > Zenginleştirme bölümünde '*' ile işaretli uygulamaların fen liselerinde yapılması ZORUNLU ve yıllık planda yer alması gerekir. 9. sınıfta işaretli olanlar: Tema 1 — (1) bilim etiğine uymayan örnek durumların (1962 Nobel'de Rosalind Franklin'e yer verilmemesi, HeLa hücreleri vb.) çözümlenmesi; (2) virüslerin canlı yaşamına olumlu katkılarını bilimsel kanıtlarla ortaya koyan proje; (3) proteinlerin birincil–dördüncül yapılarını modelleme performans görevi; (4) mantar zehirlenmelerinin enzim-inhibitör ilişkisi üzerinden araştırılıp sunulması. Tema 2 — (5) ilaçların belirli hücreleri nasıl hedeflediği / virüslerin hedef hücreyi nasıl belirlediğinin hücre zarından madde geçişi kurallarıyla ilişkilendirildiği araştırma; (6) üç üst âlemden seçilen canlıların yaşam ortamları, ekstrem koşullara uyumları ve biyoteknoloji/çevre temizliği/enerji üretiminde kullanımına dair çözüm önerileri. Ayrıca bu uygulamalar ders kitabında yer almaz, materyal hazırlayıcılar e-içerik hazırlar — sitenin 'fen lisesi derinliği' bölümleri için doğal yer burasıdır.",
+   "temalar": [
+    {
+     "no": 1,
+     "ad": "YAŞAM",
+     "ders_saati": 44,
+     "cikti_sayisi": 8,
+     "ciktilar": [
+      {
+       "kod": "BİY.9.1.1",
+       "metin": "Biyolojideki dönüm noktalarının insan hayatına katkılarını sorgulayabilme",
+       "alt": [
+        "a) Biyolojideki dönüm noktalarının insan hayatına katkılarını belirtir.",
+        "b) … katkılarıyla ilgili sorular sorar.",
+        "c) … katkılarıyla ilgili bilgi toplar.",
+        "ç) … topladığı bilgilerin doğruluğunu değerlendirir.",
+        "d) … topladığı bilgiler üzerinden çıkarım yapar."
+       ],
+       "anahtar_kavramlar": [
+        "bilimsel yöntem",
+        "bilim etiği",
+        "prokaryot",
+        "ökaryot",
+        "beslenme çeşitleri",
+        "adezyon",
+        "kohezyon",
+        "çözücülük",
+        "polimerizasyon",
+        "dehidrasyon",
+        "hidroliz",
+        "denatürasyon",
+        "indüklenmiş uyum",
+        "yüzey gerilimi"
+       ]
+      },
+      {
+       "kod": "BİY.9.1.2",
+       "metin": "Bilimsel araştırma süreçlerinde bilimin doğasını yorumlayabilme",
+       "alt": [
+        "a) Bilimsel araştırma süreçlerinde bilimin doğasının özelliklerini inceler.",
+        "b) … elde ettiği bilgileri bağlamdan kopmadan dönüştürür.",
+        "c) … elde ettiği bilgileri anlamı değiştirmeyecek şekilde kendi cümleleriyle yeniden ifade eder."
+       ],
+       "anahtar_kavramlar": [
+        "bilimsel yöntem",
+        "bilim etiği",
+        "prokaryot",
+        "ökaryot",
+        "beslenme çeşitleri",
+        "adezyon",
+        "kohezyon",
+        "çözücülük",
+        "polimerizasyon",
+        "dehidrasyon",
+        "hidroliz",
+        "denatürasyon",
+        "indüklenmiş uyum",
+        "yüzey gerilimi"
+       ]
+      },
+      {
+       "kod": "BİY.9.1.3",
+       "metin": "Bilimsel araştırmaların bilim etiğine uygunluğu ile ilgili bilgi toplayabilme",
+       "alt": [
+        "a) … tespit edebilmek için kullanacağı araçları belirler.",
+        "b) Belirlediği araçları kullanarak … bilgilere ulaşır.",
+        "c) … ulaştığı bilgileri doğrular.",
+        "ç) … ulaştığı bilgileri kaydeder."
+       ],
+       "anahtar_kavramlar": [
+        "bilimsel yöntem",
+        "bilim etiği",
+        "prokaryot",
+        "ökaryot",
+        "beslenme çeşitleri",
+        "adezyon",
+        "kohezyon",
+        "çözücülük",
+        "polimerizasyon",
+        "dehidrasyon",
+        "hidroliz",
+        "denatürasyon",
+        "indüklenmiş uyum",
+        "yüzey gerilimi"
+       ]
+      },
+      {
+       "kod": "BİY.9.1.4",
+       "metin": "Çevresindeki canlıların özelliklerini bilimsel olarak gözlemleyebilme",
+       "alt": [
+        "a) Çevresindeki canlıların ortak özelliklerini gözlemleyerek tanımlar.",
+        "b) … yaptığı gözlemlerden yararlanarak veri toplar ve topladığı verileri kaydeder.",
+        "c) Canlıların ortak özelliklerinden yola çıkarak virüslerin canlı veya cansız olarak sınıflandırılmama nedenlerini açıklar."
+       ],
+       "anahtar_kavramlar": [
+        "bilimsel yöntem",
+        "bilim etiği",
+        "prokaryot",
+        "ökaryot",
+        "beslenme çeşitleri",
+        "adezyon",
+        "kohezyon",
+        "çözücülük",
+        "polimerizasyon",
+        "dehidrasyon",
+        "hidroliz",
+        "denatürasyon",
+        "indüklenmiş uyum",
+        "yüzey gerilimi"
+       ]
+      },
+      {
+       "kod": "BİY.9.1.5",
+       "metin": "İnorganik moleküllerin önemi hakkında bilimsel çıkarım yapabilme",
+       "alt": [
+        "a) İnorganik moleküllerin özelliklerini tanımlar.",
+        "b) Suyun genel özellikleri ve minerallerin görevleri ile ilgili bilgi/veri toplar ve topladığı bilgiyi/veriyi kaydeder.",
+        "c) İnorganik moleküllerin önemiyle ilgili verileri yorumlar ve değerlendirir."
+       ],
+       "anahtar_kavramlar": [
+        "bilimsel yöntem",
+        "bilim etiği",
+        "prokaryot",
+        "ökaryot",
+        "beslenme çeşitleri",
+        "adezyon",
+        "kohezyon",
+        "çözücülük",
+        "polimerizasyon",
+        "dehidrasyon",
+        "hidroliz",
+        "denatürasyon",
+        "indüklenmiş uyum",
+        "yüzey gerilimi"
+       ]
+      },
+      {
+       "kod": "BİY.9.1.6",
+       "metin": "Organik moleküllerin yapısı ve çeşitleriyle ilgili bilgi toplayabilme",
+       "alt": [
+        "a) … bilgilere ulaşmak için kullanacağı araçları belirler.",
+        "b) Belirlediği araçları kullanarak … bilgilere ulaşır.",
+        "c) … ulaştığı bilgileri doğrular.",
+        "ç) … ulaştığı bilgileri kaydeder."
+       ],
+       "anahtar_kavramlar": [
+        "bilimsel yöntem",
+        "bilim etiği",
+        "prokaryot",
+        "ökaryot",
+        "beslenme çeşitleri",
+        "adezyon",
+        "kohezyon",
+        "çözücülük",
+        "polimerizasyon",
+        "dehidrasyon",
+        "hidroliz",
+        "denatürasyon",
+        "indüklenmiş uyum",
+        "yüzey gerilimi"
+       ]
+      },
+      {
+       "kod": "BİY.9.1.7",
+       "metin": "Besinlerin yapısında karbohidrat, lipit ve protein varlığının belirlenmesiyle ilgili deney yapabilme",
+       "alt": [
+        "a) Besin maddelerinde karbohidrat, lipit ve protein varlığını belirlemek için deney tasarlar.",
+        "b) Tasarladığı deneyde ayraç kullanarak karbohidrat, lipit ve protein analizini yapar."
+       ],
+       "anahtar_kavramlar": [
+        "bilimsel yöntem",
+        "bilim etiği",
+        "prokaryot",
+        "ökaryot",
+        "beslenme çeşitleri",
+        "adezyon",
+        "kohezyon",
+        "çözücülük",
+        "polimerizasyon",
+        "dehidrasyon",
+        "hidroliz",
+        "denatürasyon",
+        "indüklenmiş uyum",
+        "yüzey gerilimi"
+       ]
+      },
+      {
+       "kod": "BİY.9.1.8",
+       "metin": "pH ve sıcaklığın enzim aktivitesini etkilediğini gösteren deney yapabilme",
+       "alt": [
+        "a) pH ve sıcaklığın enzim aktivitesini etkilediğini gösteren deney tasarlar.",
+        "b) Tasarladığı deneyde pH ve sıcaklığın enzim aktivitesine etkilerini ölçer ve sonuçların analizini yapar."
+       ],
+       "anahtar_kavramlar": [
+        "bilimsel yöntem",
+        "bilim etiği",
+        "prokaryot",
+        "ökaryot",
+        "beslenme çeşitleri",
+        "adezyon",
+        "kohezyon",
+        "çözücülük",
+        "polimerizasyon",
+        "dehidrasyon",
+        "hidroliz",
+        "denatürasyon",
+        "indüklenmiş uyum",
+        "yüzey gerilimi"
+       ]
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "ad": "ORGANİZASYON",
+     "ders_saati": 24,
+     "cikti_sayisi": 6,
+     "ciktilar": [
+      {
+       "kod": "BİY.9.2.1",
+       "metin": "Hücre alt birimlerini ve bu birimlerin işlevleri arasındaki ilişkileri çözümleyebilme",
+       "alt": [
+        "a) Hücre alt birimlerini ve bu birimlerin görevlerini belirler.",
+        "b) Hücre alt birimlerini ve bunlar arasındaki bütüncül ilişkileri belirler."
+       ],
+       "anahtar_kavramlar": [
+        "endositoz",
+        "ekzositoz",
+        "aktif taşıma",
+        "pasif taşıma",
+        "organeller",
+        "sitoplazmik yapılar",
+        "sınıflandırma kategorileri",
+        "ikili adlandırma",
+        "domain",
+        "tür",
+        "arke",
+        "bakteri",
+        "protista",
+        "bitki",
+        "mantar",
+        "hayvan",
+        "endemik tür"
+       ]
+      },
+      {
+       "kod": "BİY.9.2.2",
+       "metin": "Hücre zarından madde geçişlerini sınıflandırabilme",
+       "alt": [
+        "a) Hücre zarından madde geçişlerine ilişkin nitelikleri belirler.",
+        "b) … niteliklerine göre ayrıştırır.",
+        "c) … gruplandırır.",
+        "ç) Gruplandırdığı madde geçiş yöntemlerini adlandırır/etiketler."
+       ],
+       "anahtar_kavramlar": [
+        "endositoz",
+        "ekzositoz",
+        "aktif taşıma",
+        "pasif taşıma",
+        "organeller",
+        "sitoplazmik yapılar",
+        "sınıflandırma kategorileri",
+        "ikili adlandırma",
+        "domain",
+        "tür",
+        "arke",
+        "bakteri",
+        "protista",
+        "bitki",
+        "mantar",
+        "hayvan",
+        "endemik tür"
+       ]
+      },
+      {
+       "kod": "BİY.9.2.3",
+       "metin": "Küçük moleküllerin hücre zarından pasif geçişi ile ilgili deney yapabilme",
+       "alt": [
+        "a) Difüzyon ve ozmoz olaylarına ilişkin deney tasarlar.",
+        "b) Difüzyon ve ozmozun günlük hayattaki etkilerini açıklamak için tasarladığı deneyde ölçme ve veri analizi yapar."
+       ],
+       "anahtar_kavramlar": [
+        "endositoz",
+        "ekzositoz",
+        "aktif taşıma",
+        "pasif taşıma",
+        "organeller",
+        "sitoplazmik yapılar",
+        "sınıflandırma kategorileri",
+        "ikili adlandırma",
+        "domain",
+        "tür",
+        "arke",
+        "bakteri",
+        "protista",
+        "bitki",
+        "mantar",
+        "hayvan",
+        "endemik tür"
+       ]
+      },
+      {
+       "kod": "BİY.9.2.4",
+       "metin": "Canlıları sınıflandırabilme",
+       "alt": [
+        "a) Canlıları sınıflandırmak için kullanacağı nitelikleri belirler.",
+        "b) Belirlediği/tanımladığı niteliklere göre canlıları ayrıştırır.",
+        "c) Ayrıştırdığı canlıları belirli bir başlık altında gruplandırır.",
+        "ç) Modern sınıflandırmaya göre gruplandırdığı canlılara ilişkin adlandırmalarını bilimdeki karşılığıyla etiketler."
+       ],
+       "anahtar_kavramlar": [
+        "endositoz",
+        "ekzositoz",
+        "aktif taşıma",
+        "pasif taşıma",
+        "organeller",
+        "sitoplazmik yapılar",
+        "sınıflandırma kategorileri",
+        "ikili adlandırma",
+        "domain",
+        "tür",
+        "arke",
+        "bakteri",
+        "protista",
+        "bitki",
+        "mantar",
+        "hayvan",
+        "endemik tür"
+       ]
+      },
+      {
+       "kod": "BİY.9.2.5",
+       "metin": "Üç üst âlem (domain) sisteminde yer alan canlıların özellikleri ile ilgili çıkarım yapabilme",
+       "alt": [
+        "a) … bilgilerinden hareketle varsayımda bulunur.",
+        "b) … örüntüleri listeler.",
+        "c) … karşılaştırma yapar.",
+        "ç) … önerme sunar.",
+        "d) … değerlendirme yapar."
+       ],
+       "anahtar_kavramlar": [
+        "endositoz",
+        "ekzositoz",
+        "aktif taşıma",
+        "pasif taşıma",
+        "organeller",
+        "sitoplazmik yapılar",
+        "sınıflandırma kategorileri",
+        "ikili adlandırma",
+        "domain",
+        "tür",
+        "arke",
+        "bakteri",
+        "protista",
+        "bitki",
+        "mantar",
+        "hayvan",
+        "endemik tür"
+       ]
+      },
+      {
+       "kod": "BİY.9.2.6",
+       "metin": "Biyoçeşitliliği oluşturan unsurlarla ilgili bilimsel çıkarım yapabilme",
+       "alt": [
+        "a) Biyoçeşitliliği oluşturan unsurların niteliklerini tanımlar.",
+        "b) Türkiyenin biyolojik çeşitliliği ile ilgili veri toplar ve kaydeder.",
+        "c) Türkiyenin biyoçeşitliliği ile ilgili topladığı verileri biyoçeşitliliği oluşturan unsurlarla ilişkilendirerek yorumlar ve değerlendirir."
+       ],
+       "anahtar_kavramlar": [
+        "endositoz",
+        "ekzositoz",
+        "aktif taşıma",
+        "pasif taşıma",
+        "organeller",
+        "sitoplazmik yapılar",
+        "sınıflandırma kategorileri",
+        "ikili adlandırma",
+        "domain",
+        "tür",
+        "arke",
+        "bakteri",
+        "protista",
+        "bitki",
+        "mantar",
+        "hayvan",
+        "endemik tür"
+       ]
+      }
+     ]
+    },
+    {
+     "no": "OTP",
+     "ad": "OKUL TEMELLİ PLANLAMA",
+     "ders_saati": 4,
+     "cikti_sayisi": 0,
+     "ciktilar": []
+    }
+   ],
+   "paket_esleme": [
+    {
+     "paket": "biy-h01",
+     "baslik": "Biyoloji 9 · Hafta 1 · Yaşam",
+     "ciktilar": [
+      "BİY.9.1.1",
+      "BİY.9.1.2",
+      "BİY.9.1.3",
+      "BİY.9.1.4"
+     ],
+     "durum": "programda",
+     "gerekce": "Biyolojinin önemi, dönüm noktaları zaman çizelgesi (9.1.1), bilimin doğası ve kontrollü deney (9.1.2), biyolojide etik (9.1.3), canlıların ortak özellikleri ve 'virüs canlı mı' tartışması (9.1.4 a, c) Tema 1 içerik çerçevesiyle örtüşüyor. Ancak dört çıktı tek haftaya sıkıştırılmış (programda Tema 1'in 44 saatinin önemli bölümü); 9.1.4 b'deki çok günlük gözlem/veri kaydı ve 9.1.3'teki bilgi toplama-rapor süreci yok.",
+     "program_disi": "Ciddi program dışı içerik yok. Eksik: programın 9.1.1'de açıkça istediği Akşemseddin ve diğer Türk-İslam bilim insanlarına paketin başlıklarında rastlanmadı; programın örnek verdiği PZR, CRISPR-Cas gibi dönüm noktaları yalnız 3.1'de liste hâlinde geçiyor."
+    },
+    {
+     "paket": "biy-h02",
+     "baslik": "Biyoloji 9 · Hafta 2 · Canlıların Sınıflandırılması",
+     "ciktilar": [
+      "BİY.9.2.4"
+     ],
+     "durum": "kısmen",
+     "gerekce": "Sınıflandırma kategorileri (türden domaine), tür kavramı, ikili adlandırma programın 'Sınıflandırmada Temel Yaklaşımlar ve Modern Sınıflandırma (Linne ve İkili Adlandırma, Sınıflandırma Kategorileri)' çerçevesine uyuyor. Ancak paket Tema 1 bitmeden Tema 2'nin 4. çıktısından başlıyor.",
+     "program_disi": "Program BİY.9.2.4 ç uygulamasında açıkça 'analog ve homolog organ terimleri ve ampirik sınıflandırma kavramı verilmez' ve 'embriyonik gelişim, vücut simetrisi, organların kökenleri, boşaltım ürünleri kavramları verilmez' diyor; paketin 3.2 (yapay/ampirik–doğal sınıflandırma), 3.3 (homolog/analog ve karşılaştırıcı simülasyonu) bölümleri ve embriyo gelişimi kanıtı bu yasağın doğrudan kapsamında. Körelmiş organ (balina kalça kemiği) çözümlü örneği de programda bulunamadı."
+    },
+    {
+     "paket": "biy-h03",
+     "baslik": "Biyoloji 9 · Hafta 3 · Üç Üst Âlem ve Bakteriler",
+     "ciktilar": [
+      "BİY.9.2.5"
+     ],
+     "durum": "kısmen",
+     "gerekce": "Üç üst âlemi ayıran temel özellikler ('Domain dedektifi', histon/peptidoglikan kavramları) 9.2.5 a-b ile örtüşüyor; bakterilerin biyolojik önemi örneklendirme düzeyinde kabul edilebilir.",
+     "program_disi": "Program 9.2.5 uygulamasında 'Bakterilerin enerji metabolizması, üremesi, genetik bilgi aktarım mekanizmaları verilmez', 'bakterilerin … kendi içindeki sınıflandırmasına değinilmez' ve histon/peptidoglikanın 'yapısına, çeşitlerine, görevlerine, hücre duvarı yapısından kaynaklanan farklılıklara değinilmez' diyor. Paketteki ikiye bölünme ve bölünme sayacı (üreme), plazmit-konjugasyon ve antibiyotik direncinin yayılması (genetik bilgi aktarımı), Gram boyama (hücre duvarı farkı), şekillere göre gruplama, beslenme tipleri (enerji metabolizması), endospor bu kapsamın dışında. Antibiyotik direncinin evrimi programın hiçbir sınıfında bulunamadı. Paket bazılarını zaten 'fen lisesi derinliği' diye etiketlemiş."
+    },
+    {
+     "paket": "biy-h04",
+     "baslik": "Biyoloji 9 · Hafta 4 · Arkeler ve Protistler",
+     "ciktilar": [
+      "BİY.9.2.5"
+     ],
+     "durum": "kısmen",
+     "gerekce": "Arkelerin aşırı ortamlar, bakteriden farkları, ökaryotlarla akrabalık ve biyoteknoloji kullanımı 9.2.5 ile (ve fen lisesi zorunlu '*' zenginleştirme 6 ile) örtüşüyor; protistlerin ökaryot üst âlemindeki yeri programda.",
+     "program_disi": "Program 'protistlerin, arkelerin … kendi içindeki sınıflandırmasına değinilmez; bu gruplar görsellerle örneklendirilir' diyor. Paketteki altı protist grubu, kamçılı/silli/yalancı ayaklı hareket modlarına göre gruplama ve 'protist kimlik oyunu' bu yasağın kapsamında. Sıtma döngüsü (sivrisinek–insan yaşam döngüsü) ve amipli dizanteri halk sağlığı içeriği 9. sınıf programında bulunamadı. Öglena ışık deneyi program dışı ek içerik."
+    },
+    {
+     "paket": "biy-h05",
+     "baslik": "Biyoloji 9 · Hafta 5 · Mantarlar ve Bitkiler Âlemi",
+     "ciktilar": [
+      "BİY.9.2.4",
+      "BİY.9.2.5"
+     ],
+     "durum": "kısmen",
+     "gerekce": "Mantarların ve bitkilerin ökaryot üst âlemi içindeki genel özellikleri 9.2.5 ile; damar/tohum ölçütleriyle sınıflandırma ağacı 9.2.4 a-c (ölçüt belirleyip ayrıştırma) ile örtüşüyor.",
+     "program_disi": "Program 'Bitkilerde açık-kapalı iletim demeti, çenek ayrımı ve üreme mekanizmasına … değinilmez' ve 'mantarların … kendi içindeki sınıflandırmasına değinilmez' diyor. Paketteki monokotil-dikotil (3.10 ve etkileşimli tanıma), şapkalı mantar yaşam döngüsü/spor üremesi ve tohumlu bitkilerde döllenme (polen tüpü, iki sperm) bu kapsamın dışında; bitkilerde tozlaşma-döllenme BİY.12.1.9 / 12. sınıf Üreme teması içerik çerçevesinde geçiyor. 'Maya balonu deneyi' (fermantasyon) BİY.10.1.9 ile örtüşüyor."
+    },
+    {
+     "paket": "biy-h06",
+     "baslik": "Biyoloji 9 · Hafta 6 · Hayvanlar Âlemi",
+     "ciktilar": [
+      "BİY.9.2.4",
+      "BİY.9.2.5"
+     ],
+     "durum": "kısmen",
+     "gerekce": "Hayvanların ökaryotlar içindeki ortak özellikleri ve canlıları ölçütlerle ayırma ('Omurgalı sınıf anahtarı') 9.2.4–9.2.5 ile örtüşüyor.",
+     "program_disi": "Program 'omurgasız canlıların kendi içindeki sınıflandırmasına değinilmez', 'omurgasız canlılarda dolaşım sistemleri, iskelet ve üreme çeşitlerine değinilmez' ve 9.2.4'te 'embriyonik gelişim, vücut simetrisi, organların kökenleri' kavramları verilmez diyor. Paketin 3.2–3.5 (sünger, sölenter, solucanlar, yumuşakça, eklem bacaklı, derisi dikenli şubeleri), 'Omurgasız vücut planı gezgini', fen lisesi derinliği bölümündeki simetri/embriyonik doku tabakaları/vücut boşluğu doğrudan bu kapsamda. Omurgalı kalp yapısı ve vücut sıcaklığı düzenlemesi 9. sınıfta bulunamadı (sıcaklık düzenlemesi BİY.11.2.x Homeostazi temasına yakın)."
+    },
+    {
+     "paket": "biy-h07",
+     "baslik": "Biyoloji 9 · Hafta 7 · Virüsler ve Biyoçeşitlilik",
+     "ciktilar": [
+      "BİY.9.1.4",
+      "BİY.9.2.6"
+     ],
+     "durum": "kısmen",
+     "gerekce": "Virüslerin yapısı, çoğalmanın genel hatları ve canlı/cansız tartışması 9.1.4 c ile (Tema 1 çıktısı, Tema 2 haftalarına kaymış); biyoçeşitlilik kavramı ve endemizm 9.2.6 a ile örtüşüyor.",
+     "program_disi": "Aşı, bağışıklık belleği ve toplum bağışıklığı (simülasyonlar dâhil) üst sınıf: BİY.11.1.11 'Bağışıklığı sınıflandırabilme' (11. sınıf Tepki teması). Litik/lizogenik döngü ve retrovirüsler programın 'çoğalma mekanizmalarını genel olarak' sınırını aşıyor. Simpson çeşitlilik indeksi programda bulunamadı."
+    },
+    {
+     "paket": "biy-h08",
+     "baslik": "Biyoloji 9 · Hafta 8 · Biyoçeşitliliğin Önemi ve Korunması",
+     "ciktilar": [
+      "BİY.9.2.6"
+     ],
+     "durum": "kısmen",
+     "gerekce": "Türkiye'nin biyoçeşitlilik zenginliği, Marmara/Kocaeli yaşam alanları 9.2.6 b-c (Türkiye'nin biyolojik çeşitliliği ile ilgili veri toplama ve yorumlama) ile örtüşüyor.",
+     "program_disi": "Paketin yarıdan fazlası üst sınıf: biyoçeşitliliği tehdit eden etkenler (habitat kaybı/parçalanması) ve koruma yaklaşımları BİY.10.2.6 ve BİY.10.2.8 'Doğal kaynakların ve biyoçeşitliliğin korunması için alınan önlemleri sorgulayabilme' (10. sınıf Ekoloji teması içerik çerçevesi: 'Habitat Kaybı/Parçalanması … Biyoçeşitlilik Kaybı', 'Doğal Kaynakların ve Biyoçeşitliliğin Korunması'). 'Ekosistem hizmetleri', 'biyoçeşitlilik sıcak noktaları', 'istilacı türler' ve yerinde/yer dışı koruma terimleri programın hiçbir sınıfında bulunamadı."
+    },
+    {
+     "paket": "biy-ad1",
+     "baslik": "Biyoloji 9 · Ara Değerlendirme 1 (H1–4)",
+     "ciktilar": [
+      "BİY.9.1.2",
+      "BİY.9.1.4",
+      "BİY.9.2.4",
+      "BİY.9.2.5"
+     ],
+     "durum": "kısmen",
+     "gerekce": "H1–H4 kapsamı: bilimin doğası/hipotez, ortak özellikler, sınıflandırma birimleri ve ikili adlandırma, domain tablosu soruları programla örtüşüyor.",
+     "program_disi": "Soruların bir bölümü H2–H4'ün program dışı içeriğine dayanıyor: endospor (Bacillus cereus pilav), penisilin–peptidoglikan sentezi, antibiyotik eklenen kültür grafiği (direnç), sıtma gametositleri, Trypanosoma, yalancı ayakla hareket eden protist tanıma, köstebek–danaburnu ön bacak karşılaştırması (analog/homolog yapı — 9.2.4'te açıkça verilmez denen kavram)."
+    }
+   ],
+   "karsilanmayan_ciktilar": [
+    "BİY.9.1.5",
+    "BİY.9.1.6",
+    "BİY.9.1.7",
+    "BİY.9.1.8",
+    "BİY.9.2.1",
+    "BİY.9.2.2",
+    "BİY.9.2.3"
+   ],
+   "plan": [
+    {
+     "hafta": 9,
+     "tema": 1,
+     "konu": "Biyolojide dönüm noktaları ve bilimsel araştırma süreci (derinleştirme): Akşemseddin ve diğer bilim insanları; aşı, antibiyotik, DNA'nın yapısı, PZR, CRISPR-Cas, insan genom projesi; araştırılabilir soru–hipotez–rapor",
+     "ciktilar": [
+      "BİY.9.1.1",
+      "BİY.9.1.2"
+     ],
+     "not": "H1'de sıkıştırılan çıktıları program derinliğinde tamamlar; 'Ne Biliyorum/Ne Bilmek İstiyorum/Ne Öğrendim' tablosu ve araştırma raporu kurgusuna uygun."
+    },
+    {
+     "hafta": 10,
+     "tema": 1,
+     "konu": "Bilim etiği: vaka çözümlemeleri (Rosalind Franklin ve 1962 Nobel, HeLa hücreleri, aşı araştırmalarında etik, acil durumlarda etik)",
+     "ciktilar": [
+      "BİY.9.1.3"
+     ],
+     "not": "Fen lisesi zorunlu '*' zenginleştirme 1 bu haftada karşılanır."
+    },
+    {
+     "hafta": 11,
+     "tema": 1,
+     "konu": "Canlıların ortak özellikleri: doğrudan ve dolaylı gözlemlenebilir canlılık özellikleri, gözlem formu ve veri kaydı; prokaryot/ökaryot ve beslenme çeşitleri (anahtar kavramlar)",
+     "ciktilar": [
+      "BİY.9.1.4"
+     ],
+     "not": "9.1.4 a-b; üç günlük gözlem performans görevi şablonu verilebilir."
+    },
+    {
+     "hafta": 12,
+     "tema": 1,
+     "konu": "Virüsler canlı mı? Program derinliğinde yapı ve genel çoğalma, bakteriyofajların antibiyotiklere alternatif tedavide kullanımı, virüslerin canlı yaşamına olumlu katkıları",
+     "ciktilar": [
+      "BİY.9.1.4"
+     ],
+     "not": "9.1.4 c; fen lisesi zorunlu '*' zenginleştirme 2 (virüslerin olumlu katkıları projesi). H7'nin virüs bölümüne geri bağlantı; aşı/bağışıklık kısmı burada tekrar edilmez (11. sınıf)."
+    },
+    {
+     "hafta": 13,
+     "tema": 1,
+     "konu": "İnorganik moleküllerin genel özellikleri; su I: polarlık, adezyon, kohezyon, yüzey gerilimi",
+     "ciktilar": [
+      "BİY.9.1.5"
+     ],
+     "not": "Kimya dersindeki etkileşimler konusuyla köprü kurulabilir."
+    },
+    {
+     "hafta": 14,
+     "tema": 1,
+     "konu": "Su II: çözücülük, yoğunluk, öz ısı — basit deneylerle veri toplama; yüksek öz ısının canlılar için önemi",
+     "ciktilar": [
+      "BİY.9.1.5"
+     ],
+     "not": "9.1.5 b-c; zenginleştirme önerisi (öz ısı) eklenebilir."
+    },
+    {
+     "hafta": 15,
+     "tema": 1,
+     "konu": "Mineraller (Ca, Mg, P, Fe, Na, K, I, S, Zn, F, Cl): görevleri, bulundukları besinler, eksiklikleri; yeterli ve dengeli beslenme",
+     "ciktilar": [
+      "BİY.9.1.5"
+     ],
+     "not": "Programdaki mineral listesiyle sınırlı tutulmalı."
+    },
+    {
+     "hafta": 16,
+     "tema": 1,
+     "konu": "Organik moleküllere giriş: karbonun önemi, monomer–polimer, polimerizasyon, dehidrasyon, hidroliz",
+     "ciktilar": [
+      "BİY.9.1.6"
+     ],
+     "not": "Açık formüllere girilmez (program uyarısı)."
+    },
+    {
+     "hafta": 17,
+     "tema": 1,
+     "konu": "Karbohidratlar I: monosakkaritler (riboz, deoksiriboz, fruktoz, glikoz, galaktoz) ve disakkaritler (sükroz, maltoz, laktoz)",
+     "ciktilar": [
+      "BİY.9.1.6"
+     ],
+     "not": "Üç ve dört karbonlu monosakkaritlere girilmez."
+    },
+    {
+     "hafta": 18,
+     "tema": 1,
+     "konu": "Karbohidratlar II: polisakkaritler (glikojen, nişasta, selüloz, kitin); selülozun beslenmedeki yeri",
+     "ciktilar": [
+      "BİY.9.1.6"
+     ],
+     "not": "Zenginleştirme: selüloz içerikli gıdaların önerilme nedeni projesi."
+    },
+    {
+     "hafta": 19,
+     "tema": 1,
+     "konu": "Lipitler I: yağ asitleri (doymuş/doymamış), trigliseritler; enerji deposu olarak yağlar",
+     "ciktilar": [
+      "BİY.9.1.6"
+     ],
+     "not": ""
+    },
+    {
+     "hafta": 20,
+     "tema": 1,
+     "konu": "Lipitler II: fosfolipitler ve steroitler; hücre zarına köprü",
+     "ciktilar": [
+      "BİY.9.1.6"
+     ],
+     "not": "Tema 2'deki hücre zarı ve madde geçişi için ön koşul."
+    },
+    {
+     "hafta": 21,
+     "tema": 1,
+     "konu": "Proteinler I: amino asitlerin yapısı, peptit bağı, protein çeşitliliği ve görevleri",
+     "ciktilar": [
+      "BİY.9.1.6"
+     ],
+     "not": ""
+    },
+    {
+     "hafta": 22,
+     "tema": 1,
+     "konu": "Proteinler II: birincil–dördüncül yapı modelleme, denatürasyon ve etkileyen fiziksel/kimyasal faktörler",
+     "ciktilar": [
+      "BİY.9.1.6"
+     ],
+     "not": "Fen lisesi zorunlu '*' zenginleştirme 3 (protein yapı düzeyleri modelleme)."
+    },
+    {
+     "hafta": 23,
+     "tema": 1,
+     "konu": "Enzimler: basit ve bileşik enzimler, aktivasyon enerjisi, enzim–substrat ilişkisi, indüklenmiş uyum, enzimatik reaksiyonlara etki eden faktörler",
+     "ciktilar": [
+      "BİY.9.1.6"
+     ],
+     "not": "Enzimlerin isimlendirilmesi, düzenlenme mekanizmaları, inhibitör/aktivatör çeşitlerine girilmez; fen lisesi '*' 4 (mantar zehirlenmeleri ve enzim-inhibitör ilişkisi) yalnız zenginleştirme kutusu olarak."
+    },
+    {
+     "hafta": 24,
+     "tema": 1,
+     "konu": "Deney haftası: pH ve sıcaklığın enzim aktivitesine etkisi (katalaz, amilaz, lipaz vb.) — tasarım, ölçüm, tablo-grafik analizi; mide asitliği, maya, gıda saklama örnekleri",
+     "ciktilar": [
+      "BİY.9.1.8"
+     ],
+     "not": "Sanal deney/simülasyon güvenlik gerekçesiyle programca da önerilen bir destekleme yolu."
+    },
+    {
+     "hafta": 25,
+     "tema": 1,
+     "konu": "Nükleik asitler: DNA ve RNA'nın yapısı (nükleotit, karşılaştırma)",
+     "ciktilar": [
+      "BİY.9.1.6"
+     ],
+     "not": "RNA çeşitlerine girilmez; replikasyon 12. sınıf (BİY.12.2.x)."
+    },
+    {
+     "hafta": 26,
+     "tema": 1,
+     "konu": "Vitaminler: yağda ve suda çözünen vitaminler, çeşitleri ve işlevleri",
+     "ciktilar": [
+      "BİY.9.1.6"
+     ],
+     "not": "B vitamini çeşitlerine girilmez (yalnız zenginleştirmede)."
+    },
+    {
+     "hafta": 27,
+     "tema": 1,
+     "konu": "Deney haftası: besinlerde karbohidrat, lipit ve protein varlığının ayraçlarla belirlenmesi (ekmek, patates, süt, yumurta, nohut, zeytinyağı, fındık vb.)",
+     "ciktilar": [
+      "BİY.9.1.7"
+     ],
+     "not": "Ayraçların adları programda geçmiyor; paket içinde seçilen ayraçlar 'yaygın laboratuvar uygulaması' olarak sunulmalı."
+    },
+    {
+     "hafta": 28,
+     "tema": 1,
+     "konu": "Tema 1 bütünleştirme: moleküllerden canlılığa — besin etiketi okuma, dengeli beslenme, inorganik–organik molekül ilişkileri",
+     "ciktilar": [
+      "BİY.9.1.5",
+      "BİY.9.1.6",
+      "BİY.9.1.7",
+      "BİY.9.1.8"
+     ],
+     "not": "Tema sonu; ardından ad7."
+    },
+    {
+     "hafta": 29,
+     "tema": 2,
+     "konu": "Hücre I: prokaryot ve ökaryot hücre, hücre zarı, sitoplazma, sitoplazmik yapılar",
+     "ciktilar": [
+      "BİY.9.2.1"
+     ],
+     "not": "Mikroskop/preparat görselleri; H3'teki bakteri hücresine program derinliğinde geri bağlantı."
+    },
+    {
+     "hafta": 30,
+     "tema": 2,
+     "konu": "Hücre II: organeller ve çekirdek, alt birimler arasındaki bütüncül ilişkiler (analojiler: mitokondri–santral, zar–gümrük)",
+     "ciktilar": [
+      "BİY.9.2.1"
+     ],
+     "not": "Mikrofilament ve ara filament kavramlarına girilmez (zenginleştirmede olabilir)."
+    },
+    {
+     "hafta": 31,
+     "tema": 2,
+     "konu": "Hücre zarından madde geçişleri I: nitelikler (molekül büyüklüğü, enerji, yön, konsantrasyon farkı); basit difüzyon, kolaylaştırılmış difüzyon, ozmoz",
+     "ciktilar": [
+      "BİY.9.2.2"
+     ],
+     "not": "Yapılandırılmış grid tipi etkileşim uygun."
+    },
+    {
+     "hafta": 32,
+     "tema": 2,
+     "konu": "Hücre zarından madde geçişleri II: aktif taşıma, endositoz, ekzositoz; sınıflandırma ve adlandırma",
+     "ciktilar": [
+      "BİY.9.2.2"
+     ],
+     "not": "İkincil aktif taşıma, simport, antiport kavramlarına girilmez; fen lisesi zorunlu '*' 5 (ilaç hedefleme/virüsün hedef hücreyi belirlemesi)."
+    },
+    {
+     "hafta": 33,
+     "tema": 2,
+     "konu": "Deney haftası: difüzyon ve ozmoz (tuzlanan soğan, patates/yumurta zarı), diyaliz makinesi, sebzelerin buruşması",
+     "ciktilar": [
+      "BİY.9.2.3"
+     ],
+     "not": ""
+    },
+    {
+     "hafta": 34,
+     "tema": 2,
+     "konu": "Tema 2 bütünleştirme: sınıflandırma, üç üst âlem ve Türkiye biyoçeşitliliği — program derinliğinde (domain tablosu, ikili adlandırma, endemik türler, Ulusal Biyolojik Çeşitlilik Veritabanı ile veri çalışması, Türk bilim insanlarının adını taşıyan türler)",
+     "ciktilar": [
+      "BİY.9.2.4",
+      "BİY.9.2.5",
+      "BİY.9.2.6"
+     ],
+     "not": "H2–H8'in program içi çekirdeğini toparlar; fen lisesi zorunlu '*' 6 (ekstrem koşul canlıları ve biyoteknoloji kullanımı). Tema sonu; ardından ad8."
+    },
+    {
+     "hafta": 35,
+     "tema": "OTP",
+     "konu": "Okul temelli planlama karşılığı proje haftası: canlı gözlem raporu / Türkiye biyoçeşitliliği veri projesi / deney raporlarının portfolyoda toplanması",
+     "ciktilar": [],
+     "not": "Programın 4 saatlik okul temelli planlama süresine karşılık; zümre kararıyla belirlenen etkinlik türleriyle uyumlu."
+    },
+    {
+     "hafta": 36,
+     "tema": "OTP",
+     "konu": "Yıl sonu genel tekrar: Yaşam ve Organizasyon temaları — kavram haritası ve karma sorular",
+     "ciktilar": [
+      "BİY.9.1.1",
+      "BİY.9.1.2",
+      "BİY.9.1.3",
+      "BİY.9.1.4",
+      "BİY.9.1.5",
+      "BİY.9.1.6",
+      "BİY.9.1.7",
+      "BİY.9.1.8",
+      "BİY.9.2.1",
+      "BİY.9.2.2",
+      "BİY.9.2.3",
+      "BİY.9.2.4",
+      "BİY.9.2.5",
+      "BİY.9.2.6"
+     ],
+     "not": "Ayrı bir AD yerine tekrar paketi; istenirse ad9 olarak kümülatif sınav yapılabilir."
+    }
+   ],
+   "yayimlanmis_paketler_icin_oneri": [
+    {
+     "paket": "biy-h01",
+     "oneri": "Bırak. Eksik kalan program öğeleri (Akşemseddin ve Türk-İslam bilim insanları, araştırma raporu, bilim etiği vakaları, çok günlük gözlem) H9–H11'de tamamlanır; H1'e 'devamı H9–H12' bağlantısı eklenebilir."
+    },
+    {
+     "paket": "biy-h02",
+     "oneri": "Bırak, ama 3.2 (yapay/ampirik–doğal), 3.3 (homolog/analog ve karşılaştırıcı), embriyo ve körelmiş organ kanıtlarını 'fen lisesi derinliği — programda yok, sınav dışı' diye etiketle; program bunları açıkça 'verilmez' diyor. Program içi çekirdek (kategoriler, tür, ikili adlandırma) H34'te tekrar edilir."
+    },
+    {
+     "paket": "biy-h03",
+     "oneri": "Bırak; domain bölümü programda. İkiye bölünme/bölünme sayacı, plazmit-konjugasyon, antibiyotik direnci, Gram boyama, şekil grupları, beslenme tipleri ve endosporu 'fen lisesi derinliği — program dışı' diye etiketle (zaten kısmen etiketli; etiketi tüm bu bölümlere yay). Hücre yapısı H29'da program derinliğinde yeniden ele alınır."
+    },
+    {
+     "paket": "biy-h04",
+     "oneri": "Bırak; arke bölümü programda ve fen lisesi '*' 6 ile örtüşüyor. Altı protist grubu, hareket modlarına göre gruplama, sıtma döngüsü, amipli dizanteri ve öglena deneyini 'fen lisesi derinliği — program dışı' diye etiketle."
+    },
+    {
+     "paket": "biy-h05",
+     "oneri": "Bırak; mantar/bitki genel özellikleri programda. Monokotil-dikotil, şapkalı mantar yaşam döngüsü ve tohumlu bitkilerde döllenmeyi 'program dışı (bitki üremesi 12. sınıf, BİY.12.1.9 civarı)' diye etiketle; maya balonu deneyine 'fermantasyon 10. sınıfta (BİY.10.1.9)' notu düş."
+    },
+    {
+     "paket": "biy-h06",
+     "oneri": "Bırak ama en yoğun etiket gereken paket: omurgasız şubeleri, simetri, embriyonik doku tabakaları, vücut boşluğu, dolaşım/iskelet/üreme karşılaştırmaları program tarafından açıkça 'değinilmez' olarak sayılıyor → 'fen lisesi derinliği — program dışı'. H34'te hayvanlar yalnız ökaryot üst âlemindeki genel özellikleriyle tekrar edilir."
+    },
+    {
+     "paket": "biy-h07",
+     "oneri": "Bırak. Virüs bölümünü 'Tema 1 · BİY.9.1.4 c' diye yeniden etiketle (H12 ile bağla); aşı/bağışıklık belleği/toplum bağışıklığı bölümünü 'üst sınıf: BİY.11.1.11' olarak işaretle; litik/lizogenik ve Simpson indeksi 'fen lisesi derinliği'. Biyoçeşitlilik/endemizm kısmı programda."
+    },
+    {
+     "paket": "biy-h08",
+     "oneri": "Bırak; Türkiye/Marmara biyoçeşitliliği kısmı 9.2.6 b-c'yi karşılıyor. Tehditler ve koruma yaklaşımlarını 'üst sınıf önizleme: BİY.10.2.6 / BİY.10.2.8' olarak etiketle; ekosistem hizmetleri, sıcak noktalar, istilacı türleri 'program dışı' diye işaretle. 10. sınıf Ekoloji temasında tekrar edileceği notu yeterli."
+    },
+    {
+     "paket": "biy-ad1",
+     "oneri": "Bırak (kilitli sınav). Program dışı içeriğe dayanan soruları (endospor, penisilin-peptidoglikan, direnç grafiği, sıtma gametositi, Trypanosoma, köstebek–danaburnu) ileride 'fen lisesi derinliği' olarak işaretle ya da sonuç haritasında 'sınav dışı' kategoriye al; yeni AD'lerde bu tür soru oranı düşürülmeli."
+    }
+   ],
+   "belirsizlikler": [
+    "'Ters sırada' iddiası metinle doğrulanmadı: paketler programı tersine çevirmiyor. H1 Tema 1'in ilk yarısını (9.1.1–9.1.4) karşılıyor; H2–H8 ise Tema 2'nin son üç çıktısına (9.2.4–9.2.6) atlıyor. Yani sorun 'ters sıra' değil, Tema 1'in molekül bölümü (9.1.5–9.1.8) ile Tema 2'nin hücre bölümü (9.2.1–9.2.3) atlanarak sınıflandırma/biyoçeşitliliğe geçilmesi ve bu bölümün program sınırlarının çok ötesine genişletilmesi. Virüsler (Tema 1 çıktısı 9.1.4 c) ayrıca H7'ye kaymış.",
+    "Tema 2 açıklama metni 'canlılardaki yapısal organizasyon hakkında tümevarımsal akıl yürütmeleri' amacını sayıyor (alan becerisi FBAB10 da listelenmiş) ama buna karşılık gelen ayrı bir öğrenme çıktısı yok; 6 çıktı ile tablo (6) tutarlı.",
+    "Tema 1 açıklaması 'karbohidrat, yağ ve protein' diyor, çıktı metni (9.1.7) 'lipit' diyor; JSON'da çıktı metni esas alındı.",
+    "Tema 1 Öğrenme Kanıtları bölümünde 'küçük moleküllerin hücre zarından pasif geçişine yönelik deney' de anılıyor; bu deney çıktı olarak Tema 2'de (9.2.3). Plan çıktı yerleşimine göre yapıldı.",
+    "'*' işaretinin kapsamı: '*Proteinlerin birincil… yapılarını modelleyecekleri performans görevi verilebilir.' cümlesinden sonraki 'Proteinlerin üç boyutlu yapısının bozulmasına neden olabilecek… proje' cümlesinin de zorunlu kapsamda olup olmadığı metinden net değil; ayrı cümle olduğu için zorunlu sayılmadı. Diğer '*' maddeleri için de aynı (yıldız cümle başında, bir sonraki yıldıza ya da paragrafa kadar mı geçerli belirsiz).",
+    "Fen lisesi '*' 4 (mantar zehirlenmeleri–enzim inhibitör ilişkisi) ile 9.1.6 uygulamasındaki 'enzim inhibitör ve aktivatörlerinin çalışma mekanizmalarına… değinilmez' ifadesi gerilim içinde; planda yalnız zenginleştirme kutusu olarak önerildi.",
+    "Omurgalı sınıfları (balık, kurbağa, sürüngen, kuş, memeli) için programda açık bir yasak yok (yasak omurgasızların kendi içindeki sınıflandırması için); ancak içerik çerçevesi yalnız 'Hayvanlar' diyor. H6'nın omurgalı bölümü 'kısmen' kabul edildi, kesin değil.",
+    "H5'teki damarlı/damarsız ve açık/kapalı tohumlu ayrımı programda açıkça yasaklanmıyor (yasak 'açık-kapalı iletim demeti, çenek ayrımı ve üreme mekanizması'); bu ayrımlar program içi kabul edildi.",
+    "Antibiyotik direncinin evrimi, istilacı türler, ekosistem hizmetleri, biyoçeşitlilik sıcak noktaları, Simpson indeksi: programın 9–12. sınıf metinlerinin hiçbirinde bulunamadı (anahtar kelime aramasıyla; pdftotext tablo bozulmaları nedeniyle gözden kaçma ihtimali düşük ama sıfır değil).",
+    "Plan orantısı: Tema 1 = 44 sa ≈ 22 hafta, Tema 2 = 24 sa ≈ 12 hafta, OTP = 4 sa ≈ 2 hafta. H1–H8'in ~1,5 haftası Tema 1, ~6,5 haftası Tema 2 sayıldı; kalan 28 haftada Tema 1'e 20 (H9–H28), Tema 2'ye 6 (H29–H34), OTP'ye 2 (H35–H36) verilerek yıl toplamı yaklaşık 21,5 / 12,5 / 2 oldu. Hücre (9.2.1) Tema 2'nin başında olduğu hâlde sınıflandırmadan sonra işlenecek; bu, yayımlanmış paketler nedeniyle kaçınılmaz bir sıra sapması.",
+    "ad2 (H5–H8) için 'hafta_sonrasi: 8' verildi: eski haritada planlıydı ama depoda biy-ad2.html yok; yayımlanıp yayımlanmayacağı ekip kararı.",
+    "H1 ve diğer paketlerin içerik değerlendirmesi HTML'den çıkarılan başlıklar ve anahtar kelime aramalarıyla yapıldı (h01, h02 için üretim betiği yok); tüm metin satır satır okunmadı."
+   ]
+  }
+ }
+}
