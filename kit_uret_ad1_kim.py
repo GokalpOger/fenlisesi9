@@ -177,7 +177,7 @@ TBL1=('<table style="font-weight:400;font-size:15px"><tr><th>Ürün</th><th>Etik
  '<tr><td>D · Fare zehri</td><td>Ünlem işareti</td><td>Yutulması hâlinde öldürücüdür.</td></tr></table>')
 
 # =====================================================================
-# 4) Sorular — doğru seçenek her zaman o[0], a:0 (şablon karıştırır)
+# 4) Sorular: doğru seçenek her zaman o[0], a:0 (şablon karıştırır)
 # =====================================================================
 QUIZ_L=[
  # ---------- TEMEL (3) ----------

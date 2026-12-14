@@ -51,7 +51,7 @@
 ## Konu görselleri ve animasyon (s4.14'ten itibaren; kurallar `kit_gorsel.md`)
 - [ ] Konu'daki her 3.x bölümünde en az bir görsel (simülasyon, SVG, tablo ya da `gorsel` animasyonu) var
 - [ ] Görselsiz kesintisiz metin akışı ≤ 180 kelime (hedef 150); `kit_qa_tasarim.js` Konu uyarısı yok
-- [ ] Paket başına 3–6 `gorsel` sahnesi; her biri bir süreci, değişimi ya da karşılaştırmayı gösteriyor (metni kutulara bölen slayt değil)
+- [ ] Paket başına 2–7 `gorsel` sahnesi (görselsiz bölüm ve uzun akış sayısına göre); her biri bir süreci, değişimi ya da karşılaştırmayı gösteriyor (metni kutulara bölen slayt değil)
 - [ ] Adım yazıları ≤ 45 kelime, her adım tek fikir; şekil üstü yazılar ≤ 34 karakter, `fs` ≥ 12; renkler yalnız tema belirteçleri
 - [ ] `katla` yalnız animasyonun bütünüyle kapsadığı paragraflarda ("📄 Metin olarak oku" altında); tanım kutuları ve çözümlü örnekler katlanmaz
 - [ ] Her sahnenin her adımı açık ve koyu temada 390 px'te kontrol edildi

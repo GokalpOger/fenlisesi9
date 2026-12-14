@@ -25,7 +25,7 @@ for(const p of ps){const hafta=+p.slice(-2),kapi=hafta>=11;const E=[],W=[];const
    const W=s=>(s.match(/[0-9A-Za-zÇĞİÖŞÜçğıöşüâîû]+/g)||[]).length;out.sec=[];let cur=null;
    for(const e of document.getElementById('t3').children){if(e.matches('.dvd,.secchips,.nextbtn,script,details.k6txt'))continue;
     if(e.tagName==='H3'&&/^3\.\d+\s/.test(e.textContent.trim())){cur={h:e.textContent.trim().split(' ')[0],vis:0,run:0,max:0};out.sec.push(cur);continue;}
-    if(!cur)continue;if(e.matches('.sim,.svgwrap,figure,table')||e.querySelector('svg,img,table')){cur.vis++;cur.run=0;}else{cur.run+=W(e.textContent);cur.max=Math.max(cur.max,cur.run);}}
+    if(!cur)continue;if(e.matches('.sim,.svgwrap,figure,table,svg,img')||e.querySelector('svg,img,table')){cur.vis++;cur.run=0;}else{cur.run+=W(e.textContent);cur.max=Math.max(cur.max,cur.run);}}
    out.inl=document.querySelectorAll('main [style]').length;out.dvd=document.querySelectorAll('.dvd').length;out.heads=[...document.querySelectorAll('#t3 h3')].filter(h=>/^3\.\d+\s/.test(h.textContent.trim())).length;
    out.dk=document.querySelectorAll('.dk').length;return out;},MINPX);
   const tag=dark?' (koyu)':'';

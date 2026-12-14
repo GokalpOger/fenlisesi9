@@ -183,7 +183,7 @@ SEC=r'''
     <tr><td>Te – I</td><td>127,6 &gt; 126,9</td><td>52 &lt; 53</td><td>I halojenlerle (Cl, Br) aynı sütunda olmalı</td></tr>
   </table>
   <p>Üç çiftte de atom numarası sırası özelliklerin istediği sırayla <b>aynıdır</b>; Mendeleyev'in sezgiyle yaptığı Te-I değişikliği böylece fiziksel bir gerekçe kazandı. Moseley'in ölçümleri, o güne kadar sıralamada eksik kalan yerleri de kesin olarak gösterdi: atom numarası 43, 61, 72 ve 75 olan elementler henüz bulunmamıştı. Bunlar sonraki yıllarda bulundu; 43 numaralı teknesyum yapay olarak elde edilen ilk elementtir. Moseley 1915'te Çanakkale Savaşı'nda 27 yaşında hayatını kaybetti.</p>
-  <div class="box warn"><div class="t">Tuzak: "Mendeleyev atom numarasına göre sıraladı"</div>Mendeleyev'in elinde atom numarası diye bir bilgi yoktu; elektron 1897'de, çekirdek 1911'de bulundu. Onun ölçütü <b>atom kütlesi + özellik benzerliği</b>, Moseley'den sonraki ölçüt <b>atom numarası</b>dır. Bir başka tuzak: "Modern tabloda kütle hep artar" — hayır, Ar-K, Co-Ni ve Te-I çiftlerinde atom numarası artarken kütle azalır.</div>
+  <div class="box warn"><div class="t">Tuzak: "Mendeleyev atom numarasına göre sıraladı"</div>Mendeleyev'in elinde atom numarası diye bir bilgi yoktu; elektron 1897'de, çekirdek 1911'de bulundu. Onun ölçütü <b>atom kütlesi + özellik benzerliği</b>, Moseley'den sonraki ölçüt <b>atom numarası</b>dır. Bir başka tuzak: "Modern tabloda kütle hep artar". Hayır, Ar-K, Co-Ni ve Te-I çiftlerinde atom numarası artarken kütle azalır.</div>
   <div class="sim">
     <h3>Sıralama ölçütü: atom kütlesi mi, atom numarası mı?</h3>
     <div class="hint">Al'den (Z = 13) Zn'ye (Z = 30) kadar 18 element iki ölçütle sıralanır. Kartların üstündeki sayı, o sıradaki elementin tabloda düşeceği <b>sütun</b>dur; kartın altında atom numarası ve atom kütlesi yazar. Alttaki grafik, Moseley yasasıyla hesaplanmış X-ışını frekansının karekökünü (√f) sıraya göre çizer. "Atom kütlesine göre" düğmesine bas: hangi kartlar kırmızıya döndü, grafikte ne oldu? Kaydırıcıyla tek tek elementleri incele.</div>
@@ -348,7 +348,7 @@ SEC=r'''
     <li>Hidrojeni alkali metal, helyumu toprak alkali saymak; "alkali" (1A) ile "toprak alkali"yi (2A) karıştırmak.</li>
     <li>Halojenlerin hepsini gaz sanmak (Br₂ sıvı, I₂ katı) ya da soy gazlar için "hiçbir koşulda bileşik oluşturmaz" demek (ksenon florürleri bilinir; doğru ifade "tepkime eğilimi çok düşük").</li>
   </ol>
-  <div class="box life"><div class="t">Gelecek haftaya köprü</div>Hafta 7: <b>periyodik özellikler I — atom yarıçapı ve iyonlaşma enerjisi</b>. Bu hafta alkali metallerin aşağı doğru daha şiddetli tepkime verdiğini, halojenlerin ise aşağı doğru daha az etkin olduğunu gözlem olarak gördük. Gelecek hafta nedenini soracağız: atomun büyüklüğü bir grupta ve periyotta nasıl değişir, bir atomdan elektron koparmak neden bazı elementlerde çok kolay, bazılarında çok zordur? Hazırlık: "Grup aileleri kartları"nda 1A ve 7A üyelerini yukarıdan aşağıya incele ve her birinin değerlik elektronlarının hangi katmanda (n) olduğunu yaz.</div>
+  <div class="box life"><div class="t">Gelecek haftaya köprü</div>Hafta 7: <b>periyodik özellikler I (atom yarıçapı ve iyonlaşma enerjisi)</b>. Bu hafta alkali metallerin aşağı doğru daha şiddetli tepkime verdiğini, halojenlerin ise aşağı doğru daha az etkin olduğunu gözlem olarak gördük. Gelecek hafta nedenini soracağız: atomun büyüklüğü bir grupta ve periyotta nasıl değişir, bir atomdan elektron koparmak neden bazı elementlerde çok kolay, bazılarında çok zordur? Hazırlık: "Grup aileleri kartları"nda 1A ve 7A üyelerini yukarıdan aşağıya incele ve her birinin değerlik elektronlarının hangi katmanda (n) olduğunu yaz.</div>
   <div class="nextbtn"><button class="btn" data-done="8" data-go="1">Haftayı tamamladım ✓</button></div>
 </section>'''
 
@@ -494,7 +494,7 @@ function drawSRT(){const svg=$('#srtSvg');svg.innerHTML='';const ord=srtOrder();
   const py0=250,ph=140,ymin=55,ymax=150,Y=v=>py0-(v-ymin)/(ymax-ymin)*ph,X=k=>x0+k*cw+cw/2;
   svg.appendChild(el('line',{x1:x0,y1:py0,x2:x0+18*cw,y2:py0,stroke:ink2}));svg.appendChild(el('line',{x1:x0,y1:py0,x2:x0,y2:py0-ph-6,stroke:ink2}));
   [60,90,120,150].forEach(v=>{svg.appendChild(el('line',{x1:x0,y1:Y(v),x2:x0+18*cw,y2:Y(v),stroke:ln,'stroke-dasharray':'2 3'}));svg.appendChild(el('text',{x:x0+3,y:Y(v)-2,'font-size':'9',fill:ink2},String(v)));});
-  svg.appendChild(el('text',{x:x0+40,y:py0-ph+2,'font-size':'11',fill:ink2},'√f (×10⁷ Hz^½) — Moseley: √f ∝ (Z − 1)'));
+  svg.appendChild(el('text',{x:x0+40,y:py0-ph+2,'font-size':'11',fill:ink2},'√f (×10⁷ Hz^½); Moseley: √f ∝ (Z − 1)'));
   const pts=ord.map((z,k)=>X(k)+','+Y(sqf(z)/1e7)).join(' ');
   svg.appendChild(el('polyline',{points:pts,fill:'none',stroke:SRT.mode==='z'?ok:bad,'stroke-width':2.5}));
   ord.forEach((z,k)=>{const wrong=z!==SRT_Z[k];svg.appendChild(el('circle',{cx:X(k),cy:Y(sqf(z)/1e7),r:k===SRT.i-1?6:3.5,fill:wrong?bad:nv,stroke:k===SRT.i-1?gd:'none','stroke-width':2}));});
@@ -560,7 +560,7 @@ function drawEKA(){const g=EK.g,q=EKA[g];const svg=$('#ekaSvg');svg.innerHTML=''
   if(EK.hv[g])m+='<br>Üst-alt ortalaması: ('+tr(q.up[1],2)+' + '+tr(q.dn[1],2)+') / 2 = <b>'+tr(vA,1)+'</b>';
   if(EK.hh[g])m+='<br>Sol-sağ ortalaması: ('+tr(q.lf[1],2)+' + '+tr(q.rt[1],2)+') / 2 = <b>'+tr(hA,1)+'</b>';
   if(EK.chk[g]){const err=Math.abs(EK.est[g]-q.meas)/q.meas*100,four=(vA+hA)/2;
-    m+='<br>Tahminin '+tr(EK.est[g],1)+' · ölçülen ('+q.elad+') '+tr(q.meas,2)+' · bağıl fark <b>%'+tr(err,1)+'</b>'+(err<=1?' — Mendeleyev\'den bile iyi!':err<=3?' — Mendeleyev kadar iyi (onun öngörüsü '+q.mend+', fark %'+tr(Math.abs(q.mend-q.meas)/q.meas*100,1)+').':' — komşuların ortalamasına yaklaştırmayı dene.');
+    m+='<br>Tahminin '+tr(EK.est[g],1)+' · ölçülen ('+q.elad+') '+tr(q.meas,2)+' · bağıl fark <b>%'+tr(err,1)+'</b>'+(err<=1?': Mendeleyev\'den bile iyi!':err<=3?': Mendeleyev kadar iyi (onun öngörüsü '+q.mend+', fark %'+tr(Math.abs(q.mend-q.meas)/q.meas*100,1)+').':'. Komşuların ortalamasına yaklaştırmayı dene.');
     m+='<br>Dört komşunun ortalaması '+tr(four,2)+' olurdu (fark %'+tr(Math.abs(four-q.meas)/q.meas*100,1)+').';}
   m+='<span id="ekaRes" data-g="'+g+'" data-chk="'+(EK.chk[g]?1:0)+'" data-ox="'+EK.ox[g]+'"></span>';
   $('#ekaOut').innerHTML=m;
@@ -607,7 +607,7 @@ function mamWhy(z){const v=MM.paint[z],c=MAMC[z];
 function mamCheck(){let ok=0,empty=0,first=0;for(let z=1;z<=36;z++){if(!MM.paint[z]){empty++;continue;}if(okMAM(z))ok++;else if(!first)first=z;}
   let m='Doğru: <b>'+ok+' / 36</b> · boş: '+empty+' · hatalı: '+(36-ok-empty)+'.';
   if(ok===36)m='✔ <b>Tamam!</b> 36 elementin hepsi doğru: 18 metal, 10 ametal, 4 yarımetal (B, Si, Ge, As), 4 soy gaz. (Se bazı kaynaklarda yarımetal sayılır; iki cevap da kabul edildi.)';
-  else if(first)m+='<br>✘ İlk hata: '+sub(first)+SYM[first]+' — '+mamWhy(first);
+  else if(first)m+='<br>✘ İlk hata: '+sub(first)+SYM[first]+'. '+mamWhy(first);
   else if(empty)m+='<br>Boyanmamış hücreler var.';
   m+='<span id="mamRes" data-ok="'+ok+'"></span>';$('#mamOut').innerHTML=m;}
 $('#mamChk').onclick=mamCheck;

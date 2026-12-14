@@ -24,15 +24,17 @@ başlık "🎬 …", bir SVG, altta adım açıklaması (büyük, okunur), ▶ O
 ```
 Nesne türleri (t) ve zorunlu alanlar: `daire` cx,cy,r · `elips` cx,cy,rx,ry · `kutu` x,y,w,h (rx köşe) · `cizgi` x1,y1,x2,y2 · `ok` x1,y1,x2,y2 (uçta ok başı) · `yol` d (SVG path) · `yazi` x,y,s (s kısa metin; HTML yok, ≤ 34 karakter; `fs` ≥ 12, varsayılan 14; `hiza`: "sol"/"sag", varsayılan orta; `kalin`: true).
 Ortak: `renk` (çizgi; yazıda metin rengi), `dolgu`, `kal` (çizgi kalınlığı), `kesik` (true: kesikli), `o` (opaklık 0-1; gizli başlatıp sonra göstermek için o:0), `dx`,`dy` (öteleme), `rot` (derece), `ol` (ölçek), `bilgi` (dokunulabilir sıcak nokta: dokununca açıklama adım yazısının yerinde "🔎 …" olarak çıkar; 1-2 cümle).
+`yol` nesnesinde `rot`/`ol` (x, y) noktası çevresinde döner/ölçeklenir: yolu döndürecek ya da büyütecekseniz şeklin merkezini `x`,`y` olarak verin.
 Sayısal (tweenlenir): x y x1 y1 x2 y2 cx cy r rx ry w h o kal dx dy rot ol fs. Adımda `s` (yazı metni), `renk`, `dolgu`, `d` (yol) de değiştirilebilir.
 Renkler yalnız tema belirteçleri (açık/koyu temada otomatik uyum): navy (ders rengi koyu), koyu, gold, gold2 (açık sarı zemin), ok (yeşil, doğru), bad (kırmızı), ink (ana metin), ink2 (ikincil metin), sky (açık mavi zemin), paper (kart zemini), bg, line (gri çizgi), def/def2 (tanım mavisi / zemini), warn/warn2 (uyarı turuncusu / zemini), yok (dolgu yok).
 Sabit renk kodu (#...) KULLANMA.
+Dikkat: belirteçlerin görünen rengi derse göre değişir (ör. fizikte gold mavi, navy turuncu; kimyada navy yeşil). Adım yazısında renk adı geçecekse ekran görüntüsünde gördüğün rengi yaz ya da renk adı yerine "kalın çizgi", "kesikli ok" gibi biçim söyle.
 
 ## Hedef (paket başına)
 1. Konu'daki her 3.x bölümünde en az bir görsel olsun (simülasyon, SVG, tablo ya da animasyon). Önce mevcut durumu ölç:
    `node kit_qa_tasarim.js <paket>` → "görselsiz bölüm" ve "180 kelimeden uzun görselsiz metin" uyarılarına bak. Hedef: ikisi de kalmasın
    (görselsiz akış ≤ 150-180 kelime). Görselsiz uzun akışları animasyon ekleyerek böl ya da animasyonun kapsadığı paragrafları katla.
-2. Paket başına 3-6 sahne. Önce görselsiz bölümler, sonra en uzun metin akışları, sonra kavramsal olarak en zor fikir.
+2. Paket başına 2-7 sahne (boşluk az olan pakette 2-3, çok olanda 5-7). Önce görselsiz bölümler, sonra en uzun metin akışları, sonra kavramsal olarak en zor fikir.
 3. Seçim ölçütü: hareketin anlam taşıdığı yerler (bir süreç, bir değişkenin değişince ne olduğu, karşılaştırma, adım adım çözüm/inşa, dönüşüm).
    Metni kutulara bölüp oynatmak (slayt) DEĞİL; şekil düşünceyi göstermeli. Ezber listesi yerine "neden"i gösteren sahne.
 4. Adım yazıları (≤ 45 kelime, ideal 20-35) anahtar fikri taşır: her adım tek bir fikir. Önemli kısmı <b>…</b> ile vurgula. Son adım kısa bir özet/kural olabilir.

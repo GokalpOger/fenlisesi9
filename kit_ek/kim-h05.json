@@ -120,5 +120,1375 @@
   "fen lisesi",
   "açık uçlu",
   "açık uçlu"
+ ],
+ "gorsel": [
+  {
+   "bolum": "3.4",
+   "yer": "Periyot ve grup biliniyorsa",
+   "baslik": "Satırda kaçıncı kutu? Yerden atom numarasına",
+   "vb": [
+    440,
+    296
+   ],
+   "nesne": [
+    {
+     "id": "q",
+     "t": "yazi",
+     "x": 220,
+     "y": 30,
+     "s": "4. periyot, 15. grup → Z = ?",
+     "renk": "ink",
+     "kalin": true,
+     "fs": 17
+    },
+    {
+     "id": "h1",
+     "t": "yazi",
+     "x": 47.0,
+     "y": 76,
+     "s": "1",
+     "renk": "ink2",
+     "fs": 12
+    },
+    {
+     "id": "h2",
+     "t": "yazi",
+     "x": 69.0,
+     "y": 76,
+     "s": "2",
+     "renk": "ink2",
+     "fs": 12
+    },
+    {
+     "id": "h3",
+     "t": "yazi",
+     "x": 91.0,
+     "y": 76,
+     "s": "3",
+     "renk": "ink2",
+     "fs": 12
+    },
+    {
+     "id": "h12",
+     "t": "yazi",
+     "x": 289.0,
+     "y": 76,
+     "s": "12",
+     "renk": "ink2",
+     "fs": 12
+    },
+    {
+     "id": "h13",
+     "t": "yazi",
+     "x": 311.0,
+     "y": 76,
+     "s": "13",
+     "renk": "ink2",
+     "fs": 12
+    },
+    {
+     "id": "h18",
+     "t": "yazi",
+     "x": 421.0,
+     "y": 76,
+     "s": "18",
+     "renk": "ink2",
+     "fs": 12
+    },
+    {
+     "id": "p3",
+     "t": "yazi",
+     "x": 18,
+     "y": 106,
+     "s": "3",
+     "renk": "ink2",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "p4",
+     "t": "yazi",
+     "x": 18,
+     "y": 144,
+     "s": "4",
+     "renk": "navy",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "c3s",
+     "t": "kutu",
+     "x": 36,
+     "y": 86,
+     "w": 44,
+     "h": 30,
+     "renk": "line",
+     "dolgu": "def2",
+     "kal": 1
+    },
+    {
+     "id": "c3p",
+     "t": "kutu",
+     "x": 300,
+     "y": 86,
+     "w": 132,
+     "h": 30,
+     "renk": "line",
+     "dolgu": "sky",
+     "kal": 1
+    },
+    {
+     "id": "c3y",
+     "t": "yazi",
+     "x": 190.0,
+     "y": 106,
+     "s": "d bloğu yok",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "c4s",
+     "t": "kutu",
+     "x": 36,
+     "y": 124,
+     "w": 44,
+     "h": 30,
+     "renk": "line",
+     "dolgu": "def2",
+     "kal": 1
+    },
+    {
+     "id": "c4d",
+     "t": "kutu",
+     "x": 80,
+     "y": 124,
+     "w": 220,
+     "h": 30,
+     "renk": "line",
+     "dolgu": "warn2",
+     "kal": 1
+    },
+    {
+     "id": "c4p",
+     "t": "kutu",
+     "x": 300,
+     "y": 124,
+     "w": 132,
+     "h": 30,
+     "renk": "line",
+     "dolgu": "sky",
+     "kal": 1
+    },
+    {
+     "id": "b4",
+     "t": "kutu",
+     "x": 36,
+     "y": 124,
+     "w": 0,
+     "h": 30,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1,
+     "o": 0.5
+    },
+    {
+     "id": "bb",
+     "t": "kutu",
+     "x": 36,
+     "y": 124,
+     "w": 0,
+     "h": 30,
+     "renk": "bad",
+     "dolgu": "bad",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "b3a",
+     "t": "kutu",
+     "x": 36,
+     "y": 86,
+     "w": 0,
+     "h": 30,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1,
+     "o": 0.5
+    },
+    {
+     "id": "b3b",
+     "t": "kutu",
+     "x": 300,
+     "y": 86,
+     "w": 0,
+     "h": 30,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1,
+     "o": 0.5
+    },
+    {
+     "id": "g3",
+     "t": "yol",
+     "d": "M58 86 V116 M322 86 V116 M344 86 V116 M366 86 V116 M388 86 V116 M410 86 V116",
+     "renk": "line",
+     "kal": 1
+    },
+    {
+     "id": "g4",
+     "t": "yol",
+     "d": "M58 124 V154 M80 124 V154 M102 124 V154 M124 124 V154 M146 124 V154 M168 124 V154 M190 124 V154 M212 124 V154 M234 124 V154 M256 124 V154 M278 124 V154 M300 124 V154 M322 124 V154 M344 124 V154 M366 124 V154 M388 124 V154 M410 124 V154",
+     "renk": "line",
+     "kal": 1
+    },
+    {
+     "id": "ls",
+     "t": "yazi",
+     "x": 58.0,
+     "y": 176,
+     "s": "s",
+     "renk": "def",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "ld",
+     "t": "yazi",
+     "x": 190.0,
+     "y": 176,
+     "s": "d (10 kutu)",
+     "renk": "warn",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "lp",
+     "t": "yazi",
+     "x": 366.0,
+     "y": 176,
+     "s": "p",
+     "renk": "navy",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "tg",
+     "t": "kutu",
+     "x": 344,
+     "y": 124,
+     "w": 22,
+     "h": 30,
+     "renk": "navy",
+     "dolgu": "yok",
+     "kal": 3.5,
+     "bilgi": "Hedef kutu: periyot satırı, grup sütunu verir. Z'yi bulmak için satırda kaçıncı kutu olduğunu say."
+    },
+    {
+     "id": "tl",
+     "t": "yazi",
+     "x": 355.0,
+     "y": 204,
+     "s": "?",
+     "renk": "navy",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "eq",
+     "t": "yazi",
+     "x": 220,
+     "y": 244,
+     "s": "Z = 18 + (satırdaki sıra)",
+     "renk": "ink",
+     "fs": 19,
+     "kalin": true
+    },
+    {
+     "id": "dz",
+     "t": "yazi",
+     "x": 220,
+     "y": 276,
+     "s": "[Ar] ile başlar",
+     "renk": "ink2",
+     "fs": 15
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Soru: <b>4. periyot, 15. grup</b>. Periyot satırı, grup sütunu gösterir. 4. periyot [Ar]'dan (Z = 18) sonra başlar; 18'e, satırda <b>kaçıncı kutu</b> olduğunu ekle."
+    },
+    {
+     "yazi": "Soldan say: önce <b>4s</b> dolar, 2 kutu (K, Ca). Sıra şimdilik 2.",
+     "ms": 900,
+     "d": {
+      "b4": {
+       "w": 44
+      },
+      "eq": {
+       "s": "Z = 18 + 2 + …"
+      },
+      "dz": {
+       "s": "[Ar] 4s²"
+      },
+      "ls": {
+       "renk": "gold"
+      }
+     }
+    },
+    {
+     "yazi": "Sonra <b>3d</b>'nin 10 kutusu gelir. 4. periyotta d bloğu satırın içindedir; sayarken <b>atlanamaz</b>. Sıra 12 oldu.",
+     "ms": 1400,
+     "d": {
+      "b4": {
+       "w": 264
+      },
+      "eq": {
+       "s": "Z = 18 + 12 + …"
+      },
+      "dz": {
+       "s": "[Ar] 4s² 3d¹⁰"
+      }
+     }
+    },
+    {
+     "yazi": "<b>4p</b>'de 3 kutu daha: 15. sütuna vardın. Sıra = grup = 15, Z = 18 + 15 = <b>33 (As)</b>.",
+     "ms": 900,
+     "d": {
+      "b4": {
+       "w": 330
+      },
+      "eq": {
+       "s": "Z = 18 + 15 = 33"
+      },
+      "dz": {
+       "s": "[Ar] 4s² 3d¹⁰ 4p³"
+      },
+      "tl": {
+       "s": "As"
+      },
+      "tg": {
+       "renk": "ok"
+      }
+     }
+    },
+    {
+     "yazi": "Tuzak: 3d¹⁰'u atlayıp 18 + 2 + 3 dersen <b>23</b> bulursun. Ama 23, aynı satırın 5. kutusundaki <b>vanadyumdur</b> (5. grup, 5B).",
+     "ms": 1100,
+     "d": {
+      "b4": {
+       "o": 0.15
+      },
+      "bb": {
+       "o": 0.45,
+       "w": 110
+      },
+      "tg": {
+       "x": 124,
+       "renk": "bad"
+      },
+      "tl": {
+       "x": 135.0,
+       "s": "V (5B)",
+       "renk": "bad"
+      },
+      "eq": {
+       "s": "18 + 2 + 3 = 23 ✗",
+       "renk": "bad"
+      },
+      "dz": {
+       "s": "3d¹⁰ unutuldu",
+       "renk": "bad"
+      }
+     }
+    },
+    {
+     "yazi": "3. periyotta d bloğu yoktur: 16. sütun satırın yalnız <b>6.</b> kutusudur (sıra = grup − 10). Z = 10 + 6 = <b>16 (S)</b>.",
+     "ms": 1200,
+     "d": {
+      "b4": {
+       "o": 0,
+       "w": 0
+      },
+      "bb": {
+       "o": 0,
+       "w": 0
+      },
+      "b3a": {
+       "w": 44
+      },
+      "b3b": {
+       "w": 88
+      },
+      "tg": {
+       "x": 366,
+       "y": 86,
+       "renk": "ok"
+      },
+      "tl": {
+       "o": 0
+      },
+      "q": {
+       "s": "3. periyot, 16. grup → Z = ?"
+      },
+      "p3": {
+       "renk": "navy"
+      },
+      "p4": {
+       "renk": "ink2"
+      },
+      "ls": {
+       "renk": "def"
+      },
+      "eq": {
+       "s": "Z = 10 + 6 = 16 (S)",
+       "renk": "ink"
+      },
+      "dz": {
+       "s": "[Ne] 3s² 3p⁴",
+       "renk": "ink2"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.5",
+   "yer": "Altı iyonun hepsi 10 elektronludur",
+   "baslik": "Atomlar neden neonun dizilimine yönelir?",
+   "vb": [
+    440,
+    326
+   ],
+   "nesne": [
+    {
+     "id": "band",
+     "t": "kutu",
+     "x": 192,
+     "y": 40,
+     "w": 56,
+     "h": 214,
+     "rx": 8,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 1.5
+    },
+    {
+     "id": "neT",
+     "t": "yazi",
+     "x": 220,
+     "y": 28,
+     "s": "Ne: 10 e⁻",
+     "renk": "ink",
+     "fs": 15,
+     "kalin": true,
+     "bilgi": "Neon (₁₀Ne) 1s² 2s² 2p⁶: değerlik katmanı tam dolu, soy gaz dizilimi."
+    },
+    {
+     "id": "ax",
+     "t": "cizgi",
+     "x1": 34,
+     "y1": 264,
+     "x2": 406,
+     "y2": 264,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "tk7",
+     "t": "cizgi",
+     "x1": 64,
+     "y1": 259,
+     "x2": 64,
+     "y2": 269,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "tn7",
+     "t": "yazi",
+     "x": 64,
+     "y": 288,
+     "s": "7",
+     "renk": "ink2",
+     "fs": 14,
+     "kalin": false
+    },
+    {
+     "id": "tk8",
+     "t": "cizgi",
+     "x1": 116,
+     "y1": 259,
+     "x2": 116,
+     "y2": 269,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "tn8",
+     "t": "yazi",
+     "x": 116,
+     "y": 288,
+     "s": "8",
+     "renk": "ink2",
+     "fs": 14,
+     "kalin": false
+    },
+    {
+     "id": "tk9",
+     "t": "cizgi",
+     "x1": 168,
+     "y1": 259,
+     "x2": 168,
+     "y2": 269,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "tn9",
+     "t": "yazi",
+     "x": 168,
+     "y": 288,
+     "s": "9",
+     "renk": "ink2",
+     "fs": 14,
+     "kalin": false
+    },
+    {
+     "id": "tk10",
+     "t": "cizgi",
+     "x1": 220,
+     "y1": 259,
+     "x2": 220,
+     "y2": 269,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "tn10",
+     "t": "yazi",
+     "x": 220,
+     "y": 288,
+     "s": "10",
+     "renk": "ink",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "tk11",
+     "t": "cizgi",
+     "x1": 272,
+     "y1": 259,
+     "x2": 272,
+     "y2": 269,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "tn11",
+     "t": "yazi",
+     "x": 272,
+     "y": 288,
+     "s": "11",
+     "renk": "ink2",
+     "fs": 14,
+     "kalin": false
+    },
+    {
+     "id": "tk12",
+     "t": "cizgi",
+     "x1": 324,
+     "y1": 259,
+     "x2": 324,
+     "y2": 269,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "tn12",
+     "t": "yazi",
+     "x": 324,
+     "y": 288,
+     "s": "12",
+     "renk": "ink2",
+     "fs": 14,
+     "kalin": false
+    },
+    {
+     "id": "tk13",
+     "t": "cizgi",
+     "x1": 376,
+     "y1": 259,
+     "x2": 376,
+     "y2": 269,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "tn13",
+     "t": "yazi",
+     "x": 376,
+     "y": 288,
+     "s": "13",
+     "renk": "ink2",
+     "fs": 14,
+     "kalin": false
+    },
+    {
+     "id": "axT",
+     "t": "yazi",
+     "x": 220,
+     "y": 314,
+     "s": "elektron sayısı",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "g0",
+     "t": "kutu",
+     "x": 39.0,
+     "y": 50.0,
+     "w": 50,
+     "h": 24,
+     "rx": 12,
+     "renk": "line",
+     "dolgu": "yok",
+     "kal": 1.2,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "a0",
+     "t": "kutu",
+     "x": 39.0,
+     "y": 50.0,
+     "w": 50,
+     "h": 24,
+     "rx": 12,
+     "renk": "def",
+     "dolgu": "def2",
+     "kal": 1.5
+    },
+    {
+     "id": "s0",
+     "t": "yazi",
+     "x": 64,
+     "y": 67,
+     "s": "N",
+     "renk": "ink",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "l0",
+     "t": "yazi",
+     "x": 252,
+     "y": 67,
+     "s": "3 e⁻ alır",
+     "renk": "def",
+     "fs": 13,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "g1",
+     "t": "kutu",
+     "x": 91.0,
+     "y": 82.0,
+     "w": 50,
+     "h": 24,
+     "rx": 12,
+     "renk": "line",
+     "dolgu": "yok",
+     "kal": 1.2,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "a1",
+     "t": "kutu",
+     "x": 91.0,
+     "y": 82.0,
+     "w": 50,
+     "h": 24,
+     "rx": 12,
+     "renk": "def",
+     "dolgu": "def2",
+     "kal": 1.5
+    },
+    {
+     "id": "s1",
+     "t": "yazi",
+     "x": 116,
+     "y": 99,
+     "s": "O",
+     "renk": "ink",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "l1",
+     "t": "yazi",
+     "x": 252,
+     "y": 99,
+     "s": "2 e⁻ alır",
+     "renk": "def",
+     "fs": 13,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "g2",
+     "t": "kutu",
+     "x": 143.0,
+     "y": 114.0,
+     "w": 50,
+     "h": 24,
+     "rx": 12,
+     "renk": "line",
+     "dolgu": "yok",
+     "kal": 1.2,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "a2",
+     "t": "kutu",
+     "x": 143.0,
+     "y": 114.0,
+     "w": 50,
+     "h": 24,
+     "rx": 12,
+     "renk": "def",
+     "dolgu": "def2",
+     "kal": 1.5
+    },
+    {
+     "id": "s2",
+     "t": "yazi",
+     "x": 168,
+     "y": 131,
+     "s": "F",
+     "renk": "ink",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "l2",
+     "t": "yazi",
+     "x": 252,
+     "y": 131,
+     "s": "1 e⁻ alır",
+     "renk": "def",
+     "fs": 13,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "g3",
+     "t": "kutu",
+     "x": 247.0,
+     "y": 146.0,
+     "w": 50,
+     "h": 24,
+     "rx": 12,
+     "renk": "line",
+     "dolgu": "yok",
+     "kal": 1.2,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "a3",
+     "t": "kutu",
+     "x": 247.0,
+     "y": 146.0,
+     "w": 50,
+     "h": 24,
+     "rx": 12,
+     "renk": "warn",
+     "dolgu": "warn2",
+     "kal": 1.5
+    },
+    {
+     "id": "s3",
+     "t": "yazi",
+     "x": 272,
+     "y": 163,
+     "s": "Na",
+     "renk": "ink",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "l3",
+     "t": "yazi",
+     "x": 188,
+     "y": 163,
+     "s": "1 e⁻ verir",
+     "renk": "warn",
+     "fs": 13,
+     "hiza": "sag",
+     "o": 0
+    },
+    {
+     "id": "g4",
+     "t": "kutu",
+     "x": 299.0,
+     "y": 178.0,
+     "w": 50,
+     "h": 24,
+     "rx": 12,
+     "renk": "line",
+     "dolgu": "yok",
+     "kal": 1.2,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "a4",
+     "t": "kutu",
+     "x": 299.0,
+     "y": 178.0,
+     "w": 50,
+     "h": 24,
+     "rx": 12,
+     "renk": "warn",
+     "dolgu": "warn2",
+     "kal": 1.5
+    },
+    {
+     "id": "s4",
+     "t": "yazi",
+     "x": 324,
+     "y": 195,
+     "s": "Mg",
+     "renk": "ink",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "l4",
+     "t": "yazi",
+     "x": 188,
+     "y": 195,
+     "s": "2 e⁻ verir",
+     "renk": "warn",
+     "fs": 13,
+     "hiza": "sag",
+     "o": 0
+    },
+    {
+     "id": "g5",
+     "t": "kutu",
+     "x": 351.0,
+     "y": 210.0,
+     "w": 50,
+     "h": 24,
+     "rx": 12,
+     "renk": "line",
+     "dolgu": "yok",
+     "kal": 1.2,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "a5",
+     "t": "kutu",
+     "x": 351.0,
+     "y": 210.0,
+     "w": 50,
+     "h": 24,
+     "rx": 12,
+     "renk": "warn",
+     "dolgu": "warn2",
+     "kal": 1.5
+    },
+    {
+     "id": "s5",
+     "t": "yazi",
+     "x": 376,
+     "y": 227,
+     "s": "Al",
+     "renk": "ink",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "l5",
+     "t": "yazi",
+     "x": 188,
+     "y": 227,
+     "s": "3 e⁻ verir",
+     "renk": "warn",
+     "fs": 13,
+     "hiza": "sag",
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Yatay eksen <b>elektron sayısı</b>. Neon 10 elektronla soy gaz dizilimine sahiptir; çevresindeki atomlar ondan birkaç elektron eksik ya da fazladır."
+    },
+    {
+     "yazi": "<b>5A, 6A, 7A</b> atomları neona birkaç elektron uzaktadır: N 3, O 2, F 1 elektron <b>alır</b> ve anyon olur.",
+     "ms": 1200,
+     "d": {
+      "a0": {
+       "x": 195.0
+      },
+      "s0": {
+       "x": 220,
+       "s": "N³⁻"
+      },
+      "g0": {
+       "o": 1
+      },
+      "l0": {
+       "o": 1
+      },
+      "a1": {
+       "x": 195.0
+      },
+      "s1": {
+       "x": 220,
+       "s": "O²⁻"
+      },
+      "g1": {
+       "o": 1
+      },
+      "l1": {
+       "o": 1
+      },
+      "a2": {
+       "x": 195.0
+      },
+      "s2": {
+       "x": 220,
+       "s": "F⁻"
+      },
+      "g2": {
+       "o": 1
+      },
+      "l2": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "<b>1A, 2A, 3A</b> atomları ise değerlik elektronlarını <b>verir</b>: Na 1, Mg 2, Al 3. Verilen sayı, grup harfinin önündeki sayıdır.",
+     "ms": 1200,
+     "d": {
+      "a3": {
+       "x": 195.0
+      },
+      "s3": {
+       "x": 220,
+       "s": "Na⁺"
+      },
+      "g3": {
+       "o": 1
+      },
+      "l3": {
+       "o": 1
+      },
+      "a4": {
+       "x": 195.0
+      },
+      "s4": {
+       "x": 220,
+       "s": "Mg²⁺"
+      },
+      "g4": {
+       "o": 1
+      },
+      "l4": {
+       "o": 1
+      },
+      "a5": {
+       "x": 195.0
+      },
+      "s5": {
+       "x": 220,
+       "s": "Al³⁺"
+      },
+      "g5": {
+       "o": 1
+      },
+      "l5": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Altı iyonun hepsi <b>10 elektronlu</b>, neonla izoelektroniktir. A grubu atomu soy gaza giden <b>en kısa yolu</b> seçer; tablodaki yeri bu yolu gösterir.",
+     "ms": 600,
+     "d": {
+      "band": {
+       "renk": "ok",
+       "kal": 3
+      },
+      "neT": {
+       "s": "hepsi 10 e⁻",
+       "renk": "ok"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.6",
+   "yer": "f bloğu:",
+   "baslik": "6. periyot neden 32 elementlik?",
+   "vb": [
+    440,
+    280
+   ],
+   "nesne": [
+    {
+     "id": "o1",
+     "t": "yazi",
+     "x": 70,
+     "y": 30,
+     "s": "6s (6)",
+     "renk": "ink2",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "o2",
+     "t": "yazi",
+     "x": 170,
+     "y": 30,
+     "s": "4f (7)",
+     "renk": "ink2",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "o3",
+     "t": "yazi",
+     "x": 270,
+     "y": 30,
+     "s": "5d (7)",
+     "renk": "ink2",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "o4",
+     "t": "yazi",
+     "x": 370,
+     "y": 30,
+     "s": "6p (7)",
+     "renk": "ink2",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "ar1",
+     "t": "yazi",
+     "x": 120,
+     "y": 30,
+     "s": "→",
+     "renk": "ink2",
+     "fs": 15
+    },
+    {
+     "id": "ar2",
+     "t": "yazi",
+     "x": 220,
+     "y": 30,
+     "s": "→",
+     "renk": "ink2",
+     "fs": 15
+    },
+    {
+     "id": "ar3",
+     "t": "yazi",
+     "x": 320,
+     "y": 30,
+     "s": "→",
+     "renk": "ink2",
+     "fs": 15
+    },
+    {
+     "id": "pT",
+     "t": "yazi",
+     "x": 18,
+     "y": 90,
+     "s": "6",
+     "renk": "navy",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "c6s",
+     "t": "kutu",
+     "x": 36,
+     "y": 70,
+     "w": 44,
+     "h": 30,
+     "renk": "line",
+     "dolgu": "def2",
+     "kal": 1
+    },
+    {
+     "id": "c6d",
+     "t": "kutu",
+     "x": 80,
+     "y": 70,
+     "w": 220,
+     "h": 30,
+     "renk": "line",
+     "dolgu": "warn2",
+     "kal": 1
+    },
+    {
+     "id": "c6p",
+     "t": "kutu",
+     "x": 300,
+     "y": 70,
+     "w": 132,
+     "h": 30,
+     "renk": "line",
+     "dolgu": "sky",
+     "kal": 1
+    },
+    {
+     "id": "cf",
+     "t": "kutu",
+     "x": 80,
+     "y": 150,
+     "w": 308,
+     "h": 30,
+     "renk": "line",
+     "dolgu": "gold2",
+     "kal": 1
+    },
+    {
+     "id": "bs",
+     "t": "kutu",
+     "x": 36,
+     "y": 70,
+     "w": 0,
+     "h": 30,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1,
+     "o": 0.5
+    },
+    {
+     "id": "bd",
+     "t": "kutu",
+     "x": 80,
+     "y": 70,
+     "w": 0,
+     "h": 30,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1,
+     "o": 0.5
+    },
+    {
+     "id": "bp",
+     "t": "kutu",
+     "x": 300,
+     "y": 70,
+     "w": 0,
+     "h": 30,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1,
+     "o": 0.5
+    },
+    {
+     "id": "bf",
+     "t": "kutu",
+     "x": 80,
+     "y": 150,
+     "w": 0,
+     "h": 30,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1,
+     "o": 0.5
+    },
+    {
+     "id": "g6",
+     "t": "yol",
+     "d": "M58 70 V100 M80 70 V100 M102 70 V100 M124 70 V100 M146 70 V100 M168 70 V100 M190 70 V100 M212 70 V100 M234 70 V100 M256 70 V100 M278 70 V100 M300 70 V100 M322 70 V100 M344 70 V100 M366 70 V100 M388 70 V100 M410 70 V100",
+     "renk": "line",
+     "kal": 1
+    },
+    {
+     "id": "gf",
+     "t": "yol",
+     "d": "M102 150 V180 M124 150 V180 M146 150 V180 M168 150 V180 M190 150 V180 M212 150 V180 M234 150 V180 M256 150 V180 M278 150 V180 M300 150 V180 M322 150 V180 M344 150 V180 M366 150 V180",
+     "renk": "line",
+     "kal": 1
+    },
+    {
+     "id": "lk",
+     "t": "yol",
+     "d": "M80 100 C80 126 80 124 80 150",
+     "renk": "ink2",
+     "kal": 1.5,
+     "kesik": true,
+     "o": 0.35
+    },
+    {
+     "id": "l6s",
+     "t": "yazi",
+     "x": 58,
+     "y": 122,
+     "s": "s",
+     "renk": "def",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "l6d",
+     "t": "yazi",
+     "x": 190.0,
+     "y": 122,
+     "s": "d",
+     "renk": "warn",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "l6p",
+     "t": "yazi",
+     "x": 366.0,
+     "y": 122,
+     "s": "p",
+     "renk": "navy",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "lf",
+     "t": "yazi",
+     "x": 234,
+     "y": 202,
+     "s": "f: alttaki ayrı satır",
+     "renk": "ink2",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "eq",
+     "t": "yazi",
+     "x": 220,
+     "y": 234,
+     "s": "[Xe] = 54'ten başla",
+     "renk": "ink",
+     "fs": 19,
+     "kalin": true
+    },
+    {
+     "id": "sm",
+     "t": "yazi",
+     "x": 220,
+     "y": 264,
+     "s": "sayılan kutu: 0",
+     "renk": "ink2",
+     "fs": 15
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "6. periyot [Xe]'dan (Z = 54) sonra başlar. Alt kabuklar n + l sırasıyla dolar: <b>6s → 4f → 5d → 6p</b> (parantezde n + l)."
+    },
+    {
+     "yazi": "Önce <b>6s</b>: 2 element (Cs, Ba). Ba [Xe] 6s², 2. grupta.",
+     "ms": 900,
+     "d": {
+      "bs": {
+       "w": 44
+      },
+      "o1": {
+       "renk": "gold"
+      },
+      "eq": {
+       "s": "54 + 2 = 56 (Ba)"
+      },
+      "sm": {
+       "s": "sayılan kutu: 2"
+      }
+     }
+    },
+    {
+     "yazi": "Sonra <b>4f</b>: 14 element. Tablo çok genişlemesin diye bu kutular <b>alttaki ayrı satırda</b> gösterilir, ama 6. periyoda aittir.",
+     "ms": 1500,
+     "d": {
+      "bf": {
+       "w": 308
+      },
+      "lk": {
+       "o": 1,
+       "renk": "gold"
+      },
+      "o1": {
+       "renk": "ink2"
+      },
+      "o2": {
+       "renk": "gold"
+      },
+      "eq": {
+       "s": "56 + 14 = 70"
+      },
+      "sm": {
+       "s": "sayılan kutu: 2 + 14 = 16"
+      }
+     }
+    },
+    {
+     "yazi": "Ardından <b>5d</b>'nin 10 elementi ana tabloya, 3-12. sütunlara yerleşir.",
+     "ms": 1200,
+     "d": {
+      "bd": {
+       "w": 220
+      },
+      "o2": {
+       "renk": "ink2"
+      },
+      "o3": {
+       "renk": "gold"
+      },
+      "eq": {
+       "s": "70 + 10 = 80"
+      },
+      "sm": {
+       "s": "sayılan kutu: 16 + 10 = 26"
+      }
+     }
+    },
+    {
+     "yazi": "Son olarak <b>6p</b>: 6 element; satır soy gaz <b>Rn (86)</b> ile biter. Toplam 2 + 14 + 10 + 6 = <b>32 element</b>.",
+     "ms": 900,
+     "d": {
+      "bp": {
+       "w": 132
+      },
+      "o3": {
+       "renk": "ink2"
+      },
+      "o4": {
+       "renk": "gold"
+      },
+      "eq": {
+       "s": "80 + 6 = 86 (Rn)",
+       "renk": "ok"
+      },
+      "sm": {
+       "s": "26 + 6 = 32 element",
+       "renk": "ok",
+       "kalin": true
+      }
+     }
+    }
+   ]
+  }
  ]
 }

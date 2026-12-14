@@ -27,7 +27,7 @@ def rconf(Z):
     assert sum(c.values())==Z
     return c
 def pos(Z):
-    """(periyot, blok, grup) — periyot = en büyük n, blok = son elektronun alt kabuğu, grup = s/p/d kuralı"""
+    """(periyot, blok, grup): periyot = en büyük n, blok = son elektronun alt kabuğu, grup = s/p/d kuralı"""
     c=mconf(Z)
     P=max(n for (n,l),e in c.items() if e)
     last=[k for k in ORDER if c.get(k,0)][-1]
@@ -153,9 +153,9 @@ JSPOS=J(POS);JSCELLS=J(CELLS)
 SEC=r'''
 <section class="tab" id="t1" role="tabpanel" aria-labelledby="tab1">
   <h1>Bir elementin tablodaki adresi nasıl hesaplanır?</h1>
-  <p class="lead">Periyodik tablo duvarda asılı bir poster değil, bir haritadır: her elementin satırı (periyot) ve sütunu (grup) elektron diziliminden hesaplanabilir. Geçen hafta demir için [Ar] 4s² 3d⁶ yazdık. Bu kısa satır demirin 4. satırda, 8. sütunda olduğunu söylüyor — nasıl? Peki tablo neden bu kadar tuhaf biçimli: solda iki yüksek sütun, sağda altı sütun, ortada çukur bir bölge ve altta ayrı duran iki satır?</p>
+  <p class="lead">Periyodik tablo duvarda asılı bir poster değil, bir haritadır: her elementin satırı (periyot) ve sütunu (grup) elektron diziliminden hesaplanabilir. Geçen hafta demir için [Ar] 4s² 3d⁶ yazdık. Bu kısa satır demirin 4. satırda, 8. sütunda olduğunu söylüyor. Nasıl? Peki tablo neden bu kadar tuhaf biçimli: solda iki yüksek sütun, sağda altı sütun, ortada çukur bir bölge ve altta ayrı duran iki satır?</p>
   <div class="card">
-    <p><b>Üç adım:</b> Önce <b>periyot</b> — dizilimdeki en büyük katman numarası (n). Sonra <b>blok</b> — son elektronun girdiği alt kabuk (s, p, d, f); tablonun şeklini bloklar açıklar. Son olarak <b>grup</b> — değerlik elektronlarından hesaplanan sütun numarası; hem 1-18 hem A/B sistemiyle. Ardından yolu tersinden yürüyeceğiz: tablodaki yerden dizilime ve atom numarasına. Haftanın sonunda aynı gruptaki elementlerin neden "akraba" olduğunu ve soy gaz dizilimine benzerliği göreceğiz.</p>
+    <p><b>Üç adım:</b> Önce <b>periyot</b>: dizilimdeki en büyük katman numarası (n). Sonra <b>blok</b>: son elektronun girdiği alt kabuk (s, p, d, f); tablonun şeklini bloklar açıklar. Son olarak <b>grup</b>: değerlik elektronlarından hesaplanan sütun numarası; hem 1-18 hem A/B sistemiyle. Ardından yolu tersinden yürüyeceğiz: tablodaki yerden dizilime ve atom numarasına. Haftanın sonunda aynı gruptaki elementlerin neden "akraba" olduğunu ve soy gaz dizilimine benzerliği göreceğiz.</p>
   </div>
   <div class="box life"><div class="t">Merak sorusu</div>Kocaeli'deki bir elektronik atık geri dönüşüm tesisinde eski telefonların devre kartlarından bakır, kalay, altın ve indiyum gibi metaller geri kazanılır; tek bir telefonda 30'dan fazla element bulunur. Ekranın saydam iletken tabakasındaki indiyumun dizilimi [Kr] 5s² 4d¹⁰ 5p¹'dir. Bu elementi daha önce hiç görmemiş olsan bile yalnız bu satırdan onun 5. periyotta ve 13. grupta olduğunu bulabilir misin? 3. sekmenin sonunda bulabileceksin.</div>
   <div class="box def"><div class="t">Bu haftanın hedefleri (MEB Ünite 1 · Etkileşim → Atomdan Periyodik Tabloya)</div>Periyot ve grup kavramlarını tanımlamak · elektron diziliminden elementin periyodunu (en büyük n) ve grubunu bulmak · elementleri son elektronun girdiği alt kabuğa göre s, p, d ve f bloklarına ayırmak ve blokların genişliğini alt kabuk kapasitesiyle ilişkilendirmek · grup numaralarını 1-18 ve A/B sistemleri arasında dönüştürmek · tablodaki yerden (periyot, grup) elektron dizilimini ve atom numarasını bulmak · aynı gruptaki elementlerin değerlik dizilimlerinin benzerliğini ve A grubu elementlerinin iyon oluştururken soy gaz dizilimine ulaşmasını açıklamak · fen lisesi derinliği: iyon diziliminden elementin yerini bulmak, Cr ve Cu istisnalarının grubu değiştirmediğini göstermek, atom numarası 36'dan büyük elementlerin yerini n + l kuralıyla bulmak.</div>
@@ -166,7 +166,7 @@ SEC=r'''
   <div class="grid2">
     <div class="card"><b>Geçen haftadan: doldurma sırası</b><p>Aufbau (n + l kuralı): 1s 2s 2p 3s 3p <b>4s 3d</b> 4p. Kapasiteler s 2, p 6, d 10, f 14. Kısa yazım: [He], [Ne], [Ar]. İstisnalar: ₂₄Cr [Ar] 4s¹ 3d⁵, ₂₉Cu [Ar] 4s¹ 3d¹⁰. Bu hafta bu dizilimler birer "adres" olacak.</p></div>
     <div class="card"><b>Geçen haftadan: değerlik elektronu</b><p>Baş grup elementlerinde değerlik elektronu = en büyük n'deki elektronlar: ₁₆S [Ne] 3s² 3p⁴ → 6; ₃₅Br'de 3d¹⁰ sayılmaz → 7. Geçiş elementlerinin (Sc-Zn) değerliğini bu hafta grup numarasıyla birlikte ele alıyoruz.</p></div>
-    <div class="card"><b>2 hafta önceden: atom numarası ve iyon</b><p>Z = proton sayısı; elementin kimliğidir. Nötr atomda elektron = Z; iyonda elektron = Z − yük. Periyodik tabloda elementler Z'ye göre artan sırayla dizilir: soldan sağa, yukarıdan aşağıya. İyonun dizilimi değişir ama Z değişmez — bu ayrım bu hafta çok önemli.</p></div>
+    <div class="card"><b>2 hafta önceden: atom numarası ve iyon</b><p>Z = proton sayısı; elementin kimliğidir. Nötr atomda elektron = Z; iyonda elektron = Z − yük. Periyodik tabloda elementler Z'ye göre artan sırayla dizilir: soldan sağa, yukarıdan aşağıya. İyonun dizilimi değişir ama Z değişmez. Bu ayrım bu hafta çok önemli.</p></div>
     <div class="card"><b>Dersler arası köprü</b><p>Matematik H1 ve geçen haftanın 2n² formülü: periyotlardaki element sayıları 2, 8, 8, 18, 18, 32, 32'dir ve hepsi 2n² biçimindedir (n = 1, 2, 2, 3, 3, 4, 4). Biyoloji H2 sınıflandırma: canlıları ortak özelliklere göre basamaklara ayırdığımız gibi, periyodik tablo da elementleri ortak dizilim özelliklerine göre sütunlara (gruplara) yerleştirir.</p></div>
   </div>
   <h3>Aralıklı tekrar (3 soru, anında geri bildirim)</h3>
@@ -431,7 +431,7 @@ assert QUIZ_L[11]['o'][0]==str(below(13)) and pos(31)[2]==pos(13)[2]==13 and pos
 MINI="const MINI="+J(MINI_L)+";"
 QUIZ="const QUIZ="+J(QUIZ_L)+";"
 
-# "Bu elementi tanı" turları: [ipucu, seçenekler (Z), doğru indeks, açıklama] — her turda tek doğru seçenek olduğu doğrulanır
+# "Bu elementi tanı" turları: [ipucu, seçenekler (Z), doğru indeks, açıklama]: her turda tek doğru seçenek olduğu doğrulanır
 TN=[
  ['Dizilimi <b>[Ne] 3s² 3p⁴</b> olan element hangisidir?',[16,8,34,14],0,'n = 3 → 3. periyot; 3s² 3p⁴ → 10 + 6 = 16. grup (6A): kükürt. O (2s² 2p⁴) ve Se (4s² 4p⁴) aynı gruptadır ama periyotları 2 ve 4\'tür; Si 3p²\'dir.',lambda Z:D(Z)=='[Ne] 3s² 3p⁴'],
  ['<b>4. periyot, 2. grup (2A)</b> elementi hangisidir?',[20,12,30,22],0,'4. periyot, s bloğu, 4s² → [Ar] 4s²: kalsiyum. Mg 3. periyottadır; Zn 12. gruptadır (2B); Ti\'nin 4s²\'si de vardır ama son elektronu 3d\'de, grubu 2 + 2 = 4\'tür.',lambda Z:pos(Z)[:1]==(4,) and pos(Z)[2]==2],
@@ -506,7 +506,7 @@ function drawPT(){const Z=PT.z;$('#ptZ').value=Z;$('#ptZo').value=Z;const q=ptPo
   const conf=q.c.map((e,i)=>{if(!e)return '';let s=SUBS[i][0]+'<sup>'+e+'</sup>';if(SUBS[i][1]===q.P)s='<b>'+s+'</b>';if(i===q.last)s='<span style="color:var(--gold);text-decoration:underline">'+s+'</span>';return s;}).filter(Boolean).join(' ');
   const sh=shortConf(q.c);const core=sh.startsWith('[')?sh.slice(0,4):'';const coreP={'[He]':1,'[Ne]':2,'[Ar]':3}[core];
   let m='<b style="font-size:20px">'+sub(Z)+SYM[Z]+'</b> '+ADI[Z]+' · '+conf+(core?' &nbsp;(kısa: '+sh+')':'');
-  m+='<br>1) En büyük n = '+q.P+' → <b>'+q.P+'. periyot</b>'+(core?' — '+core+' '+coreP+'. periyodun sonudur, element bir sonraki periyotta.':'.')+(q.b==='d'?' (3d\'nin n\'si 3 ama periyodu 4s belirler.)':'');
+  m+='<br>1) En büyük n = '+q.P+' → <b>'+q.P+'. periyot</b>'+(core?': '+core+' '+coreP+'. periyodun sonudur, element bir sonraki periyotta.':'.')+(q.b==='d'?' (3d\'nin n\'si 3 ama periyodu 4s belirler.)':'');
   m+='<br>2) Son elektron '+SUBS[q.last][0]+' alt kabuğuna girdi → <b>'+q.b+' bloğu</b>.';
   m+='<br>3) '+q.calc+' → <b>'+q.g+'. grup ('+AB(q.g)+')</b>'+(q.b!=='d'&&Z!==2?' · değerlik elektronu: '+(q.b==='s'?q.g:q.g-10):'')+'.';
   if(Z===24||Z===29)m+='<br><span style="color:var(--gold)"><b>İstisna:</b> Aufbau beklentisi '+shortConf(aufbau(Z))+' de aynı grubu verir: s + d toplamı değişmez.</span>';
@@ -525,7 +525,7 @@ function drawGC(){const g=+$('#gcG').value;$('#gcGo').value=g;miniTable($('#gcSv
   m+='<br>1-36 arasındaki üyeler: '+mem.map(z=>sub(z)+SYM[z]+' '+shortConf(confZ(z))).join(' · ');
   if(g>=8&&g<=10)m+='<br><span style="color:var(--gold)"><b>Dikkat:</b> 8, 9 ve 10. sütunların üçü de A/B sisteminde "8B" adını taşır.</span>';
   if(g===6||g===11)m+='<br><span style="color:var(--gold)"><b>İstisna:</b> '+(g===6?'Cr [Ar] 4s¹ 3d⁵ → 1 + 5 = 6':'Cu [Ar] 4s¹ 3d¹⁰ → 1 + 10 = 11 (1A değil!)')+'; desenden sapsa da grubu değişmez.</span>';
-  if(g===18)m+='<br><span style="color:var(--gold)"><b>He:</b> 1s² (s bloğu) — değerlik katmanı tam dolu olduğu için bu grupta.</span>';
+  if(g===18)m+='<br><span style="color:var(--gold)"><b>He:</b> 1s² (s bloğu); değerlik katmanı tam dolu olduğu için bu grupta.</span>';
   if(g>=3&&g<=12)m+='<br>d bloğu 4. periyotta başladığı için 1-36 arasında bu grubun yalnız bir üyesi var.';
   if(g===2||g===12)m+='<br>Karşılaştır: '+(g===2?'12. grup (2B) da ns² ile biter ama d bloğundadır (Zn).':'2. grup (2A) s bloğudur (Be, Mg, Ca).');
   $('#gcOut').innerHTML=m;}
@@ -557,7 +557,7 @@ $('#bbClear').onclick=()=>{BB.paint=CELLS.map(()=>'');drawBB();$('#bbOut').textC
 /* --- Bu elementi tanı --- */
 const TN=__TN__;
 let TG={i:0,s:0};
-function drawTN(){const box=$('#tngame');if(TG.i>=TN.length){box.innerHTML='<div class="readout">Puan: '+TG.s+' / '+TN.length+(TG.s>=8?' — harika, tablo artık senin haritan.':TG.s>=5?' — iyi; yanlışların geri bildirimlerini yeniden oku.':' — 3.1-3.5\'i yeniden çalış.')+'</div>';miniTable($('#tnSvg'),{});return;}
+function drawTN(){const box=$('#tngame');if(TG.i>=TN.length){box.innerHTML='<div class="readout">Puan: '+TG.s+' / '+TN.length+(TG.s>=8?'. Harika, tablo artık senin haritan.':TG.s>=5?'. İyi; yanlışların geri bildirimlerini yeniden oku.':'. 3.1-3.5\'i yeniden çalış.')+'</div>';miniTable($('#tnSvg'),{});return;}
   const q=TN[TG.i];miniTable($('#tnSvg'),{});
   box.innerHTML='<div class="readout">'+(TG.i+1)+' / '+TN.length+' · Puan '+TG.s+'</div><div class="q"><div class="stem" style="font-size:18px">'+q[0]+'</div><div class="ctrl">'+q[1].map((z,j)=>'<button class="btn alt" data-tn="'+j+'">'+sub(z)+SYM[z]+'</button>').join('')+'</div><div class="fb" id="tnFb"></div></div>';
   box.querySelectorAll('[data-tn]').forEach(b=>b.onclick=()=>{const j=+b.dataset.tn,ok=j===q[2];if(ok)TG.s++;box.querySelector('.q').classList.add(ok?'right':'wrong');box.querySelectorAll('[data-tn]').forEach(x=>x.disabled=true);

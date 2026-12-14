@@ -38,14 +38,14 @@ SEC=r'''
     <li><b>Bileşke</b> R⃗: ilk vektörün başlangıcından son vektörün ucuna çizilen oktur.</li>
   </ol>
   <div class="formula"><div class="m">R⃗ = a⃗ + b⃗ + c⃗ + … &nbsp;(ilk başlangıç → son uç)</div><div class="why">Ara noktalar önemsizdir; bileşke yalnız "nereden başladım, nerede bittim" sorusunun cevabıdır. Yer değiştirmeyle aynı mantık.</div></div>
-  <div class="box def"><div class="t">Üç önemli sonuç</div><b>Değişme:</b> a⃗ + b⃗ = b⃗ + a⃗ — sıra değişince zincirin yolu değişir, varılan uç değişmez. <b>Birleşme:</b> (a⃗ + b⃗) + c⃗ = a⃗ + (b⃗ + c⃗). <b>Kapalı çokgen:</b> son vektörün ucu ilk vektörün başlangıcına dönüyorsa bileşke sıfır vektörüdür; kuvvetler için bu, dengedir.</div>
+  <div class="box def"><div class="t">Üç önemli sonuç</div><b>Değişme:</b> a⃗ + b⃗ = b⃗ + a⃗. Sıra değişince zincirin yolu değişir, varılan uç değişmez. <b>Birleşme:</b> (a⃗ + b⃗) + c⃗ = a⃗ + (b⃗ + c⃗). <b>Kapalı çokgen:</b> son vektörün ucu ilk vektörün başlangıcına dönüyorsa bileşke sıfır vektörüdür; kuvvetler için bu, dengedir.</div>
 
   <h3>3.3 Paralelkenar yöntemi</h3>
   <p>İki vektör <b>aynı noktadan</b> başlatılır. Birinin ucundan ötekine paralel, ötekinin ucundan birincisine paralel çizgiler çekilerek paralelkenar tamamlanır. Bileşke, ortak başlangıç noktasından çıkan <b>köşegendir</b>. Öteki köşegen (iki ucu birleştiren) bileşke değildir: o, farkın büyüklüğünü verir (3.4).</p>
   <p>İki yöntem aynı sonucu verir: paralelkenarın üst kenarı b⃗'nin taşınmış hâlidir, yani paralelkenarın yarısı tam olarak uç uca ekleme çizimidir. Uç uca yöntem çok sayıda vektörde, paralelkenar yöntemi aynı noktaya etki eden iki kuvvette pratiktir.</p>
   <div class="sim">
     <h3>Toplama ve çıkarma laboratuvarı</h3>
-    <div class="hint">a⃗ (mavi) ve b⃗ (turuncu) vektörlerinin bileşenlerini kaydır (1 kare = 1 birim). Yöntemi değiştir: a⃗ + b⃗ ile b⃗ + a⃗'nın aynı uca vardığını, paralelkenarın aynı köşegeni verdiğini, a⃗ − b⃗'nin ise farklı bir vektör olduğunu gör. Hazır ayarlarla "dik", "aynı yön", "zıt yön" durumlarında bileşkenin sınırlara nasıl oturduğuna bak.</div>
+    <div class="hint">a⃗ (turuncu) ve b⃗ (mavi) vektörlerinin bileşenlerini kaydır (1 kare = 1 birim). Yöntemi değiştir: a⃗ + b⃗ ile b⃗ + a⃗'nın aynı uca vardığını, paralelkenarın aynı köşegeni verdiğini, a⃗ − b⃗'nin ise farklı bir vektör olduğunu gör. Hazır ayarlarla "dik", "aynı yön", "zıt yön" durumlarında bileşkenin sınırlara nasıl oturduğuna bak.</div>
     <div class="ctrl">
       <label>Yöntem <select id="tlMode" style="font:inherit;padding:6px;border-radius:8px"><option value="ab">Uç uca: a⃗ + b⃗</option><option value="ba">Uç uca: b⃗ + a⃗</option><option value="pk">Paralelkenar</option><option value="sub">Çıkarma: a⃗ − b⃗</option></select></label>
     </div>
@@ -105,7 +105,7 @@ SEC=r'''
   <div class="formula"><div class="m">F yatayla 30°: F<sub>x</sub> = F√3/2, F<sub>y</sub> = F/2 &nbsp;·&nbsp; F yatayla 60°: F<sub>x</sub> = F/2, F<sub>y</sub> = F√3/2</div><div class="why">Ezber yerine kural: <b>açının karşısındaki</b> bileşen, 30°'de hipotenüsün yarısıdır. Vektör hangi eksene daha yakınsa o eksendeki bileşen büyüktür.</div></div>
   <div class="sim">
     <h3>Bileşenlere ayırma ızgarası</h3>
-    <div class="hint">F⃗ vektörünün ucunu ızgarada sürükle (1 kare = 1 N). Turuncu oklar bileşenlerdir; işaretlerini ve hangi bölgede olduğunu izle. Hazır düğmeler özel üçgenleri gösterir: 30° ile 60° arasında bileşenlerin nasıl yer değiştirdiğine, 45°'de neden eşit olduklarına dikkat et.</div>
+    <div class="hint">F⃗ vektörünün ucunu ızgarada sürükle (1 kare = 1 N). Mavi oklar bileşenlerdir; işaretlerini ve hangi bölgede olduğunu izle. Hazır düğmeler özel üçgenleri gösterir: 30° ile 60° arasında bileşenlerin nasıl yer değiştirdiğine, 45°'de neden eşit olduklarına dikkat et.</div>
     <div class="ctrl"><button class="alt" data-bz="0">3-4-5</button><button class="alt" data-bz="1">6-8-10 (batı-kuzey)</button><button class="alt" data-bz="2">30° · 8 N</button><button class="alt" data-bz="3">60° · 8 N</button><button class="alt" data-bz="4">45°</button><button class="alt" data-bz="5">Tek eksen</button></div>
     <div class="svgwrap"><svg id="bzSvg" viewBox="0 0 720 400" role="img" aria-label="Bileşenlere ayırma ızgarası" style="touch-action:none;cursor:crosshair"></svg></div>
     <div class="readout" id="bzOut" style="display:block"></div>
@@ -224,7 +224,7 @@ SEC=r'''
     <li>Bileşen işaretini unutmak: batı ve güney bileşenleri negatiftir; toplamada işaretsiz toplanırsa bileşke yanlış çıkar.</li>
     <li>30-60-90 üçgeninde kenarları karıştırmak: yatayla 30° yapan kuvvetin <em>düşey</em> bileşeni yarıdır (F/2), yatay bileşeni F√3/2'dir. Açının karşısındaki kenarı bul.</li>
   </ol>
-  <div class="box life"><div class="t">Gelecek haftaya köprü</div>Bu hafta ile Ünite 2'nin vektör dili tamamlandı. Sıradaki durak <b>Ara Değerlendirme 1</b> (Hafta 1-4: fiziğin doğası, ölçme ve birimler, skaler-vektörel nicelikler, vektörlerde işlemler); paket sorularından farklı, birden çok kavramı birleştiren sorular gelecek; bu haftanın özet kartları ve sık hatalar listesi iyi bir tekrar planıdır. Ardından Hafta 5: <b>kuvvet ve doğadaki temel kuvvetler</b> — kuvvetin ölçülmesi (dinamometre), temas ve alan kuvvetleri, net kuvvet ve denge. Hazırlık: bir masaya 6 N doğuya, 8 N kuzeye ve bir de bilinmeyen kuvvet etki ediyor ve masa kımıldamıyor. Bilinmeyen kuvvet kaç N ve hangi yönde olmalı? (İpucu: kapalı üçgen.)</div>
+  <div class="box life"><div class="t">Gelecek haftaya köprü</div>Bu hafta ile Ünite 2'nin vektör dili tamamlandı. Sıradaki durak <b>Ara Değerlendirme 1</b> (Hafta 1-4: fiziğin doğası, ölçme ve birimler, skaler-vektörel nicelikler, vektörlerde işlemler); paket sorularından farklı, birden çok kavramı birleştiren sorular gelecek; bu haftanın özet kartları ve sık hatalar listesi iyi bir tekrar planıdır. Ardından Hafta 5: <b>kuvvet ve doğadaki temel kuvvetler</b>; kuvvetin ölçülmesi (dinamometre), temas ve alan kuvvetleri, net kuvvet ve denge. Hazırlık: bir masaya 6 N doğuya, 8 N kuzeye ve bir de bilinmeyen kuvvet etki ediyor ve masa kımıldamıyor. Bilinmeyen kuvvet kaç N ve hangi yönde olmalı? (İpucu: kapalı üçgen.)</div>
   <div class="nextbtn"><button class="btn" data-done="8" data-go="1">Haftayı tamamladım ✓</button></div>
 </section>'''
 MINI_L=[
@@ -380,7 +380,7 @@ function drawDN(){const R=DNR[DN.r],F1=R[0],F2=R[1];$('#dnx').value=DN.x;$('#dny
   svg.appendChild(el('circle',{cx:C[0],cy:C[1],r:11,fill:c3,opacity:.25}));svg.appendChild(el('circle',{cx:O[0],cy:O[1],r:5,fill:css('--ink')}));
   const done=!sx&&!sy;if(!done)arrow(svg,O[0],O[1],C[0],C[1],bad,2.5,'6 4');
   const s1=F1[0]+F2[0],s2=F1[1]+F2[1];
-  $('#dnOut').innerHTML='Tur '+(DN.r+1)+' / '+DNR.length+' &nbsp;·&nbsp; F⃗₁ = ('+fmtN(F1[0])+', '+fmtN(F1[1])+'), F⃗₂ = ('+fmtN(F2[0])+', '+fmtN(F2[1])+'), F⃗₃ = ('+fmtN(DN.x)+', '+fmtN(DN.y)+')<br>ΣF⃗ = ('+fmtN(sx)+', '+fmtN(sy)+')'+(done?' &nbsp;<span style="color:var(--ok)"><b>✔ Bileşke sıfır: kapalı üçgen, denge.</b> F⃗₃ = −(F⃗₁ + F⃗₂) = ('+fmtN(-s1)+', '+fmtN(-s2)+'); |F⃗₃| = |F⃗₁ + F⃗₂| = '+magTxt(s1,s2)+' N.</span>':' &nbsp;<span style="color:var(--ink2)">büyüklük '+magTxt(sx,sy)+' N — kırmızı kesikli ok. F⃗₃\'ün ucunu başlangıç noktasına (siyah nokta) getir.</span>');
+  $('#dnOut').innerHTML='Tur '+(DN.r+1)+' / '+DNR.length+' &nbsp;·&nbsp; F⃗₁ = ('+fmtN(F1[0])+', '+fmtN(F1[1])+'), F⃗₂ = ('+fmtN(F2[0])+', '+fmtN(F2[1])+'), F⃗₃ = ('+fmtN(DN.x)+', '+fmtN(DN.y)+')<br>ΣF⃗ = ('+fmtN(sx)+', '+fmtN(sy)+')'+(done?' &nbsp;<span style="color:var(--ok)"><b>✔ Bileşke sıfır: kapalı üçgen, denge.</b> F⃗₃ = −(F⃗₁ + F⃗₂) = ('+fmtN(-s1)+', '+fmtN(-s2)+'); |F⃗₃| = |F⃗₁ + F⃗₂| = '+magTxt(s1,s2)+' N.</span>':' &nbsp;<span style="color:var(--ink2)">büyüklük '+magTxt(sx,sy)+' N (kırmızı kesikli ok). F⃗₃\'ün ucunu başlangıç noktasına (siyah nokta) getir.</span>');
   if(done&&!DN.solved)DN.solved=1;}
 function dnFromEvent(e){const r=$('#dnSvg').getBoundingClientRect();const sx=(e.clientX-r.left)*DNC.W/r.width,sy=(e.clientY-r.top)*DNC.H/r.height;const gx=Math.round((sx-DNC.X)/DNC.S),gy=Math.round((DNC.Y-sy)/DNC.S);const F=DNR[DN.r];
   DN.x=Math.max(-9,Math.min(9,gx-F[0][0]-F[1][0]));DN.y=Math.max(-8,Math.min(8,gy-F[0][1]-F[1][1]));drawDN();}

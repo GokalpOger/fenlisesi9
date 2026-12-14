@@ -125,5 +125,973 @@
   "fen lisesi",
   "açık uçlu",
   "açık uçlu"
+ ],
+ "gorsel": [
+  {
+   "bolum": "3.3",
+   "yer": "3) Hund kuralı",
+   "baslik": "2p orbitallerine elektronlar hangi sırayla girer?",
+   "vb": [
+    420,
+    220
+   ],
+   "nesne": [
+    {
+     "id": "el",
+     "t": "yazi",
+     "x": 210,
+     "y": 38,
+     "s": "₆C: 1s² 2s² 2p²",
+     "kalin": true,
+     "fs": 19,
+     "renk": "ink"
+    },
+    {
+     "id": "b0",
+     "t": "kutu",
+     "x": 88,
+     "y": 70,
+     "w": 72,
+     "h": 58,
+     "rx": 5,
+     "renk": "ink2",
+     "dolgu": "paper",
+     "kal": 1.5
+    },
+    {
+     "id": "b1",
+     "t": "kutu",
+     "x": 174,
+     "y": 70,
+     "w": 72,
+     "h": 58,
+     "rx": 5,
+     "renk": "ink2",
+     "dolgu": "paper",
+     "kal": 1.5,
+     "bilgi": "Üç 2p orbitali eş enerjilidir: yalnız uzaydaki yönleri (px, py, pz) farklıdır. Elektron hangisine girerse girsin enerji aynı başlar."
+    },
+    {
+     "id": "b2",
+     "t": "kutu",
+     "x": 260,
+     "y": 70,
+     "w": 72,
+     "h": 58,
+     "rx": 5,
+     "renk": "ink2",
+     "dolgu": "paper",
+     "kal": 1.5
+    },
+    {
+     "id": "lb",
+     "t": "yazi",
+     "x": 210,
+     "y": 154,
+     "s": "2p (eş enerjili)",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "u1",
+     "t": "ok",
+     "x1": 112,
+     "y1": 116,
+     "x2": 112,
+     "y2": 82,
+     "renk": "navy",
+     "kal": 3
+    },
+    {
+     "id": "u2",
+     "t": "ok",
+     "x1": 198,
+     "y1": 116,
+     "x2": 198,
+     "y2": 82,
+     "renk": "navy",
+     "kal": 3
+    },
+    {
+     "id": "e3",
+     "t": "ok",
+     "x1": 136,
+     "y1": 82,
+     "x2": 136,
+     "y2": 116,
+     "renk": "bad",
+     "kal": 3,
+     "o": 0,
+     "dy": -50
+    },
+    {
+     "id": "it",
+     "t": "yazi",
+     "x": 124,
+     "y": 60,
+     "s": "itme!",
+     "renk": "bad",
+     "kalin": true,
+     "fs": 14,
+     "o": 0
+    },
+    {
+     "id": "d1",
+     "t": "ok",
+     "x1": 136,
+     "y1": 82,
+     "x2": 136,
+     "y2": 116,
+     "renk": "gold",
+     "kal": 3,
+     "o": 0,
+     "dy": -50
+    },
+    {
+     "id": "d2",
+     "t": "ok",
+     "x1": 222,
+     "y1": 82,
+     "x2": 222,
+     "y2": 116,
+     "renk": "gold",
+     "kal": 3,
+     "o": 0,
+     "dy": -50
+    },
+    {
+     "id": "d3",
+     "t": "ok",
+     "x1": 308,
+     "y1": 82,
+     "x2": 308,
+     "y2": 116,
+     "renk": "gold",
+     "kal": 3,
+     "o": 0,
+     "dy": -50
+    },
+    {
+     "id": "es",
+     "t": "yazi",
+     "x": 210,
+     "y": 196,
+     "s": "eşleşmemiş elektron: 2",
+     "renk": "navy",
+     "kalin": true,
+     "fs": 16
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Karbonda 2p'de 2 elektron var: <b>iki ayrı orbitalde, aynı spinle</b>. Azotun üçüncü 2p elektronu nereye girecek?"
+    },
+    {
+     "yazi": "Dolu orbitale girseydi? Aynı orbitaldeki iki elektron birbirini <b>daha çok iter</b>, enerji yükselir.",
+     "ms": 1000,
+     "d": {
+      "e3": {
+       "o": 1,
+       "dy": 0
+      },
+      "it": {
+       "o": 1
+      },
+      "el": {
+       "s": "₇N: 1s² 2s² 2p³ ?"
+      },
+      "es": {
+       "s": "eşleşmemiş elektron: 1",
+       "renk": "bad"
+      }
+     }
+    },
+    {
+     "yazi": "Bu yüzden <b>boş orbitale</b> geçer ve spini ötekilerle aynı olur. N 2p³: üç orbital yarı dolu.",
+     "ms": 1300,
+     "d": {
+      "e3": {
+       "x1": 284,
+       "x2": 284,
+       "y1": 116,
+       "y2": 82,
+       "renk": "gold"
+      },
+      "it": {
+       "o": 0
+      },
+      "el": {
+       "s": "₇N: 1s² 2s² 2p³"
+      },
+      "es": {
+       "s": "eşleşmemiş elektron: 3",
+       "renk": "ok"
+      }
+     }
+    },
+    {
+     "yazi": "Oksijende boş orbital kalmadı. Dördüncü elektron <b>zıt spinle eşleşir</b> (Pauli). Eşleşme ancak şimdi başlar.",
+     "ms": 1100,
+     "d": {
+      "d1": {
+       "o": 1,
+       "dy": 0
+      },
+      "e3": {
+       "renk": "navy"
+      },
+      "el": {
+       "s": "₈O: 1s² 2s² 2p⁴"
+      },
+      "es": {
+       "s": "eşleşmemiş elektron: 2",
+       "renk": "navy"
+      }
+     }
+    },
+    {
+     "yazi": "Kural: eş enerjili orbitallere <b>önce birer birer, aynı spinle</b>; hepsi birer elektron alınca eşleşme. Ne 2p⁶ tam dolu.",
+     "ms": 1300,
+     "d": {
+      "d2": {
+       "o": 1,
+       "dy": 0
+      },
+      "d3": {
+       "o": 1,
+       "dy": 0
+      },
+      "d1": {
+       "renk": "navy"
+      },
+      "el": {
+       "s": "₁₀Ne: 1s² 2s² 2p⁶"
+      },
+      "es": {
+       "s": "eşleşmemiş elektron: 0"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.5",
+   "yer": "Fen lisesi derinliği: Cr ve Cu istisnaları",
+   "baslik": "Krom ve bakırda bir elektron neden yer değiştirir?",
+   "vb": [
+    420,
+    230
+   ],
+   "nesne": [
+    {
+     "id": "f",
+     "t": "yazi",
+     "x": 210,
+     "y": 34,
+     "s": "₂₄Cr: [Ar] 4s² 3d⁴",
+     "kalin": true,
+     "fs": 19,
+     "renk": "ink"
+    },
+    {
+     "id": "g",
+     "t": "yazi",
+     "x": 210,
+     "y": 62,
+     "s": "Aufbau'ya göre (beklenen)",
+     "fs": 14,
+     "renk": "ink2"
+    },
+    {
+     "id": "k0",
+     "t": "kutu",
+     "x": 40,
+     "y": 96,
+     "w": 36,
+     "h": 40,
+     "rx": 5,
+     "renk": "ink2",
+     "dolgu": "paper",
+     "kal": 1.5
+    },
+    {
+     "id": "k1",
+     "t": "kutu",
+     "x": 80,
+     "y": 96,
+     "w": 36,
+     "h": 40,
+     "rx": 5,
+     "renk": "ink2",
+     "dolgu": "paper",
+     "kal": 1.5
+    },
+    {
+     "id": "k2",
+     "t": "kutu",
+     "x": 120,
+     "y": 96,
+     "w": 36,
+     "h": 40,
+     "rx": 5,
+     "renk": "ink2",
+     "dolgu": "paper",
+     "kal": 1.5
+    },
+    {
+     "id": "k3",
+     "t": "kutu",
+     "x": 160,
+     "y": 96,
+     "w": 36,
+     "h": 40,
+     "rx": 5,
+     "renk": "ink2",
+     "dolgu": "paper",
+     "kal": 1.5
+    },
+    {
+     "id": "k4",
+     "t": "kutu",
+     "x": 200,
+     "y": 96,
+     "w": 36,
+     "h": 40,
+     "rx": 5,
+     "renk": "ink2",
+     "dolgu": "paper",
+     "kal": 1.5,
+     "bilgi": "3d alt kabuğu: beş eş enerjili orbital, en çok 10 elektron. Beşi de birer elektronla yarı dolu (d⁵) ya da tam dolu (d¹⁰) olunca küresel simetrik olur."
+    },
+    {
+     "id": "k4s",
+     "t": "kutu",
+     "x": 320,
+     "y": 96,
+     "w": 36,
+     "h": 40,
+     "rx": 5,
+     "renk": "ink2",
+     "dolgu": "paper",
+     "kal": 1.5,
+     "bilgi": "4s ile 3d'nin enerjileri bu bölgede birbirine çok yakındır; bu yüzden bir elektronun 4s'den 3d'ye geçmesi kolaydır."
+    },
+    {
+     "id": "l3",
+     "t": "yazi",
+     "x": 138,
+     "y": 160,
+     "s": "3d",
+     "kalin": true,
+     "fs": 16,
+     "renk": "navy"
+    },
+    {
+     "id": "l4",
+     "t": "yazi",
+     "x": 338,
+     "y": 160,
+     "s": "4s",
+     "kalin": true,
+     "fs": 16,
+     "renk": "navy"
+    },
+    {
+     "id": "yk",
+     "t": "yazi",
+     "x": 278,
+     "y": 120,
+     "s": "≈",
+     "fs": 20,
+     "renk": "ink2"
+    },
+    {
+     "id": "yk2",
+     "t": "yazi",
+     "x": 278,
+     "y": 142,
+     "s": "yakın",
+     "fs": 13,
+     "renk": "ink2"
+    },
+    {
+     "id": "u0",
+     "t": "ok",
+     "x1": 50,
+     "y1": 128,
+     "x2": 50,
+     "y2": 104,
+     "renk": "navy",
+     "kal": 2.5
+    },
+    {
+     "id": "u1",
+     "t": "ok",
+     "x1": 90,
+     "y1": 128,
+     "x2": 90,
+     "y2": 104,
+     "renk": "navy",
+     "kal": 2.5
+    },
+    {
+     "id": "u2",
+     "t": "ok",
+     "x1": 130,
+     "y1": 128,
+     "x2": 130,
+     "y2": 104,
+     "renk": "navy",
+     "kal": 2.5
+    },
+    {
+     "id": "u3",
+     "t": "ok",
+     "x1": 170,
+     "y1": 128,
+     "x2": 170,
+     "y2": 104,
+     "renk": "navy",
+     "kal": 2.5
+    },
+    {
+     "id": "d0",
+     "t": "ok",
+     "x1": 66,
+     "y1": 104,
+     "x2": 66,
+     "y2": 128,
+     "renk": "navy",
+     "kal": 2.5,
+     "o": 0,
+     "dy": -40
+    },
+    {
+     "id": "d1",
+     "t": "ok",
+     "x1": 106,
+     "y1": 104,
+     "x2": 106,
+     "y2": 128,
+     "renk": "navy",
+     "kal": 2.5,
+     "o": 0,
+     "dy": -40
+    },
+    {
+     "id": "d2",
+     "t": "ok",
+     "x1": 146,
+     "y1": 104,
+     "x2": 146,
+     "y2": 128,
+     "renk": "navy",
+     "kal": 2.5,
+     "o": 0,
+     "dy": -40
+    },
+    {
+     "id": "d3",
+     "t": "ok",
+     "x1": 186,
+     "y1": 104,
+     "x2": 186,
+     "y2": 128,
+     "renk": "navy",
+     "kal": 2.5,
+     "o": 0,
+     "dy": -40
+    },
+    {
+     "id": "a1",
+     "t": "ok",
+     "x1": 330,
+     "y1": 128,
+     "x2": 330,
+     "y2": 104,
+     "renk": "navy",
+     "kal": 2.5
+    },
+    {
+     "id": "a2",
+     "t": "ok",
+     "x1": 346,
+     "y1": 104,
+     "x2": 346,
+     "y2": 128,
+     "renk": "navy",
+     "kal": 2.5
+    },
+    {
+     "id": "b2",
+     "t": "ok",
+     "x1": 346,
+     "y1": 104,
+     "x2": 346,
+     "y2": 128,
+     "renk": "navy",
+     "kal": 2.5,
+     "o": 0,
+     "dy": -40
+    },
+    {
+     "id": "es",
+     "t": "yazi",
+     "x": 210,
+     "y": 206,
+     "s": "eşleşmemiş elektron: 4",
+     "renk": "navy",
+     "kalin": true,
+     "fs": 16
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Aufbau'ya göre krom [Ar] 4s² 3d⁴ olmalıydı: 3d'de <b>bir orbital boş</b>. 4s ile 3d'nin enerjileri burada çok yakındır."
+    },
+    {
+     "yazi": "Bir elektron <b>4s'den 3d'ye geçer</b>: 4s¹ 3d⁵. İki alt kabuk da yarı dolu, küresel simetrik; toplam enerji düşer.",
+     "ms": 1500,
+     "d": {
+      "a2": {
+       "x1": 210,
+       "x2": 210,
+       "y1": 128,
+       "y2": 104,
+       "renk": "gold"
+      },
+      "f": {
+       "s": "₂₄Cr: [Ar] 4s¹ 3d⁵"
+      },
+      "g": {
+       "s": "deneyde bulunan",
+       "renk": "ok"
+      },
+      "es": {
+       "s": "eşleşmemiş elektron: 6",
+       "renk": "gold"
+      }
+     }
+    },
+    {
+     "yazi": "Bakırda beklenen [Ar] 4s² 3d⁹: 3d'nin <b>tam dolmasına bir elektron</b> eksik.",
+     "ms": 1100,
+     "d": {
+      "d0": {
+       "o": 1,
+       "dy": 0
+      },
+      "d1": {
+       "o": 1,
+       "dy": 0
+      },
+      "d2": {
+       "o": 1,
+       "dy": 0
+      },
+      "d3": {
+       "o": 1,
+       "dy": 0
+      },
+      "b2": {
+       "o": 1,
+       "dy": 0
+      },
+      "a2": {
+       "renk": "navy"
+      },
+      "f": {
+       "s": "₂₉Cu: [Ar] 4s² 3d⁹"
+      },
+      "g": {
+       "s": "Aufbau'ya göre (beklenen)",
+       "renk": "ink2"
+      },
+      "es": {
+       "s": "eşleşmemiş elektron: 1",
+       "renk": "navy"
+      }
+     }
+    },
+    {
+     "yazi": "Yine bir elektron 4s'den 3d'ye geçer: <b>4s¹ 3d¹⁰</b>, 3d tam dolu. Bu iki istisna kural değil, <b>deney sonucudur</b>.",
+     "ms": 1500,
+     "d": {
+      "b2": {
+       "x1": 226,
+       "x2": 226,
+       "renk": "gold"
+      },
+      "f": {
+       "s": "₂₉Cu: [Ar] 4s¹ 3d¹⁰"
+      },
+      "g": {
+       "s": "deneyde bulunan",
+       "renk": "ok"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.7",
+   "yer": "₂₆Fe [Ar] 4s² 3d⁶",
+   "baslik": "Demir iyonlaşırken elektron hangi alt kabuktan gider?",
+   "vb": [
+    420,
+    280
+   ],
+   "nesne": [
+    {
+     "id": "ax",
+     "t": "ok",
+     "x1": 24,
+     "y1": 270,
+     "x2": 24,
+     "y2": 84,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "axT",
+     "t": "yazi",
+     "x": 26,
+     "y": 70,
+     "s": "enerji",
+     "fs": 13,
+     "renk": "ink2"
+    },
+    {
+     "id": "f",
+     "t": "yazi",
+     "x": 240,
+     "y": 32,
+     "s": "₂₆Fe: [Ar] 4s² 3d⁶",
+     "kalin": true,
+     "fs": 19,
+     "renk": "ink"
+    },
+    {
+     "id": "n",
+     "t": "yazi",
+     "x": 240,
+     "y": 60,
+     "s": "dolarken: 4s aşağıda",
+     "fs": 14,
+     "renk": "ink2"
+    },
+    {
+     "id": "ar",
+     "t": "kutu",
+     "x": 60,
+     "y": 240,
+     "w": 306,
+     "h": 30,
+     "rx": 5,
+     "renk": "line",
+     "dolgu": "bg",
+     "kal": 1.5,
+     "kesik": true
+    },
+    {
+     "id": "arT",
+     "t": "yazi",
+     "x": 213,
+     "y": 260,
+     "s": "[Ar]: 18 iç elektron",
+     "fs": 13,
+     "renk": "ink2"
+    },
+    {
+     "id": "k4",
+     "t": "kutu",
+     "x": 60,
+     "y": 180,
+     "w": 40,
+     "h": 40,
+     "rx": 5,
+     "renk": "ink2",
+     "dolgu": "paper",
+     "kal": 1.5,
+     "bilgi": "4s orbitali (n = 4) çekirdekten ortalama daha uzaktadır. İyonlaşmada ilk ayrılan elektronlar buradan gelir."
+    },
+    {
+     "id": "l4",
+     "t": "yazi",
+     "x": 108,
+     "y": 206,
+     "s": "4s",
+     "kalin": true,
+     "fs": 16,
+     "renk": "navy",
+     "hiza": "sol"
+    },
+    {
+     "id": "s1",
+     "t": "ok",
+     "x1": 72,
+     "y1": 212,
+     "x2": 72,
+     "y2": 188,
+     "renk": "navy",
+     "kal": 2.5
+    },
+    {
+     "id": "s2",
+     "t": "ok",
+     "x1": 88,
+     "y1": 188,
+     "x2": 88,
+     "y2": 212,
+     "renk": "navy",
+     "kal": 2.5
+    },
+    {
+     "id": "t0",
+     "t": "kutu",
+     "x": 170,
+     "y": 110,
+     "w": 36,
+     "h": 40,
+     "rx": 5,
+     "renk": "ink2",
+     "dolgu": "paper",
+     "kal": 1.5
+    },
+    {
+     "id": "t1",
+     "t": "kutu",
+     "x": 210,
+     "y": 110,
+     "w": 36,
+     "h": 40,
+     "rx": 5,
+     "renk": "ink2",
+     "dolgu": "paper",
+     "kal": 1.5
+    },
+    {
+     "id": "t2",
+     "t": "kutu",
+     "x": 250,
+     "y": 110,
+     "w": 36,
+     "h": 40,
+     "rx": 5,
+     "renk": "ink2",
+     "dolgu": "paper",
+     "kal": 1.5,
+     "bilgi": "3d: beş eş enerjili orbital. Fe³⁺'te her birinde bir elektron vardır: yarı dolu d⁵, küresel simetrik."
+    },
+    {
+     "id": "t3",
+     "t": "kutu",
+     "x": 290,
+     "y": 110,
+     "w": 36,
+     "h": 40,
+     "rx": 5,
+     "renk": "ink2",
+     "dolgu": "paper",
+     "kal": 1.5
+    },
+    {
+     "id": "t4",
+     "t": "kutu",
+     "x": 330,
+     "y": 110,
+     "w": 36,
+     "h": 40,
+     "rx": 5,
+     "renk": "ink2",
+     "dolgu": "paper",
+     "kal": 1.5
+    },
+    {
+     "id": "l3",
+     "t": "yazi",
+     "x": 372,
+     "y": 136,
+     "s": "3d",
+     "kalin": true,
+     "fs": 16,
+     "renk": "navy",
+     "hiza": "sol"
+    },
+    {
+     "id": "q0",
+     "t": "ok",
+     "x1": 180,
+     "y1": 142,
+     "x2": 180,
+     "y2": 118,
+     "renk": "navy",
+     "kal": 2.5
+    },
+    {
+     "id": "q1",
+     "t": "ok",
+     "x1": 220,
+     "y1": 142,
+     "x2": 220,
+     "y2": 118,
+     "renk": "navy",
+     "kal": 2.5
+    },
+    {
+     "id": "q2",
+     "t": "ok",
+     "x1": 260,
+     "y1": 142,
+     "x2": 260,
+     "y2": 118,
+     "renk": "navy",
+     "kal": 2.5
+    },
+    {
+     "id": "q3",
+     "t": "ok",
+     "x1": 300,
+     "y1": 142,
+     "x2": 300,
+     "y2": 118,
+     "renk": "navy",
+     "kal": 2.5
+    },
+    {
+     "id": "q4",
+     "t": "ok",
+     "x1": 340,
+     "y1": 142,
+     "x2": 340,
+     "y2": 118,
+     "renk": "navy",
+     "kal": 2.5
+    },
+    {
+     "id": "qd",
+     "t": "ok",
+     "x1": 196,
+     "y1": 118,
+     "x2": 196,
+     "y2": 142,
+     "renk": "navy",
+     "kal": 2.5
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "₂₆Fe: [Ar] 4s² 3d⁶. Doldururken <b>4s, 3d'den aşağıdadır</b>: önce 4s dolar, sonra 3d."
+    },
+    {
+     "yazi": "3d elektronları eklenince enerjiler değişir: <b>3d, 4s'nin altına iner</b>. 4s (n = 4) artık en dış ve en yüksek enerjili alt kabuktur.",
+     "ms": 1400,
+     "d": {
+      "k4": {
+       "dy": -80
+      },
+      "l4": {
+       "dy": -80
+      },
+      "s1": {
+       "dy": -80
+      },
+      "s2": {
+       "dy": -80
+      },
+      "t0": {
+       "dy": 70
+      },
+      "t1": {
+       "dy": 70
+      },
+      "t2": {
+       "dy": 70
+      },
+      "t3": {
+       "dy": 70
+      },
+      "t4": {
+       "dy": 70
+      },
+      "l3": {
+       "dy": 70
+      },
+      "qd": {
+       "dy": 70
+      },
+      "q0": {
+       "dy": 70
+      },
+      "q1": {
+       "dy": 70
+      },
+      "q2": {
+       "dy": 70
+      },
+      "q3": {
+       "dy": 70
+      },
+      "q4": {
+       "dy": 70
+      },
+      "n": {
+       "s": "3d dolunca: 4s en üstte"
+      }
+     }
+    },
+    {
+     "yazi": "Fe²⁺ olurken <b>iki elektron 4s'den</b> ayrılır; 3d⁶ yerinde kalır. Fe²⁺ = [Ar] 3d⁶, [Ar] 4s² 3d⁴ değil.",
+     "ms": 1300,
+     "d": {
+      "s1": {
+       "dy": -160,
+       "o": 0,
+       "renk": "bad"
+      },
+      "s2": {
+       "dy": -160,
+       "o": 0,
+       "renk": "bad"
+      },
+      "f": {
+       "s": "Fe²⁺: [Ar] 3d⁶"
+      },
+      "n": {
+       "s": "iyonlaşırken: önce 4s boşalır",
+       "renk": "bad"
+      }
+     }
+    },
+    {
+     "yazi": "Fe³⁺ için üçüncü elektron 3d'den, eşleşmiş orbitalden ayrılır. <b>3d⁵</b>: beş orbital yarı dolu, küresel simetrik.",
+     "ms": 1200,
+     "d": {
+      "qd": {
+       "dy": -30,
+       "o": 0,
+       "renk": "bad"
+      },
+      "f": {
+       "s": "Fe³⁺: [Ar] 3d⁵"
+      },
+      "n": {
+       "s": "beş orbital yarı dolu",
+       "renk": "ok"
+      }
+     }
+    },
+    {
+     "yazi": "Kural: <b>4s önce dolar, önce boşalır</b>. Geçiş metali katyonunda önce 4s elektronları ayrılır, sonra 3d.",
+     "ms": 800,
+     "d": {
+      "n": {
+       "s": "4s önce dolar, önce boşalır",
+       "renk": "gold"
+      }
+     }
+    }
+   ]
+  }
  ]
 }

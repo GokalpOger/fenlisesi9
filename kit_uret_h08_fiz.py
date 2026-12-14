@@ -7,7 +7,7 @@ close=lambda a,b,t=1e-6:abs(a-b)<t
 
 # ---------- sayısal doğrulamalar (metindeki her sayı burada yeniden hesaplanır) ----------
 dm=lambda v,tr,a:v*tr+v*v/(2*a)                     # durma mesafesi = tepki yolu (dikdörtgen) + fren yolu (üçgen)
-# Neden: H7 hazırlık sorusu — gösterge her saniye 0, 3, 6, 9, 12 m/s
+# Neden: H7 hazırlık sorusu; gösterge her saniye 0, 3, 6, 9, 12 m/s
 assert [round(3*k*3.6) for k in range(5)]==[0,11,22,32,43] and 0.5*4*12==24
 # Merak + Günlük 2: tepki 1 s, fren ivmesi 5 m/s²
 assert dm(10,1,5)==20 and dm(20,1,5)==60 and dm(20,1,5)/dm(10,1,5)==3 and dm(20,2,5)==80
@@ -32,7 +32,7 @@ assert 20/10==2 and 0.5*2*20==20 and 20-10*4==-20 and 20*4-5*16==0
 assert 15/5==3 and 0.5*5*15==37.5 and 1*5==5 and 0.5*5*5==12.5 and 60*3==180 and 60*1==60
 # Günlük 3: Kartepe inişi 4→14 m/s, 10 s ; sol uç şeritleri
 assert (14-4)/10==1 and sum(4+k for k in range(10))==85 and (4+14)/2*10==90 and sum(0.5*(4+0.5*k) for k in range(20))==87.5
-# Günlük 4: deprem — 0–0,5 s +2 ; 0,5–1,5 s −2 ; 1,5–2 s +2 m/s²
+# Günlük 4: deprem, 0–0,5 s +2 ; 0,5–1,5 s −2 ; 1,5–2 s +2 m/s²
 assert 2*0.5==1 and 1-2*1==-1 and -1+2*0.5==0 and 0.5*1*1==0.5 and 2/10==0.2
 # Çözümlü T1: koşucu x0 = 40, v = −5
 assert 40-5*12==-20 and 40/5==8 and -5*12==-60 and -20-40==-60

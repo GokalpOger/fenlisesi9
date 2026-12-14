@@ -43,7 +43,7 @@ CLS={'H':'ametal','He':'soy','Li':'metal','Be':'metal','B':'yarı','C':'ametal',
      'Na':'metal','Mg':'metal','Al':'metal','Si':'yarı','P':'ametal','S':'ametal','Cl':'ametal','Ar':'soy',
      'K':'metal','Ca':'metal','Ga':'metal','Ge':'yarı','As':'yarı','Se':'ametal','Br':'ametal','Kr':'soy',
      'Rb':'metal','Sr':'metal','I':'ametal','Xe':'soy','Cs':'metal','Ba':'metal'}
-HR=37   # H kovalent yarıçapı (H₂: 74 pm / 2) — yalnız çizimde
+HR=37   # H kovalent yarıçapı (H₂: 74 pm / 2), yalnız çizimde
 assert set(IE1)==set(MAPS)==set(CLS) and set(R)<=set(MAPS) and set(EN)<=set(MAPS) and set(EA)<=set(MAPS) and not (set(EA)&NOEA)
 NOBLES=[s for s in MAPS if pos(Z(s))[1]==18]
 assert NOBLES==['He','Ne','Ar','Kr','Xe'] and not set(NOBLES)&set(EN) and set(NOBLES)<=NOEA and all(CLS[s]=='soy' for s in NOBLES)
