@@ -388,7 +388,7 @@
      "yazi": "Doğruyu çizmeye iki nokta yeter: <b>eksenleri kestiği</b> yerler."
     },
     {
-     "yazi": "y-ekseninde her noktanın <b>apsisi 0</b>. x&nbsp;= 0 koy: f(0)&nbsp;= 6. Doğru y-eksenini <b>(0, 6)</b>'da keser; bu sayı b'dir.",
+     "yazi": "y-ekseninde her noktanın <b>apsisi 0</b>. x&nbsp;=&nbsp;0 koy: f(0)&nbsp;=&nbsp;6. Doğru y-eksenini <b>(0,&nbsp;6)</b>'da keser; bu sayı b'dir.",
      "ms": 1100,
      "d": {
       "yh": {
@@ -409,7 +409,7 @@
      }
     },
     {
-     "yazi": "x-ekseninde her noktanın <b>ordinatı 0</b>. f(x)&nbsp;= 0 çöz: −2x&nbsp;+ 6&nbsp;= 0 → x&nbsp;= 3. Doğru x-eksenini <b>(3, 0)</b>'da keser.",
+     "yazi": "x-ekseninde her noktanın <b>ordinatı 0</b>. f(x)&nbsp;=&nbsp;0 çöz: −2x&nbsp;+ 6&nbsp;=&nbsp;0 → x&nbsp;=&nbsp;3. Doğru x-eksenini <b>(3,&nbsp;0)</b>'da keser.",
      "ms": 1100,
      "d": {
       "yh": {
@@ -433,7 +433,7 @@
      }
     },
     {
-     "yazi": "İki noktadan <b>tek doğru</b> geçer: kesişimleri birleştir, grafik hazır. Kontrol: f(3)&nbsp;= −6&nbsp;+ 6&nbsp;= 0 ✓.",
+     "yazi": "İki noktadan <b>tek doğru</b> geçer: kesişimleri birleştir, grafik hazır. Kontrol: f(3)&nbsp;=&nbsp;−6&nbsp;+ 6&nbsp;=&nbsp;0 ✓.",
      "ms": 1500,
      "d": {
       "xh": {
@@ -455,7 +455,7 @@
      }
     },
     {
-     "yazi": "Sıfır, grafiği ikiye ayırır: <b>x&nbsp;&lt; 3</b> iken doğru eksenin üstünde, <b>x&nbsp;&gt; 3</b> iken altında. f azalan olduğu için pozitif taraf soldadır.",
+     "yazi": "Sıfır, grafiği ikiye ayırır: <b>x&nbsp;&lt;&nbsp;3</b> iken doğru eksenin üstünde, <b>x&nbsp;&gt;&nbsp;3</b> iken altında. f azalan olduğu için pozitif taraf soldadır.",
      "ms": 1200,
      "d": {
       "pos": {
@@ -518,6 +518,9 @@
       "h0": {
        "s": "artan: y = 2x − 6"
       },
+      "lx3": {
+       "dy": 32
+      },
       "p3": {
        "s": "x < 3: y < 0",
        "renk": "bad"
@@ -553,13 +556,31 @@
      "id": "car",
      "t": "kutu",
      "x": 30,
-     "y": 44,
+     "y": 42,
      "w": 38,
-     "h": 18,
+     "h": 16,
      "rx": 6,
      "renk": "navy",
      "dolgu": "navy",
      "kal": 1.5
+    },
+    {
+     "id": "w1",
+     "t": "daire",
+     "cx": 40,
+     "cy": 59,
+     "r": 4.5,
+     "renk": "ink",
+     "dolgu": "ink"
+    },
+    {
+     "id": "w2",
+     "t": "daire",
+     "cx": 58,
+     "cy": 59,
+     "r": 4.5,
+     "renk": "ink",
+     "dolgu": "ink"
     },
     {
      "id": "rd",
@@ -677,7 +698,7 @@
      "id": "lv",
      "t": "yazi",
      "x": 70,
-     "y": 90,
+     "y": 88,
      "s": "v (m/s)",
      "renk": "ink2",
      "fs": 13,
@@ -728,8 +749,8 @@
     {
      "id": "l0",
      "t": "yazi",
-     "x": 74,
-     "y": 104,
+     "x": 102,
+     "y": 114,
      "s": "(0, 20)",
      "renk": "ink",
      "fs": 14,
@@ -751,13 +772,19 @@
    ],
    "adim": [
     {
-     "yazi": "v(t)&nbsp;= 20&nbsp;− 5t. Fren başında (t&nbsp;= 0) hız <b>20 m/s</b>: v-kesişimi <b>(0, 20)</b>."
+     "yazi": "v(t)&nbsp;=&nbsp;20&nbsp;− 5t. Fren başında (t&nbsp;=&nbsp;0) hız <b>20 m/s</b>: v-kesişimi <b>(0,&nbsp;20)</b>."
     },
     {
-     "yazi": "Her saniye hız <b>5 m/s azalır</b> (eğim −5). t&nbsp;= 2'de v&nbsp;= 10 m/s: araç hâlâ ilerliyor ama her saniye daha az yol alıyor.",
+     "yazi": "Her saniye hız <b>5 m/s azalır</b> (eğim −5). t&nbsp;=&nbsp;2'de v&nbsp;=&nbsp;10 m/s: araç hâlâ ilerliyor ama her saniye daha az yol alıyor.",
      "ms": 1600,
      "d": {
       "car": {
+       "dx": 225.0
+      },
+      "w1": {
+       "dx": 225.0
+      },
+      "w2": {
        "dx": 225.0
       },
       "rd": {
@@ -779,13 +806,19 @@
      }
     },
     {
-     "yazi": "20&nbsp;− 5t&nbsp;= 0 → <b>t&nbsp;= 4</b>. Doğru t-eksenini <b>(4, 0)</b>'da keser: hız sıfır, <b>araç 4. saniyede durur</b>.",
+     "yazi": "20&nbsp;− 5t&nbsp;=&nbsp;0 → <b>t&nbsp;=&nbsp;4</b>. Doğru t-eksenini <b>(4,&nbsp;0)</b>'da keser: hız sıfır, <b>araç 4. saniyede durur</b>.",
      "ms": 1600,
      "d": {
       "car": {
        "dx": 300.0,
        "renk": "bad",
        "dolgu": "bad"
+      },
+      "w1": {
+       "dx": 300.0
+      },
+      "w2": {
+       "dx": 300.0
       },
       "rd": {
        "s": "t = 4 s · v = 0 m/s"
@@ -944,7 +977,7 @@
      "id": "sc",
      "t": "cizgi",
      "x1": 48,
-     "y1": 284,
+     "y1": 258,
      "x2": 48,
      "y2": 13.6,
      "renk": "ink2",
@@ -1046,10 +1079,10 @@
    ],
    "adim": [
     {
-     "yazi": "Kesişimde <b>aynı x için aynı y</b>. x&nbsp;= 0'da yükseklikler 1 ve 7: fark 6."
+     "yazi": "Kesişimde <b>aynı x için aynı y</b>. x&nbsp;=&nbsp;0'da yükseklikler 1 ve 7: fark 6."
     },
     {
-     "yazi": "x&nbsp;= 1'de f(1)&nbsp;= 3, g(1)&nbsp;= 6: fark 3. x 1 artınca fark <b>3 azalır</b>; 3, eğimlerin farkıdır: 2&nbsp;− (−1).",
+     "yazi": "x&nbsp;=&nbsp;1'de f(1)&nbsp;=&nbsp;3, g(1)&nbsp;=&nbsp;6: fark 3. x 1 artınca fark <b>3 azalır</b>; 3, eğimlerin farkıdır: 2&nbsp;− (−1).",
      "ms": 1300,
      "d": {
       "sc": {
@@ -1082,7 +1115,7 @@
      }
     },
     {
-     "yazi": "Fark 6'ydı, her adımda 3 azalıyor: <b>x&nbsp;= 2</b>'de sıfır olur. Bu, 3x&nbsp;= 6 denkleminin çözümüdür. f(2)&nbsp;= g(2)&nbsp;= 5: kesişim <b>(2, 5)</b>.",
+     "yazi": "Fark 6'ydı, her adımda 3 azalıyor: <b>x&nbsp;=&nbsp;2</b>'de sıfır olur. Bu, 3x&nbsp;=&nbsp;6 denkleminin çözümüdür. f(2)&nbsp;=&nbsp;g(2)&nbsp;=&nbsp;5: kesişim <b>(2,&nbsp;5)</b>.",
      "ms": 1300,
      "d": {
       "sc": {
@@ -1119,7 +1152,7 @@
      }
     },
     {
-     "yazi": "Kesişimden sonra sıra değişir: x&nbsp;= 3'te f(3)&nbsp;= 7, g(3)&nbsp;= 4. Kesişimin sağında <b>eğimi büyük olan f üstte</b> kalır.",
+     "yazi": "Kesişimden sonra sıra değişir: x&nbsp;=&nbsp;3'te f(3)&nbsp;=&nbsp;7, g(3)&nbsp;=&nbsp;4. Kesişimin sağında <b>eğimi büyük olan f üstte</b> kalır.",
      "ms": 1300,
      "d": {
       "sc": {
@@ -1153,7 +1186,7 @@
      }
     },
     {
-     "yazi": "(2, 5), iki denklemi <b>aynı anda sağlayan</b> tek (x, y) ikilisidir: denklem sisteminin çözümü, iki doğrunun kesişim noktasıdır.",
+     "yazi": "(2,&nbsp;5), iki denklemi <b>aynı anda sağlayan</b> tek (x,&nbsp;y) ikilisidir: denklem sisteminin çözümü, iki doğrunun kesişim noktasıdır.",
      "d": {
       "sc": {
        "o": 0
@@ -1289,8 +1322,8 @@
     {
      "id": "t1",
      "t": "yazi",
-     "x": 142.0,
-     "y": 148,
+     "x": 151.0,
+     "y": 120,
      "s": "1",
      "renk": "ok",
      "fs": 16,
@@ -1333,7 +1366,7 @@
     {
      "id": "ra",
      "t": "yol",
-     "d": "M130.7 114.6 L117.3 107.9 L110.6 121.3",
+     "d": "M118.6 138.7 L129.4 144.1 L134.7 133.4",
      "renk": "ink",
      "kal": 2,
      "o": 0
@@ -1401,7 +1434,7 @@
    ],
    "adim": [
     {
-     "yazi": "y&nbsp;= 2x'in eğim basamağı (yeşil): <b>1 sağa, 2 yukarı</b>."
+     "yazi": "y&nbsp;=&nbsp;2x'in eğim basamağı (yeşil): <b>1 sağa, 2 yukarı</b>."
     },
     {
      "yazi": "Basamağı doğruyla birlikte <b>90° döndür</b>: yatay kenar dikey, dikey kenar yatay olur. Dönen basamak doğruyu da 90° döndürür.",
@@ -1425,7 +1458,7 @@
      }
     },
     {
-     "yazi": "Dönmüş basamak: <b>1 birim yukarı, 2 birim sola</b>. Sola gitmek yönü ters çevirir: yeni eğim 1/(−2)&nbsp;= <b>−1/2</b>.",
+     "yazi": "Dönmüş basamak: <b>1 birim yukarı, 2 birim sola</b>. Sola gitmek yönü ters çevirir: yeni eğim 1/(−2)&nbsp;=&nbsp;<b>−1/2</b>.",
      "ms": 900,
      "d": {
       "u1": {
@@ -1443,7 +1476,7 @@
      }
     },
     {
-     "yazi": "İki doğru dik ve eğimlerin çarpımı 2 · (−1/2)&nbsp;= <b>−1</b>. Genel olarak 1 sağa, a yukarı basamağı 1 yukarı, a sola olur: dik eğim <b>−1/a</b>.",
+     "yazi": "İki doğru dik ve eğimlerin çarpımı 2 · (−1/2)&nbsp;=&nbsp;<b>−1</b>. Genel olarak 1 sağa, a yukarı basamağı 1 yukarı, a sola olur: dik eğim <b>−1/a</b>.",
      "ms": 900,
      "d": {
       "ra": {
@@ -1531,12 +1564,12 @@
     {
      "id": "ty4",
      "t": "yazi",
-     "x": 140,
+     "x": 124,
      "y": 81,
      "s": "4",
      "renk": "ink2",
      "fs": 13,
-     "hiza": "sol"
+     "hiza": "sag"
     },
     {
      "id": "g1",
@@ -1654,10 +1687,10 @@
    ],
    "adim": [
     {
-     "yazi": "k&nbsp;= 1: f(x)&nbsp;= −4x. Eğim −4, b&nbsp;= 0: <b>orijinden geçer</b>, azalan."
+     "yazi": "k&nbsp;=&nbsp;1: f(x)&nbsp;=&nbsp;−4x. Eğim −4, b&nbsp;=&nbsp;0: <b>orijinden geçer</b>, azalan."
     },
     {
-     "yazi": "k&nbsp;= 2: f(x)&nbsp;= −2x&nbsp;+ 1. k büyüdükçe eğim 2k&nbsp;− 6 büyür: doğru hâlâ azalan ama <b>daha yatık</b>.",
+     "yazi": "k&nbsp;=&nbsp;2: f(x)&nbsp;=&nbsp;−2x&nbsp;+ 1. k büyüdükçe eğim 2k&nbsp;− 6 büyür: doğru hâlâ azalan ama <b>daha yatık</b>.",
      "ms": 1300,
      "d": {
       "g1": {
@@ -1681,7 +1714,7 @@
      }
     },
     {
-     "yazi": "k&nbsp;= 3: eğim 2 · 3&nbsp;− 6&nbsp;= <b>0</b> ve f(x)&nbsp;= 2. Doğru yatay: <b>sabit fonksiyon</b>.",
+     "yazi": "k&nbsp;=&nbsp;3: eğim 2 · 3&nbsp;− 6&nbsp;=&nbsp;<b>0</b> ve f(x)&nbsp;=&nbsp;2. Doğru yatay: <b>sabit fonksiyon</b>.",
      "ms": 1300,
      "d": {
       "g2": {
@@ -1705,7 +1738,7 @@
      }
     },
     {
-     "yazi": "k&nbsp;= 5: eğim 4&nbsp;&gt; 0, f(x)&nbsp;= 4x&nbsp;+ 4 <b>artandır</b>. 2k&nbsp;− 6&nbsp;&gt; 0, yani <b>k&nbsp;&gt; 3</b> olan her değerde doğru artandır.",
+     "yazi": "k&nbsp;=&nbsp;5: eğim 4&nbsp;&gt;&nbsp;0, f(x)&nbsp;=&nbsp;4x&nbsp;+ 4 <b>artandır</b>. 2k&nbsp;− 6&nbsp;&gt;&nbsp;0, yani <b>k&nbsp;&gt;&nbsp;3</b> olan her değerde doğru artandır.",
      "ms": 1500,
      "d": {
       "g3": {
@@ -1729,7 +1762,7 @@
      }
     },
     {
-     "yazi": "Özet: <b>k&nbsp;&lt; 3 azalan, k&nbsp;= 3 sabit, k&nbsp;&gt; 3 artan</b>. Bütün doğrular aynı noktadan, (−1/2, 2)'den geçer; nedenini görmek için sarı noktaya dokun.",
+     "yazi": "Özet: <b>k&nbsp;&lt;&nbsp;3 azalan, k&nbsp;=&nbsp;3 sabit, k&nbsp;&gt;&nbsp;3 artan</b>. Bütün doğrular aynı noktadan, (−1/2,&nbsp;2)'den geçer; nedenini görmek için sarı noktaya dokun.",
      "d": {
       "pv": {
        "o": 1
@@ -1748,11 +1781,13 @@
       },
       "r3": {
        "s": "k > 3: artan",
-       "kalin": false
+       "kalin": false,
+       "renk": "ink"
       },
       "r4": {
-       "s": "ortak nokta (−1/2, 2)",
-       "renk": "gold"
+       "s": "ortak: (−1/2, 2)",
+       "renk": "gold",
+       "kalin": true
       }
      }
     }
@@ -1764,41 +1799,41 @@
    "baslik": "Kesişim noktası mı, x-kesişimi mi?",
    "vb": [
     420,
-    232
+    240
    ],
    "nesne": [
     {
      "id": "ax",
      "t": "ok",
-     "x1": 12.4,
-     "y1": 188,
-     "x2": 250.0,
-     "y2": 188,
+     "x1": 21.2,
+     "y1": 174,
+     "x2": 256.6,
+     "y2": 174,
      "renk": "ink2",
      "kal": 1.5
     },
     {
      "id": "ay",
      "t": "ok",
-     "x1": 46,
-     "y1": 221.6,
-     "x2": 46,
-     "y2": 10.4,
+     "x1": 52,
+     "y1": 224.6,
+     "x2": 52,
+     "y2": 9.0,
      "renk": "ink2",
      "kal": 1.5
     },
     {
      "id": "tk",
      "t": "yol",
-     "d": "M22 184 L22 192 M70 184 L70 192 M94 184 L94 192 M118 184 L118 192 M142 184 L142 192 M166 184 L166 192 M190 184 L190 192 M214 184 L214 192 M238 184 L238 192 M42 212 L50 212 M42 164 L50 164 M42 140 L50 140 M42 116 L50 116 M42 92 L50 92 M42 68 L50 68 M42 44 L50 44 M42 20 L50 20",
+     "d": "M30 170 L30 178 M74 170 L74 178 M96 170 L96 178 M118 170 L118 178 M140 170 L140 178 M162 170 L162 178 M184 170 L184 178 M206 170 L206 178 M228 170 L228 178 M250 170 L250 178 M48 218 L56 218 M48 196 L56 196 M48 152 L56 152 M48 130 L56 130 M48 108 L56 108 M48 86 L56 86 M48 64 L56 64 M48 42 L56 42 M48 20 L56 20",
      "renk": "ink2",
      "kal": 1.2
     },
     {
      "id": "lx",
      "t": "yazi",
-     "x": 248.0,
-     "y": 179,
+     "x": 254.6,
+     "y": 165,
      "s": "x",
      "renk": "ink2",
      "fs": 13
@@ -1806,8 +1841,8 @@
     {
      "id": "ly",
      "t": "yazi",
-     "x": 34,
-     "y": 16.4,
+     "x": 40,
+     "y": 15.0,
      "s": "y",
      "renk": "ink2",
      "fs": 13
@@ -1815,8 +1850,8 @@
     {
      "id": "tx7",
      "t": "yazi",
-     "x": 214,
-     "y": 207,
+     "x": 206,
+     "y": 193,
      "s": "7",
      "renk": "ink2",
      "fs": 13
@@ -1824,8 +1859,8 @@
     {
      "id": "ty5",
      "t": "yazi",
-     "x": 38,
-     "y": 73,
+     "x": 44,
+     "y": 69,
      "s": "5",
      "renk": "ink2",
      "fs": 13,
@@ -1834,8 +1869,8 @@
     {
      "id": "lf",
      "t": "cizgi",
-     "x1": 22,
-     "y1": 212,
+     "x1": 30,
+     "y1": 196,
      "x2": 118,
      "y2": 20,
      "renk": "navy",
@@ -1844,18 +1879,18 @@
     {
      "id": "lg",
      "t": "cizgi",
-     "x1": 46,
+     "x1": 52,
      "y1": 20,
-     "x2": 238,
-     "y2": 212,
+     "x2": 250,
+     "y2": 218,
      "renk": "gold",
      "kal": 3.5
     },
     {
      "id": "I",
      "t": "daire",
-     "cx": 94,
-     "cy": 68,
+     "cx": 96,
+     "cy": 64,
      "r": 8,
      "renk": "ink",
      "dolgu": "ok",
@@ -1865,8 +1900,8 @@
     {
      "id": "fx",
      "t": "daire",
-     "cx": 34.0,
-     "cy": 188,
+     "cx": 41.0,
+     "cy": 174,
      "r": 6,
      "renk": "ink",
      "dolgu": "bad",
@@ -1876,8 +1911,8 @@
     {
      "id": "gx",
      "t": "daire",
-     "cx": 214,
-     "cy": 188,
+     "cx": 206,
+     "cy": 174,
      "r": 6,
      "renk": "ink",
      "dolgu": "bad",
@@ -1887,8 +1922,8 @@
     {
      "id": "lI",
      "t": "yazi",
-     "x": 106,
-     "y": 66,
+     "x": 108,
+     "y": 62,
      "s": "(2, 5)",
      "renk": "ok",
      "fs": 14,
@@ -1899,8 +1934,8 @@
     {
      "id": "lfx",
      "t": "yazi",
-     "x": 42,
-     "y": 207,
+     "x": 36.0,
+     "y": 165,
      "s": "−1/2",
      "renk": "bad",
      "fs": 13,
@@ -1975,7 +2010,7 @@
      "yazi": "Grafikte iki tür özel nokta var; ikisi <b>farklı soruların</b> cevabı."
     },
     {
-     "yazi": "<b>x-kesişimi</b>: bir doğrunun x-eksenini kestiği yer, <b>f(x)&nbsp;= 0</b>'dan bulunur. f için x&nbsp;= −1/2, g için x&nbsp;= 7.",
+     "yazi": "<b>x-kesişimi</b>: bir doğrunun x-eksenini kestiği yer, <b>f(x)&nbsp;=&nbsp;0</b>'dan bulunur. f için x&nbsp;=&nbsp;−1/2, g için x&nbsp;=&nbsp;7.",
      "ms": 1000,
      "d": {
       "fx": {
@@ -1996,7 +2031,7 @@
      }
     },
     {
-     "yazi": "<b>Kesişim noktası</b>: iki doğrunun buluştuğu yer, <b>f(x)&nbsp;= g(x)</b>'ten bulunur: (2, 5). x-ekseninde değil, yüksekliği 5.",
+     "yazi": "<b>Kesişim noktası</b>: iki doğrunun buluştuğu yer, <b>f(x)&nbsp;=&nbsp;g(x)</b>'ten bulunur: (2,&nbsp;5). x-ekseninde değil, yüksekliği 5.",
      "ms": 1000,
      "d": {
       "I": {
@@ -2014,31 +2049,36 @@
      }
     },
     {
-     "yazi": "g'yi aşağı kaydır: g(x)&nbsp;= −x&nbsp;− 0,5 olunca kesişim f'nin x-kesişimine iner. İkisi <b>ancak kesişim x-ekseni üzerindeyse</b> çakışır.",
+     "yazi": "f'yi aşağı kaydır: f(x)&nbsp;=&nbsp;2x&nbsp;− 14 olunca kesişim, g'nin x-kesişimine, (7,&nbsp;0)'a iner. İkisi <b>ancak kesişim x-ekseni üzerindeyse</b> çakışır.",
      "ms": 1800,
      "d": {
-      "lg": {
-       "x1": 22,
-       "y1": 176.0,
-       "x2": 58.0,
-       "y2": 212
+      "lf": {
+       "x1": 184,
+       "y1": 218,
+       "x2": 250,
+       "y2": 86
       },
-      "gx": {
-       "cx": 34.0
+      "fx": {
+       "cx": 206
+      },
+      "lfx": {
+       "o": 0
       },
       "I": {
-       "cx": 34.0,
-       "cy": 188,
-       "r": 10,
+       "cx": 206,
+       "cy": 174,
+       "r": 11,
        "dolgu": "yok",
        "kal": 3,
        "renk": "ok"
       },
       "lI": {
-       "o": 0
+       "x": 220,
+       "y": 164,
+       "s": "(7, 0)"
       },
-      "hg": {
-       "s": "g(x) = −x − 0,5"
+      "hf": {
+       "s": "f(x) = 2x − 14"
       }
      }
     }

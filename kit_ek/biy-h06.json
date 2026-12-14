@@ -464,9 +464,9 @@
      "id": "out",
      "t": "ok",
      "x1": 160,
-     "y1": 120,
+     "y1": 110,
      "x2": 160,
-     "y2": 18,
+     "y2": 14,
      "renk": "def",
      "kal": 3,
      "o": 0
@@ -544,8 +544,8 @@
      "t": "cizgi",
      "x1": 296,
      "y1": 40,
-     "x2": 192,
-     "y2": 58,
+     "x2": 210,
+     "y2": 56,
      "renk": "def",
      "kal": 1.5,
      "o": 0
@@ -680,28 +680,28 @@
      "ms": 1400,
      "d": {
       "w0": {
-       "dx": 93.9,
-       "dy": -100
+       "dx": 89.9,
+       "dy": -108
       },
       "w1": {
-       "dx": -93.9,
-       "dy": -90
+       "dx": -89.9,
+       "dy": -104
       },
       "w2": {
-       "dx": 97.2,
-       "dy": -128
+       "dx": 91.2,
+       "dy": -140
       },
       "w3": {
-       "dx": -97.2,
-       "dy": -118
+       "dx": -91.2,
+       "dy": -136
       },
       "w4": {
-       "dx": 104.9,
-       "dy": -158
+       "dx": 96.9,
+       "dy": -174
       },
       "w5": {
-       "dx": -104.9,
-       "dy": -148
+       "dx": -96.9,
+       "dy": -170
       },
       "cl0": {
        "dolgu": "navy"
@@ -915,7 +915,7 @@
     {
      "id": "dT",
      "t": "yazi",
-     "x": 290,
+     "x": 250,
      "y": 64,
      "s": "dokunaç",
      "renk": "navy",
@@ -926,7 +926,7 @@
     {
      "id": "dP",
      "t": "cizgi",
-     "x1": 286,
+     "x1": 246,
      "y1": 60,
      "x2": 196,
      "y2": 76,
@@ -948,7 +948,7 @@
     {
      "id": "mT",
      "t": "yazi",
-     "x": 290,
+     "x": 250,
      "y": 132,
      "s": "ağız",
      "renk": "ink",
@@ -959,7 +959,7 @@
     {
      "id": "mS",
      "t": "yazi",
-     "x": 290,
+     "x": 250,
      "y": 152,
      "s": "aynı zamanda anüs",
      "renk": "ink2",
@@ -970,7 +970,7 @@
     {
      "id": "mP",
      "t": "cizgi",
-     "x1": 286,
+     "x1": 246,
      "y1": 128,
      "x2": 159,
      "y2": 132,
@@ -980,7 +980,7 @@
     {
      "id": "bT",
      "t": "yazi",
-     "x": 290,
+     "x": 250,
      "y": 210,
      "s": "sindirim",
      "renk": "navy",
@@ -991,7 +991,7 @@
     {
      "id": "bS",
      "t": "yazi",
-     "x": 290,
+     "x": 250,
      "y": 230,
      "s": "boşluğu",
      "renk": "navy",
@@ -1002,7 +1002,7 @@
     {
      "id": "bP",
      "t": "cizgi",
-     "x1": 286,
+     "x1": 246,
      "y1": 214,
      "x2": 164,
      "y2": 214,
@@ -1071,17 +1071,18 @@
       },
       "a1": {
        "o": 1,
-       "dy": -126
+       "dx": 4,
+       "dy": -102
       },
       "a2": {
        "o": 1,
-       "dy": -136,
-       "dx": 10
+       "dx": -4,
+       "dy": -130
       },
       "a3": {
        "o": 1,
-       "dy": -146,
-       "dx": -12
+       "dx": 2,
+       "dy": -158
       },
       "mS": {
        "o": 1,
@@ -1201,9 +1202,9 @@
      "id": "su",
      "t": "kutu",
      "x": 0,
-     "y": 104,
+     "y": 128,
      "w": 420,
-     "h": 196,
+     "h": 172,
      "renk": "sky",
      "dolgu": "sky",
      "kal": 0
@@ -1211,7 +1212,7 @@
     {
      "id": "dalga",
      "t": "yol",
-     "d": "M0 104 Q15 98 30 104 Q45 98 60 104 Q75 98 90 104 Q105 98 120 104 Q135 98 150 104 Q165 98 180 104 Q195 98 210 104 Q225 98 240 104 Q255 98 270 104 Q285 98 300 104 Q315 98 330 104 Q345 98 360 104 Q375 98 390 104 Q405 98 420 104",
+     "d": "M0 128 Q15 122 30 128 Q45 122 60 128 Q75 122 90 128 Q105 122 120 128 Q135 122 150 128 Q165 122 180 128 Q195 122 210 128 Q225 122 240 128 Q255 122 270 128 Q285 122 300 128 Q315 122 330 128 Q345 122 360 128 Q375 122 390 128 Q405 122 420 128",
      "renk": "def",
      "dolgu": "yok",
      "kal": 2
@@ -1219,28 +1220,28 @@
     {
      "id": "kuy",
      "t": "elips",
-     "cx": 262,
-     "cy": 192,
-     "rx": 78,
+     "cx": 242,
+     "cy": 206,
+     "rx": 80,
      "ry": 15,
      "renk": "ok",
      "dolgu": "paper",
      "kal": 2.5,
-     "bilgi": "Kuyruk: iribaş onunla yüzer. Başkalaşımda kuyruk hücreleri yıkılır, yapıtaşları vücutta yeniden kullanılır."
+     "bilgi": "Kuyruk: iribaş onunla yüzer. Başkalaşımda kuyruk küçülür ve kaybolur, yapıtaşları vücutta yeniden kullanılır."
     },
     {
      "id": "ab",
      "t": "yol",
-     "d": "M206 220 L236 244 L210 258 L236 264",
+     "d": "M180 228 L222 246 L186 262 L230 268",
      "renk": "ok",
      "dolgu": "yok",
-     "kal": 6,
+     "kal": 7,
      "o": 0
     },
     {
      "id": "ob",
      "t": "yol",
-     "d": "M144 222 L134 254 L118 260",
+     "d": "M120 232 L110 262 L92 266",
      "renk": "ok",
      "dolgu": "yok",
      "kal": 5,
@@ -1249,10 +1250,10 @@
     {
      "id": "gov",
      "t": "elips",
-     "cx": 170,
-     "cy": 192,
-     "rx": 58,
-     "ry": 42,
+     "cx": 150,
+     "cy": 206,
+     "rx": 56,
+     "ry": 40,
      "renk": "ok",
      "dolgu": "paper",
      "kal": 3
@@ -1260,8 +1261,8 @@
     {
      "id": "goz",
      "t": "daire",
-     "cx": 138,
-     "cy": 174,
+     "cx": 120,
+     "cy": 186,
      "r": 6,
      "renk": "ink",
      "dolgu": "ink",
@@ -1270,7 +1271,7 @@
     {
      "id": "s1",
      "t": "yol",
-     "d": "M164 154 q -6 -14 4 -24",
+     "d": "M144 170 q -6 -14 4 -24",
      "renk": "bad",
      "dolgu": "yok",
      "kal": 3,
@@ -1279,7 +1280,7 @@
     {
      "id": "s2",
      "t": "yol",
-     "d": "M174 152 q 0 -14 10 -22",
+     "d": "M154 168 q 0 -14 10 -22",
      "renk": "bad",
      "dolgu": "yok",
      "kal": 3
@@ -1287,7 +1288,7 @@
     {
      "id": "s3",
      "t": "yol",
-     "d": "M184 153 q 6 -12 16 -16",
+     "d": "M164 169 q 6 -12 16 -16",
      "renk": "bad",
      "dolgu": "yok",
      "kal": 3
@@ -1295,10 +1296,10 @@
     {
      "id": "ak1",
      "t": "elips",
-     "cx": 168,
-     "cy": 194,
-     "rx": 14,
-     "ry": 9,
+     "cx": 152,
+     "cy": 212,
+     "rx": 8,
+     "ry": 13,
      "renk": "bad",
      "dolgu": "warn2",
      "kal": 2,
@@ -1308,10 +1309,10 @@
     {
      "id": "ak2",
      "t": "elips",
-     "cx": 196,
-     "cy": 194,
-     "rx": 14,
-     "ry": 9,
+     "cx": 172,
+     "cy": 212,
+     "rx": 8,
+     "ry": 13,
      "renk": "bad",
      "dolgu": "warn2",
      "kal": 2,
@@ -1413,13 +1414,16 @@
      "ms": 1300,
      "d": {
       "ob": {
-       "o": 1
+       "o": 1,
+       "dy": -54
       },
       "ak1": {
-       "o": 1
+       "o": 1,
+       "dy": -54
       },
       "ak2": {
-       "o": 1
+       "o": 1,
+       "dy": -54
       },
       "s1": {
        "o": 0
@@ -1434,8 +1438,18 @@
        "s": "akciğer ve deri"
       },
       "kuy": {
-       "rx": 44,
-       "cx": 240
+       "rx": 46,
+       "cx": 222,
+       "dy": -54
+      },
+      "gov": {
+       "dy": -54
+      },
+      "goz": {
+       "dy": -54
+      },
+      "ab": {
+       "dy": -54
       }
      }
     },
@@ -1446,21 +1460,17 @@
       "kuy": {
        "rx": 0,
        "ry": 0,
-       "cx": 220,
+       "cx": 200,
        "o": 0
       },
       "V2": {
-       "s": "dört ayakla"
+       "s": "dört ayakla sıçrar"
       },
       "V3": {
        "s": "su ve kara"
       },
       "nm": {
        "s": "ergin kurbağa"
-      },
-      "gov": {
-       "ry": 38,
-       "rx": 60
       }
      }
     }
@@ -1799,7 +1809,8 @@
       "ar0": {
        "x2": 316,
        "renk": "ok",
-       "kal": 3
+       "kal": 3,
+       "kesik": false
       },
       "cq0": {
        "s": "emzirir",
@@ -1811,7 +1822,8 @@
       "ar1": {
        "x2": 338,
        "renk": "ok",
-       "kal": 3
+       "kal": 3,
+       "kesik": false
       },
       "cq1": {
        "s": "kıllı",
@@ -1829,13 +1841,14 @@
      }
     },
     {
-     "yazi": "Ornitorenk yumurtlar ama <b>kıllıdır</b> ve sütle besler: memeli. Penguen uçamaz ama <b>tüylüdür</b>: kuş. Sınıfı tek bir özellik ya da görünüş değil, ortak özellik belirler.",
+     "yazi": "Ornitorenk yumurtlar ama <b>kıllıdır</b> ve sütle besler: memeli. Penguen uçamaz ama <b>tüylüdür</b>: kuş. Sınıfı görünüş değil, o sınıfa özgü ortak özellik belirler.",
      "ms": 1300,
      "d": {
       "ar2": {
        "x2": 360,
        "renk": "ok",
-       "kal": 3
+       "kal": 3,
+       "kesik": false
       },
       "cq2": {
        "s": "kıllı, süt",
@@ -1847,7 +1860,8 @@
       "ar3": {
        "x2": 220,
        "renk": "ok",
-       "kal": 3
+       "kal": 3,
+       "kesik": false
       },
       "cq3": {
        "s": "tüylü",
