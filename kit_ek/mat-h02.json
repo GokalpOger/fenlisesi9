@@ -120,5 +120,1585 @@
   "fen lisesi",
   "açık uçlu",
   "açık uçlu"
+ ],
+ "gorsel": [
+  {
+   "bolum": "3.1",
+   "yer": "Gerçek sayılar sayı doğrusunun",
+   "baslik": "7 ile 8 arasına kaç sayı sığar?",
+   "vb": [
+    420,
+    228
+   ],
+   "nesne": [
+    {
+     "id": "ax",
+     "t": "ok",
+     "x1": 20,
+     "y1": 130,
+     "x2": 405,
+     "y2": 130,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "tk",
+     "t": "yol",
+     "d": "M60 125 L60 135 M360 125 L360 135",
+     "renk": "ink2",
+     "kal": 1.2
+    },
+    {
+     "id": "seg",
+     "t": "cizgi",
+     "x1": 60,
+     "y1": 130,
+     "x2": 60,
+     "y2": 130,
+     "renk": "navy",
+     "kal": 7,
+     "o": 0
+    },
+    {
+     "id": "p7",
+     "t": "daire",
+     "cx": 60,
+     "cy": 130,
+     "r": 7,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 2
+    },
+    {
+     "id": "p8",
+     "t": "daire",
+     "cx": 360,
+     "cy": 130,
+     "r": 7,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 2
+    },
+    {
+     "id": "m1",
+     "t": "daire",
+     "cx": 210.0,
+     "cy": 130,
+     "r": 6,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "m2",
+     "t": "daire",
+     "cx": 135.0,
+     "cy": 130,
+     "r": 5,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "m3",
+     "t": "daire",
+     "cx": 285.0,
+     "cy": 130,
+     "r": 5,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "q0",
+     "t": "daire",
+     "cx": 97.5,
+     "cy": 130,
+     "r": 4,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "q1",
+     "t": "daire",
+     "cx": 172.5,
+     "cy": 130,
+     "r": 4,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "q2",
+     "t": "daire",
+     "cx": 247.5,
+     "cy": 130,
+     "r": 4,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "q3",
+     "t": "daire",
+     "cx": 322.5,
+     "cy": 130,
+     "r": 4,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "r2",
+     "t": "daire",
+     "cx": 81.32034355964265,
+     "cy": 130,
+     "r": 5,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "l7",
+     "t": "yazi",
+     "x": 60,
+     "y": 162,
+     "s": "7",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "l8",
+     "t": "yazi",
+     "x": 360,
+     "y": 162,
+     "s": "8",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "lm1",
+     "t": "yazi",
+     "x": 210.0,
+     "y": 104,
+     "s": "7,5",
+     "renk": "navy",
+     "fs": 15,
+     "o": 0
+    },
+    {
+     "id": "lm2",
+     "t": "yazi",
+     "x": 135.0,
+     "y": 104,
+     "s": "7,25",
+     "renk": "navy",
+     "fs": 14,
+     "o": 0
+    },
+    {
+     "id": "lm3",
+     "t": "yazi",
+     "x": 285.0,
+     "y": 104,
+     "s": "7,75",
+     "renk": "navy",
+     "fs": 14,
+     "o": 0
+    },
+    {
+     "id": "lr2",
+     "t": "yazi",
+     "x": 77.32034355964265,
+     "y": 104,
+     "s": "√50",
+     "renk": "gold",
+     "fs": 14,
+     "o": 0
+    },
+    {
+     "id": "h",
+     "t": "yazi",
+     "x": 210,
+     "y": 40,
+     "s": "7 ile 8 arası boş mu?",
+     "renk": "navy",
+     "fs": 18,
+     "kalin": true
+    },
+    {
+     "id": "h2",
+     "t": "yazi",
+     "x": 210,
+     "y": 206,
+     "s": "",
+     "renk": "ink2",
+     "fs": 15
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Sayı doğrusunda <b>7</b> ve <b>8</b>. Aralarında başka sayı var mı? Kesin bir yol: iki sayının <b>ortalamasını</b> al."
+    },
+    {
+     "yazi": "(7&nbsp;+ 8)&nbsp;÷ 2&nbsp;= <b>7,5</b>. Ortalama iki sayının tam ortasına düşer, yani her zaman <b>aralarındadır</b>.",
+     "ms": 1000,
+     "d": {
+      "m1": {
+       "o": 1
+      },
+      "lm1": {
+       "o": 1
+      },
+      "h": {
+       "s": "ortalama: (7 + 8) ÷ 2"
+      },
+      "h2": {
+       "s": "arada 1 sayı"
+      }
+     }
+    },
+    {
+     "yazi": "Şimdi iki boşluk var. Her birinin ortalaması: <b>7,25</b> ve <b>7,75</b>. Yeni sayılar yeni boşluklar açar.",
+     "ms": 1000,
+     "d": {
+      "m2": {
+       "o": 1
+      },
+      "m3": {
+       "o": 1
+      },
+      "lm2": {
+       "o": 1
+      },
+      "lm3": {
+       "o": 1
+      },
+      "h": {
+       "s": "her boşluğun ortası"
+      },
+      "h2": {
+       "s": "arada 3 sayı"
+      }
+     }
+    },
+    {
+     "yazi": "Her boşluğa yine bir sayı sığar ve bu <b>hiç bitmez</b>. Kesir olmayan sayılar da buradadır: <b>√50 ≈ 7,07</b>.",
+     "ms": 1100,
+     "d": {
+      "q0": {
+       "o": 1
+      },
+      "q1": {
+       "o": 1
+      },
+      "q2": {
+       "o": 1
+      },
+      "q3": {
+       "o": 1
+      },
+      "r2": {
+       "o": 1
+      },
+      "lr2": {
+       "o": 1
+      },
+      "h": {
+       "s": "bu hiç bitmez"
+      },
+      "h2": {
+       "s": "arada 7 sayı ve √50"
+      }
+     }
+    },
+    {
+     "yazi": "Sayılar doğruyu <b>boşluksuz doldurur</b>. Bu yüzden 7 ile 8 arası bir liste değil, <b>kesintisiz bir parça</b> oluşturur: [7, 8] aralığı.",
+     "ms": 1400,
+     "d": {
+      "seg": {
+       "o": 1,
+       "x2": 360
+      },
+      "h": {
+       "s": "[7, 8]: kesintisiz bir parça"
+      },
+      "h2": {
+       "s": "arada sonsuz sayı"
+      },
+      "m1": {
+       "o": 0
+      },
+      "m2": {
+       "o": 0
+      },
+      "m3": {
+       "o": 0
+      },
+      "q0": {
+       "o": 0
+      },
+      "q1": {
+       "o": 0
+      },
+      "q2": {
+       "o": 0
+      },
+      "q3": {
+       "o": 0
+      },
+      "lm2": {
+       "o": 0
+      },
+      "lm3": {
+       "o": 0
+      },
+      "lm1": {
+       "o": 0
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.3",
+   "yer": "Sınavda üç gösterim arasında",
+   "baslik": "Bir cümle üç gösterime nasıl çevrilir?",
+   "vb": [
+    420,
+    270
+   ],
+   "nesne": [
+    {
+     "id": "ax",
+     "t": "ok",
+     "x1": 22,
+     "y1": 196,
+     "x2": 400,
+     "y2": 196,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "tk",
+     "t": "yol",
+     "d": "M40 191 L40 201 M78 191 L78 201 M116 191 L116 201 M154 191 L154 201 M192 191 L192 201 M230 191 L230 201 M268 191 L268 201 M306 191 L306 201 M344 191 L344 201 M382 191 L382 201",
+     "renk": "ink2",
+     "kal": 1.2
+    },
+    {
+     "id": "n3",
+     "t": "yazi",
+     "x": 116,
+     "y": 222,
+     "s": "3",
+     "renk": "ink",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "n9",
+     "t": "yazi",
+     "x": 344,
+     "y": 222,
+     "s": "9",
+     "renk": "ink",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "seg",
+     "t": "cizgi",
+     "x1": 116,
+     "y1": 196,
+     "x2": 116,
+     "y2": 196,
+     "renk": "navy",
+     "kal": 6,
+     "o": 0
+    },
+    {
+     "id": "d1",
+     "t": "daire",
+     "cx": 116,
+     "cy": 196,
+     "r": 8,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "d2",
+     "t": "daire",
+     "cx": 344,
+     "cy": 196,
+     "r": 8,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "c1",
+     "t": "yazi",
+     "x": 116,
+     "y": 36,
+     "s": "en az 3,",
+     "renk": "ink",
+     "fs": 18,
+     "kalin": true
+    },
+    {
+     "id": "c2",
+     "t": "yazi",
+     "x": 324,
+     "y": 36,
+     "s": "9'dan küçük",
+     "renk": "ink",
+     "fs": 18,
+     "kalin": true
+    },
+    {
+     "id": "a1",
+     "t": "yazi",
+     "x": 116,
+     "y": 66,
+     "s": "3 olabilir: dahil",
+     "renk": "ok",
+     "fs": 14,
+     "o": 0
+    },
+    {
+     "id": "a2",
+     "t": "yazi",
+     "x": 324,
+     "y": 66,
+     "s": "9 olamaz: hariç",
+     "renk": "bad",
+     "fs": 14,
+     "o": 0
+    },
+    {
+     "id": "k1",
+     "t": "ok",
+     "x1": 116,
+     "y1": 78,
+     "x2": 116,
+     "y2": 178,
+     "renk": "ok",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "k2",
+     "t": "ok",
+     "x1": 344,
+     "y1": 78,
+     "x2": 344,
+     "y2": 178,
+     "renk": "bad",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "e1",
+     "t": "yazi",
+     "x": 230,
+     "y": 112,
+     "s": "3 ≤ x < 9",
+     "renk": "navy",
+     "fs": 20,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "e2",
+     "t": "yazi",
+     "x": 230,
+     "y": 146,
+     "s": "[3, 9)",
+     "renk": "navy",
+     "fs": 20,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "g1",
+     "t": "yazi",
+     "x": 122,
+     "y": 256,
+     "s": "dolu, ≤, [",
+     "renk": "ok",
+     "fs": 15,
+     "o": 0
+    },
+    {
+     "id": "g2",
+     "t": "yazi",
+     "x": 330,
+     "y": 256,
+     "s": "boş, <, (",
+     "renk": "bad",
+     "fs": 15,
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Cümle: <b>en az 3, 9'dan küçük</b>. Önce uçları bul: sol uç 3, sağ uç 9. Sonra her ucun dahil mi hariç mi olduğuna bak."
+    },
+    {
+     "yazi": "<b>En az 3</b>: x, 3 olabilir, yani 3 <b>dahil</b>. Sayı doğrusunda 3'e dolu nokta konur.",
+     "ms": 1100,
+     "d": {
+      "c1": {
+       "renk": "ok"
+      },
+      "a1": {
+       "o": 1
+      },
+      "k1": {
+       "o": 1
+      },
+      "d1": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "<b>9'dan küçük</b>: x, 9 olamaz, yani 9 <b>hariç</b>. 9'a boş nokta konur.",
+     "ms": 1100,
+     "d": {
+      "c2": {
+       "renk": "bad"
+      },
+      "a2": {
+       "o": 1
+      },
+      "k2": {
+       "o": 1
+      },
+      "d2": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Uçların arası doldurulur. Aynı küme üç dilde: <b>3 ≤ x &lt; 9</b>, <b>[3, 9)</b> ve 3'te dolu, 9'da boş noktalı parça.",
+     "ms": 1300,
+     "d": {
+      "seg": {
+       "o": 1,
+       "x2": 344
+      },
+      "e1": {
+       "o": 1
+      },
+      "e2": {
+       "o": 1
+      },
+      "k1": {
+       "o": 0
+      },
+      "k2": {
+       "o": 0
+      }
+     }
+    },
+    {
+     "yazi": "Çeviri kuralı: dahil uç → <b>dolu nokta, ≤, köşeli ayraç</b>; hariç uç → <b>boş nokta, &lt;, yuvarlak ayraç</b>.",
+     "ms": 900,
+     "d": {
+      "g1": {
+       "o": 1
+      },
+      "g2": {
+       "o": 1
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.4",
+   "yer": "Uç noktalarda kural",
+   "baslik": "A − B bulunurken uç noktaya ne olur?",
+   "vb": [
+    420,
+    262
+   ],
+   "nesne": [
+    {
+     "id": "ax",
+     "t": "ok",
+     "x1": 14,
+     "y1": 222,
+     "x2": 404,
+     "y2": 222,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "tk",
+     "t": "yol",
+     "d": "M30 217 L30 227 M60 217 L60 227 M90 217 L90 227 M120 217 L120 227 M150 217 L150 227 M180 217 L180 227 M210 217 L210 227 M240 217 L240 227 M270 217 L270 227 M300 217 L300 227 M330 217 L330 227 M360 217 L360 227 M390 217 L390 227",
+     "renk": "ink2",
+     "kal": 1.2
+    },
+    {
+     "id": "n0",
+     "t": "yazi",
+     "x": 60,
+     "y": 248,
+     "s": "−3",
+     "renk": "ink",
+     "fs": 14
+    },
+    {
+     "id": "n1",
+     "t": "yazi",
+     "x": 180,
+     "y": 248,
+     "s": "1",
+     "renk": "ink",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "n2",
+     "t": "yazi",
+     "x": 270,
+     "y": 248,
+     "s": "4",
+     "renk": "ink",
+     "fs": 14
+    },
+    {
+     "id": "n3",
+     "t": "yazi",
+     "x": 360,
+     "y": 248,
+     "s": "7",
+     "renk": "ink",
+     "fs": 14
+    },
+    {
+     "id": "gd",
+     "t": "cizgi",
+     "x1": 180,
+     "y1": 46,
+     "x2": 180,
+     "y2": 222,
+     "renk": "line",
+     "kal": 1.5,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "la",
+     "t": "yazi",
+     "x": 60,
+     "y": 34,
+     "s": "A = [−3, 4]",
+     "renk": "navy",
+     "fs": 15,
+     "kalin": true,
+     "hiza": "sol"
+    },
+    {
+     "id": "sa",
+     "t": "cizgi",
+     "x1": 60,
+     "y1": 56,
+     "x2": 270,
+     "y2": 56,
+     "renk": "navy",
+     "kal": 6
+    },
+    {
+     "id": "a1",
+     "t": "daire",
+     "cx": 60,
+     "cy": 56,
+     "r": 7,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 2
+    },
+    {
+     "id": "a2",
+     "t": "daire",
+     "cx": 270,
+     "cy": 56,
+     "r": 7,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 2
+    },
+    {
+     "id": "lb",
+     "t": "yazi",
+     "x": 194,
+     "y": 90,
+     "s": "B = (1, 7)",
+     "renk": "gold",
+     "fs": 15,
+     "kalin": true,
+     "hiza": "sol"
+    },
+    {
+     "id": "sb",
+     "t": "cizgi",
+     "x1": 180,
+     "y1": 112,
+     "x2": 360,
+     "y2": 112,
+     "renk": "gold",
+     "kal": 6
+    },
+    {
+     "id": "b1",
+     "t": "daire",
+     "cx": 180,
+     "cy": 112,
+     "r": 7,
+     "renk": "gold",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "b2",
+     "t": "daire",
+     "cx": 360,
+     "cy": 112,
+     "r": 7,
+     "renk": "gold",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "lc",
+     "t": "yazi",
+     "x": 60,
+     "y": 150,
+     "s": "A − B",
+     "renk": "ok",
+     "fs": 15,
+     "kalin": true,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "sc",
+     "t": "cizgi",
+     "x1": 60,
+     "y1": 172,
+     "x2": 270,
+     "y2": 172,
+     "renk": "ok",
+     "kal": 6,
+     "o": 0
+    },
+    {
+     "id": "sx",
+     "t": "cizgi",
+     "x1": 180,
+     "y1": 172,
+     "x2": 270,
+     "y2": 172,
+     "renk": "bad",
+     "kal": 7,
+     "o": 0
+    },
+    {
+     "id": "c1",
+     "t": "daire",
+     "cx": 60,
+     "cy": 172,
+     "r": 7,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "c2",
+     "t": "daire",
+     "cx": 270,
+     "cy": 172,
+     "r": 7,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "c3",
+     "t": "daire",
+     "cx": 180,
+     "cy": 172,
+     "r": 8,
+     "renk": "ok",
+     "dolgu": "paper",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "q",
+     "t": "yazi",
+     "x": 286,
+     "y": 177,
+     "s": "",
+     "renk": "bad",
+     "fs": 14,
+     "hiza": "sol"
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "A&nbsp;= [−3, 4] ve B&nbsp;= (1, 7). <b>A − B</b>: A'da olup B'de <b>olmayan</b> sayılar. Önce A'nın bir kopyasını alalım."
+    },
+    {
+     "yazi": "A'nın 1 ile 4 arası B'nin içinde kalıyor. Bu kısım B'de olduğu için <b>silinecek</b>.",
+     "ms": 1100,
+     "d": {
+      "lc": {
+       "o": 1
+      },
+      "sc": {
+       "o": 1
+      },
+      "c1": {
+       "o": 1
+      },
+      "c2": {
+       "o": 1
+      },
+      "sx": {
+       "o": 1
+      },
+      "gd": {
+       "o": 1
+      },
+      "q": {
+       "s": "B ile ortak"
+      }
+     }
+    },
+    {
+     "yazi": "Ortak kısım silinir; 4 de gider, çünkü 4 B'nin içinde. Geriye −3 ile 1 arası kalır. Peki <b>1</b> kalır mı?",
+     "ms": 1300,
+     "d": {
+      "sx": {
+       "o": 0,
+       "x2": 180
+      },
+      "sc": {
+       "x2": 180
+      },
+      "c2": {
+       "o": 0
+      },
+      "c3": {
+       "o": 1
+      },
+      "q": {
+       "s": ""
+      }
+     }
+    },
+    {
+     "yazi": "1, A'da var; B'de ise 1 <b>hariç</b> (boş nokta). 1, B'de olmadığı için A − B'de <b>kalır</b>: dolu nokta.",
+     "ms": 1100,
+     "d": {
+      "c3": {
+       "dolgu": "ok",
+       "r": 7
+      },
+      "b1": {
+       "r": 10,
+       "kal": 3
+      },
+      "lc": {
+       "s": "A − B = [−3, 1]"
+      }
+     }
+    },
+    {
+     "yazi": "Sonuç: <b>A − B&nbsp;= [−3, 1]</b>. Uç noktayı tek tek sına: <b>A'da var mı, B'de yok mu?</b> İkisi de evetse uç dahildir.",
+     "ms": 800,
+     "d": {
+      "b1": {
+       "r": 7,
+       "kal": 2
+      },
+      "gd": {
+       "o": 0
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.5",
+   "yer": "[2, 5] aralığının en büyük",
+   "baslik": "(2, 5) aralığının en büyük elemanı var mı?",
+   "vb": [
+    420,
+    256
+   ],
+   "nesne": [
+    {
+     "id": "h",
+     "t": "yazi",
+     "x": 210,
+     "y": 32,
+     "s": "(2, 5)",
+     "renk": "navy",
+     "fs": 20,
+     "kalin": true
+    },
+    {
+     "id": "st",
+     "t": "cizgi",
+     "x1": 60,
+     "y1": 66,
+     "x2": 360,
+     "y2": 66,
+     "renk": "navy",
+     "kal": 6
+    },
+    {
+     "id": "t2",
+     "t": "daire",
+     "cx": 60,
+     "cy": 66,
+     "r": 7,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "t5",
+     "t": "daire",
+     "cx": 360,
+     "cy": 66,
+     "r": 7,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "n2",
+     "t": "yazi",
+     "x": 60,
+     "y": 92,
+     "s": "2",
+     "renk": "ink",
+     "fs": 15
+    },
+    {
+     "id": "n5",
+     "t": "yazi",
+     "x": 360,
+     "y": 92,
+     "s": "5",
+     "renk": "ink",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "tc",
+     "t": "daire",
+     "cx": 350.00000000000006,
+     "cy": 66,
+     "r": 5,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 2
+    },
+    {
+     "id": "zm",
+     "t": "yol",
+     "d": "M342 78 L60 160 M360 102 L360 160",
+     "renk": "line",
+     "kal": 1.5,
+     "kesik": true
+    },
+    {
+     "id": "zl",
+     "t": "yazi",
+     "x": 282,
+     "y": 150,
+     "s": "yakından bakış",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "sl",
+     "t": "cizgi",
+     "x1": 40,
+     "y1": 178,
+     "x2": 360,
+     "y2": 178,
+     "renk": "navy",
+     "kal": 6
+    },
+    {
+     "id": "z5",
+     "t": "daire",
+     "cx": 360,
+     "cy": 178,
+     "r": 8,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "c",
+     "t": "daire",
+     "cx": 60,
+     "cy": 178,
+     "r": 8,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 2
+    },
+    {
+     "id": "m",
+     "t": "daire",
+     "cx": 210,
+     "cy": 178,
+     "r": 8,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "m2",
+     "t": "daire",
+     "cx": 210,
+     "cy": 178,
+     "r": 8,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "lc",
+     "t": "yazi",
+     "x": 60,
+     "y": 206,
+     "s": "4,9",
+     "renk": "gold",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "lm",
+     "t": "yazi",
+     "x": 210,
+     "y": 206,
+     "s": "4,95",
+     "renk": "ok",
+     "fs": 16,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "lm2",
+     "t": "yazi",
+     "x": 210,
+     "y": 206,
+     "s": "4,975",
+     "renk": "ok",
+     "fs": 16,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "l5",
+     "t": "yazi",
+     "x": 360,
+     "y": 206,
+     "s": "5 hariç",
+     "renk": "ink",
+     "fs": 15
+    },
+    {
+     "id": "f",
+     "t": "yazi",
+     "x": 210,
+     "y": 240,
+     "s": "aday: 4,9",
+     "renk": "ink",
+     "fs": 15
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "(2, 5) aralığında 5 <b>hariç</b>. En büyük eleman için bir aday seç: <b>4,9</b>. Yakından bakınca 4,9 ile 5 arasında hâlâ boşluk var."
+    },
+    {
+     "yazi": "Aday ile 5'in ortalaması <b>4,95</b>. 5'ten küçük, yani aralıkta; üstelik adaydan <b>büyük</b>. Demek ki 4,9 en büyük değil.",
+     "ms": 1100,
+     "d": {
+      "m": {
+       "o": 1
+      },
+      "lm": {
+       "o": 1
+      },
+      "f": {
+       "s": "4,9 < 4,95 < 5"
+      }
+     }
+    },
+    {
+     "yazi": "Yeni aday 4,95 olsun ve yine yakından bak: aynı tablo! Ortalama <b>4,975</b> yine aralıkta ve daha büyük.",
+     "ms": 1400,
+     "d": {
+      "m": {
+       "cx": 60,
+       "renk": "gold",
+       "dolgu": "gold"
+      },
+      "lm": {
+       "x": 60,
+       "renk": "gold"
+      },
+      "c": {
+       "o": 0
+      },
+      "lc": {
+       "o": 0
+      },
+      "m2": {
+       "o": 1
+      },
+      "lm2": {
+       "o": 1
+      },
+      "tc": {
+       "cx": 355.0
+      },
+      "f": {
+       "s": "4,95 < 4,975 < 5"
+      }
+     }
+    },
+    {
+     "yazi": "4,999 seçsen 4,9995 onu geçer. Hangi adayı seçersen seç, 5'e kadar <b>hep bir boşluk</b> kalır: (2, 5)'in <b>en büyük elemanı yoktur</b>.",
+     "ms": 900,
+     "d": {
+      "lm": {
+       "s": "4,999"
+      },
+      "lm2": {
+       "s": "4,9995"
+      },
+      "f": {
+       "s": "her adayın üstünde bir sayı var"
+      }
+     }
+    },
+    {
+     "yazi": "Aralık <b>[2, 5]</b> olsaydı 5 dahil olurdu ve <b>5'in kendisi en büyük eleman</b> olurdu. Her şey sınırın dahil olup olmamasına bağlı.",
+     "ms": 1100,
+     "d": {
+      "h": {
+       "s": "[2, 5]"
+      },
+      "t2": {
+       "dolgu": "navy"
+      },
+      "t5": {
+       "dolgu": "navy",
+       "r": 9
+      },
+      "z5": {
+       "dolgu": "navy"
+      },
+      "l5": {
+       "s": "5 dahil",
+       "renk": "ok"
+      },
+      "m": {
+       "o": 0
+      },
+      "lm": {
+       "o": 0
+      },
+      "m2": {
+       "o": 0
+      },
+      "lm2": {
+       "o": 0
+      },
+      "tc": {
+       "o": 0
+      },
+      "f": {
+       "s": "en büyük eleman: 5",
+       "renk": "ok"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.6",
+   "yer": "bas",
+   "baslik": "Uçlar birleşince aralıkta ne kalır?",
+   "vb": [
+    420,
+    190
+   ],
+   "nesne": [
+    {
+     "id": "ax",
+     "t": "ok",
+     "x1": 18,
+     "y1": 136,
+     "x2": 404,
+     "y2": 136,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "tk",
+     "t": "yol",
+     "d": "M40 131 L40 141 M88 131 L88 141 M136 131 L136 141 M184 131 L184 141 M232 131 L232 141 M280 131 L280 141 M328 131 L328 141 M376 131 L376 141",
+     "renk": "ink2",
+     "kal": 1.2
+    },
+    {
+     "id": "n0",
+     "t": "yazi",
+     "x": 40,
+     "y": 164,
+     "s": "0",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "n1",
+     "t": "yazi",
+     "x": 88,
+     "y": 164,
+     "s": "1",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "n2",
+     "t": "yazi",
+     "x": 136,
+     "y": 164,
+     "s": "2",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "n3",
+     "t": "yazi",
+     "x": 184,
+     "y": 164,
+     "s": "3",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "n4",
+     "t": "yazi",
+     "x": 232,
+     "y": 164,
+     "s": "4",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "n5",
+     "t": "yazi",
+     "x": 280,
+     "y": 164,
+     "s": "5",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "n6",
+     "t": "yazi",
+     "x": 328,
+     "y": 164,
+     "s": "6",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "n7",
+     "t": "yazi",
+     "x": 376,
+     "y": 164,
+     "s": "7",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "seg",
+     "t": "cizgi",
+     "x1": 88,
+     "y1": 136,
+     "x2": 280,
+     "y2": 136,
+     "renk": "navy",
+     "kal": 6
+    },
+    {
+     "id": "L",
+     "t": "daire",
+     "cx": 88,
+     "cy": 136,
+     "r": 8,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 2
+    },
+    {
+     "id": "R",
+     "t": "daire",
+     "cx": 280,
+     "cy": 136,
+     "r": 8,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 2
+    },
+    {
+     "id": "i2",
+     "t": "daire",
+     "cx": 136,
+     "cy": 136,
+     "r": 5,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "i3",
+     "t": "daire",
+     "cx": 184,
+     "cy": 136,
+     "r": 5,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "i4",
+     "t": "daire",
+     "cx": 232,
+     "cy": 136,
+     "r": 5,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "i5",
+     "t": "daire",
+     "cx": 280,
+     "cy": 136,
+     "r": 5,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "i6",
+     "t": "daire",
+     "cx": 328,
+     "cy": 136,
+     "r": 5,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "h",
+     "t": "yazi",
+     "x": 210,
+     "y": 40,
+     "s": "[1, 5]",
+     "renk": "navy",
+     "fs": 20,
+     "kalin": true
+    },
+    {
+     "id": "h2",
+     "t": "yazi",
+     "x": 210,
+     "y": 76,
+     "s": "arası sonsuz sayı",
+     "renk": "ink2",
+     "fs": 15
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "<b>[1, 5]</b>: iki uç da dahil, arası sonsuz sayıyla dolu."
+    },
+    {
+     "yazi": "Uçları birbirine yaklaştır: <b>[2, 4]</b>. Parça kısalır ama içinde hâlâ sonsuz sayı var.",
+     "ms": 1100,
+     "d": {
+      "L": {
+       "cx": 136
+      },
+      "R": {
+       "cx": 232
+      },
+      "seg": {
+       "x1": 136,
+       "x2": 232
+      },
+      "h": {
+       "s": "[2, 4]"
+      }
+     }
+    },
+    {
+     "yazi": "Uçlar 3'te buluşsun: <b>[3, 3]</b>. 3 ≤ x ≤ 3 koşulunu yalnız 3 sağlar. Aralık tek elemanlı bir küme olur: <b>{3}</b>.",
+     "ms": 1200,
+     "d": {
+      "L": {
+       "cx": 184
+      },
+      "R": {
+       "cx": 184
+      },
+      "seg": {
+       "x1": 184,
+       "x2": 184
+      },
+      "h": {
+       "s": "[3, 3] = {3}"
+      },
+      "h2": {
+       "s": "tek eleman"
+      }
+     }
+    },
+    {
+     "yazi": "İki uç da hariç olsun: <b>(3, 3)</b>. 3 &lt; x &lt; 3 olan sayı yok, nokta boşalır: <b>∅</b>.",
+     "ms": 900,
+     "d": {
+      "L": {
+       "dolgu": "paper"
+      },
+      "R": {
+       "dolgu": "paper"
+      },
+      "h": {
+       "s": "(3, 3) = ∅",
+       "renk": "bad"
+      },
+      "h2": {
+       "s": "hiç eleman yok"
+      }
+     }
+    },
+    {
+     "yazi": "Tek uç hariç olsa da sonuç aynı: <b>[3, 3)</b> için 3 ≤ x &lt; 3 sağlanamaz, yine <b>∅</b>. Uçlar eşitse yalnız kapalı aralık eleman içerir.",
+     "ms": 900,
+     "d": {
+      "L": {
+       "dolgu": "navy"
+      },
+      "h": {
+       "s": "[3, 3) = ∅"
+      }
+     }
+    },
+    {
+     "yazi": "Tuzak: <b>(2, 6)</b> içinde sonsuz sayı var, ama tam sayılar yalnız <b>3, 4, 5</b>. Yani (2, 6) ∩ ℤ üç elemanlıdır.",
+     "ms": 1300,
+     "d": {
+      "L": {
+       "cx": 136,
+       "dolgu": "paper"
+      },
+      "R": {
+       "cx": 328
+      },
+      "seg": {
+       "x1": 136,
+       "x2": 328,
+       "o": 0.35
+      },
+      "i3": {
+       "o": 1
+      },
+      "i4": {
+       "o": 1
+      },
+      "i5": {
+       "o": 1
+      },
+      "h": {
+       "s": "(2, 6) ∩ ℤ = {3, 4, 5}",
+       "renk": "navy"
+      },
+      "h2": {
+       "s": "3 tam sayı"
+      }
+     }
+    },
+    {
+     "yazi": "Ayraçlar köşeli olunca 2 ve 6 da katılır: <b>[2, 6] ∩ ℤ</b> beş elemanlıdır. \"Kaç tam sayı\" sorusunda <b>ayraç türü</b> cevabı değiştirir.",
+     "ms": 1100,
+     "d": {
+      "L": {
+       "dolgu": "navy"
+      },
+      "R": {
+       "dolgu": "navy"
+      },
+      "i2": {
+       "o": 1
+      },
+      "i6": {
+       "o": 1
+      },
+      "h": {
+       "s": "[2, 6] ∩ ℤ = {2, 3, 4, 5, 6}"
+      },
+      "h2": {
+       "s": "5 tam sayı",
+       "renk": "ok"
+      }
+     }
+    }
+   ]
+  }
  ]
 }

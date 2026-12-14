@@ -1,34 +1,95 @@
 {
  "paket": "biy-h03",
  "kontrol": [
-  {"bolum": "3.2", "s": "Aşağıdaki özelliklerden hangisi arke ve ökaryot hücrelerinde bulunup bakteri hücresinde bulunmaz?",
-   "o": ["DNA'ya bağlı histon proteini", "Zarla çevrili çekirdek", "Peptidoglikanlı hücre duvarı", "Mitokondri gibi zarlı organeller"], "a": 0,
+  {
+   "bolum": "3.2",
+   "s": "Aşağıdaki özelliklerden hangisi arke ve ökaryot hücrelerinde bulunup bakteri hücresinde bulunmaz?",
+   "o": [
+    "DNA'ya bağlı histon proteini",
+    "Zarla çevrili çekirdek",
+    "Peptidoglikanlı hücre duvarı",
+    "Mitokondri gibi zarlı organeller"
+   ],
+   "a": 0,
    "ipucu": "Tablodaki satırları tek tek tara: Arkeler ve Ökaryotlar sütunlarında \"Var\", Bakteriler sütununda \"Yok\" yazan satırı bul.",
-   "e": "Histon arke ve ökaryotta vardır, bakteride yoktur; bu, arkelerin ökaryotlara daha yakın olmasının kanıtlarından biridir. Çekirdek ve zarlı organeller arkede de yoktur; peptidoglikan ise yalnız bakteride bulunur."},
-  {"bolum": "3.3", "s": "Bakteri hücresinde mitokondri bulunmadığı hâlde birçok bakteri oksijenli solunum yapabilir. Bu nasıl açıklanır?",
-   "o": ["Solunum enzimleri hücre zarında bulunur", "Solunum ribozomlarda gerçekleşir", "Solunum nükleoid bölgesinde gerçekleşir", "Solunum enzimleri kapsülde bulunur"], "a": 0,
+   "e": "Histon arke ve ökaryotta vardır, bakteride yoktur; bu, arkelerin ökaryotlara daha yakın olmasının kanıtlarından biridir. Çekirdek ve zarlı organeller arkede de yoktur; peptidoglikan ise yalnız bakteride bulunur."
+  },
+  {
+   "bolum": "3.3",
+   "s": "Bakteri hücresinde mitokondri bulunmadığı hâlde birçok bakteri oksijenli solunum yapabilir. Bu nasıl açıklanır?",
+   "o": [
+    "Solunum enzimleri hücre zarında bulunur",
+    "Solunum ribozomlarda gerçekleşir",
+    "Solunum nükleoid bölgesinde gerçekleşir",
+    "Solunum enzimleri kapsülde bulunur"
+   ],
+   "a": 0,
    "ipucu": "Bakteri yapıları tablosunda her yapının görevine bak: mitokondrinin işini hangi yapı üstlenir?",
-   "e": "Mitokondrisi olmayan bakteride solunum enzimleri hücre zarındadır. Ribozom protein sentezi yapar, nükleoid DNA'nın bulunduğu bölgedir, kapsül ise koruma ve tutunma sağlar."},
-  {"bolum": "3.4", "s": "Mikroskopta ikişer ikişer yan yana dizilmiş çubuk şeklinde bakteriler görülüyor. Bu bakteriler şekil ve dizilişlerine göre nasıl adlandırılır?",
-   "o": ["Diplobasil", "Diplokok", "Streptobasil", "Stafilokok"], "a": 0,
+   "e": "Mitokondrisi olmayan bakteride solunum enzimleri hücre zarındadır. Ribozom protein sentezi yapar, nükleoid DNA'nın bulunduğu bölgedir, kapsül ise koruma ve tutunma sağlar."
+  },
+  {
+   "bolum": "3.4",
+   "s": "Mikroskopta ikişer ikişer yan yana dizilmiş çubuk şeklinde bakteriler görülüyor. Bu bakteriler şekil ve dizilişlerine göre nasıl adlandırılır?",
+   "o": [
+    "Diplobasil",
+    "Diplokok",
+    "Streptobasil",
+    "Stafilokok"
+   ],
+   "a": 0,
    "ipucu": "Adı iki parçada kur: önce şeklin kökünü (küre mi, çubuk mu?), sonra dizilişin ön ekini (ikili, zincir, salkım) seç.",
-   "e": "Çubuk şekli basil, ikili diziliş diplo- ön ekiyle anlatılır: diplobasil. Diplokok ikili kürelerdir; streptobasil zincir hâlinde çubuklar, stafilokok salkım hâlinde kürelerdir."},
-  {"bolum": "3.5", "s": "Baklagil köklerinde yaşayan <i>Rhizobium</i>, bitkiden besin alır ve karşılığında bitkiye azot bileşikleri sağlar. Bu bakteri beslenme bakımından hangi gruptadır?",
-   "o": ["Mutualist heterotrof", "Parazit heterotrof", "Kemosentetik ototrof", "Çürükçül heterotrof"], "a": 0,
+   "e": "Çubuk şekli basil, ikili diziliş diplo- ön ekiyle anlatılır: diplobasil. Diplokok ikili kürelerdir; streptobasil zincir hâlinde çubuklar, stafilokok salkım hâlinde kürelerdir."
+  },
+  {
+   "bolum": "3.5",
+   "s": "Baklagil köklerinde yaşayan <i>Rhizobium</i>, bitkiden besin alır ve karşılığında bitkiye azot bileşikleri sağlar. Bu bakteri beslenme bakımından hangi gruptadır?",
+   "o": [
+    "Mutualist heterotrof",
+    "Parazit heterotrof",
+    "Kemosentetik ototrof",
+    "Çürükçül heterotrof"
+   ],
+   "a": 0,
    "ipucu": "Önce besini kendisi mi üretiyor, hazır mı alıyor diye karar ver; sonra konağa zarar mı veriyor, yarar mı sağlıyor diye bak.",
-   "e": "Besini bitkiden hazır aldığı için heterotroftur; bitkiye azot sağlayarak karşılıklı yarar ilişkisi kurduğu için mutualisttir. Parazit konağa zarar verir; çürükçül ise ölü organik maddeyle beslenir."},
-  {"bolum": "3.7", "s": "Gribe yakalanan biri evdeki antibiyotiği kullanıyor ama hastalığın seyri değişmiyor. Bunun en doğru açıklaması hangisidir?",
-   "o": ["Grip etkeni virüstür; antibiyotiğin hedeflediği yapılar virüste yoktur", "Grip bakterileri antibiyotiğe ilk dozda direnç kazanmıştır", "Antibiyotikler yalnız bağırsaktaki bakterilere etki eder", "Antibiyotik, grip etkenini öldürmek için yeterince uzun kullanılmamıştır"], "a": 0,
+   "e": "Besini bitkiden hazır aldığı için heterotroftur; bitkiye azot sağlayarak karşılıklı yarar ilişkisi kurduğu için mutualisttir. Parazit konağa zarar verir; çürükçül ise ölü organik maddeyle beslenir."
+  },
+  {
+   "bolum": "3.7",
+   "s": "Gribe yakalanan biri evdeki antibiyotiği kullanıyor ama hastalığın seyri değişmiyor. Bunun en doğru açıklaması hangisidir?",
+   "o": [
+    "Grip etkeni virüstür; antibiyotiğin hedeflediği yapılar virüste yoktur",
+    "Grip bakterileri antibiyotiğe ilk dozda direnç kazanmıştır",
+    "Antibiyotikler yalnız bağırsaktaki bakterilere etki eder",
+    "Antibiyotik, grip etkenini öldürmek için yeterince uzun kullanılmamıştır"
+   ],
+   "a": 0,
    "ipucu": "Antibiyotiğin neye etki ettiğini ve grip etkeninin hangi tür etken olduğunu düşün; o etkende duvar, ribozom, metabolizma var mı?",
-   "e": "Grip bir virüs hastalığıdır; virüsün hücre duvarı, ribozomu ve metabolizması olmadığı için antibiyotik ona etki etmez. Sorun süre ya da direnç değil, yanlış etkene ilaç verilmesidir; gereksiz kullanım üstelik bakterilerde direnci artırır."}
+   "e": "Grip bir virüs hastalığıdır; virüsün hücre duvarı, ribozomu ve metabolizması olmadığı için antibiyotik ona etki etmez. Sorun süre ya da direnç değil, yanlış etkene ilaç verilmesidir; gereksiz kullanım üstelik bakterilerde direnci artırır."
+  }
  ],
  "tahmin": [
-  {"sim": "Bölünme sayacı", "s": "Simülasyonu çalıştırmadan önce tahmin et: bölünme süresi 20 dk, başlangıç 1 hücre kalsın; geçen süreyi 6 saatten 24 saate çıkar. Düz çizgi (besin sınırlı, gerçekçi büyüme) ne yapar?",
-   "o": ["Kesikli çizgiyle birlikte aynı hızla yükselmeyi sürdürür", "Bir süre yükselip sonra azalmaya başlar", "Bir tavana (yaklaşık 10<sup>9</sup>) ulaşıp düzleşir"], "a": 2,
-   "e": "Düz çizgi birkaç saat kesikli çizgiyle birlikte yükselir, sonra 10<sup>9</sup> tavanına dayanıp düzleşir; kesikli çizgi ise 2<sup>72</sup> ≈ 4,7 × 10<sup>21</sup>'e kadar çıkar. Besin, atık ve alan sınırı büyümeyi durdurur (sabit evre); bu yüzden dünya bakteriyle kaplanmaz."},
-  {"sim": "Antibiyotik direnci evrim simülasyonu", "s": "Simülasyonu çalıştırmadan önce tahmin et: başlangıç dirençli %1, tam doz, 7 gün seç ve \"Tedaviyi ve 4 gün takibi çalıştır\"a bas; sonra \"Yarıda bırak\" kutusunu işaretleyip tekrarla. Yarım kürde en sık hangi sonuç görülür?",
-   "o": ["Sonuç tam kürle aynı olur, çünkü ilaç ve doz değişmemiştir", "Enfeksiyon çoğunlukla geri gelir ve dirençli oranı başlangıçtakinden yükselir", "Enfeksiyon biter ve geriye yalnız duyarlı hücreler kalır"], "a": 1,
-   "e": "Tam kürde enfeksiyon çoğu çalıştırmada biter. Yarım kürde ilaç duyarlıları azaltır ama sayı 10'un altına inmeden kesilir; kalanlar ikiye katlanarak nüks eder ve dirençli oranı %1'den genellikle %10-20'lere çıkar. Sonuç rastgele değişir ama eğilim değişmez: ilaç direnç yaratmaz, seçer."}
+  {
+   "sim": "Bölünme sayacı",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: bölünme süresi 20 dk, başlangıç 1 hücre kalsın; geçen süreyi 6 saatten 24 saate çıkar. Düz çizgi (besin sınırlı, gerçekçi büyüme) ne yapar?",
+   "o": [
+    "Kesikli çizgiyle birlikte aynı hızla yükselmeyi sürdürür",
+    "Bir süre yükselip sonra azalmaya başlar",
+    "Bir tavana (yaklaşık 10<sup>9</sup>) ulaşıp düzleşir"
+   ],
+   "a": 2,
+   "e": "Düz çizgi birkaç saat kesikli çizgiyle birlikte yükselir, sonra 10<sup>9</sup> tavanına dayanıp düzleşir; kesikli çizgi ise 2<sup>72</sup> ≈ 4,7 × 10<sup>21</sup>'e kadar çıkar. Besin, atık ve alan sınırı büyümeyi durdurur (sabit evre); bu yüzden dünya bakteriyle kaplanmaz."
+  },
+  {
+   "sim": "Antibiyotik direnci evrim simülasyonu",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: başlangıç dirençli %1, tam doz, 7 gün seç ve \"Tedaviyi ve 4 gün takibi çalıştır\"a bas; sonra \"Yarıda bırak\" kutusunu işaretleyip tekrarla. Yarım kürde en sık hangi sonuç görülür?",
+   "o": [
+    "Sonuç tam kürle aynı olur, çünkü ilaç ve doz değişmemiştir",
+    "Enfeksiyon çoğunlukla geri gelir ve dirençli oranı başlangıçtakinden yükselir",
+    "Enfeksiyon biter ve geriye yalnız duyarlı hücreler kalır"
+   ],
+   "a": 1,
+   "e": "Tam kürde enfeksiyon çoğu çalıştırmada biter. Yarım kürde ilaç duyarlıları azaltır ama sayı 10'un altına inmeden kesilir; kalanlar ikiye katlanarak nüks eder ve dirençli oranı %1'den genellikle %10-20'lere çıkar. Sonuç rastgele değişir ama eğilim değişmez: ilaç direnç yaratmaz, seçer."
+  }
  ],
  "gozlem": [
   "Evet, ama nadiren: en kolay düşük doz ve uzun tedaviyle (ör. düşük doz, 10 gün) olur; enfeksiyon bitmez ve dirençli oranı %0'dan onlarca yüzdeye çıkabilir. Simülasyonda duyarlı hücreler her gün küçük bir olasılıkla (%0,4) rastgele mutasyonla dirençli olur; ilaç duyarlıları elerken bu yeni dirençliler seçilir ve çoğalır.",
@@ -36,8 +97,4135 @@
   "Kartların çoğunda kararı peptidoglikan verir. Bakteri ile arke ikisi de prokaryottur, yani çekirdek ve mikroskop görüntüsü onları ayırmaz; peptidoglikan yalnız bakteride, histon ise yalnız arkede (ve ökaryotta) bulunduğu için bu iki moleküler özellik ayrımın anahtarıdır."
  ],
  "hesap": [
-  {"kart": 1, "s": "Yoğurt bakterileri 45 °C'de yaklaşık 20 dakikada bir ikiye bölünüyor. n bölünme sonra sayı 2<sup>n</sup> katına çıkar. 6 saatlik mayalanmada bakteri sayısı kaç kat artar?", "cevap": 262144, "tol": 3000, "birim": "kat"},
-  {"kart": 3, "s": "1000 bakterinin %0,1'i (1 hücre) dirençli. İlaç her yarım kürde duyarlıların %99'unu öldürüyor, dirençlilere dokunmuyor; iki kür arasında herkes 200 kat çoğalıyor. İki yarım kürden sonra dirençlilerin oranı yüzde kaç olur?", "cevap": 91, "tol": 1, "birim": "%"}
+  {
+   "kart": 1,
+   "s": "Yoğurt bakterileri 45 °C'de yaklaşık 20 dakikada bir ikiye bölünüyor. n bölünme sonra sayı 2<sup>n</sup> katına çıkar. 6 saatlik mayalanmada bakteri sayısı kaç kat artar?",
+   "cevap": 262144,
+   "tol": 3000,
+   "birim": "kat"
+  },
+  {
+   "kart": 3,
+   "s": "1000 bakterinin %0,1'i (1 hücre) dirençli. İlaç her yarım kürde duyarlıların %99'unu öldürüyor, dirençlilere dokunmuyor; iki kür arasında herkes 200 kat çoğalıyor. İki yarım kürden sonra dirençlilerin oranı yüzde kaç olur?",
+   "cevap": 91,
+   "tol": 1,
+   "birim": "%"
+  }
  ],
- "duzey": ["temel","temel","temel","temel","orta","orta","orta","orta","orta","fen lisesi","fen lisesi","fen lisesi","açık uçlu","açık uçlu"]
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "fen lisesi",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ],
+ "gorsel": [
+  {
+   "bolum": "3.1",
+   "yer": "1970'lere kadar",
+   "baslik": "Aynı görünen iki hücre neden ayrı âlemde?",
+   "vb": [
+    420,
+    300
+   ],
+   "nesne": [
+    {
+     "id": "bxP",
+     "t": "kutu",
+     "x": 14,
+     "y": 20,
+     "w": 236,
+     "h": 194,
+     "rx": 10,
+     "renk": "line",
+     "dolgu": "bg",
+     "kal": 2
+    },
+    {
+     "id": "bxA",
+     "t": "kutu",
+     "x": 147,
+     "y": 20,
+     "w": 126,
+     "h": 194,
+     "rx": 10,
+     "renk": "navy",
+     "dolgu": "bg",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "bxE",
+     "t": "kutu",
+     "x": 270,
+     "y": 20,
+     "w": 136,
+     "h": 194,
+     "rx": 10,
+     "renk": "line",
+     "dolgu": "bg",
+     "kal": 2
+    },
+    {
+     "id": "tP",
+     "t": "yazi",
+     "x": 132,
+     "y": 44,
+     "s": "PROKARYOT",
+     "renk": "ink",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "sP",
+     "t": "yazi",
+     "x": 132,
+     "y": 63,
+     "s": "çekirdeksiz",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "tE",
+     "t": "yazi",
+     "x": 338,
+     "y": 44,
+     "s": "ÖKARYOT",
+     "renk": "ink",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "sE",
+     "t": "yazi",
+     "x": 338,
+     "y": 63,
+     "s": "çekirdekli",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "tA",
+     "t": "yazi",
+     "x": 210,
+     "y": 44,
+     "s": "ARKE",
+     "renk": "navy",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "cB",
+     "t": "elips",
+     "cx": 72,
+     "cy": 108,
+     "rx": 36,
+     "ry": 15,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2.5
+    },
+    {
+     "id": "nB",
+     "t": "elips",
+     "cx": 72,
+     "cy": 108,
+     "rx": 13,
+     "ry": 6,
+     "renk": "koyu",
+     "dolgu": "yok",
+     "kal": 1.5,
+     "kesik": true
+    },
+    {
+     "id": "cA",
+     "t": "elips",
+     "cx": 190,
+     "cy": 108,
+     "rx": 36,
+     "ry": 15,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2.5,
+     "bilgi": "Bu hücre mikroskopta bakteriden ayırt edilemez: çekirdeksiz, küçük, çubuk biçimli. Metan üreten, tuzda ya da kaynar suda yaşayan türler böyledir."
+    },
+    {
+     "id": "nA",
+     "t": "elips",
+     "cx": 190,
+     "cy": 108,
+     "rx": 13,
+     "ry": 6,
+     "renk": "koyu",
+     "dolgu": "yok",
+     "kal": 1.5,
+     "kesik": true
+    },
+    {
+     "id": "cE",
+     "t": "daire",
+     "cx": 338,
+     "cy": 106,
+     "r": 32,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2.5
+    },
+    {
+     "id": "nE",
+     "t": "daire",
+     "cx": 338,
+     "cy": 106,
+     "r": 12,
+     "renk": "koyu",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "lB",
+     "t": "yazi",
+     "x": 72,
+     "y": 158,
+     "s": "hücre A",
+     "renk": "ink",
+     "fs": 14
+    },
+    {
+     "id": "lA",
+     "t": "yazi",
+     "x": 190,
+     "y": 158,
+     "s": "hücre B",
+     "renk": "ink",
+     "fs": 14
+    },
+    {
+     "id": "lE",
+     "t": "yazi",
+     "x": 338,
+     "y": 158,
+     "s": "ökaryot hücre",
+     "renk": "ink",
+     "fs": 14
+    },
+    {
+     "id": "rB0",
+     "t": "kutu",
+     "x": 24,
+     "y": 170,
+     "w": 14,
+     "h": 16,
+     "rx": 2,
+     "renk": "paper",
+     "kal": 1,
+     "dolgu": "gold",
+     "o": 0
+    },
+    {
+     "id": "rB1",
+     "t": "kutu",
+     "x": 40,
+     "y": 170,
+     "w": 14,
+     "h": 16,
+     "rx": 2,
+     "renk": "paper",
+     "kal": 1,
+     "dolgu": "koyu",
+     "o": 0
+    },
+    {
+     "id": "rB2",
+     "t": "kutu",
+     "x": 56,
+     "y": 170,
+     "w": 14,
+     "h": 16,
+     "rx": 2,
+     "renk": "paper",
+     "kal": 1,
+     "dolgu": "koyu",
+     "o": 0
+    },
+    {
+     "id": "rB3",
+     "t": "kutu",
+     "x": 72,
+     "y": 170,
+     "w": 14,
+     "h": 16,
+     "rx": 2,
+     "renk": "paper",
+     "kal": 1,
+     "dolgu": "gold",
+     "o": 0
+    },
+    {
+     "id": "rB4",
+     "t": "kutu",
+     "x": 88,
+     "y": 170,
+     "w": 14,
+     "h": 16,
+     "rx": 2,
+     "renk": "paper",
+     "kal": 1,
+     "dolgu": "koyu",
+     "o": 0
+    },
+    {
+     "id": "rB5",
+     "t": "kutu",
+     "x": 104,
+     "y": 170,
+     "w": 14,
+     "h": 16,
+     "rx": 2,
+     "renk": "paper",
+     "kal": 1,
+     "dolgu": "gold",
+     "o": 0
+    },
+    {
+     "id": "rA0",
+     "t": "kutu",
+     "x": 142,
+     "y": 170,
+     "w": 14,
+     "h": 16,
+     "rx": 2,
+     "renk": "paper",
+     "kal": 1,
+     "dolgu": "koyu",
+     "o": 0
+    },
+    {
+     "id": "rA1",
+     "t": "kutu",
+     "x": 158,
+     "y": 170,
+     "w": 14,
+     "h": 16,
+     "rx": 2,
+     "renk": "paper",
+     "kal": 1,
+     "dolgu": "gold",
+     "o": 0
+    },
+    {
+     "id": "rA2",
+     "t": "kutu",
+     "x": 174,
+     "y": 170,
+     "w": 14,
+     "h": 16,
+     "rx": 2,
+     "renk": "paper",
+     "kal": 1,
+     "dolgu": "koyu",
+     "o": 0
+    },
+    {
+     "id": "rA3",
+     "t": "kutu",
+     "x": 190,
+     "y": 170,
+     "w": 14,
+     "h": 16,
+     "rx": 2,
+     "renk": "paper",
+     "kal": 1,
+     "dolgu": "koyu",
+     "o": 0
+    },
+    {
+     "id": "rA4",
+     "t": "kutu",
+     "x": 206,
+     "y": 170,
+     "w": 14,
+     "h": 16,
+     "rx": 2,
+     "renk": "paper",
+     "kal": 1,
+     "dolgu": "koyu",
+     "o": 0
+    },
+    {
+     "id": "rA5",
+     "t": "kutu",
+     "x": 222,
+     "y": 170,
+     "w": 14,
+     "h": 16,
+     "rx": 2,
+     "renk": "paper",
+     "kal": 1,
+     "dolgu": "koyu",
+     "o": 0
+    },
+    {
+     "id": "rE0",
+     "t": "kutu",
+     "x": 290,
+     "y": 170,
+     "w": 14,
+     "h": 16,
+     "rx": 2,
+     "renk": "paper",
+     "kal": 1,
+     "dolgu": "koyu",
+     "o": 0,
+     "bilgi": "rRNA dizisi (şematik): her kutu dizinin bir bölümü. Aynı renkli kutular, ökaryot hücreyle aynı olan bölümler."
+    },
+    {
+     "id": "rE1",
+     "t": "kutu",
+     "x": 306,
+     "y": 170,
+     "w": 14,
+     "h": 16,
+     "rx": 2,
+     "renk": "paper",
+     "kal": 1,
+     "dolgu": "gold",
+     "o": 0
+    },
+    {
+     "id": "rE2",
+     "t": "kutu",
+     "x": 322,
+     "y": 170,
+     "w": 14,
+     "h": 16,
+     "rx": 2,
+     "renk": "paper",
+     "kal": 1,
+     "dolgu": "koyu",
+     "o": 0
+    },
+    {
+     "id": "rE3",
+     "t": "kutu",
+     "x": 338,
+     "y": 170,
+     "w": 14,
+     "h": 16,
+     "rx": 2,
+     "renk": "paper",
+     "kal": 1,
+     "dolgu": "koyu",
+     "o": 0
+    },
+    {
+     "id": "rE4",
+     "t": "kutu",
+     "x": 354,
+     "y": 170,
+     "w": 14,
+     "h": 16,
+     "rx": 2,
+     "renk": "paper",
+     "kal": 1,
+     "dolgu": "gold",
+     "o": 0
+    },
+    {
+     "id": "rE5",
+     "t": "kutu",
+     "x": 370,
+     "y": 170,
+     "w": 14,
+     "h": 16,
+     "rx": 2,
+     "renk": "paper",
+     "kal": 1,
+     "dolgu": "koyu",
+     "o": 0
+    },
+    {
+     "id": "bB",
+     "t": "yazi",
+     "x": 72,
+     "y": 206,
+     "s": "benzerlik az",
+     "renk": "bad",
+     "fs": 13,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "bA",
+     "t": "yazi",
+     "x": 190,
+     "y": 206,
+     "s": "benzerlik çok",
+     "renk": "ok",
+     "fs": 13,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "g1",
+     "t": "cizgi",
+     "x1": 130,
+     "y1": 282,
+     "x2": 77,
+     "y2": 214,
+     "renk": "ink2",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "g2",
+     "t": "cizgi",
+     "x1": 130,
+     "y1": 282,
+     "x2": 276,
+     "y2": 250,
+     "renk": "ink2",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "g3",
+     "t": "cizgi",
+     "x1": 276,
+     "y1": 250,
+     "x2": 210,
+     "y2": 214,
+     "renk": "navy",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "g4",
+     "t": "cizgi",
+     "x1": 276,
+     "y1": 250,
+     "x2": 343,
+     "y2": 214,
+     "renk": "navy",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "gN",
+     "t": "daire",
+     "cx": 276,
+     "cy": 250,
+     "r": 5,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1,
+     "o": 0,
+     "bilgi": "Arkeler ile ökaryotlar ortak bir atadan ayrılır: histon, RNA polimeraz ve ribozom benzerlikleri bunu gösterir."
+    },
+    {
+     "id": "gR",
+     "t": "daire",
+     "cx": 130,
+     "cy": 282,
+     "r": 5,
+     "renk": "ink2",
+     "dolgu": "ink2",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "gT",
+     "t": "yazi",
+     "x": 122,
+     "y": 287,
+     "s": "ortak ata",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag",
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "1970'lere kadar canlılar <b>çekirdeğe göre</b> ikiye ayrılıyordu. A ve B hücreleri mikroskopta aynı görünür: ikisi de çekirdeksiz, ikisi de aynı kutuda."
+    },
+    {
+     "yazi": "Görünüş yerine <b>molekül</b> karşılaştırılır: her hücrenin ribozomal RNA (rRNA) dizisi okunur. Şeritteki her kutu dizinin bir bölümü.",
+     "ms": 1000,
+     "d": {
+      "rB0": {
+       "o": 1
+      },
+      "rB1": {
+       "o": 1
+      },
+      "rB2": {
+       "o": 1
+      },
+      "rB3": {
+       "o": 1
+      },
+      "rB4": {
+       "o": 1
+      },
+      "rB5": {
+       "o": 1
+      },
+      "rA0": {
+       "o": 1
+      },
+      "rA1": {
+       "o": 1
+      },
+      "rA2": {
+       "o": 1
+      },
+      "rA3": {
+       "o": 1
+      },
+      "rA4": {
+       "o": 1
+      },
+      "rA5": {
+       "o": 1
+      },
+      "rE0": {
+       "o": 1
+      },
+      "rE1": {
+       "o": 1
+      },
+      "rE2": {
+       "o": 1
+      },
+      "rE3": {
+       "o": 1
+      },
+      "rE4": {
+       "o": 1
+      },
+      "rE5": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Ökaryot hücreyle aynı olan bölümler kalır, farklılar soluklaşır. B'nin rRNA'sı, A'dan çok <b>ökaryota benzer</b>. Görünüşte aynı iki hücre, molekülde farklı çıktı.",
+     "ms": 1100,
+     "d": {
+      "bB": {
+       "o": 1
+      },
+      "bA": {
+       "o": 1
+      },
+      "rB0": {
+       "o": 0.18
+      },
+      "rB1": {
+       "o": 0.18
+      },
+      "rB3": {
+       "o": 0.18
+      },
+      "rB4": {
+       "o": 0.18
+      },
+      "rB5": {
+       "o": 0.18
+      },
+      "rA4": {
+       "o": 0.18
+      }
+     }
+    },
+    {
+     "yazi": "B ayrı bir üst âlem olur: <b>Arke</b>. Prokaryotların tek kutusu ikiye bölünür ve üç üst âlem doğar: <b>Bakteri, Arke, Ökarya</b>.",
+     "ms": 1500,
+     "d": {
+      "bxP": {
+       "w": 126
+      },
+      "bxA": {
+       "o": 1
+      },
+      "bxE": {
+       "x": 280,
+       "w": 126
+      },
+      "tP": {
+       "s": "BAKTERİ",
+       "x": 77
+      },
+      "sP": {
+       "o": 0
+      },
+      "tE": {
+       "s": "ÖKARYA",
+       "x": 343
+      },
+      "sE": {
+       "o": 0
+      },
+      "tA": {
+       "o": 1
+      },
+      "lB": {
+       "s": "bakteri",
+       "dx": 5
+      },
+      "lA": {
+       "s": "arke",
+       "renk": "navy",
+       "dx": 20
+      },
+      "lE": {
+       "s": "ökaryot",
+       "dx": 5
+      },
+      "cA": {
+       "renk": "navy",
+       "dx": 20
+      },
+      "cB": {
+       "dx": 5
+      },
+      "nB": {
+       "dx": 5
+      },
+      "bB": {
+       "dx": 5
+      },
+      "rB0": {
+       "dx": 5
+      },
+      "rB1": {
+       "dx": 5
+      },
+      "rB2": {
+       "dx": 5
+      },
+      "rB3": {
+       "dx": 5
+      },
+      "rB4": {
+       "dx": 5
+      },
+      "rB5": {
+       "dx": 5
+      },
+      "nA": {
+       "dx": 20
+      },
+      "bA": {
+       "dx": 20
+      },
+      "rA0": {
+       "dx": 20
+      },
+      "rA1": {
+       "dx": 20
+      },
+      "rA2": {
+       "dx": 20
+      },
+      "rA3": {
+       "dx": 20
+      },
+      "rA4": {
+       "dx": 20
+      },
+      "rA5": {
+       "dx": 20
+      },
+      "cE": {
+       "dx": 5
+      },
+      "nE": {
+       "dx": 5
+      },
+      "rE0": {
+       "dx": 5
+      },
+      "rE1": {
+       "dx": 5
+      },
+      "rE2": {
+       "dx": 5
+      },
+      "rE3": {
+       "dx": 5
+      },
+      "rE4": {
+       "dx": 5
+      },
+      "rE5": {
+       "dx": 5
+      }
+     }
+    },
+    {
+     "yazi": "Akrabalık ağacında arkeler, ökaryotlarla <b>ortak bir dalı</b> paylaşır. Kural: akrabalığı <b>görünüş değil, molekül</b> belirler.",
+     "ms": 1200,
+     "d": {
+      "g1": {
+       "o": 1
+      },
+      "g2": {
+       "o": 1
+      },
+      "g3": {
+       "o": 1
+      },
+      "g4": {
+       "o": 1
+      },
+      "gN": {
+       "o": 1
+      },
+      "gR": {
+       "o": 1
+      },
+      "gT": {
+       "o": 1
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.4",
+   "yer": "Bakteriler şekillerine göre",
+   "baslik": "Bakteri adları şekil ve dizilişi nasıl anlatır?",
+   "vb": [
+    420,
+    292
+   ],
+   "nesne": [
+    {
+     "id": "kok",
+     "t": "daire",
+     "cx": 42,
+     "cy": 58,
+     "r": 14,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2.5
+    },
+    {
+     "id": "bas",
+     "t": "kutu",
+     "x": 94,
+     "y": 48,
+     "w": 48,
+     "h": 20,
+     "rx": 10,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2.5,
+     "bilgi": "Basil: çubuk biçimli bakteri. Yoğurttaki Lactobacillus bir basildir."
+    },
+    {
+     "id": "vib",
+     "t": "yol",
+     "d": "M182 46 Q208 46 204 72",
+     "renk": "navy",
+     "dolgu": "yok",
+     "kal": 10
+    },
+    {
+     "id": "spi",
+     "t": "yol",
+     "d": "M256 66 Q262 44 268 58 Q274 72 280 58 Q286 44 292 58 Q298 72 304 50",
+     "renk": "navy",
+     "dolgu": "yok",
+     "kal": 5
+    },
+    {
+     "id": "spk",
+     "t": "yol",
+     "d": "M340 58 q3.5 -9 7 0 q3.5 9 7 0 q3.5 -9 7 0 q3.5 9 7 0 q3.5 -9 7 0 q3.5 9 7 0 q3.5 -9 7 0 q3.5 9 7 0",
+     "renk": "navy",
+     "dolgu": "yok",
+     "kal": 2
+    },
+    {
+     "id": "sn0",
+     "t": "yazi",
+     "x": 42,
+     "y": 100,
+     "s": "kok",
+     "renk": "ink",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "ss0",
+     "t": "yazi",
+     "x": 42,
+     "y": 118,
+     "s": "küre",
+     "renk": "ink2",
+     "fs": 12
+    },
+    {
+     "id": "sn1",
+     "t": "yazi",
+     "x": 118,
+     "y": 100,
+     "s": "basil",
+     "renk": "ink",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "ss1",
+     "t": "yazi",
+     "x": 118,
+     "y": 118,
+     "s": "çubuk",
+     "renk": "ink2",
+     "fs": 12
+    },
+    {
+     "id": "sn2",
+     "t": "yazi",
+     "x": 194,
+     "y": 100,
+     "s": "vibrio",
+     "renk": "ink",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "ss2",
+     "t": "yazi",
+     "x": 194,
+     "y": 118,
+     "s": "virgül",
+     "renk": "ink2",
+     "fs": 12
+    },
+    {
+     "id": "sn3",
+     "t": "yazi",
+     "x": 280,
+     "y": 100,
+     "s": "spiril",
+     "renk": "ink",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "ss3",
+     "t": "yazi",
+     "x": 280,
+     "y": 118,
+     "s": "sert kıvrım",
+     "renk": "ink2",
+     "fs": 12
+    },
+    {
+     "id": "sn4",
+     "t": "yazi",
+     "x": 368,
+     "y": 100,
+     "s": "spiroket",
+     "renk": "ink",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "ss4",
+     "t": "yazi",
+     "x": 368,
+     "y": 118,
+     "s": "esnek kıvrım",
+     "renk": "ink2",
+     "fs": 12
+    },
+    {
+     "id": "dv",
+     "t": "cizgi",
+     "x1": 14,
+     "y1": 132,
+     "x2": 406,
+     "y2": 132,
+     "renk": "line",
+     "kal": 1.5
+    },
+    {
+     "id": "dh",
+     "t": "yazi",
+     "x": 14,
+     "y": 154,
+     "s": "Kokların dizilişi",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "d0",
+     "t": "daire",
+     "cx": 70,
+     "cy": 194,
+     "r": 11,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "d1",
+     "t": "daire",
+     "cx": 70,
+     "cy": 194,
+     "r": 11,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "s0",
+     "t": "daire",
+     "cx": 210,
+     "cy": 194,
+     "r": 11,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "s1",
+     "t": "daire",
+     "cx": 210,
+     "cy": 194,
+     "r": 11,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "s2",
+     "t": "daire",
+     "cx": 210,
+     "cy": 194,
+     "r": 11,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "s3",
+     "t": "daire",
+     "cx": 210,
+     "cy": 194,
+     "r": 11,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "s4",
+     "t": "daire",
+     "cx": 210,
+     "cy": 194,
+     "r": 11,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "f0",
+     "t": "daire",
+     "cx": 350,
+     "cy": 194,
+     "r": 11,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "f1",
+     "t": "daire",
+     "cx": 350,
+     "cy": 194,
+     "r": 11,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "f2",
+     "t": "daire",
+     "cx": 350,
+     "cy": 194,
+     "r": 11,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "f3",
+     "t": "daire",
+     "cx": 350,
+     "cy": 194,
+     "r": 11,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "f4",
+     "t": "daire",
+     "cx": 350,
+     "cy": 194,
+     "r": 11,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "f5",
+     "t": "daire",
+     "cx": 350,
+     "cy": 194,
+     "r": 11,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "f6",
+     "t": "daire",
+     "cx": 350,
+     "cy": 194,
+     "r": 11,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "f7",
+     "t": "daire",
+     "cx": 350,
+     "cy": 194,
+     "r": 11,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "aS1",
+     "t": "ok",
+     "x1": 148,
+     "y1": 166,
+     "x2": 272,
+     "y2": 166,
+     "renk": "gold",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "aS2",
+     "t": "ok",
+     "x1": 272,
+     "y1": 166,
+     "x2": 148,
+     "y2": 166,
+     "renk": "gold",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "L0",
+     "t": "yazi",
+     "x": 70,
+     "y": 240,
+     "s": "diplo-",
+     "renk": "navy",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "M0",
+     "t": "yazi",
+     "x": 70,
+     "y": 259,
+     "s": "ikili",
+     "renk": "ink",
+     "fs": 13,
+     "o": 0
+    },
+    {
+     "id": "N0",
+     "t": "yazi",
+     "x": 70,
+     "y": 278,
+     "s": "ayrılmadan kalır",
+     "renk": "ink2",
+     "fs": 12,
+     "o": 0
+    },
+    {
+     "id": "L1",
+     "t": "yazi",
+     "x": 210,
+     "y": 240,
+     "s": "strepto-",
+     "renk": "navy",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "M1",
+     "t": "yazi",
+     "x": 210,
+     "y": 259,
+     "s": "zincir",
+     "renk": "ink",
+     "fs": 13,
+     "o": 0
+    },
+    {
+     "id": "N1",
+     "t": "yazi",
+     "x": 210,
+     "y": 278,
+     "s": "hep aynı yönde",
+     "renk": "ink2",
+     "fs": 12,
+     "o": 0
+    },
+    {
+     "id": "L2",
+     "t": "yazi",
+     "x": 350,
+     "y": 240,
+     "s": "stafilo-",
+     "renk": "navy",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "M2",
+     "t": "yazi",
+     "x": 350,
+     "y": 259,
+     "s": "salkım",
+     "renk": "ink",
+     "fs": 13,
+     "o": 0
+    },
+    {
+     "id": "N2",
+     "t": "yazi",
+     "x": 350,
+     "y": 278,
+     "s": "farklı yönlerde",
+     "renk": "ink2",
+     "fs": 12,
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Bakteriler <b>şekillerine</b> göre adlandırılır: kok (küre), basil (çubuk), vibrio (virgül), spiril (kıvrımlı, sert), spiroket (kıvrımlı, esnek)."
+    },
+    {
+     "yazi": "Bir kok ikiye bölünür. Yavru hücreler ayrılmadan yan yana kalırsa <b>ikili</b> görünür: <b>diplo</b>kok.",
+     "ms": 1100,
+     "d": {
+      "dh": {
+       "o": 1
+      },
+      "L0": {
+       "o": 1
+      },
+      "M0": {
+       "o": 1
+      },
+      "N0": {
+       "o": 1
+      },
+      "d0": {
+       "o": 1,
+       "cx": 59
+      },
+      "d1": {
+       "o": 1,
+       "cx": 81
+      }
+     }
+    },
+    {
+     "yazi": "Bölünme hep <b>aynı yönde</b> sürerse hücreler uç uca eklenir ve <b>zincir</b> oluşur: <b>strepto</b>kok.",
+     "ms": 1300,
+     "d": {
+      "L1": {
+       "o": 1
+      },
+      "M1": {
+       "o": 1
+      },
+      "N1": {
+       "o": 1
+      },
+      "aS1": {
+       "o": 1
+      },
+      "aS2": {
+       "o": 1
+      },
+      "s0": {
+       "o": 1,
+       "cx": 166
+      },
+      "s1": {
+       "o": 1,
+       "cx": 188
+      },
+      "s2": {
+       "o": 1,
+       "cx": 210
+      },
+      "s3": {
+       "o": 1,
+       "cx": 232
+      },
+      "s4": {
+       "o": 1,
+       "cx": 254
+      }
+     }
+    },
+    {
+     "yazi": "Bölünme <b>farklı yönlerde</b> olursa hücreler üzüm gibi kümelenir: <b>salkım</b>, yani <b>stafilo</b>kok.",
+     "ms": 1300,
+     "d": {
+      "L2": {
+       "o": 1
+      },
+      "M2": {
+       "o": 1
+      },
+      "N2": {
+       "o": 1
+      },
+      "f0": {
+       "o": 1,
+       "cx": 350,
+       "cy": 198
+      },
+      "f1": {
+       "o": 1,
+       "cx": 329,
+       "cy": 194
+      },
+      "f2": {
+       "o": 1,
+       "cx": 371,
+       "cy": 194
+      },
+      "f3": {
+       "o": 1,
+       "cx": 339,
+       "cy": 213
+      },
+      "f4": {
+       "o": 1,
+       "cx": 361,
+       "cy": 213
+      },
+      "f5": {
+       "o": 1,
+       "cx": 340,
+       "cy": 177
+      },
+      "f6": {
+       "o": 1,
+       "cx": 361,
+       "cy": 177
+      },
+      "f7": {
+       "o": 1,
+       "cx": 382,
+       "cy": 178
+      },
+      "aS1": {
+       "o": 0
+      },
+      "aS2": {
+       "o": 0
+      }
+     }
+    },
+    {
+     "yazi": "Ad, şekil ile dizilişi birlikte söyler: boğaz enfeksiyonu yapan <b>Streptococcus</b> zincir, çıban yapan <b>Staphylococcus</b> salkım hâlinde koktur. Yoğurttaki Lactobacillus basildir.",
+     "ms": 900,
+     "d": {
+      "N1": {
+       "s": "boğaz enfeksiyonu",
+       "renk": "gold"
+      },
+      "N2": {
+       "s": "çıban",
+       "renk": "gold"
+      },
+      "ss1": {
+       "s": "yoğurt",
+       "renk": "gold"
+      },
+      "M1": {
+       "s": "Streptococcus"
+      },
+      "M2": {
+       "s": "Staphylococcus"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.4",
+   "yer": "Gram boyama",
+   "baslik": "Gram boyamada biri neden mor, öteki pembe?",
+   "vb": [
+    420,
+    292
+   ],
+   "nesne": [
+    {
+     "id": "t1",
+     "t": "yazi",
+     "x": 95,
+     "y": 24,
+     "s": "1. bakteri",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "t2",
+     "t": "yazi",
+     "x": 325,
+     "y": 24,
+     "s": "2. bakteri",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "pgL",
+     "t": "kutu",
+     "x": 20,
+     "y": 76,
+     "w": 150,
+     "h": 68,
+     "rx": 3,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 2,
+     "bilgi": "Kalın peptidoglikan: birçok kat ağ yapı. Mor boya bu ağın içinde sıkışıp kalır."
+    },
+    {
+     "id": "dyL",
+     "t": "kutu",
+     "x": 20,
+     "y": 76,
+     "w": 150,
+     "h": 68,
+     "rx": 3,
+     "renk": "def",
+     "dolgu": "def",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "pgLt",
+     "t": "yazi",
+     "x": 95,
+     "y": 115,
+     "s": "kalın peptidoglikan",
+     "renk": "ink",
+     "fs": 13
+    },
+    {
+     "id": "mL",
+     "t": "kutu",
+     "x": 20,
+     "y": 154,
+     "w": 150,
+     "h": 18,
+     "rx": 3,
+     "renk": "warn",
+     "dolgu": "warn2",
+     "kal": 2
+    },
+    {
+     "id": "mLt",
+     "t": "yazi",
+     "x": 95,
+     "y": 167,
+     "s": "hücre zarı",
+     "renk": "ink",
+     "fs": 12
+    },
+    {
+     "id": "omR",
+     "t": "kutu",
+     "x": 250,
+     "y": 98,
+     "w": 150,
+     "h": 18,
+     "rx": 3,
+     "renk": "warn",
+     "dolgu": "warn2",
+     "kal": 2,
+     "bilgi": "Dış zar: Gram negatiflerde peptidoglikanın üstünü örten ek bir zar. Alkol onu bozar; ilaçlar için de bir engeldir."
+    },
+    {
+     "id": "pgR",
+     "t": "kutu",
+     "x": 250,
+     "y": 126,
+     "w": 150,
+     "h": 18,
+     "rx": 3,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 2
+    },
+    {
+     "id": "dyR",
+     "t": "kutu",
+     "x": 250,
+     "y": 98,
+     "w": 150,
+     "h": 46,
+     "rx": 3,
+     "renk": "def",
+     "dolgu": "def",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "omRt",
+     "t": "yazi",
+     "x": 325,
+     "y": 111,
+     "s": "dış zar",
+     "renk": "ink",
+     "fs": 12
+    },
+    {
+     "id": "pgRt",
+     "t": "yazi",
+     "x": 325,
+     "y": 139,
+     "s": "ince peptidoglikan",
+     "renk": "ink",
+     "fs": 12
+    },
+    {
+     "id": "mR",
+     "t": "kutu",
+     "x": 250,
+     "y": 154,
+     "w": 150,
+     "h": 18,
+     "rx": 3,
+     "renk": "warn",
+     "dolgu": "warn2",
+     "kal": 2
+    },
+    {
+     "id": "mRt",
+     "t": "yazi",
+     "x": 325,
+     "y": 167,
+     "s": "hücre zarı",
+     "renk": "ink",
+     "fs": 12
+    },
+    {
+     "id": "zl1",
+     "t": "cizgi",
+     "x1": 24,
+     "y1": 174,
+     "x2": 75,
+     "y2": 204,
+     "renk": "line",
+     "kal": 1.5,
+     "kesik": true
+    },
+    {
+     "id": "zl2",
+     "t": "cizgi",
+     "x1": 166,
+     "y1": 174,
+     "x2": 115,
+     "y2": 204,
+     "renk": "line",
+     "kal": 1.5,
+     "kesik": true
+    },
+    {
+     "id": "zr1",
+     "t": "cizgi",
+     "x1": 254,
+     "y1": 174,
+     "x2": 305,
+     "y2": 204,
+     "renk": "line",
+     "kal": 1.5,
+     "kesik": true
+    },
+    {
+     "id": "zr2",
+     "t": "cizgi",
+     "x1": 396,
+     "y1": 174,
+     "x2": 345,
+     "y2": 204,
+     "renk": "line",
+     "kal": 1.5,
+     "kesik": true
+    },
+    {
+     "id": "cL",
+     "t": "daire",
+     "cx": 95,
+     "cy": 228,
+     "r": 24,
+     "renk": "ink2",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "cLd",
+     "t": "daire",
+     "cx": 95,
+     "cy": 228,
+     "r": 24,
+     "renk": "def",
+     "dolgu": "def",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "cR",
+     "t": "daire",
+     "cx": 325,
+     "cy": 228,
+     "r": 24,
+     "renk": "ink2",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "cRd",
+     "t": "daire",
+     "cx": 325,
+     "cy": 228,
+     "r": 24,
+     "renk": "def",
+     "dolgu": "def",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "cRp",
+     "t": "daire",
+     "cx": 325,
+     "cy": 228,
+     "r": 24,
+     "renk": "bad",
+     "dolgu": "bad",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "rL",
+     "t": "yazi",
+     "x": 95,
+     "y": 278,
+     "s": "renksiz",
+     "renk": "ink2",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "rR",
+     "t": "yazi",
+     "x": 325,
+     "y": 278,
+     "s": "renksiz",
+     "renk": "ink2",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "ag",
+     "t": "yazi",
+     "x": 210,
+     "y": 60,
+     "s": "mor boya",
+     "renk": "def",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "aL",
+     "t": "ok",
+     "x1": 95,
+     "y1": 36,
+     "x2": 95,
+     "y2": 70,
+     "renk": "def",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "aR",
+     "t": "ok",
+     "x1": 325,
+     "y1": 36,
+     "x2": 325,
+     "y2": 92,
+     "renk": "def",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "xR",
+     "t": "yazi",
+     "x": 343,
+     "y": 92,
+     "s": "✗",
+     "renk": "bad",
+     "fs": 18,
+     "kalin": true,
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "İki bakterinin duvarını büyütelim. Birincinin <b>peptidoglikan</b> katmanı kalın; ikincininki ince ve üstünde bir <b>dış zar</b> var."
+    },
+    {
+     "yazi": "<b>Mor boya</b> verilir: iki bakteri de boyayı alır, ikisi de mor görünür.",
+     "ms": 1100,
+     "d": {
+      "ag": {
+       "o": 1
+      },
+      "aL": {
+       "o": 1
+      },
+      "aR": {
+       "o": 1
+      },
+      "dyL": {
+       "o": 0.42
+      },
+      "dyR": {
+       "o": 0.42
+      },
+      "cLd": {
+       "o": 0.75
+      },
+      "cRd": {
+       "o": 0.75
+      },
+      "rL": {
+       "s": "mor",
+       "renk": "def"
+      },
+      "rR": {
+       "s": "mor",
+       "renk": "def"
+      }
+     }
+    },
+    {
+     "yazi": "<b>Alkolle yıkanır:</b> kalın peptidoglikan boyayı tutar, mor kalır. İnce duvar ve bozulan dış zar tutamaz: ikinci bakteri <b>renksizleşir</b>.",
+     "ms": 1300,
+     "d": {
+      "ag": {
+       "s": "alkol",
+       "renk": "ink2"
+      },
+      "aL": {
+       "renk": "ink2"
+      },
+      "aR": {
+       "renk": "ink2"
+      },
+      "dyR": {
+       "o": 0
+      },
+      "cRd": {
+       "o": 0
+      },
+      "omR": {
+       "kesik": true,
+       "o": 0.55
+      },
+      "rR": {
+       "s": "renksiz",
+       "renk": "ink2"
+      }
+     }
+    },
+    {
+     "yazi": "<b>Pembe boya</b> verilir: renksiz kalan pembeye boyanır. Mor görünen <b>Gram pozitif</b>, pembe görünen <b>Gram negatif</b>.",
+     "ms": 1100,
+     "d": {
+      "ag": {
+       "s": "pembe boya",
+       "renk": "bad"
+      },
+      "aL": {
+       "renk": "bad"
+      },
+      "aR": {
+       "renk": "bad"
+      },
+      "cRp": {
+       "o": 0.45
+      },
+      "rR": {
+       "s": "pembe",
+       "renk": "bad"
+      },
+      "t1": {
+       "s": "Gram pozitif",
+       "renk": "def"
+      },
+      "t2": {
+       "s": "Gram negatif",
+       "renk": "bad"
+      }
+     }
+    },
+    {
+     "yazi": "Penisilin peptidoglikan yapımını engeller. Gram pozitifte hedef <b>dışa açık ve kalın</b>; Gram negatifte <b>dış zar</b> bir engeldir. Boya sonucu, ilaç seçiminde ilk ipucudur.",
+     "ms": 1100,
+     "d": {
+      "ag": {
+       "s": "penisilin",
+       "renk": "gold"
+      },
+      "aL": {
+       "renk": "gold",
+       "y2": 72
+      },
+      "aR": {
+       "renk": "gold",
+       "y2": 92
+      },
+      "xR": {
+       "o": 1
+      },
+      "omR": {
+       "kesik": false,
+       "o": 1
+      },
+      "pgL": {
+       "kal": 3.5
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.5",
+   "yer": "Bakteriler beslenme bakımından",
+   "baslik": "Bakteri besinini nereden bulur?",
+   "vb": [
+    420,
+    296
+   ],
+   "nesne": [
+    {
+     "id": "dv",
+     "t": "cizgi",
+     "x1": 210,
+     "y1": 16,
+     "x2": 210,
+     "y2": 292,
+     "renk": "line",
+     "kal": 1.5
+    },
+    {
+     "id": "hO",
+     "t": "yazi",
+     "x": 107,
+     "y": 28,
+     "s": "OTOTROF",
+     "renk": "ok",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "hOs",
+     "t": "yazi",
+     "x": 107,
+     "y": 48,
+     "s": "besinini kendi yapar",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "hH",
+     "t": "yazi",
+     "x": 313,
+     "y": 28,
+     "s": "HETEROTROF",
+     "renk": "gold",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "hHs",
+     "t": "yazi",
+     "x": 313,
+     "y": 48,
+     "s": "hazır besin alır",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "fL",
+     "t": "yazi",
+     "x": 107,
+     "y": 84,
+     "s": "fotosentetik",
+     "renk": "ok",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "sun",
+     "t": "daire",
+     "cx": 40,
+     "cy": 118,
+     "r": 12,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "ry0",
+     "t": "cizgi",
+     "x1": 56.0,
+     "y1": 118.0,
+     "x2": 61.0,
+     "y2": 118.0,
+     "renk": "gold",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "ry1",
+     "t": "cizgi",
+     "x1": 51.3,
+     "y1": 129.3,
+     "x2": 54.8,
+     "y2": 132.8,
+     "renk": "gold",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "ry2",
+     "t": "cizgi",
+     "x1": 40.0,
+     "y1": 134.0,
+     "x2": 40.0,
+     "y2": 139.0,
+     "renk": "gold",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "ry3",
+     "t": "cizgi",
+     "x1": 28.7,
+     "y1": 129.3,
+     "x2": 25.2,
+     "y2": 132.8,
+     "renk": "gold",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "ry4",
+     "t": "cizgi",
+     "x1": 24.0,
+     "y1": 118.0,
+     "x2": 19.0,
+     "y2": 118.0,
+     "renk": "gold",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "ry5",
+     "t": "cizgi",
+     "x1": 28.7,
+     "y1": 106.7,
+     "x2": 25.2,
+     "y2": 103.2,
+     "renk": "gold",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "ry6",
+     "t": "cizgi",
+     "x1": 40.0,
+     "y1": 102.0,
+     "x2": 40.0,
+     "y2": 97.0,
+     "renk": "gold",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "ry7",
+     "t": "cizgi",
+     "x1": 51.3,
+     "y1": 106.7,
+     "x2": 54.8,
+     "y2": 103.2,
+     "renk": "gold",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "fa1",
+     "t": "ok",
+     "x1": 66,
+     "y1": 118,
+     "x2": 66,
+     "y2": 118,
+     "renk": "gold",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "fb",
+     "t": "elips",
+     "cx": 116,
+     "cy": 118,
+     "rx": 20,
+     "ry": 9,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2.5,
+     "o": 0,
+     "bilgi": "Siyanobakteriler: fotosentez yapan bakteriler. Milyarlarca yıl önce atmosfere ilk oksijeni bunlar saldı."
+    },
+    {
+     "id": "fa2",
+     "t": "ok",
+     "x1": 140,
+     "y1": 118,
+     "x2": 140,
+     "y2": 118,
+     "renk": "ok",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "fO",
+     "t": "yazi",
+     "x": 182,
+     "y": 123,
+     "s": "O₂",
+     "renk": "ok",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "fE",
+     "t": "yazi",
+     "x": 107,
+     "y": 156,
+     "s": "siyanobakteriler",
+     "renk": "ink2",
+     "fs": 12,
+     "o": 0
+    },
+    {
+     "id": "kL",
+     "t": "yazi",
+     "x": 107,
+     "y": 202,
+     "s": "kemosentetik",
+     "renk": "ok",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "kN1",
+     "t": "yazi",
+     "x": 40,
+     "y": 241,
+     "s": "nitrit",
+     "renk": "ink",
+     "fs": 13,
+     "o": 0
+    },
+    {
+     "id": "ka1",
+     "t": "ok",
+     "x1": 64,
+     "y1": 236,
+     "x2": 64,
+     "y2": 236,
+     "renk": "ink2",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "kb",
+     "t": "elips",
+     "cx": 112,
+     "cy": 236,
+     "rx": 20,
+     "ry": 9,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2.5,
+     "o": 0,
+     "bilgi": "Nitrit-nitrat bakterileri: topraktaki azot bileşiklerini yükseltger, açığa çıkan kimyasal enerjiyle besin yapar."
+    },
+    {
+     "id": "ka2",
+     "t": "ok",
+     "x1": 136,
+     "y1": 236,
+     "x2": 136,
+     "y2": 236,
+     "renk": "ink2",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "kN2",
+     "t": "yazi",
+     "x": 180,
+     "y": 241,
+     "s": "nitrat",
+     "renk": "ink",
+     "fs": 13,
+     "o": 0
+    },
+    {
+     "id": "kE",
+     "t": "yazi",
+     "x": 107,
+     "y": 274,
+     "s": "nitrit-nitrat bakterileri",
+     "renk": "ink2",
+     "fs": 12,
+     "o": 0
+    },
+    {
+     "id": "leaf",
+     "t": "yol",
+     "d": "M232 100 Q246 86 262 100 Q246 114 232 100 Z",
+     "renk": "warn",
+     "dolgu": "warn2",
+     "kal": 2,
+     "o": 0,
+     "x": 247,
+     "y": 100
+    },
+    {
+     "id": "lv",
+     "t": "cizgi",
+     "x1": 234,
+     "y1": 100,
+     "x2": 258,
+     "y2": 100,
+     "renk": "warn",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "ca1",
+     "t": "ok",
+     "x1": 266,
+     "y1": 100,
+     "x2": 266,
+     "y2": 100,
+     "renk": "ink2",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "cb",
+     "t": "elips",
+     "cx": 296,
+     "cy": 100,
+     "rx": 16,
+     "ry": 8,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "cL",
+     "t": "yazi",
+     "x": 326,
+     "y": 96,
+     "s": "çürükçül",
+     "renk": "gold",
+     "fs": 14,
+     "kalin": true,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "cS",
+     "t": "yazi",
+     "x": 326,
+     "y": 114,
+     "s": "ölü madde",
+     "renk": "ink2",
+     "fs": 12,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "ph",
+     "t": "daire",
+     "cx": 250,
+     "cy": 180,
+     "r": 19,
+     "renk": "ink2",
+     "dolgu": "paper",
+     "kal": 2,
+     "o": 0,
+     "bilgi": "Parazit bakteri konaktan beslenir ve ona zarar verir: hastalık yapan bakteriler böyledir."
+    },
+    {
+     "id": "phs",
+     "t": "yazi",
+     "x": 250,
+     "y": 187,
+     "s": "−",
+     "renk": "bad",
+     "fs": 22,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "pb",
+     "t": "elips",
+     "cx": 284,
+     "cy": 180,
+     "rx": 14,
+     "ry": 7,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "pbs",
+     "t": "yazi",
+     "x": 284,
+     "y": 167,
+     "s": "+",
+     "renk": "ok",
+     "fs": 16,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "pL",
+     "t": "yazi",
+     "x": 326,
+     "y": 176,
+     "s": "parazit",
+     "renk": "gold",
+     "fs": 14,
+     "kalin": true,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "pS",
+     "t": "yazi",
+     "x": 326,
+     "y": 194,
+     "s": "konak zararda",
+     "renk": "ink2",
+     "fs": 12,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "mh",
+     "t": "daire",
+     "cx": 250,
+     "cy": 256,
+     "r": 19,
+     "renk": "ink2",
+     "dolgu": "paper",
+     "kal": 2,
+     "o": 0,
+     "bilgi": "Mutualist: bağırsak florası sindirime yardım eder; Rhizobium baklagil kökünde azot bağlar, bitki de ona besin verir."
+    },
+    {
+     "id": "mhs",
+     "t": "yazi",
+     "x": 250,
+     "y": 262,
+     "s": "+",
+     "renk": "ok",
+     "fs": 20,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "mb",
+     "t": "elips",
+     "cx": 284,
+     "cy": 256,
+     "rx": 14,
+     "ry": 7,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "mbs",
+     "t": "yazi",
+     "x": 284,
+     "y": 243,
+     "s": "+",
+     "renk": "ok",
+     "fs": 16,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "mL",
+     "t": "yazi",
+     "x": 326,
+     "y": 252,
+     "s": "mutualist",
+     "renk": "gold",
+     "fs": 14,
+     "kalin": true,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "mS",
+     "t": "yazi",
+     "x": 326,
+     "y": 270,
+     "s": "iki taraf kazanır",
+     "renk": "ink2",
+     "fs": 12,
+     "hiza": "sol",
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "İki ana yol var: besinini <b>kendisi yapan</b> ototroflar ve <b>hazır alan</b> heterotroflar. Fark, enerjinin ve besinin nereden geldiğinde."
+    },
+    {
+     "yazi": "<b>Fotosentetik</b> ototroflar ışık enerjisiyle besin yapar. Siyanobakteriler bu sırada oksijen saldı: atmosferdeki oksijenin <b>ilk üreticileri</b>.",
+     "ms": 1200,
+     "d": {
+      "fL": {
+       "o": 1
+      },
+      "sun": {
+       "o": 1
+      },
+      "fb": {
+       "o": 1
+      },
+      "fO": {
+       "o": 1
+      },
+      "fE": {
+       "o": 1
+      },
+      "ry0": {
+       "o": 1
+      },
+      "ry1": {
+       "o": 1
+      },
+      "ry2": {
+       "o": 1
+      },
+      "ry3": {
+       "o": 1
+      },
+      "ry4": {
+       "o": 1
+      },
+      "ry5": {
+       "o": 1
+      },
+      "ry6": {
+       "o": 1
+      },
+      "ry7": {
+       "o": 1
+      },
+      "fa1": {
+       "o": 1,
+       "x2": 90
+      },
+      "fa2": {
+       "o": 1,
+       "x2": 166
+      }
+     }
+    },
+    {
+     "yazi": "<b>Kemosentetik</b> ototroflar enerjiyi ışıktan değil, <b>kimyasal tepkimeden</b> alır: topraktaki nitrit-nitrat bakterileri azot bileşiklerini işler.",
+     "ms": 1200,
+     "d": {
+      "kL": {
+       "o": 1
+      },
+      "kN1": {
+       "o": 1
+      },
+      "kb": {
+       "o": 1
+      },
+      "kN2": {
+       "o": 1
+      },
+      "kE": {
+       "o": 1
+      },
+      "ka1": {
+       "o": 1,
+       "x2": 88
+      },
+      "ka2": {
+       "o": 1,
+       "x2": 154
+      }
+     }
+    },
+    {
+     "yazi": "<b>Çürükçül</b> heterotroflar ölü organik maddeyi ayrıştırır: yaprak küçülür, maddeler toprağa döner.",
+     "ms": 1100,
+     "d": {
+      "lv": {
+       "o": 0.4,
+       "x1": 241,
+       "x2": 253
+      },
+      "cb": {
+       "o": 1
+      },
+      "cL": {
+       "o": 1
+      },
+      "cS": {
+       "o": 1
+      },
+      "leaf": {
+       "o": 0.5,
+       "ol": 0.55
+      },
+      "ca1": {
+       "o": 1,
+       "x2": 278
+      }
+     }
+    },
+    {
+     "yazi": "Hazır besin canlı bir konaktan da alınabilir: <b>parazit</b> konağa zarar verir (−); <b>mutualist</b> karşılıklı yarar sağlar (+ +), bağırsak florası ve Rhizobium gibi.",
+     "ms": 1100,
+     "d": {
+      "ph": {
+       "o": 1
+      },
+      "phs": {
+       "o": 1
+      },
+      "pb": {
+       "o": 1
+      },
+      "pbs": {
+       "o": 1
+      },
+      "pL": {
+       "o": 1
+      },
+      "pS": {
+       "o": 1
+      },
+      "mh": {
+       "o": 1
+      },
+      "mhs": {
+       "o": 1
+      },
+      "mb": {
+       "o": 1
+      },
+      "mbs": {
+       "o": 1
+      },
+      "mL": {
+       "o": 1
+      },
+      "mS": {
+       "o": 1
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.7",
+   "yer": "Antibiyotikler bakterileri",
+   "baslik": "Antibiyotik neden virüse işlemez?",
+   "vb": [
+    420,
+    262
+   ],
+   "nesne": [
+    {
+     "id": "wl",
+     "t": "elips",
+     "cx": 110,
+     "cy": 140,
+     "rx": 82,
+     "ry": 46,
+     "renk": "gold",
+     "dolgu": "yok",
+     "kal": 6,
+     "bilgi": "Hücre duvarı (peptidoglikan): hücreye şekil verir, su alıp patlamasını önler. Penisilinin hedefi."
+    },
+    {
+     "id": "mb",
+     "t": "elips",
+     "cx": 110,
+     "cy": 140,
+     "rx": 72,
+     "ry": 37,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "dna",
+     "t": "yol",
+     "d": "M80 132 q14 -16 30 -4 q16 12 30 -2 q10 -10 -6 20 q-20 12 -38 6 q-22 -6 -16 -20 Z",
+     "renk": "koyu",
+     "dolgu": "yok",
+     "kal": 2,
+     "x": 110,
+     "y": 138
+    },
+    {
+     "id": "rb0",
+     "t": "daire",
+     "cx": 62,
+     "cy": 124,
+     "r": 4,
+     "renk": "koyu",
+     "dolgu": "koyu",
+     "kal": 1
+    },
+    {
+     "id": "rb1",
+     "t": "daire",
+     "cx": 68,
+     "cy": 156,
+     "r": 4,
+     "renk": "koyu",
+     "dolgu": "koyu",
+     "kal": 1
+    },
+    {
+     "id": "rb2",
+     "t": "daire",
+     "cx": 150,
+     "cy": 122,
+     "r": 4,
+     "renk": "koyu",
+     "dolgu": "koyu",
+     "kal": 1,
+     "bilgi": "Ribozom: protein sentezler. Bazı antibiyotikler bakteri ribozomunu durdurur."
+    },
+    {
+     "id": "rb3",
+     "t": "daire",
+     "cx": 158,
+     "cy": 152,
+     "r": 4,
+     "renk": "koyu",
+     "dolgu": "koyu",
+     "kal": 1
+    },
+    {
+     "id": "rb4",
+     "t": "daire",
+     "cx": 132,
+     "cy": 166,
+     "r": 4,
+     "renk": "koyu",
+     "dolgu": "koyu",
+     "kal": 1
+    },
+    {
+     "id": "rb5",
+     "t": "daire",
+     "cx": 92,
+     "cy": 166,
+     "r": 4,
+     "renk": "koyu",
+     "dolgu": "koyu",
+     "kal": 1
+    },
+    {
+     "id": "wlT",
+     "t": "yazi",
+     "x": 110,
+     "y": 80,
+     "s": "hücre duvarı",
+     "renk": "gold",
+     "fs": 13,
+     "kalin": true
+    },
+    {
+     "id": "rbT",
+     "t": "yazi",
+     "x": 196,
+     "y": 104,
+     "s": "ribozom",
+     "renk": "koyu",
+     "fs": 13,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "bT",
+     "t": "yazi",
+     "x": 110,
+     "y": 214,
+     "s": "bakteri",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "vh",
+     "t": "yol",
+     "d": "M356 140 L339.0 169.4 L305.0 169.4 L288.0 140.0 L305.0 110.6 L339.0 110.6 Z",
+     "renk": "ink2",
+     "dolgu": "paper",
+     "kal": 2.5,
+     "x": 322,
+     "y": 140,
+     "bilgi": "Virüs: protein kılıf içinde genetik madde. Duvarı, ribozomu, kendi metabolizması yoktur; ancak bir hücrenin içinde çoğalır."
+    },
+    {
+     "id": "vd",
+     "t": "yol",
+     "d": "M298 140 q8 -14 16 0 q8 14 16 0 q8 -14 16 0",
+     "renk": "koyu",
+     "dolgu": "yok",
+     "kal": 2
+    },
+    {
+     "id": "sp0",
+     "t": "cizgi",
+     "x1": 348.0,
+     "y1": 155.0,
+     "x2": 360.1,
+     "y2": 162.0,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "sp1",
+     "t": "cizgi",
+     "x1": 322.0,
+     "y1": 170.0,
+     "x2": 322.0,
+     "y2": 184.0,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "sp2",
+     "t": "cizgi",
+     "x1": 296.0,
+     "y1": 155.0,
+     "x2": 283.9,
+     "y2": 162.0,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "sp3",
+     "t": "cizgi",
+     "x1": 296.0,
+     "y1": 125.0,
+     "x2": 283.9,
+     "y2": 118.0,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "sp4",
+     "t": "cizgi",
+     "x1": 322.0,
+     "y1": 110.0,
+     "x2": 322.0,
+     "y2": 96.0,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "sp5",
+     "t": "cizgi",
+     "x1": 348.0,
+     "y1": 125.0,
+     "x2": 360.1,
+     "y2": 118.0,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "vT",
+     "t": "yazi",
+     "x": 322,
+     "y": 214,
+     "s": "virüs",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "m0",
+     "t": "kutu",
+     "x": 192,
+     "y": 28,
+     "w": 10,
+     "h": 10,
+     "renk": "bad",
+     "dolgu": "bad",
+     "kal": 1,
+     "rot": 45
+    },
+    {
+     "id": "m1",
+     "t": "kutu",
+     "x": 206,
+     "y": 28,
+     "w": 10,
+     "h": 10,
+     "renk": "bad",
+     "dolgu": "bad",
+     "kal": 1,
+     "rot": 45
+    },
+    {
+     "id": "m2",
+     "t": "kutu",
+     "x": 220,
+     "y": 28,
+     "w": 10,
+     "h": 10,
+     "renk": "bad",
+     "dolgu": "bad",
+     "kal": 1,
+     "rot": 45
+    },
+    {
+     "id": "m3",
+     "t": "kutu",
+     "x": 192,
+     "y": 42,
+     "w": 10,
+     "h": 10,
+     "renk": "bad",
+     "dolgu": "bad",
+     "kal": 1,
+     "rot": 45
+    },
+    {
+     "id": "m4",
+     "t": "kutu",
+     "x": 206,
+     "y": 42,
+     "w": 10,
+     "h": 10,
+     "renk": "bad",
+     "dolgu": "bad",
+     "kal": 1,
+     "rot": 45
+    },
+    {
+     "id": "m5",
+     "t": "kutu",
+     "x": 220,
+     "y": 42,
+     "w": 10,
+     "h": 10,
+     "renk": "bad",
+     "dolgu": "bad",
+     "kal": 1,
+     "rot": 45
+    },
+    {
+     "id": "mT",
+     "t": "yazi",
+     "x": 212,
+     "y": 22,
+     "s": "antibiyotik",
+     "renk": "bad",
+     "fs": 13,
+     "kalin": true
+    },
+    {
+     "id": "vx",
+     "t": "yazi",
+     "x": 322,
+     "y": 76,
+     "s": "hedef yok",
+     "renk": "bad",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "okB",
+     "t": "yazi",
+     "x": 110,
+     "y": 248,
+     "s": "✓ etkili",
+     "renk": "ok",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "okV",
+     "t": "yazi",
+     "x": 322,
+     "y": 248,
+     "s": "✗ etkisiz",
+     "renk": "bad",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Antibiyotik, bakteride bozabileceği bir <b>hedef</b> arar: hücre duvarı, ribozom, metabolizma enzimleri."
+    },
+    {
+     "yazi": "Penisilin duvar yapımını bozar: duvarı zayıflayan hücre su alıp <b>şişer ve patlar</b>. Bazı antibiyotikler de <b>ribozomu</b> durdurur, bakteri çoğalamaz.",
+     "ms": 1400,
+     "d": {
+      "m0": {
+       "x": 59,
+       "y": 97
+      },
+      "m1": {
+       "x": 151,
+       "y": 97
+      },
+      "m2": {
+       "x": 145,
+       "y": 117
+      },
+      "rbT": {
+       "o": 1
+      },
+      "wl": {
+       "kesik": true,
+       "kal": 4
+      },
+      "mb": {
+       "rx": 80,
+       "ry": 43
+      },
+      "rb2": {
+       "o": 0.3
+      }
+     }
+    },
+    {
+     "yazi": "Virüste duvar, ribozom ve metabolizma <b>yoktur</b>. Antibiyotiğin tutunacağı hedef olmadığı için virüse bir şey olmaz.",
+     "ms": 1600,
+     "d": {
+      "m3": {
+       "x": 399,
+       "y": 257
+      },
+      "m4": {
+       "x": 391,
+       "y": 225
+      },
+      "m5": {
+       "x": 375,
+       "y": 265
+      },
+      "vx": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Kural: antibiyotik <b>bakteriye</b> etki eder, <b>virüse</b> etmez. Gripte antibiyotik işe yaramadığı gibi <b>direnci</b> büyütür.",
+     "ms": 800,
+     "d": {
+      "okB": {
+       "o": 1
+      },
+      "okV": {
+       "o": 1
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.8",
+   "yer": "Varyasyon:",
+   "baslik": "Antibiyotik direnci nasıl yayılır?",
+   "vb": [
+    420,
+    280
+   ],
+   "nesne": [
+    {
+     "id": "env",
+     "t": "kutu",
+     "x": 14,
+     "y": 38,
+     "w": 274,
+     "h": 196,
+     "rx": 10,
+     "renk": "line",
+     "dolgu": "bg",
+     "kal": 2
+    },
+    {
+     "id": "drug",
+     "t": "kutu",
+     "x": 14,
+     "y": 38,
+     "w": 274,
+     "h": 196,
+     "rx": 10,
+     "renk": "bad",
+     "dolgu": "bad",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "dT",
+     "t": "yazi",
+     "x": 151,
+     "y": 26,
+     "s": "antibiyotik",
+     "renk": "bad",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "c0_0",
+     "t": "elips",
+     "cx": 38,
+     "cy": 62,
+     "rx": 15,
+     "ry": 7,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "nc0_0",
+     "t": "elips",
+     "cx": 82,
+     "cy": 100,
+     "rx": 15,
+     "ry": 7,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "c1_0",
+     "t": "elips",
+     "cx": 82,
+     "cy": 62,
+     "rx": 15,
+     "ry": 7,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "nc1_0",
+     "t": "elips",
+     "cx": 82,
+     "cy": 100,
+     "rx": 15,
+     "ry": 7,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "c2_0",
+     "t": "elips",
+     "cx": 126,
+     "cy": 62,
+     "rx": 15,
+     "ry": 7,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "nc2_0",
+     "t": "elips",
+     "cx": 82,
+     "cy": 100,
+     "rx": 15,
+     "ry": 7,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "c3_0",
+     "t": "elips",
+     "cx": 170,
+     "cy": 62,
+     "rx": 15,
+     "ry": 7,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "nc3_0",
+     "t": "elips",
+     "cx": 82,
+     "cy": 100,
+     "rx": 15,
+     "ry": 7,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "c4_0",
+     "t": "elips",
+     "cx": 214,
+     "cy": 62,
+     "rx": 15,
+     "ry": 7,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "nc4_0",
+     "t": "elips",
+     "cx": 258,
+     "cy": 138,
+     "rx": 15,
+     "ry": 7,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "c5_0",
+     "t": "elips",
+     "cx": 258,
+     "cy": 62,
+     "rx": 15,
+     "ry": 7,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "nc5_0",
+     "t": "elips",
+     "cx": 258,
+     "cy": 138,
+     "rx": 15,
+     "ry": 7,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "c0_1",
+     "t": "elips",
+     "cx": 38,
+     "cy": 100,
+     "rx": 15,
+     "ry": 7,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "nc0_1",
+     "t": "elips",
+     "cx": 82,
+     "cy": 100,
+     "rx": 15,
+     "ry": 7,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "c1_1",
+     "t": "elips",
+     "cx": 82,
+     "cy": 100,
+     "rx": 15,
+     "ry": 7,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 3,
+     "bilgi": "Dirençli hücre: rastgele bir mutasyon ya da plazmitle gelen bir gen sayesinde ilaç ona işlemez. İlaç gelmeden önce de vardı."
+    },
+    {
+     "id": "c2_1",
+     "t": "elips",
+     "cx": 126,
+     "cy": 100,
+     "rx": 15,
+     "ry": 7,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "nc2_1",
+     "t": "elips",
+     "cx": 82,
+     "cy": 100,
+     "rx": 15,
+     "ry": 7,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "c3_1",
+     "t": "elips",
+     "cx": 170,
+     "cy": 100,
+     "rx": 15,
+     "ry": 7,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "nc3_1",
+     "t": "elips",
+     "cx": 82,
+     "cy": 100,
+     "rx": 15,
+     "ry": 7,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "c4_1",
+     "t": "elips",
+     "cx": 214,
+     "cy": 100,
+     "rx": 15,
+     "ry": 7,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "nc4_1",
+     "t": "elips",
+     "cx": 258,
+     "cy": 138,
+     "rx": 15,
+     "ry": 7,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "c5_1",
+     "t": "elips",
+     "cx": 258,
+     "cy": 100,
+     "rx": 15,
+     "ry": 7,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "nc5_1",
+     "t": "elips",
+     "cx": 258,
+     "cy": 138,
+     "rx": 15,
+     "ry": 7,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "c0_2",
+     "t": "elips",
+     "cx": 38,
+     "cy": 138,
+     "rx": 15,
+     "ry": 7,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "nc0_2",
+     "t": "elips",
+     "cx": 82,
+     "cy": 100,
+     "rx": 15,
+     "ry": 7,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "c1_2",
+     "t": "elips",
+     "cx": 82,
+     "cy": 138,
+     "rx": 15,
+     "ry": 7,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "nc1_2",
+     "t": "elips",
+     "cx": 82,
+     "cy": 100,
+     "rx": 15,
+     "ry": 7,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "c2_2",
+     "t": "elips",
+     "cx": 126,
+     "cy": 138,
+     "rx": 15,
+     "ry": 7,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "nc2_2",
+     "t": "elips",
+     "cx": 82,
+     "cy": 100,
+     "rx": 15,
+     "ry": 7,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "c3_2",
+     "t": "elips",
+     "cx": 170,
+     "cy": 138,
+     "rx": 15,
+     "ry": 7,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "nc3_2",
+     "t": "elips",
+     "cx": 258,
+     "cy": 138,
+     "rx": 15,
+     "ry": 7,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "c4_2",
+     "t": "elips",
+     "cx": 214,
+     "cy": 138,
+     "rx": 15,
+     "ry": 7,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "nc4_2",
+     "t": "elips",
+     "cx": 258,
+     "cy": 138,
+     "rx": 15,
+     "ry": 7,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "c5_2",
+     "t": "elips",
+     "cx": 258,
+     "cy": 138,
+     "rx": 15,
+     "ry": 7,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 3
+    },
+    {
+     "id": "c0_3",
+     "t": "elips",
+     "cx": 38,
+     "cy": 176,
+     "rx": 15,
+     "ry": 7,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "nc0_3",
+     "t": "elips",
+     "cx": 82,
+     "cy": 100,
+     "rx": 15,
+     "ry": 7,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "c1_3",
+     "t": "elips",
+     "cx": 82,
+     "cy": 176,
+     "rx": 15,
+     "ry": 7,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "nc1_3",
+     "t": "elips",
+     "cx": 82,
+     "cy": 100,
+     "rx": 15,
+     "ry": 7,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "c2_3",
+     "t": "elips",
+     "cx": 126,
+     "cy": 176,
+     "rx": 15,
+     "ry": 7,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "nc2_3",
+     "t": "elips",
+     "cx": 170,
+     "cy": 214,
+     "rx": 15,
+     "ry": 7,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "c3_3",
+     "t": "elips",
+     "cx": 170,
+     "cy": 176,
+     "rx": 15,
+     "ry": 7,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "nc3_3",
+     "t": "elips",
+     "cx": 170,
+     "cy": 214,
+     "rx": 15,
+     "ry": 7,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "c4_3",
+     "t": "elips",
+     "cx": 214,
+     "cy": 176,
+     "rx": 15,
+     "ry": 7,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "nc4_3",
+     "t": "elips",
+     "cx": 258,
+     "cy": 138,
+     "rx": 15,
+     "ry": 7,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "c5_3",
+     "t": "elips",
+     "cx": 258,
+     "cy": 176,
+     "rx": 15,
+     "ry": 7,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "nc5_3",
+     "t": "elips",
+     "cx": 258,
+     "cy": 138,
+     "rx": 15,
+     "ry": 7,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "c0_4",
+     "t": "elips",
+     "cx": 38,
+     "cy": 214,
+     "rx": 15,
+     "ry": 7,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "nc0_4",
+     "t": "elips",
+     "cx": 170,
+     "cy": 214,
+     "rx": 15,
+     "ry": 7,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "c1_4",
+     "t": "elips",
+     "cx": 82,
+     "cy": 214,
+     "rx": 15,
+     "ry": 7,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "nc1_4",
+     "t": "elips",
+     "cx": 170,
+     "cy": 214,
+     "rx": 15,
+     "ry": 7,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "c2_4",
+     "t": "elips",
+     "cx": 126,
+     "cy": 214,
+     "rx": 15,
+     "ry": 7,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "nc2_4",
+     "t": "elips",
+     "cx": 170,
+     "cy": 214,
+     "rx": 15,
+     "ry": 7,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "c3_4",
+     "t": "elips",
+     "cx": 170,
+     "cy": 214,
+     "rx": 15,
+     "ry": 7,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 3
+    },
+    {
+     "id": "c4_4",
+     "t": "elips",
+     "cx": 214,
+     "cy": 214,
+     "rx": 15,
+     "ry": 7,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "nc4_4",
+     "t": "elips",
+     "cx": 170,
+     "cy": 214,
+     "rx": 15,
+     "ry": 7,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "c5_4",
+     "t": "elips",
+     "cx": 258,
+     "cy": 214,
+     "rx": 15,
+     "ry": 7,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "nc5_4",
+     "t": "elips",
+     "cx": 258,
+     "cy": 138,
+     "rx": 15,
+     "ry": 7,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "ot",
+     "t": "daire",
+     "cx": 360,
+     "cy": 138,
+     "r": 15,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2,
+     "o": 0,
+     "bilgi": "Başka bir türden bakteri: direnç genini plazmitle alınca o da dirençli olur."
+    },
+    {
+     "id": "otT",
+     "t": "yazi",
+     "x": 360,
+     "y": 176,
+     "s": "başka tür",
+     "renk": "ink2",
+     "fs": 13,
+     "o": 0
+    },
+    {
+     "id": "pil",
+     "t": "cizgi",
+     "x1": 255,
+     "y1": 138,
+     "x2": 344,
+     "y2": 138,
+     "renk": "ink2",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "pl",
+     "t": "daire",
+     "cx": 258,
+     "cy": 138,
+     "r": 6,
+     "renk": "gold",
+     "dolgu": "yok",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "stg",
+     "t": "yazi",
+     "x": 14,
+     "y": 268,
+     "s": "1. Varyasyon",
+     "renk": "navy",
+     "fs": 17,
+     "kalin": true,
+     "hiza": "sol"
+    },
+    {
+     "id": "cnt",
+     "t": "yazi",
+     "x": 406,
+     "y": 268,
+     "s": "dirençli: 3 / 30",
+     "renk": "ink",
+     "fs": 14,
+     "hiza": "sag"
+    },
+    {
+     "id": "sb",
+     "t": "kutu",
+     "x": 36,
+     "y": 90,
+     "w": 230,
+     "h": 92,
+     "rx": 8,
+     "renk": "line",
+     "dolgu": "paper",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "s1",
+     "t": "yazi",
+     "x": 151,
+     "y": 124,
+     "s": "✗ ilaç direnç yaratır",
+     "renk": "bad",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "s2",
+     "t": "yazi",
+     "x": 151,
+     "y": 156,
+     "s": "✓ ilaç dirençliyi seçer",
+     "renk": "ok",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "<b>Varyasyon:</b> bir enfeksiyondaki bakterilerin birkaçı, ilaç gelmeden önce bile <b>dirençlidir</b> (kalın çerçeveli, turuncu hücreler)."
+    },
+    {
+     "yazi": "<b>Seçilim:</b> antibiyotik duyarlı hücreleri öldürür; dirençliler hayatta kalır.",
+     "ms": 1200,
+     "d": {
+      "drug": {
+       "o": 0.1
+      },
+      "dT": {
+       "o": 1
+      },
+      "stg": {
+       "s": "2. Seçilim"
+      },
+      "cnt": {
+       "s": "kalan: 3 / 30"
+      },
+      "c0_0": {
+       "o": 0.12
+      },
+      "c1_0": {
+       "o": 0.12
+      },
+      "c2_0": {
+       "o": 0.12
+      },
+      "c3_0": {
+       "o": 0.12
+      },
+      "c4_0": {
+       "o": 0.12
+      },
+      "c5_0": {
+       "o": 0.12
+      },
+      "c0_1": {
+       "o": 0.12
+      },
+      "c2_1": {
+       "o": 0.12
+      },
+      "c3_1": {
+       "o": 0.12
+      },
+      "c4_1": {
+       "o": 0.12
+      },
+      "c5_1": {
+       "o": 0.12
+      },
+      "c0_2": {
+       "o": 0.12
+      },
+      "c1_2": {
+       "o": 0.12
+      },
+      "c2_2": {
+       "o": 0.12
+      },
+      "c3_2": {
+       "o": 0.12
+      },
+      "c4_2": {
+       "o": 0.12
+      },
+      "c0_3": {
+       "o": 0.12
+      },
+      "c1_3": {
+       "o": 0.12
+      },
+      "c2_3": {
+       "o": 0.12
+      },
+      "c3_3": {
+       "o": 0.12
+      },
+      "c4_3": {
+       "o": 0.12
+      },
+      "c5_3": {
+       "o": 0.12
+      },
+      "c0_4": {
+       "o": 0.12
+      },
+      "c1_4": {
+       "o": 0.12
+      },
+      "c2_4": {
+       "o": 0.12
+      },
+      "c4_4": {
+       "o": 0.12
+      },
+      "c5_4": {
+       "o": 0.12
+      }
+     }
+    },
+    {
+     "yazi": "<b>Çoğalma:</b> rakipsiz kalan dirençliler ikiye bölünerek ortamı doldurur. Yeni nesil baştan dirençli doğar.",
+     "ms": 1600,
+     "d": {
+      "stg": {
+       "s": "3. Çoğalma"
+      },
+      "cnt": {
+       "s": "dirençli: 30 / 30"
+      },
+      "drug": {
+       "o": 0.05
+      },
+      "c0_0": {
+       "o": 0
+      },
+      "c1_0": {
+       "o": 0
+      },
+      "c2_0": {
+       "o": 0
+      },
+      "c3_0": {
+       "o": 0
+      },
+      "c4_0": {
+       "o": 0
+      },
+      "c5_0": {
+       "o": 0
+      },
+      "c0_1": {
+       "o": 0
+      },
+      "c2_1": {
+       "o": 0
+      },
+      "c3_1": {
+       "o": 0
+      },
+      "c4_1": {
+       "o": 0
+      },
+      "c5_1": {
+       "o": 0
+      },
+      "c0_2": {
+       "o": 0
+      },
+      "c1_2": {
+       "o": 0
+      },
+      "c2_2": {
+       "o": 0
+      },
+      "c3_2": {
+       "o": 0
+      },
+      "c4_2": {
+       "o": 0
+      },
+      "c0_3": {
+       "o": 0
+      },
+      "c1_3": {
+       "o": 0
+      },
+      "c2_3": {
+       "o": 0
+      },
+      "c3_3": {
+       "o": 0
+      },
+      "c4_3": {
+       "o": 0
+      },
+      "c5_3": {
+       "o": 0
+      },
+      "c0_4": {
+       "o": 0
+      },
+      "c1_4": {
+       "o": 0
+      },
+      "c2_4": {
+       "o": 0
+      },
+      "c4_4": {
+       "o": 0
+      },
+      "c5_4": {
+       "o": 0
+      },
+      "nc0_0": {
+       "o": 1,
+       "cx": 38,
+       "cy": 62
+      },
+      "nc1_0": {
+       "o": 1,
+       "cx": 82,
+       "cy": 62
+      },
+      "nc2_0": {
+       "o": 1,
+       "cx": 126,
+       "cy": 62
+      },
+      "nc3_0": {
+       "o": 1,
+       "cx": 170,
+       "cy": 62
+      },
+      "nc4_0": {
+       "o": 1,
+       "cx": 214,
+       "cy": 62
+      },
+      "nc5_0": {
+       "o": 1,
+       "cx": 258,
+       "cy": 62
+      },
+      "nc0_1": {
+       "o": 1,
+       "cx": 38,
+       "cy": 100
+      },
+      "nc2_1": {
+       "o": 1,
+       "cx": 126,
+       "cy": 100
+      },
+      "nc3_1": {
+       "o": 1,
+       "cx": 170,
+       "cy": 100
+      },
+      "nc4_1": {
+       "o": 1,
+       "cx": 214,
+       "cy": 100
+      },
+      "nc5_1": {
+       "o": 1,
+       "cx": 258,
+       "cy": 100
+      },
+      "nc0_2": {
+       "o": 1,
+       "cx": 38,
+       "cy": 138
+      },
+      "nc1_2": {
+       "o": 1,
+       "cx": 82,
+       "cy": 138
+      },
+      "nc2_2": {
+       "o": 1,
+       "cx": 126,
+       "cy": 138
+      },
+      "nc3_2": {
+       "o": 1,
+       "cx": 170,
+       "cy": 138
+      },
+      "nc4_2": {
+       "o": 1,
+       "cx": 214,
+       "cy": 138
+      },
+      "nc0_3": {
+       "o": 1,
+       "cx": 38,
+       "cy": 176
+      },
+      "nc1_3": {
+       "o": 1,
+       "cx": 82,
+       "cy": 176
+      },
+      "nc2_3": {
+       "o": 1,
+       "cx": 126,
+       "cy": 176
+      },
+      "nc3_3": {
+       "o": 1,
+       "cx": 170,
+       "cy": 176
+      },
+      "nc4_3": {
+       "o": 1,
+       "cx": 214,
+       "cy": 176
+      },
+      "nc5_3": {
+       "o": 1,
+       "cx": 258,
+       "cy": 176
+      },
+      "nc0_4": {
+       "o": 1,
+       "cx": 38,
+       "cy": 214
+      },
+      "nc1_4": {
+       "o": 1,
+       "cx": 82,
+       "cy": 214
+      },
+      "nc2_4": {
+       "o": 1,
+       "cx": 126,
+       "cy": 214
+      },
+      "nc4_4": {
+       "o": 1,
+       "cx": 214,
+       "cy": 214
+      },
+      "nc5_4": {
+       "o": 1,
+       "cx": 258,
+       "cy": 214
+      }
+     }
+    },
+    {
+     "yazi": "<b>Yayılma:</b> direnç geni plazmitle, pilus üzerinden (konjugasyon) <b>başka bir türe</b> bile geçer.",
+     "ms": 1600,
+     "d": {
+      "stg": {
+       "s": "4. Yayılma"
+      },
+      "cnt": {
+       "s": "başka tür de dirençli"
+      },
+      "ot": {
+       "o": 1,
+       "renk": "gold",
+       "dolgu": "gold2",
+       "kal": 3
+      },
+      "otT": {
+       "o": 1
+      },
+      "pil": {
+       "o": 1
+      },
+      "pl": {
+       "o": 1,
+       "cx": 360
+      }
+     }
+    },
+    {
+     "yazi": "İlaç direnci <b>yaratmaz</b>, dirençliyi <b>seçer</b>. Tedaviyi yarıda bırakmak ve gereksiz kullanım bu seçilimi hızlandırır.",
+     "ms": 800,
+     "d": {
+      "sb": {
+       "o": 1
+      },
+      "s1": {
+       "o": 1
+      },
+      "s2": {
+       "o": 1
+      },
+      "pil": {
+       "o": 0
+      },
+      "pl": {
+       "o": 0
+      }
+     }
+    }
+   ]
+  }
+ ]
 }

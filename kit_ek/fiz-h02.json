@@ -581,25 +581,13 @@
      "o": 0
     },
     {
-     "id": "k2nn",
+     "id": "k2n",
      "t": "yazi",
-     "x": 182,
+     "x": 186,
      "y": 92,
-     "s": "1000",
+     "s": "1000 m",
      "fs": 19,
-     "hiza": "sag",
      "o": 0
-    },
-    {
-     "id": "k2nu",
-     "t": "yazi",
-     "x": 188,
-     "y": 92,
-     "s": "m",
-     "fs": 19,
-     "hiza": "sol",
-     "o": 0,
-     "bilgi": "1000 m ile 1 km aynı uzunluk. Pay ve payda eşit olduğundan kesrin değeri 1'dir; çarpınca değer değişmez."
     },
     {
      "id": "k2b",
@@ -613,23 +601,12 @@
      "o": 0
     },
     {
-     "id": "k2dn",
+     "id": "k2d",
      "t": "yazi",
-     "x": 182,
+     "x": 186,
      "y": 132,
-     "s": "1",
+     "s": "1 km",
      "fs": 19,
-     "hiza": "sag",
-     "o": 0
-    },
-    {
-     "id": "k2du",
-     "t": "yazi",
-     "x": 188,
-     "y": 132,
-     "s": "km",
-     "fs": 19,
-     "hiza": "sol",
      "o": 0
     },
     {
@@ -640,7 +617,8 @@
      "s": "değeri 1",
      "fs": 13,
      "renk": "gold",
-     "o": 0
+     "o": 0,
+     "bilgi": "1000 m ile 1 km aynı uzunluk. Pay ve payda eşit olduğundan kesrin değeri 1'dir; çarpınca değer değişmez, yalnız birim değişir."
     },
     {
      "id": "x2",
@@ -652,23 +630,12 @@
      "o": 0
     },
     {
-     "id": "k3nn",
+     "id": "k3n",
      "t": "yazi",
-     "x": 318,
+     "x": 317,
      "y": 92,
-     "s": "1",
+     "s": "1 sa",
      "fs": 19,
-     "hiza": "sag",
-     "o": 0
-    },
-    {
-     "id": "k3nu",
-     "t": "yazi",
-     "x": 324,
-     "y": 92,
-     "s": "sa",
-     "fs": 19,
-     "hiza": "sol",
      "o": 0
     },
     {
@@ -683,23 +650,12 @@
      "o": 0
     },
     {
-     "id": "k3dn",
+     "id": "k3d",
      "t": "yazi",
-     "x": 318,
+     "x": 317,
      "y": 132,
-     "s": "3600",
+     "s": "3600 s",
      "fs": 19,
-     "hiza": "sag",
-     "o": 0
-    },
-    {
-     "id": "k3du",
-     "t": "yazi",
-     "x": 324,
-     "y": 132,
-     "s": "s",
-     "fs": 19,
-     "hiza": "sol",
      "o": 0
     },
     {
@@ -726,9 +682,9 @@
     {
      "id": "z2",
      "t": "cizgi",
-     "x1": 186,
+     "x1": 180,
      "y1": 133,
-     "x2": 214,
+     "x2": 208,
      "y2": 119,
      "renk": "bad",
      "kal": 3,
@@ -748,9 +704,9 @@
     {
      "id": "z4",
      "t": "cizgi",
-     "x1": 322,
+     "x1": 314,
      "y1": 93,
-     "x2": 346,
+     "x2": 340,
      "y2": 79,
      "renk": "bad",
      "kal": 3,
@@ -789,19 +745,13 @@
       "x1": {
        "o": 1
       },
-      "k2nn": {
-       "o": 1
-      },
-      "k2nu": {
+      "k2n": {
        "o": 1
       },
       "k2b": {
        "o": 1
       },
-      "k2dn": {
-       "o": 1
-      },
-      "k2du": {
+      "k2d": {
        "o": 1
       },
       "k2e": {
@@ -828,19 +778,13 @@
       "x2": {
        "o": 1
       },
-      "k3nn": {
-       "o": 1
-      },
-      "k3nu": {
+      "k3n": {
        "o": 1
       },
       "k3b": {
        "o": 1
       },
-      "k3dn": {
-       "o": 1
-      },
-      "k3du": {
+      "k3d": {
        "o": 1
       },
       "k3e": {
@@ -878,17 +822,9 @@
    "baslik": "1 m² neden 100 cm² değil?",
    "vb": [
     420,
-    250
+    256
    ],
    "nesne": [
-    {
-     "id": "izg",
-     "t": "yol",
-     "d": "M57.0 44 V214 M74.0 44 V214 M91.0 44 V214 M108.0 44 V214 M125.0 44 V214 M142.0 44 V214 M159.0 44 V214 M176.0 44 V214 M193.0 44 V214 M40 61.0 H210 M40 78.0 H210 M40 95.0 H210 M40 112.0 H210 M40 129.0 H210 M40 146.0 H210 M40 163.0 H210 M40 180.0 H210 M40 197.0 H210",
-     "renk": "line",
-     "kal": 1,
-     "o": 0
-    },
     {
      "id": "kare",
      "t": "kutu",
@@ -897,9 +833,9 @@
      "w": 170,
      "h": 170,
      "rx": 0,
-     "renk": "navy",
+     "renk": "ink2",
      "dolgu": "sky",
-     "kal": 2.5
+     "kal": 2
     },
     {
      "id": "ser",
@@ -910,8 +846,8 @@
      "h": 1.7,
      "rx": 0,
      "renk": "bad",
-     "dolgu": "warn2",
-     "kal": 2,
+     "dolgu": "bad",
+     "kal": 3.5,
      "o": 0,
      "bilgi": "Bu şerit 100 cm uzun, yalnız 1 cm geniş. Alanı 100 cm²: karenin yalnız yüzde biri."
     },
@@ -947,8 +883,8 @@
     {
      "id": "r1",
      "t": "yazi",
-     "x": 400,
-     "y": 96,
+     "x": 404,
+     "y": 84,
      "s": "",
      "fs": 15,
      "renk": "bad",
@@ -958,8 +894,8 @@
     {
      "id": "r2",
      "t": "yazi",
-     "x": 400,
-     "y": 126,
+     "x": 404,
+     "y": 110,
      "s": "",
      "fs": 15,
      "renk": "bad",
@@ -969,10 +905,10 @@
     {
      "id": "say",
      "t": "yazi",
-     "x": 400,
-     "y": 176,
+     "x": 404,
+     "y": 152,
      "s": "şerit: 1",
-     "fs": 18,
+     "fs": 17,
      "renk": "ink",
      "kalin": true,
      "hiza": "sag",
@@ -981,8 +917,20 @@
     {
      "id": "r3",
      "t": "yazi",
-     "x": 400,
-     "y": 214,
+     "x": 404,
+     "y": 196,
+     "s": "",
+     "fs": 18,
+     "renk": "ok",
+     "kalin": true,
+     "hiza": "sag",
+     "o": 0
+    },
+    {
+     "id": "r4",
+     "t": "yazi",
+     "x": 404,
+     "y": 230,
      "s": "",
      "fs": 18,
      "renk": "ok",
@@ -1033,9 +981,6 @@
       },
       "r2": {
        "renk": "ink2"
-      },
-      "izg": {
-       "o": 1
       }
      }
     },
@@ -1053,12 +998,9 @@
      "yazi": "Hacimde üç kenar çarpılır: 100 × 100 × 100, yani <b>1 m³ = 10⁶ cm³</b>. Üs, boyut sayısı kadar katlanır.",
      "ms": 900,
      "d": {
-      "say": {
-       "s": "1 m³ = 10⁶ cm³",
-       "renk": "ok"
-      },
-      "r3": {
-       "s": "1 m² = 10⁴ cm²"
+      "r4": {
+       "o": 1,
+       "s": "1 m³ = 10⁶ cm³"
       }
      }
     }
