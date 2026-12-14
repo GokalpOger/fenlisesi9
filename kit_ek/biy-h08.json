@@ -2613,6 +2613,254 @@
      }
     }
    ]
+  },
+  {
+   "bolum": "3.4",
+   "yer": "Bu simülasyon neyi gösteriyor?",
+   "baslik": "Alan küçüldükçe türler neden hızlanarak kaybolur?",
+   "vb": [
+    420,
+    282
+   ],
+   "nesne": [
+    {
+     "id": "lin",
+     "t": "cizgi",
+     "x1": 70,
+     "y1": 222,
+     "x2": 380.0,
+     "y2": 50.0,
+     "renk": "ink2",
+     "kal": 2,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "linT",
+     "t": "yazi",
+     "x": 268.4,
+     "y": 132.6,
+     "s": "doğrusal olsaydı",
+     "renk": "ink2",
+     "fs": 13,
+     "o": 0,
+     "rot": -29
+    },
+    {
+     "id": "cur",
+     "t": "yol",
+     "d": "M70 222 L70.6 185.6 L71.9 174.1 L73.7 165.1 L76.2 157.3 L80.8 147.6 L85.5 140.7 L91.7 133.5 L101 125.3 L113.4 116.8 L132 107 L153.7 98 L178.5 89.7 L209.5 81.1 L243.6 73.2 L280.8 65.8 L318 59.3 L349 54.5 L380 50",
+     "renk": "navy",
+     "dolgu": "yok",
+     "kal": 3.5,
+     "bilgi": "S = c·A^z eğrisi (z = 0,25): tür sayısı alanla birlikte azalır, ama aynı oranda değil."
+    },
+    {
+     "id": "gv",
+     "t": "cizgi",
+     "x1": 380.0,
+     "y1": 50.0,
+     "x2": 380.0,
+     "y2": 222,
+     "renk": "gold",
+     "kal": 2,
+     "kesik": true
+    },
+    {
+     "id": "gh",
+     "t": "cizgi",
+     "x1": 70,
+     "y1": 50.0,
+     "x2": 380.0,
+     "y2": 50.0,
+     "renk": "gold",
+     "kal": 2,
+     "kesik": true
+    },
+    {
+     "id": "pt",
+     "t": "daire",
+     "cx": 380.0,
+     "cy": 50.0,
+     "r": 8,
+     "renk": "bad",
+     "dolgu": "gold2",
+     "kal": 3
+    },
+    {
+     "id": "axX",
+     "t": "ok",
+     "x1": 70,
+     "y1": 222,
+     "x2": 388,
+     "y2": 222,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "axY",
+     "t": "ok",
+     "x1": 70,
+     "y1": 222,
+     "x2": 70,
+     "y2": 38,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "lx",
+     "t": "yazi",
+     "x": 225.0,
+     "y": 266,
+     "s": "kalan alan →",
+     "renk": "ink",
+     "fs": 14
+    },
+    {
+     "id": "ly",
+     "t": "yazi",
+     "x": 28,
+     "y": 136.0,
+     "s": "tür sayısı →",
+     "renk": "ink",
+     "fs": 14,
+     "rot": -90
+    },
+    {
+     "id": "x0",
+     "t": "yazi",
+     "x": 70,
+     "y": 242,
+     "s": "0",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "x100",
+     "t": "yazi",
+     "x": 380.0,
+     "y": 242,
+     "s": "%100",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "rA",
+     "t": "yazi",
+     "x": 84,
+     "y": 40,
+     "s": "kalan alan: %100",
+     "renk": "ink",
+     "fs": 14,
+     "hiza": "sol"
+    },
+    {
+     "id": "rS",
+     "t": "yazi",
+     "x": 84,
+     "y": 62,
+     "s": "kalan tür: ≈ %100",
+     "renk": "bad",
+     "fs": 14,
+     "kalin": true,
+     "hiza": "sol"
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Büyük alan daha çok tür barındırır: <b>S = c·A<sup>z</sup></b>. Burada z = 0,25 alalım ve ormanın tamamından başlayalım."
+    },
+    {
+     "yazi": "Alanın <b>yarısı</b> gider, ama türlerin yalnız <b>%16'sı</b> kaybolur. İlk kayıp ucuz görünür.",
+     "ms": 1300,
+     "d": {
+      "pt": {
+       "cx": 225.0,
+       "cy": 77.4
+      },
+      "gv": {
+       "x1": 225.0,
+       "x2": 225.0,
+       "y1": 77.4
+      },
+      "gh": {
+       "y1": 77.4,
+       "y2": 77.4,
+       "x2": 225.0
+      },
+      "rA": {
+       "s": "kalan alan: %50"
+      },
+      "rS": {
+       "s": "kalan tür: ≈ %84"
+      }
+     }
+    },
+    {
+     "yazi": "Alan <b>10'da 1</b>'e iner: türlerin yaklaşık <b>%44'ü</b> kaybolur.",
+     "ms": 1300,
+     "d": {
+      "pt": {
+       "cx": 101.0,
+       "cy": 125.3
+      },
+      "gv": {
+       "x1": 101.0,
+       "x2": 101.0,
+       "y1": 125.3
+      },
+      "gh": {
+       "y1": 125.3,
+       "y2": 125.3,
+       "x2": 101.0
+      },
+      "rA": {
+       "s": "kalan alan: %10"
+      },
+      "rS": {
+       "s": "kalan tür: ≈ %56"
+      }
+     }
+    },
+    {
+     "yazi": "Alan <b>16'da 1</b>'e iner: türlerin <b>yarısı</b> gider. Eğri dikleşti: kalan alan küçüldükçe her kayıp daha pahalı.",
+     "ms": 1100,
+     "d": {
+      "pt": {
+       "cx": 89.4,
+       "cy": 136.0
+      },
+      "gv": {
+       "x1": 89.4,
+       "x2": 89.4,
+       "y1": 136.0
+      },
+      "gh": {
+       "y1": 136.0,
+       "y2": 136.0,
+       "x2": 89.4
+      },
+      "rA": {
+       "s": "kalan alan: %6,25"
+      },
+      "rS": {
+       "s": "kalan tür: ≈ %50"
+      }
+     }
+    },
+    {
+     "yazi": "İlişki <b>doğrusal değildir</b>. Üstelik türler hemen değil, yıllar içinde kaybolur: <b>yok olma borcu</b>.",
+     "ms": 900,
+     "d": {
+      "lin": {
+       "o": 0.8
+      },
+      "linT": {
+       "o": 1
+      }
+     }
+    }
+   ]
   }
  ]
 }
