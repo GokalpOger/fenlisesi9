@@ -374,10 +374,10 @@
    ],
    "adim": [
     {
-     "yazi": "Hedef mavi doğru: <b>g(x) = 2x − 6</b>. Başlangıç referans y = x (sarı kesikli) ve onun orijindeki sarı noktası O(0, 0)."
+     "yazi": "Hedef mavi doğru: <b>g(x)&nbsp;= 2x&nbsp;− 6</b>. Başlangıç referans y&nbsp;= x (sarı kesikli) ve onun orijindeki sarı noktası O(0, 0)."
     },
     {
-     "yazi": "Eğim a = 2: referansı <b>2 kat dikey uzat</b>, y = 2x olur. O yerinde kalır, çünkü 0'ın 2 katı 0'dır. Şimdi y = 2x'i mavi doğrunun üstüne öteleyeceğiz.",
+     "yazi": "Eğim a&nbsp;= 2: referansı <b>2 kat dikey uzat</b>, y&nbsp;= 2x olur. O yerinde kalır, çünkü 0'ın 2 katı 0'dır. Şimdi y&nbsp;= 2x'i mavi doğrunun üstüne öteleyeceğiz.",
      "ms": 1200,
      "d": {
       "ref": {
@@ -392,7 +392,7 @@
      }
     },
     {
-     "yazi": "Nokta (0, −6) seçersen O, <b>6 birim aşağı</b> iner ve kesikli doğru maviyle çakışır: g(x) = 2 · f(x) − 6.",
+     "yazi": "Nokta (0, −6) seçersen O, <b>6 birim aşağı</b> iner ve kesikli doğru maviyle çakışır: g(x)&nbsp;= 2 · f(x)&nbsp;− 6.",
      "ms": 1300,
      "d": {
       "ref": {
@@ -420,7 +420,7 @@
      }
     },
     {
-     "yazi": "Nokta (3, 0) seçersen O, <b>3 birim sağa</b> gider ve yine aynı doğruya oturur: g(x) = 2 · f(x − 3).",
+     "yazi": "Nokta (3, 0) seçersen O, <b>3 birim sağa</b> gider ve yine aynı doğruya oturur: g(x)&nbsp;= 2 · f(x&nbsp;− 3).",
      "ms": 1300,
      "d": {
       "ref": {
@@ -454,7 +454,7 @@
      }
     },
     {
-     "yazi": "Nokta (4, 2): <b>4 birim sağa, 2 birim yukarı</b>. g(x) = 2 · f(x − 4) + 2; açınca 2x − 8 + 2 = 2x − 6.",
+     "yazi": "Nokta (4, 2): <b>4 birim sağa, 2 birim yukarı</b>. g(x)&nbsp;= 2 · f(x&nbsp;− 4)&nbsp;+ 2; açınca 2x&nbsp;− 8&nbsp;+ 2&nbsp;= 2x&nbsp;− 6.",
      "ms": 1300,
      "d": {
       "ref": {
@@ -490,7 +490,7 @@
      }
     },
     {
-     "yazi": "Üç yazılış, <b>tek doğru</b>: hepsi açılınca 2x − 6 olur. Doğru üzerindeki her nokta bir (r, k) seçimidir; değişmeyen tek şey <b>eğim a = 2</b>.",
+     "yazi": "Üç yazılış, <b>tek doğru</b>: hepsi açılınca 2x&nbsp;− 6 olur. Doğru üzerindeki her nokta bir (r, k) seçimidir; değişmeyen tek şey <b>eğim a&nbsp;= 2</b>.",
      "d": {
       "ah": {
        "o": 0
@@ -709,10 +709,10 @@
    ],
    "adim": [
     {
-     "yazi": "İki keyfî sayı al: <b>x₁ < x₂</b>, yani x₁ solda. Yeşil ok küçükten büyüğe gider. İspattaki her adım iki sayıya aynı işlemi uygular (örnek: a = 2, r = 2, k = 1)."
+     "yazi": "İki keyfî sayı al: <b>x₁ < x₂</b>, yani x₁ solda. Yeşil ok küçükten büyüğe gider. İspattaki her adım iki sayıya aynı işlemi uygular (örnek: a&nbsp;= 2, r&nbsp;= 2, k&nbsp;= 1)."
     },
     {
-     "yazi": "<b>r çıkar:</b> iki nokta birlikte r birim sola kayar. Aradaki uzaklık da sıra da aynı kalır: x₁ − r < x₂ − r.",
+     "yazi": "<b>r çıkar:</b> iki nokta birlikte r birim sola kayar. Aradaki uzaklık da sıra da aynı kalır: x₁&nbsp;− r < x₂&nbsp;− r.",
      "ms": 1100,
      "d": {
       "p1": {
@@ -809,7 +809,7 @@
      }
     },
     {
-     "yazi": "Ya <b>a < 0</b> olsaydı (a = −2)? Çarpma adımında noktalar 0'ın öbür yanına geçer ve <b>sıra döner</b>: g(x₁) > g(x₂). a < 0 iken g <b>azalandır</b>.",
+     "yazi": "Ya <b>a < 0</b> olsaydı (a&nbsp;= −2)? Çarpma adımında noktalar 0'ın öbür yanına geçer ve <b>sıra döner</b>: g(x₁) > g(x₂). a < 0 iken g <b>azalandır</b>.",
      "ms": 1600,
      "d": {
       "p1": {
@@ -845,7 +845,7 @@
      }
     },
     {
-     "yazi": "<b>a = 0</b> olsaydı: çarpma iki sayıyı da 0'a götürür, k ekleyince ikisi de k olur. g(x₁) = g(x₂) = k: sabit fonksiyon <b>ne artan ne azalandır</b>.",
+     "yazi": "<b>a&nbsp;= 0</b> olsaydı: çarpma iki sayıyı da 0'a götürür, k ekleyince ikisi de k olur. g(x₁)&nbsp;= g(x₂)&nbsp;= k: sabit fonksiyon <b>ne artan ne azalandır</b>.",
      "ms": 1300,
      "d": {
       "p1": {
@@ -1045,10 +1045,10 @@
    ],
    "adim": [
     {
-     "yazi": "g(x) = 0,5x + 1 (a ≠ 0). Sarı kesikli yatay doğru bir <b>çıktıdır</b>: y = 2. Grafiği kestiği noktanın altındaki x, bu çıktıyı veren girdidir: x = 2."
+     "yazi": "g(x)&nbsp;= 0,5x&nbsp;+ 1 (a ≠ 0). Sarı kesikli yatay doğru bir <b>çıktıdır</b>: y&nbsp;= 2. Grafiği kestiği noktanın altındaki x, bu çıktıyı veren girdidir: x&nbsp;= 2."
     },
     {
-     "yazi": "Yatay doğruyu kaydır: eğik doğruyu yine <b>tek noktada</b> keser. Her çıktının tek bir girdisi var; g(x₁) = g(x₂) ise x₁ = x₂. Bu, <b>bire birliktir</b>.",
+     "yazi": "Yatay doğruyu kaydır: eğik doğruyu yine <b>tek noktada</b> keser. Her çıktının tek bir girdisi var; g(x₁)&nbsp;= g(x₂) ise x₁&nbsp;= x₂. Bu, <b>bire birliktir</b>.",
      "ms": 1400,
      "d": {
       "h": {
@@ -1074,7 +1074,7 @@
      }
     },
     {
-     "yazi": "Şimdi <b>a = 0</b>: g(x) = 4 sabit fonksiyonu. Yatay doğru grafikle <b>tamamen çakışır</b>. g(1) = g(7) = 4 ama 1 ≠ 7: tek karşı örnek yeter, <b>bire bir değil</b>.",
+     "yazi": "Şimdi <b>a&nbsp;= 0</b>: g(x)&nbsp;= 4 sabit fonksiyonu. Yatay doğru grafikle <b>tamamen çakışır</b>. g(1)&nbsp;= g(7)&nbsp;= 4 ama 1 ≠ 7: tek karşı örnek yeter, <b>bire bir değil</b>.",
      "ms": 1500,
      "d": {
       "g": {
@@ -1323,13 +1323,13 @@
     {
      "id": "mT",
      "t": "yazi",
-     "x": 243.0,
-     "y": 80,
+     "x": 265.0,
+     "y": 97,
      "s": "6",
      "renk": "ink",
      "fs": 15,
      "kalin": true,
-     "hiza": "sag",
+     "hiza": "sol",
      "o": 0
     },
     {
@@ -1363,7 +1363,7 @@
    ],
    "adim": [
     {
-     "yazi": "g(x) = 2x + 1 artan. <b>[0, 3]</b> kapalı aralığında iki uç da dahil (dolu nokta): en küçük değer <b>g(0) = 1</b>, en büyük değer <b>g(3) = 7</b>. Uçlara bakmak yeter."
+     "yazi": "g(x)&nbsp;= 2x&nbsp;+ 1 artan. <b>[0, 3]</b> kapalı aralığında iki uç da dahil (dolu nokta): en küçük değer <b>g(0)&nbsp;= 1</b>, en büyük değer <b>g(3)&nbsp;= 7</b>. Uçlara bakmak yeter."
     },
     {
      "yazi": "Aralık <b>[0, 3)</b> olsun: 3 artık aralıkta değil, sağ uç <b>boş daire</b> oldu. 7 değeri hiçbir x için alınmaz.",
@@ -1383,7 +1383,7 @@
      }
     },
     {
-     "yazi": "Sağ uca yaklaş: x = 2,5 için g = 6. Daha büyüğü hep var: seçtiğin x ile 3'ün tam ortası da aralıktadır ve daha büyük değer verir.",
+     "yazi": "Sağ uca yaklaş: x&nbsp;= 2,5 için g&nbsp;= 6. Daha büyüğü hep var: seçtiğin x ile 3'ün tam ortası da aralıktadır ve daha büyük değer verir.",
      "ms": 1000,
      "d": {
       "m": {
@@ -1398,7 +1398,7 @@
      }
     },
     {
-     "yazi": "x = 2,95 için g = 6,9; sonra 6,99; 6,999… Değerler 7'ye istediğin kadar yaklaşır ama hiçbiri en büyük değildir: <b>en büyük değer yok</b>.",
+     "yazi": "x&nbsp;= 2,95 için g&nbsp;= 6,9; sonra 6,99; 6,999… Değerler 7'ye istediğin kadar yaklaşır ama hiçbiri en büyük değildir: <b>en büyük değer yok</b>.",
      "ms": 1500,
      "d": {
       "m": {
@@ -1411,8 +1411,8 @@
        "y2": 48.0
       },
       "mT": {
-       "x": 274.5,
-       "y": 70.0,
+       "x": 296.5,
+       "y": 72.0,
        "s": "6,9…"
       },
       "bT": {
@@ -1738,7 +1738,7 @@
      "yazi": "Tablodaki 8 ölçüm: yatay eksen zaman t (dk), dikey eksen sıcaklık T (°C). Noktaları kendi aralıklarında doğru parçalarıyla birleştirelim."
     },
     {
-     "yazi": "<b>1. parça</b> [0, 5]: 5 dakikada −20 °C'den 0 °C'ye. Eğim 20/5 = <b>4</b>, (5, 0)'dan geçer: T = 4(t − 5). Buz dakikada 4 °C ısınır.",
+     "yazi": "<b>1. parça</b> [0, 5]: 5 dakikada −20 °C'den 0 °C'ye. Eğim 20/5&nbsp;= <b>4</b>, (5, 0)'dan geçer: T&nbsp;= 4(t&nbsp;− 5). Buz dakikada 4 °C ısınır.",
      "ms": 1100,
      "d": {
       "s1": {
@@ -1752,7 +1752,7 @@
      }
     },
     {
-     "yazi": "<b>2. parça</b> [5, 45]: buz erirken sıcaklık 0 °C'de kalır. Eğim 0: <b>sabit fonksiyon</b>, T = 0.",
+     "yazi": "<b>2. parça</b> [5, 45]: buz erirken sıcaklık 0 °C'de kalır. Eğim 0: <b>sabit fonksiyon</b>, T&nbsp;= 0.",
      "ms": 1400,
      "d": {
       "s2": {
@@ -1765,7 +1765,7 @@
      }
     },
     {
-     "yazi": "<b>3. parça</b> [45, 75]: su 30 dakikada 60 °C ısınır. Eğim 60/30 = <b>2</b>: T = 2(t − 45). Parçalar 5. ve 45. dakikada 0'da buluşur, grafik kopmaz.",
+     "yazi": "<b>3. parça</b> [45, 75]: su 30 dakikada 60 °C ısınır. Eğim 60/30&nbsp;= <b>2</b>: T&nbsp;= 2(t&nbsp;− 45). Parçalar 5. ve 45. dakikada 0'da buluşur, grafik kopmaz.",
      "ms": 1300,
      "d": {
       "s3": {
@@ -1779,7 +1779,7 @@
      }
     },
     {
-     "yazi": "Termometre <b>20 °C</b> gösteriyor: yatay doğru grafiği <b>tek noktada</b> keser, t = 55. Bu çıktının zamanı tek türlü bulunur.",
+     "yazi": "Termometre <b>20 °C</b> gösteriyor: yatay doğru grafiği <b>tek noktada</b> keser, t&nbsp;= 55. Bu çıktının zamanı tek türlü bulunur.",
      "ms": 1000,
      "d": {
       "h20": {
@@ -1794,7 +1794,7 @@
      }
     },
     {
-     "yazi": "Termometre <b>0 °C</b> gösteriyorsa yatay doğru bütün 2. parçayla çakışır: T(10) = T(30) = 0. Sabit parça yüzünden <b>T bire bir değildir</b>.",
+     "yazi": "Termometre <b>0 °C</b> gösteriyorsa yatay doğru bütün 2. parçayla çakışır: T(10)&nbsp;= T(30)&nbsp;= 0. Sabit parça yüzünden <b>T bire bir değildir</b>.",
      "ms": 1200,
      "d": {
       "h20": {
@@ -2019,10 +2019,10 @@
    ],
    "adim": [
     {
-     "yazi": "f(x) = x için <b>0 çıktısı</b> x = 0'da, <b>3 çıktısı</b> x = 3'te alınır (sarı noktalar)."
+     "yazi": "f(x)&nbsp;= x için <b>0 çıktısı</b> x&nbsp;= 0'da, <b>3 çıktısı</b> x&nbsp;= 3'te alınır (sarı noktalar)."
     },
     {
-     "yazi": "f(x + 2)'de 0 çıktısı için parantezin içi 0 olmalı: x + 2 = 0, yani <b>x = −2</b>. Aynı çıktı <b>2 birim solda</b> alınır.",
+     "yazi": "f(x&nbsp;+ 2)'de 0 çıktısı için parantezin içi 0 olmalı: x&nbsp;+ 2&nbsp;= 0, yani <b>x&nbsp;= −2</b>. Aynı çıktı <b>2 birim solda</b> alınır.",
      "ms": 1200,
      "d": {
       "z": {
@@ -2043,7 +2043,7 @@
      }
     },
     {
-     "yazi": "3 çıktısı için x + 2 = 3, yani x = 1: yine 2 birim sol. Her nokta böyle kayar, <b>bütün grafik 2 birim sola</b> gider.",
+     "yazi": "3 çıktısı için x&nbsp;+ 2&nbsp;= 3, yani x&nbsp;= 1: yine 2 birim sol. Her nokta böyle kayar, <b>bütün grafik 2 birim sola</b> gider.",
      "ms": 1400,
      "d": {
       "q": {
@@ -2064,7 +2064,7 @@
      }
     },
     {
-     "yazi": "Kural: f(x + r) grafiği r birim <b>sola</b>, f(x − r) grafiği r birim <b>sağa</b> kayar. İşarete değil, aynı çıktıyı <b>hangi x'in verdiğine</b> bak.",
+     "yazi": "Kural: f(x&nbsp;+ r) grafiği r birim <b>sola</b>, f(x&nbsp;− r) grafiği r birim <b>sağa</b> kayar. İşarete değil, aynı çıktıyı <b>hangi x'in verdiğine</b> bak.",
      "d": {
       "az": {
        "o": 0
