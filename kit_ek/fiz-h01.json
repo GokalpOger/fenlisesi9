@@ -112,5 +112,1289 @@
   "orta",
   "açık uçlu",
   "açık uçlu"
+ ],
+ "gorsel": [
+  {
+   "bolum": "3.1",
+   "yer": "Fizik, doğadaki olayları",
+   "baslik": "Bir model nasıl sınanır?",
+   "vb": [
+    420,
+    330
+   ],
+   "nesne": [
+    {
+     "id": "n0",
+     "t": "kutu",
+     "x": 12,
+     "y": 14,
+     "w": 84,
+     "h": 36,
+     "rx": 8,
+     "renk": "ink2",
+     "dolgu": "paper",
+     "kal": 2,
+     "bilgi": "Gözlem ve ölçüm: olayı dikkatle izleyip sayılarla kaydetmek. Döngünün başlangıcı budur."
+    },
+    {
+     "id": "n0T",
+     "t": "yazi",
+     "x": 54.0,
+     "y": 38,
+     "s": "Gözlem",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "n1",
+     "t": "kutu",
+     "x": 116,
+     "y": 14,
+     "w": 84,
+     "h": 36,
+     "rx": 8,
+     "renk": "ink2",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "n1T",
+     "t": "yazi",
+     "x": 158.0,
+     "y": 38,
+     "s": "Model",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "n2",
+     "t": "kutu",
+     "x": 220,
+     "y": 14,
+     "w": 84,
+     "h": 36,
+     "rx": 8,
+     "renk": "ink2",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "n2T",
+     "t": "yazi",
+     "x": 262.0,
+     "y": 38,
+     "s": "Öngörü",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "n3",
+     "t": "kutu",
+     "x": 324,
+     "y": 14,
+     "w": 84,
+     "h": 36,
+     "rx": 8,
+     "renk": "ink2",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "n3T",
+     "t": "yazi",
+     "x": 366.0,
+     "y": 38,
+     "s": "Deney",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "a0",
+     "t": "ok",
+     "x1": 98,
+     "y1": 32,
+     "x2": 113,
+     "y2": 32,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "a1",
+     "t": "ok",
+     "x1": 202,
+     "y1": 32,
+     "x2": 217,
+     "y2": 32,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "a2",
+     "t": "ok",
+     "x1": 306,
+     "y1": 32,
+     "x2": 321,
+     "y2": 32,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "geri",
+     "t": "yol",
+     "d": "M366 52 L366 72 L158 72",
+     "renk": "line",
+     "kal": 2.5
+    },
+    {
+     "id": "geriO",
+     "t": "ok",
+     "x1": 158,
+     "y1": 72,
+     "x2": 158,
+     "y2": 55,
+     "renk": "line",
+     "kal": 2.5
+    },
+    {
+     "id": "geriT",
+     "t": "yazi",
+     "x": 262,
+     "y": 92,
+     "s": "tutmazsa: model değişir",
+     "fs": 13,
+     "renk": "ink2"
+    },
+    {
+     "id": "pan",
+     "t": "kutu",
+     "x": 12,
+     "y": 104,
+     "w": 396,
+     "h": 220,
+     "rx": 10,
+     "dolgu": "paper",
+     "renk": "line",
+     "kal": 1.5
+    },
+    {
+     "id": "yer",
+     "t": "cizgi",
+     "x1": 40,
+     "y1": 300,
+     "x2": 380,
+     "y2": 300,
+     "renk": "ink2",
+     "kal": 3
+    },
+    {
+     "id": "A",
+     "t": "kutu",
+     "x": 82,
+     "y": 126,
+     "w": 56,
+     "h": 6,
+     "rx": 1,
+     "renk": "ink2",
+     "dolgu": "bg",
+     "kal": 2
+    },
+    {
+     "id": "B",
+     "t": "kutu",
+     "x": 294,
+     "y": 114,
+     "w": 32,
+     "h": 28,
+     "rx": 9,
+     "renk": "ink",
+     "dolgu": "line",
+     "kal": 2
+    },
+    {
+     "id": "AT",
+     "t": "yazi",
+     "x": 110,
+     "y": 318,
+     "s": "kâğıt",
+     "fs": 14,
+     "renk": "ink2"
+    },
+    {
+     "id": "BT",
+     "t": "yazi",
+     "x": 310,
+     "y": 318,
+     "s": "taş",
+     "fs": 14,
+     "renk": "ink2"
+    },
+    {
+     "id": "vak",
+     "t": "yazi",
+     "x": 210,
+     "y": 132,
+     "s": "havasız ortam",
+     "fs": 13,
+     "renk": "ok",
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "mlab",
+     "t": "yazi",
+     "x": 210,
+     "y": 160,
+     "s": "model",
+     "fs": 13,
+     "renk": "ink2",
+     "o": 0
+    },
+    {
+     "id": "m1",
+     "t": "yazi",
+     "x": 210,
+     "y": 182,
+     "s": "ağır cisim",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "m2",
+     "t": "yazi",
+     "x": 210,
+     "y": 202,
+     "s": "daha hızlı düşer",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "res",
+     "t": "yazi",
+     "x": 210,
+     "y": 256,
+     "s": "taş önce indi",
+     "fs": 16,
+     "kalin": true,
+     "renk": "navy",
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Fizik bir <b>döngü</b>yle ilerler: gözle, model kur, öngör, deneyle sına. Örnek soru: ağır cisim daha mı hızlı düşer?"
+    },
+    {
+     "yazi": "<b>Gözlem:</b> havada bırakılan taş, kâğıttan önce yere iner. Bunu herkes görür; asıl iş <b>nedenini</b> açıklamak.",
+     "ms": 1300,
+     "d": {
+      "n0": {
+       "renk": "gold",
+       "dolgu": "gold2",
+       "kal": 3.5
+      },
+      "B": {
+       "dy": 158
+      },
+      "A": {
+       "dy": 80
+      },
+      "res": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "<b>Model:</b> 2000 yıl kabul gören açıklama: <b>ağır cisim daha hızlı düşer</b>. Gözlemle uyumlu görünüyor; ama doğru mu?",
+     "ms": 1000,
+     "d": {
+      "n0": {
+       "renk": "ink2",
+       "dolgu": "paper",
+       "kal": 2
+      },
+      "n1": {
+       "renk": "gold",
+       "dolgu": "gold2",
+       "kal": 3.5
+      },
+      "B": {
+       "dy": 0
+      },
+      "A": {
+       "dy": 0
+      },
+      "res": {
+       "o": 0
+      },
+      "mlab": {
+       "o": 1
+      },
+      "m1": {
+       "o": 1
+      },
+      "m2": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "<b>Öngörü:</b> model doğruysa aynı biçimde 1 kg ve 10 kg iki top bırakınca <b>10 kg'lık açıkça önce</b> inmeli.",
+     "ms": 1000,
+     "d": {
+      "n1": {
+       "renk": "ink2",
+       "dolgu": "paper",
+       "kal": 2
+      },
+      "n2": {
+       "renk": "gold",
+       "dolgu": "gold2",
+       "kal": 3.5
+      },
+      "A": {
+       "x": 98,
+       "y": 118,
+       "w": 24,
+       "h": 24,
+       "rx": 12,
+       "dolgu": "line",
+       "renk": "ink"
+      },
+      "B": {
+       "x": 290,
+       "y": 110,
+       "w": 40,
+       "h": 40,
+       "rx": 20
+      },
+      "AT": {
+       "s": "1 kg"
+      },
+      "BT": {
+       "s": "10 kg"
+      },
+      "res": {
+       "o": 1,
+       "s": "10 kg önce inmeli?",
+       "renk": "ink2",
+       "fs": 14
+      }
+     }
+    },
+    {
+     "yazi": "<b>Deney:</b> iki top neredeyse <b>aynı anda</b> iner. Öngörü tutmadı, öyleyse model yanlış: düşüşü kütle belirlemiyor.",
+     "ms": 1300,
+     "d": {
+      "n2": {
+       "renk": "ink2",
+       "dolgu": "paper",
+       "kal": 2
+      },
+      "n3": {
+       "renk": "bad",
+       "dolgu": "paper",
+       "kal": 3.5
+      },
+      "A": {
+       "dy": 158
+      },
+      "B": {
+       "dy": 150
+      },
+      "res": {
+       "s": "aynı anda indi!",
+       "renk": "bad",
+       "fs": 16
+      },
+      "m1": {
+       "renk": "bad"
+      },
+      "m2": {
+       "renk": "bad"
+      }
+     }
+    },
+    {
+     "yazi": "Döngü başa döner, <b>model değişir</b>: farkı yaratan kütle değil, <b>hava direnci</b>. Yeni öngörü: havasız ortamda kâğıt ile taş birlikte düşmeli.",
+     "ms": 1200,
+     "d": {
+      "n3": {
+       "renk": "ink2",
+       "dolgu": "paper",
+       "kal": 2
+      },
+      "n1": {
+       "renk": "ok",
+       "dolgu": "paper",
+       "kal": 3.5
+      },
+      "geri": {
+       "renk": "bad",
+       "kal": 3.5
+      },
+      "geriO": {
+       "renk": "bad",
+       "kal": 3.5
+      },
+      "geriT": {
+       "renk": "bad"
+      },
+      "A": {
+       "dy": 0,
+       "x": 82,
+       "y": 126,
+       "w": 56,
+       "h": 6,
+       "rx": 1,
+       "dolgu": "bg",
+       "renk": "ink2"
+      },
+      "B": {
+       "dy": 0,
+       "x": 294,
+       "y": 114,
+       "w": 32,
+       "h": 28,
+       "rx": 9
+      },
+      "AT": {
+       "s": "kâğıt"
+      },
+      "BT": {
+       "s": "taş"
+      },
+      "res": {
+       "o": 0
+      },
+      "mlab": {
+       "s": "yeni model"
+      },
+      "m1": {
+       "s": "farkı yaratan:",
+       "renk": "ok"
+      },
+      "m2": {
+       "s": "hava direnci",
+       "renk": "ok"
+      }
+     }
+    },
+    {
+     "yazi": "Havası boşaltılmış tüpte kâğıt ile taş <b>birlikte</b> iner: yeni model sınavı geçti. Fizikte bir model, <b>yanlışlanana kadar</b> geçerlidir.",
+     "ms": 1300,
+     "d": {
+      "n1": {
+       "renk": "ink2",
+       "dolgu": "paper",
+       "kal": 2
+      },
+      "n3": {
+       "renk": "ok",
+       "dolgu": "paper",
+       "kal": 3.5
+      },
+      "geri": {
+       "renk": "line",
+       "kal": 2.5
+      },
+      "geriO": {
+       "renk": "line",
+       "kal": 2.5
+      },
+      "geriT": {
+       "renk": "ink2"
+      },
+      "vak": {
+       "o": 1
+      },
+      "A": {
+       "dy": 168
+      },
+      "B": {
+       "dy": 158
+      },
+      "res": {
+       "o": 1,
+       "s": "birlikte indi",
+       "renk": "ok"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.3",
+   "yer": "Merak sorusuna dönelim",
+   "baslik": "Bir depremde kaç alt dal çalışır?",
+   "vb": [
+    420,
+    340
+   ],
+   "nesne": [
+    {
+     "id": "zem",
+     "t": "kutu",
+     "x": 0,
+     "y": 130,
+     "w": 420,
+     "h": 170,
+     "rx": 0,
+     "dolgu": "sky",
+     "renk": "yok",
+     "kal": 0
+    },
+    {
+     "id": "Sd",
+     "t": "daire",
+     "cx": 122,
+     "cy": 226,
+     "r": 2,
+     "renk": "gold",
+     "kal": 3,
+     "kesik": true,
+     "o": 0,
+     "bilgi": "S dalgası: daha yavaş, P'den sonra gelir. Yeri yana sallar, yıkıcı etkisi büyüktür."
+    },
+    {
+     "id": "Pd",
+     "t": "daire",
+     "cx": 122,
+     "cy": 226,
+     "r": 2,
+     "renk": "gold",
+     "kal": 2,
+     "kesik": true,
+     "o": 0,
+     "bilgi": "P dalgası: en hızlı deprem dalgası, istasyona ilk o ulaşır. Zemini ileri geri sıkıştırıp genişletir."
+    },
+    {
+     "id": "hava",
+     "t": "kutu",
+     "x": 0,
+     "y": 0,
+     "w": 420,
+     "h": 130,
+     "rx": 0,
+     "dolgu": "bg",
+     "renk": "yok",
+     "kal": 0
+    },
+    {
+     "id": "alt",
+     "t": "kutu",
+     "x": 0,
+     "y": 300,
+     "w": 420,
+     "h": 40,
+     "rx": 0,
+     "dolgu": "bg",
+     "renk": "yok",
+     "kal": 0
+    },
+    {
+     "id": "yuz",
+     "t": "cizgi",
+     "x1": 0,
+     "y1": 130,
+     "x2": 420,
+     "y2": 130,
+     "renk": "ink2",
+     "kal": 2.5
+    },
+    {
+     "id": "taban",
+     "t": "cizgi",
+     "x1": 0,
+     "y1": 300,
+     "x2": 420,
+     "y2": 300,
+     "renk": "line",
+     "kal": 1.5
+    },
+    {
+     "id": "fay",
+     "t": "cizgi",
+     "x1": 90,
+     "y1": 290,
+     "x2": 170,
+     "y2": 130,
+     "renk": "ink",
+     "kal": 3,
+     "bilgi": "Fay: yer kabuğundaki kırık. İki yanındaki kayalar gerilme biriktirir, dayanamayınca aniden kayar."
+    },
+    {
+     "id": "k1",
+     "t": "ok",
+     "x1": 100,
+     "y1": 252,
+     "x2": 118,
+     "y2": 216,
+     "renk": "bad",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "k2",
+     "t": "ok",
+     "x1": 146,
+     "y1": 196,
+     "x2": 128,
+     "y2": 232,
+     "renk": "bad",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "odak",
+     "t": "daire",
+     "cx": 122,
+     "cy": 226,
+     "r": 7,
+     "renk": "bad",
+     "dolgu": "bad",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "Pl",
+     "t": "yazi",
+     "x": 132,
+     "y": 220,
+     "s": "P",
+     "fs": 15,
+     "kalin": true,
+     "renk": "gold",
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "Sl",
+     "t": "yazi",
+     "x": 132,
+     "y": 220,
+     "s": "S",
+     "fs": 15,
+     "kalin": true,
+     "renk": "gold",
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "bina",
+     "t": "yol",
+     "d": "M212 130 L212 54 L248 54 L248 130 Z",
+     "x": 230,
+     "y": 130,
+     "renk": "ink",
+     "dolgu": "gold2",
+     "kal": 2.5,
+     "bilgi": "Her binanın kendine özgü bir salınım frekansı vardır. Zemin aynı frekansla sallarsa salınım büyür: rezonans."
+    },
+    {
+     "id": "pen",
+     "t": "yol",
+     "d": "M220 68 h8 v10 h-8 Z M232 68 h8 v10 h-8 Z M220 94 h8 v10 h-8 Z M232 94 h8 v10 h-8 Z",
+     "x": 230,
+     "y": 130,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "sens",
+     "t": "kutu",
+     "x": 345,
+     "y": 116,
+     "w": 22,
+     "h": 14,
+     "rx": 3,
+     "renk": "ink",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "tel",
+     "t": "cizgi",
+     "x1": 356,
+     "y1": 116,
+     "x2": 356,
+     "y2": 84,
+     "renk": "ink2",
+     "kal": 2,
+     "kesik": true
+    },
+    {
+     "id": "ekr",
+     "t": "kutu",
+     "x": 302,
+     "y": 34,
+     "w": 110,
+     "h": 50,
+     "rx": 6,
+     "renk": "ink2",
+     "dolgu": "paper",
+     "kal": 2,
+     "bilgi": "Sismograf: içindeki mıknatıs ile bobin, yer sarsıldıkça elektrik sinyali üretir; sinyal kaydedilir."
+    },
+    {
+     "id": "iz",
+     "t": "yol",
+     "d": "M310 59 L404 59",
+     "renk": "ink",
+     "kal": 2
+    },
+    {
+     "id": "t1",
+     "t": "yazi",
+     "x": 14,
+     "y": 100,
+     "s": "mekanik (kırılma)",
+     "fs": 14,
+     "renk": "navy",
+     "kalin": true,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "t2",
+     "t": "yazi",
+     "x": 210,
+     "y": 326,
+     "s": "dalga fiziği (P ve S dalgaları)",
+     "fs": 14,
+     "renk": "navy",
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "t3",
+     "t": "yazi",
+     "x": 412,
+     "y": 22,
+     "s": "elektromanyetik",
+     "fs": 14,
+     "renk": "navy",
+     "kalin": true,
+     "hiza": "sag",
+     "o": 0
+    },
+    {
+     "id": "t4",
+     "t": "yazi",
+     "x": 214,
+     "y": 40,
+     "s": "mekanik (rezonans)",
+     "fs": 14,
+     "renk": "navy",
+     "kalin": true,
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Yer altındaki <b>fay</b>, yıllarca gerilme biriktirir. Üstte bir bina, sağda bir <b>sismograf</b> istasyonu var. Tek olayda kaç alt dal çalışacak?"
+    },
+    {
+     "yazi": "Fay <b>kırılır</b>: iki yandaki kayalar birbirine göre aniden kayar. Gerilme ve kırılma <b>mekanik</b>in konusudur.",
+     "ms": 1000,
+     "d": {
+      "k1": {
+       "o": 1
+      },
+      "k2": {
+       "o": 1
+      },
+      "odak": {
+       "o": 1
+      },
+      "t1": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Açığa çıkan enerji <b>dalga</b> olarak her yöne yayılır: önde hızlı <b>P</b>, arkada yavaş <b>S</b> dalgası. Bu, <b>dalga fiziği</b>dir.",
+     "ms": 1400,
+     "d": {
+      "Pd": {
+       "o": 1,
+       "r": 140
+      },
+      "Sd": {
+       "o": 1,
+       "r": 90
+      },
+      "Pl": {
+       "o": 1,
+       "x": 268
+      },
+      "Sl": {
+       "o": 1,
+       "x": 218
+      },
+      "k1": {
+       "o": 0
+      },
+      "k2": {
+       "o": 0
+      },
+      "t2": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "P dalgası istasyona varınca sismograf sarsıntıyı <b>elektrik sinyaline</b> çevirip kaydeder. Algılayıcı <b>elektromanyetik</b>tir.",
+     "ms": 1400,
+     "d": {
+      "Pd": {
+       "r": 262
+      },
+      "Sd": {
+       "r": 165
+      },
+      "Pl": {
+       "x": 390
+      },
+      "Sl": {
+       "x": 293
+      },
+      "iz": {
+       "d": "M310 59 L326 59 L330 50 L334 68 L338 54 L342 64 L347 40 L352 78 L357 44 L362 74 L367 50 L372 66 L377 54 L383 63 L390 59 L404 59",
+       "renk": "bad"
+      },
+      "sens": {
+       "renk": "bad"
+      },
+      "t3": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Bina sallanır. Zeminin titreşimi binanın kendi titreşimiyle uyuşursa salınım büyür: <b>rezonans</b>. Yine <b>mekanik</b>.",
+     "ms": 900,
+     "d": {
+      "bina": {
+       "rot": 7
+      },
+      "pen": {
+       "rot": 7
+      },
+      "t4": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Tek olay, <b>dört alt dal</b>. Fizikçi olmak bir dalı bilmek değil, dalları <b>birbirine bağlayabilmek</b>tir.",
+     "ms": 900,
+     "d": {
+      "bina": {
+       "rot": -4
+      },
+      "pen": {
+       "rot": -4
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.5",
+   "yer": "Fizik bölümü mezunu yalnızca",
+   "baslik": "Fizikçi neden her işte aranır?",
+   "vb": [
+    420,
+    310
+   ],
+   "nesne": [
+    {
+     "id": "bas",
+     "t": "yazi",
+     "x": 210,
+     "y": 30,
+     "s": "Fizikçinin dört sorusu",
+     "fs": 19,
+     "kalin": true,
+     "renk": "navy"
+    },
+    {
+     "id": "Lo",
+     "t": "kutu",
+     "x": 10,
+     "y": 58,
+     "w": 112,
+     "h": 40,
+     "rx": 8,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 2,
+     "bilgi": "Olay: incelenen durum. Fizikçi önce olayı sözle, sonra sayılarla tarif eder."
+    },
+    {
+     "id": "LoT",
+     "t": "yazi",
+     "x": 66,
+     "y": 83,
+     "s": "Olay",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "Lb",
+     "t": "kutu",
+     "x": 10,
+     "y": 118,
+     "w": 112,
+     "h": 40,
+     "rx": 8,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 2,
+     "bilgi": "Büyüklük: ölçülebilen nicelik (süre, uzaklık, doz...). Formülden önce hangi büyüklüklerin önemli olduğu seçilir."
+    },
+    {
+     "id": "LbT",
+     "t": "yazi",
+     "x": 66,
+     "y": 143,
+     "s": "Büyüklükler",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "Li",
+     "t": "kutu",
+     "x": 10,
+     "y": 192,
+     "w": 112,
+     "h": 40,
+     "rx": 8,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 2
+    },
+    {
+     "id": "LiT",
+     "t": "yazi",
+     "x": 66,
+     "y": 217,
+     "s": "İlişki",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "Lg",
+     "t": "kutu",
+     "x": 10,
+     "y": 266,
+     "w": 112,
+     "h": 40,
+     "rx": 8,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 2
+    },
+    {
+     "id": "LgT",
+     "t": "yazi",
+     "x": 66,
+     "y": 291,
+     "s": "Öngörü",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "a1",
+     "t": "ok",
+     "x1": 66,
+     "y1": 99,
+     "x2": 66,
+     "y2": 116,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "a2",
+     "t": "ok",
+     "x1": 66,
+     "y1": 159,
+     "x2": 66,
+     "y2": 190,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "a3",
+     "t": "ok",
+     "x1": 66,
+     "y1": 233,
+     "x2": 66,
+     "y2": 264,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "Co",
+     "t": "yazi",
+     "x": 136,
+     "y": 83,
+     "s": "Ne oluyor?",
+     "fs": 15,
+     "hiza": "sol"
+    },
+    {
+     "id": "Cb",
+     "t": "yazi",
+     "x": 136,
+     "y": 143,
+     "s": "Neyi ölçebilirim?",
+     "fs": 15,
+     "hiza": "sol"
+    },
+    {
+     "id": "Cg",
+     "t": "yazi",
+     "x": 136,
+     "y": 291,
+     "s": "Sonra ne olacak?",
+     "fs": 15,
+     "hiza": "sol"
+    },
+    {
+     "id": "gx",
+     "t": "cizgi",
+     "x1": 146,
+     "y1": 238,
+     "x2": 290,
+     "y2": 238,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "gy",
+     "t": "cizgi",
+     "x1": 146,
+     "y1": 238,
+     "x2": 146,
+     "y2": 182,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "gyl",
+     "t": "yazi",
+     "x": 140,
+     "y": 176,
+     "s": "",
+     "fs": 13,
+     "renk": "ink2",
+     "hiza": "sol"
+    },
+    {
+     "id": "gxl",
+     "t": "yazi",
+     "x": 296,
+     "y": 243,
+     "s": "",
+     "fs": 13,
+     "renk": "ink2",
+     "hiza": "sol"
+    },
+    {
+     "id": "Ci",
+     "t": "yazi",
+     "x": 218,
+     "y": 214,
+     "s": "Hangisi neye bağlı?",
+     "fs": 15
+    },
+    {
+     "id": "c1",
+     "t": "yol",
+     "d": "M148 236 L284 194",
+     "renk": "gold",
+     "kal": 3.5,
+     "o": 0
+    },
+    {
+     "id": "c2",
+     "t": "yol",
+     "d": "M148 192 C180 222 220 232 284 235",
+     "renk": "gold",
+     "kal": 3.5,
+     "o": 0
+    },
+    {
+     "id": "c3",
+     "t": "yol",
+     "d": "M148 213 Q163 177 178 213 Q193 249 208 213 Q223 177 238 213 Q253 249 268 213 Q276 194 284 196",
+     "renk": "gold",
+     "kal": 3.5,
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Fizik bir <b>yöntem</b> öğretir: olayı tarif eden <b>büyüklükleri</b> seç, aralarındaki <b>ilişkiyi</b> bul, sonra <b>öngör</b>. Bu dört soruyu üç farklı işte izle."
+    },
+    {
+     "yazi": "<b>Jeofizik:</b> istasyon depremden ne kadar uzaksa, S dalgası P'den o kadar geç gelir. Birkaç istasyonun ölçümüyle depremin merkezi bulunur.",
+     "ms": 900,
+     "d": {
+      "bas": {
+       "s": "Jeofizik: deprem izleme"
+      },
+      "Co": {
+       "s": "Marmara'da bir deprem"
+      },
+      "Cb": {
+       "s": "P ve S dalgalarının varış anı"
+      },
+      "Cg": {
+       "s": "Deprem merkezi nerede?"
+      },
+      "Ci": {
+       "o": 0
+      },
+      "gxl": {
+       "s": "uzaklık"
+      },
+      "gyl": {
+       "s": "süre farkı"
+      },
+      "c1": {
+       "o": 1
+      },
+      "c2": {
+       "o": 0
+      },
+      "c3": {
+       "o": 0
+      }
+     }
+    },
+    {
+     "yazi": "<b>Medikal fizik:</b> ışın dokuda ilerledikçe zayıflar. Bu ilişkiyle tümöre yeterli, sağlıklı dokuya az ışın gidecek tedavi planı yapılır.",
+     "ms": 900,
+     "d": {
+      "bas": {
+       "s": "Medikal fizik: radyoterapi"
+      },
+      "Co": {
+       "s": "Tümöre ışın verilecek"
+      },
+      "Cb": {
+       "s": "Işın şiddeti, doku derinliği"
+      },
+      "Cg": {
+       "s": "Hangi açıdan, ne kadar?"
+      },
+      "Ci": {
+       "o": 0
+      },
+      "gxl": {
+       "s": "derinlik"
+      },
+      "gyl": {
+       "s": "şiddet"
+      },
+      "c1": {
+       "o": 0
+      },
+      "c2": {
+       "o": 1
+      },
+      "c3": {
+       "o": 0
+      }
+     }
+    },
+    {
+     "yazi": "<b>Veri bilimi:</b> dondurma satışı yazın artar, kışın düşer. Aynı modelleme becerisiyle gelecek yazın satışı tahmin edilir.",
+     "ms": 900,
+     "d": {
+      "bas": {
+       "s": "Veri bilimi: satış tahmini"
+      },
+      "Co": {
+       "s": "Dondurma satışları"
+      },
+      "Cb": {
+       "s": "Aylık satış, mevsim"
+      },
+      "Cg": {
+       "s": "Gelecek yaz kaç kutu?"
+      },
+      "Ci": {
+       "o": 0
+      },
+      "gxl": {
+       "s": "aylar"
+      },
+      "gyl": {
+       "s": "satış"
+      },
+      "c1": {
+       "o": 0
+      },
+      "c2": {
+       "o": 0
+      },
+      "c3": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Konu değişti, <b>dört soru aynı</b> kaldı. Fizik mezununun araştırmadan hastaneye, sanayiden finansa her yerde aranmasının nedeni bu yöntemdir.",
+     "ms": 900,
+     "d": {
+      "bas": {
+       "s": "Alan değişir, yöntem aynı"
+      },
+      "Co": {
+       "s": "Ne oluyor?"
+      },
+      "Cb": {
+       "s": "Neyi ölçebilirim?"
+      },
+      "Cg": {
+       "s": "Sonra ne olacak?"
+      },
+      "Ci": {
+       "o": 1
+      },
+      "gxl": {
+       "s": ""
+      },
+      "gyl": {
+       "s": ""
+      },
+      "c3": {
+       "o": 0
+      },
+      "Lo": {
+       "renk": "navy",
+       "kal": 3.5
+      },
+      "Lb": {
+       "renk": "navy",
+       "kal": 3.5
+      },
+      "Li": {
+       "renk": "navy",
+       "kal": 3.5
+      },
+      "Lg": {
+       "renk": "navy",
+       "kal": 3.5
+      }
+     }
+    }
+   ]
+  }
  ]
 }
