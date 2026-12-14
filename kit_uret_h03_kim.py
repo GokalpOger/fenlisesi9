@@ -32,7 +32,7 @@ SEC=r'''
   <p><b>Neyi açıkladı?</b> Kararlılığı (2. varsayım, kuralla) ve <b>çizgi spektrumunu</b>: hidrojen gazı uyarılınca yalnız belirli renkler yayar — 656 nm kırmızı, 486 nm mavi-yeşil, 434 ve 410 nm mor. Bohr bu dört çizgiyi hesapla, ondalık basamağına kadar tutturdu. Her elementin seviye enerjileri farklı olduğundan çizgileri de farklıdır: ışık, elementin <em>parmak izi</em>dir.</p>
   <div class="sim">
     <h3>Bohr atomu: uyar ve ışı</h3>
-    <div class="hint">Hidrojen atomunun elektronu n = 1'de. Enerji vererek üst seviyeye çıkar (absorpsiyon), sonra aşağı indir (emisyon): yayılan fotonun dalga boyu ve rengi hesaplansın, spektrum şeridinde çizgi olarak birikin. Hangi geçişlerin görünür ışık verdiğini bul.</div>
+    <div class="hint">Hidrojen atomunun elektronu n = 1'de. Enerji vererek üst seviyeye çıkar (absorpsiyon), sonra aşağı indir (emisyon): yayılan fotonun dalga boyu ve rengi hesaplansın, spektrum şeridinde çizgi olarak biriksin. Hangi geçişlerin görünür ışık verdiğini bul.</div>
     <div class="ctrl"><span>Uyar →</span><button class="alt" data-up="2">n=2</button><button class="alt" data-up="3">n=3</button><button class="alt" data-up="4">n=4</button><button class="alt" data-up="5">n=5</button><button class="alt" data-up="6">n=6</button></div>
     <div class="ctrl"><span>Işı (geri dön) →</span><button data-dn="1">n=1</button><button data-dn="2">n=2</button><button data-dn="3">n=3</button><button id="bhReset" class="alt">Sıfırla</button></div>
     <div class="svgwrap"><svg id="bhSvg" viewBox="0 0 720 330" role="img" aria-label="Bohr atomu ve spektrum"></svg></div>
