@@ -127,5 +127,1180 @@
    "birim": "km/sa"
   }
  ],
- "duzey": ["temel", "temel", "temel", "temel", "orta", "orta", "orta", "orta", "orta", "fen lisesi", "fen lisesi", "fen lisesi", "açık uçlu", "açık uçlu"]
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "fen lisesi",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ],
+ "gorsel": [
+  {
+   "bolum": "3.3",
+   "yer": "Genelleme → tanım: alınan yol ve yer değiştirme",
+   "baslik": "Pistte koşarken yol ve yer değiştirme nasıl değişir?",
+   "vb": [
+    420,
+    280
+   ],
+   "nesne": [
+    {
+     "id": "pist",
+     "t": "daire",
+     "cx": 140,
+     "cy": 140,
+     "r": 95,
+     "renk": "line",
+     "kal": 12,
+     "bilgi": "Koşu pisti: bir turu 400 m. Koşucu bu çember üzerinde döner."
+    },
+    {
+     "id": "bas",
+     "t": "cizgi",
+     "x1": 140,
+     "y1": 222,
+     "x2": 140,
+     "y2": 248,
+     "renk": "ink",
+     "kal": 3
+    },
+    {
+     "id": "basT",
+     "t": "yazi",
+     "x": 140,
+     "y": 270,
+     "s": "başlangıç",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "pT",
+     "t": "yazi",
+     "x": 330,
+     "y": 252,
+     "s": "1 tur = 400 m",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "iz",
+     "t": "yol",
+     "d": "M140 235",
+     "renk": "warn",
+     "kal": 5
+    },
+    {
+     "id": "ok",
+     "t": "ok",
+     "x1": 140,
+     "y1": 235,
+     "x2": 140,
+     "y2": 235,
+     "renk": "def",
+     "kal": 3,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "kos",
+     "t": "yol",
+     "d": "M131 235 a9 9 0 1 0 18 0 a9 9 0 1 0 -18 0",
+     "x": 140,
+     "y": 140,
+     "renk": "ink",
+     "dolgu": "ink",
+     "kal": 1,
+     "rot": 0
+    },
+    {
+     "id": "l1",
+     "t": "yazi",
+     "x": 330,
+     "y": 58,
+     "s": "alınan yol",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "v1",
+     "t": "yazi",
+     "x": 330,
+     "y": 88,
+     "s": "0 m",
+     "renk": "warn",
+     "fs": 22,
+     "kalin": true
+    },
+    {
+     "id": "l2",
+     "t": "yazi",
+     "x": 330,
+     "y": 136,
+     "s": "yer değiştirme",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "v2",
+     "t": "yazi",
+     "x": 330,
+     "y": 166,
+     "s": "0 m",
+     "renk": "def",
+     "fs": 22,
+     "kalin": true
+    },
+    {
+     "id": "tur",
+     "t": "yazi",
+     "x": 330,
+     "y": 224,
+     "s": "tur: 0",
+     "renk": "ink",
+     "fs": 15
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Bir tur <b>400 m</b>. Turuncu çizgi izlenen rota (<b>alınan yol</b>), mavi kesikli ok başlangıçtan koşucuya çizilen ok (<b>yer değiştirme</b>)."
+    },
+    {
+     "yazi": "Çeyrek tur: alınan yol <b>100 m</b>. Yer değiştirme oku kestirmeden gider, yalnız <b>≈ 90 m</b>. Rota eğri olduğu için ok, rotadan kısadır.",
+     "ms": 1300,
+     "d": {
+      "kos": {
+       "rot": 90
+      },
+      "iz": {
+       "d": "M140 235 A95 95 0 0 1 45 140"
+      },
+      "ok": {
+       "o": 1,
+       "x2": 53.5,
+       "y2": 148.5
+      },
+      "v1": {
+       "s": "100 m"
+      },
+      "v2": {
+       "s": "≈ 90 m"
+      },
+      "tur": {
+       "s": "tur: ¼"
+      }
+     }
+    },
+    {
+     "yazi": "Yarım tur: alınan yol <b>200 m</b>, yer değiştirme <b>≈ 127 m</b> (pistin çapı). Koşucu başlangıçtan en uzak noktada, ok en uzun hâlinde.",
+     "ms": 1300,
+     "d": {
+      "kos": {
+       "rot": 180
+      },
+      "iz": {
+       "d": "M140 235 A95 95 0 0 1 140 45"
+      },
+      "ok": {
+       "x2": 140,
+       "y2": 57
+      },
+      "v1": {
+       "s": "200 m"
+      },
+      "v2": {
+       "s": "≈ 127 m"
+      },
+      "tur": {
+       "s": "tur: ½"
+      }
+     }
+    },
+    {
+     "yazi": "Koşucu ilerledikçe alınan yol <b>hep artar</b> (300 m). Yer değiştirme ise <b>kısalmaya başladı</b> (≈ 90 m): koşucu başlangıca yaklaşıyor.",
+     "ms": 1300,
+     "d": {
+      "kos": {
+       "rot": 270
+      },
+      "iz": {
+       "d": "M140 235 A95 95 0 1 1 235 140"
+      },
+      "ok": {
+       "x2": 226.5,
+       "y2": 148.5
+      },
+      "v1": {
+       "s": "300 m"
+      },
+      "v2": {
+       "s": "≈ 90 m"
+      },
+      "tur": {
+       "s": "tur: ¾"
+      }
+     }
+    },
+    {
+     "yazi": "Tam tur: alınan yol <b>400 m</b>, yer değiştirme <b>sıfır</b>, çünkü son konum ilk konumla aynı. 10 tur atsa 4000 m yol alır, yer değiştirmesi yine sıfırdır.",
+     "ms": 1300,
+     "d": {
+      "kos": {
+       "rot": 360
+      },
+      "iz": {
+       "d": "M140 235 A95 95 0 1 1 140 45 A95 95 0 1 1 140 235"
+      },
+      "ok": {
+       "x2": 140,
+       "y2": 235,
+       "o": 0
+      },
+      "v1": {
+       "s": "400 m"
+      },
+      "v2": {
+       "s": "0 m",
+       "renk": "bad"
+      },
+      "tur": {
+       "s": "tur: 1"
+      }
+     }
+    },
+    {
+     "yazi": "Kural: <b>|yer değiştirme| ≤ alınan yol</b>. Alınan yol hiç azalmaz; yer değiştirme yalnız ilk ve son konuma bakar, rotanın nereden geçtiğini umursamaz."
+    }
+   ]
+  },
+  {
+   "bolum": "3.4",
+   "yer": "Gözle. Bir koşucu düz bir yolda",
+   "baslik": "Aynı koşu, iki farklı “ne kadar hızlı”?",
+   "vb": [
+    420,
+    250
+   ],
+   "katla": [
+    "Koşucunun bacakları"
+   ],
+   "nesne": [
+    {
+     "id": "ekx",
+     "t": "ok",
+     "x1": 20,
+     "y1": 150,
+     "x2": 405,
+     "y2": 150,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "t0",
+     "t": "cizgi",
+     "x1": 40.0,
+     "y1": 143,
+     "x2": 40.0,
+     "y2": 157,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "t100",
+     "t": "cizgi",
+     "x1": 125.0,
+     "y1": 143,
+     "x2": 125.0,
+     "y2": 157,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "t200",
+     "t": "cizgi",
+     "x1": 210.0,
+     "y1": 143,
+     "x2": 210.0,
+     "y2": 157,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "t300",
+     "t": "cizgi",
+     "x1": 295.0,
+     "y1": 143,
+     "x2": 295.0,
+     "y2": 157,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "t400",
+     "t": "cizgi",
+     "x1": 380.0,
+     "y1": 143,
+     "x2": 380.0,
+     "y2": 157,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "tl0",
+     "t": "yazi",
+     "x": 40.0,
+     "y": 176,
+     "s": "0",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "tl100",
+     "t": "yazi",
+     "x": 125.0,
+     "y": 176,
+     "s": "100",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "tl200",
+     "t": "yazi",
+     "x": 210.0,
+     "y": 176,
+     "s": "200",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "tl300",
+     "t": "yazi",
+     "x": 295.0,
+     "y": 176,
+     "s": "300",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "tl400",
+     "t": "yazi",
+     "x": 380.0,
+     "y": 176,
+     "s": "400",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "dog",
+     "t": "yazi",
+     "x": 412,
+     "y": 206,
+     "s": "doğu (+) →",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag"
+    },
+    {
+     "id": "g1",
+     "t": "ok",
+     "x1": 40,
+     "y1": 118,
+     "x2": 40,
+     "y2": 118,
+     "renk": "warn",
+     "kal": 4,
+     "o": 0
+    },
+    {
+     "id": "g2",
+     "t": "ok",
+     "x1": 380,
+     "y1": 102,
+     "x2": 380,
+     "y2": 102,
+     "renk": "warn",
+     "kal": 4,
+     "o": 0
+    },
+    {
+     "id": "dx",
+     "t": "ok",
+     "x1": 40,
+     "y1": 205,
+     "x2": 40,
+     "y2": 205,
+     "renk": "def",
+     "kal": 3,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "dxT",
+     "t": "yazi",
+     "x": 167,
+     "y": 232,
+     "s": "Δx = +300 m",
+     "renk": "def",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "kos",
+     "t": "daire",
+     "cx": 40,
+     "cy": 150,
+     "r": 9,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1
+    },
+    {
+     "id": "r1",
+     "t": "yazi",
+     "x": 20,
+     "y": 34,
+     "s": "alınan yol = 0 m",
+     "renk": "warn",
+     "fs": 16,
+     "hiza": "sol",
+     "kalin": true
+    },
+    {
+     "id": "r2",
+     "t": "yazi",
+     "x": 20,
+     "y": 64,
+     "s": "süre: 100 s",
+     "renk": "ink2",
+     "fs": 16,
+     "hiza": "sol"
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Koşucu 0 noktasından başlıyor. Önce <b>400 m doğuya</b> koşacak, sonra dönüp <b>100 m batıya</b>. Hepsi 100 s sürüyor."
+    },
+    {
+     "yazi": "İleri 400 m: koşucu doğuya gidiyor, alınan yol <b>400 m</b>.",
+     "ms": 1400,
+     "d": {
+      "kos": {
+       "cx": 380
+      },
+      "g1": {
+       "o": 1,
+       "x2": 380
+      },
+      "r1": {
+       "s": "alınan yol = 400 m"
+      }
+     }
+    },
+    {
+     "yazi": "Dönüp 100 m geri: bacaklar koşmaya devam etti, alınan yol büyümeye devam eder: <b>400 + 100 = 500 m</b>.",
+     "ms": 1000,
+     "d": {
+      "kos": {
+       "cx": 295
+      },
+      "g2": {
+       "o": 1,
+       "x2": 295
+      },
+      "r1": {
+       "s": "alınan yol = 500 m"
+      }
+     }
+    },
+    {
+     "yazi": "Yer değiştirme yalnız ilk ve son konuma bakar: <b>Δx = 300 − 0 = +300 m</b>. Geri dönülen 100 m, ileri gidilen 100 m'yi götürdü.",
+     "ms": 1000,
+     "d": {
+      "dx": {
+       "o": 1,
+       "x2": 295
+      },
+      "dxT": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Süreye bölünce iki cevap çıkar: <b>ortalama sürat 5 m/s</b> (yol / süre, yönsüz), <b>ortalama hız 3 m/s doğuya</b> (Δx / süre, yönlü).",
+     "d": {
+      "r1": {
+       "s": "sürat = 500 m / 100 s = 5 m/s"
+      },
+      "r2": {
+       "s": "hız = 300 m / 100 s = 3 m/s doğuya",
+       "renk": "def",
+       "kalin": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.4",
+   "yer": "Tuzak: ortalama sürat, süratlerin ortalaması değildir",
+   "baslik": "Ortalama sürat neden 45 değil de 40 km/sa?",
+   "vb": [
+    420,
+    275
+   ],
+   "nesne": [
+    {
+     "id": "ex",
+     "t": "ok",
+     "x1": 60,
+     "y1": 220,
+     "x2": 395,
+     "y2": 220,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "ey",
+     "t": "ok",
+     "x1": 60,
+     "y1": 220,
+     "x2": 60,
+     "y2": 40,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "eyT",
+     "t": "yazi",
+     "x": 70,
+     "y": 34,
+     "s": "sürat (km/sa)",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sol"
+    },
+    {
+     "id": "x0",
+     "t": "yazi",
+     "x": 60,
+     "y": 240,
+     "s": "0",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "x1",
+     "t": "yazi",
+     "x": 160,
+     "y": 240,
+     "s": "1",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "x2",
+     "t": "yazi",
+     "x": 260,
+     "y": 240,
+     "s": "2",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "x3",
+     "t": "yazi",
+     "x": 360,
+     "y": 240,
+     "s": "3",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "exT",
+     "t": "yazi",
+     "x": 210,
+     "y": 264,
+     "s": "zaman (dk)",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "b1",
+     "t": "kutu",
+     "x": 60,
+     "y": 145,
+     "w": 0,
+     "h": 75,
+     "renk": "warn",
+     "dolgu": "warn2",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "b1a",
+     "t": "yazi",
+     "x": 160,
+     "y": 137,
+     "s": "30 km/sa",
+     "renk": "warn",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "b1b",
+     "t": "yazi",
+     "x": 160,
+     "y": 180,
+     "s": "1 km",
+     "renk": "ink",
+     "fs": 14,
+     "o": 0
+    },
+    {
+     "id": "b1c",
+     "t": "yazi",
+     "x": 160,
+     "y": 202,
+     "s": "2 dk",
+     "renk": "ink",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "b2",
+     "t": "kutu",
+     "x": 260,
+     "y": 70,
+     "w": 0,
+     "h": 150,
+     "renk": "def",
+     "dolgu": "def2",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "b2a",
+     "t": "yazi",
+     "x": 310,
+     "y": 62,
+     "s": "60 km/sa",
+     "renk": "def",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "b2b",
+     "t": "yazi",
+     "x": 310,
+     "y": 150,
+     "s": "1 km",
+     "renk": "ink",
+     "fs": 14,
+     "o": 0
+    },
+    {
+     "id": "b2c",
+     "t": "yazi",
+     "x": 310,
+     "y": 172,
+     "s": "1 dk",
+     "renk": "ink",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "m45",
+     "t": "cizgi",
+     "x1": 60,
+     "y1": 107.5,
+     "x2": 360,
+     "y2": 107.5,
+     "renk": "bad",
+     "kal": 2.5,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "m45T",
+     "t": "yazi",
+     "x": 366,
+     "y": 104,
+     "s": "45 ✘",
+     "renk": "bad",
+     "fs": 15,
+     "hiza": "sol",
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "m40",
+     "t": "cizgi",
+     "x1": 60,
+     "y1": 120,
+     "x2": 360,
+     "y2": 120,
+     "renk": "ok",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "m40T",
+     "t": "yazi",
+     "x": 366,
+     "y": 136,
+     "s": "40 ✔",
+     "renk": "ok",
+     "fs": 15,
+     "hiza": "sol",
+     "kalin": true,
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Sürücü ilk 1 km'yi <b>30 km/sa</b>, sonraki 1 km'yi <b>60 km/sa</b> ile gidiyor. Yatay eksen zaman: her bölüm ne kadar sürüyor?"
+    },
+    {
+     "yazi": "İlk 1 km, 30 km/sa ile <b>2 dk</b> sürer (1/30 sa). Yavaş giden, aynı yolda uzun kalır.",
+     "ms": 1200,
+     "d": {
+      "b1": {
+       "o": 1,
+       "w": 200
+      },
+      "b1a": {
+       "o": 1
+      },
+      "b1b": {
+       "o": 1
+      },
+      "b1c": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Sonraki 1 km, 60 km/sa ile yalnız <b>1 dk</b> sürer. Yol aynı, süre yarı yarıya.",
+     "ms": 1000,
+     "d": {
+      "b2": {
+       "o": 1,
+       "w": 100
+      },
+      "b2a": {
+       "o": 1
+      },
+      "b2b": {
+       "o": 1
+      },
+      "b2c": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "(30 + 60) / 2 = 45 km/sa doğru mu? Bu hesap iki bölüme <b>eşit süre</b> vermiş gibi davranır. Oysa sürücü 30 km/sa ile <b>iki kat uzun</b> kaldı.",
+     "ms": 900,
+     "d": {
+      "m45": {
+       "o": 1
+      },
+      "m45T": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Doğrusu: toplam yol / toplam süre = <b>2&nbsp;km / 3&nbsp;dk = 40&nbsp;km/sa</b>. Ortalama, uzun süre kalınan yavaş sürate daha yakındır.",
+     "ms": 900,
+     "d": {
+      "m45": {
+       "o": 0.35
+      },
+      "m45T": {
+       "o": 0.5
+      },
+      "m40": {
+       "o": 1
+      },
+      "m40T": {
+       "o": 1
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.5",
+   "yer": "Gözle. Üç ölçüm aracı düşün",
+   "baslik": "Süreyi kısalttıkça ortalama sürat neye yaklaşır?",
+   "vb": [
+    420,
+    265
+   ],
+   "nesne": [
+    {
+     "id": "yolk",
+     "t": "kutu",
+     "x": 10,
+     "y": 105,
+     "w": 400,
+     "h": 56,
+     "rx": 6,
+     "renk": "line",
+     "dolgu": "bg",
+     "kal": 2
+    },
+    {
+     "id": "orta",
+     "t": "cizgi",
+     "x1": 20,
+     "y1": 133,
+     "x2": 400,
+     "y2": 133,
+     "renk": "line",
+     "kal": 2,
+     "kesik": true
+    },
+    {
+     "id": "p",
+     "t": "cizgi",
+     "x1": 64,
+     "y1": 98,
+     "x2": 64,
+     "y2": 168,
+     "renk": "ink",
+     "kal": 3
+    },
+    {
+     "id": "pT",
+     "t": "yazi",
+     "x": 64,
+     "y": 90,
+     "s": "P",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "q",
+     "t": "cizgi",
+     "x1": 344,
+     "y1": 98,
+     "x2": 344,
+     "y2": 168,
+     "renk": "warn",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "hay",
+     "t": "kutu",
+     "x": 310,
+     "y": 122,
+     "w": 34,
+     "h": 22,
+     "rx": 6,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "arac",
+     "t": "kutu",
+     "x": 30,
+     "y": 122,
+     "w": 34,
+     "h": 22,
+     "rx": 6,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 2,
+     "bilgi": "Araç düz yolda doğuya gidiyor ve hızlanıyor: sürati her an biraz artıyor."
+    },
+    {
+     "id": "yon",
+     "t": "yazi",
+     "x": 405,
+     "y": 90,
+     "s": "hızlanıyor →",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag"
+    },
+    {
+     "id": "br",
+     "t": "cizgi",
+     "x1": 64,
+     "y1": 184,
+     "x2": 64,
+     "y2": 184,
+     "renk": "warn",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "brT",
+     "t": "yazi",
+     "x": 204,
+     "y": 206,
+     "s": "56 m",
+     "renk": "warn",
+     "fs": 14,
+     "o": 0
+    },
+    {
+     "id": "r1",
+     "t": "yazi",
+     "x": 20,
+     "y": 34,
+     "s": "Δt = 4 s",
+     "renk": "ink",
+     "fs": 16,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "r2",
+     "t": "yazi",
+     "x": 170,
+     "y": 34,
+     "s": "Δx = 56 m",
+     "renk": "ink",
+     "fs": 16,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "r3",
+     "t": "yazi",
+     "x": 20,
+     "y": 66,
+     "s": "P anındaki sürat = ?",
+     "renk": "warn",
+     "fs": 17,
+     "hiza": "sol",
+     "kalin": true
+    },
+    {
+     "id": "seq",
+     "t": "yazi",
+     "x": 210,
+     "y": 240,
+     "s": "14",
+     "renk": "ink2",
+     "fs": 16,
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Araç hızlanıyor. <b>P çizgisinden geçtiği andaki</b> sürati arıyoruz. Tek bir anda yol alınmaz; P'den sonraki kısa bir sürenin ortalama süratini hesaplayalım."
+    },
+    {
+     "yazi": "Δt = 4 s: araç P'den sonra 56 m gidiyor. Ortalama sürat 56 / 4 = <b>14 m/s</b>. Ama bu sürede araç hızlandı; 14, P'deki sürat değil.",
+     "ms": 1000,
+     "d": {
+      "q": {
+       "o": 1,
+       "x1": 344,
+       "x2": 344
+      },
+      "hay": {
+       "o": 0.35,
+       "x": 310
+      },
+      "br": {
+       "o": 1,
+       "x2": 344
+      },
+      "brT": {
+       "o": 1,
+       "x": 204.0,
+       "s": "56 m"
+      },
+      "r1": {
+       "o": 1,
+       "s": "Δt = 4 s"
+      },
+      "r2": {
+       "o": 1,
+       "s": "Δx = 56 m"
+      },
+      "r3": {
+       "s": "ort. sürat = 14 m/s"
+      },
+      "seq": {
+       "s": "sonuçlar: 14",
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Süreyi kısalt: Δt = 2 s'de 24 m, ortalama <b>12 m/s</b>. Araç, süratini değiştirmeye daha az zaman buldu.",
+     "ms": 1100,
+     "d": {
+      "q": {
+       "o": 1,
+       "x1": 184,
+       "x2": 184
+      },
+      "hay": {
+       "o": 0.35,
+       "x": 150
+      },
+      "br": {
+       "o": 1,
+       "x2": 184
+      },
+      "brT": {
+       "o": 1,
+       "x": 124.0,
+       "s": "24 m"
+      },
+      "r1": {
+       "o": 1,
+       "s": "Δt = 2 s"
+      },
+      "r2": {
+       "o": 1,
+       "s": "Δx = 24 m"
+      },
+      "r3": {
+       "s": "ort. sürat = 12 m/s"
+      },
+      "seq": {
+       "s": "sonuçlar: 14 → 12",
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Δt = 1 s'de 11 m, ortalama <b>11 m/s</b>. Süre kısaldıkça sonuç daha az değişiyor.",
+     "ms": 1100,
+     "d": {
+      "q": {
+       "o": 1,
+       "x1": 119,
+       "x2": 119
+      },
+      "hay": {
+       "o": 0.35,
+       "x": 85
+      },
+      "br": {
+       "o": 1,
+       "x2": 119
+      },
+      "brT": {
+       "o": 1,
+       "x": 91.5,
+       "s": "11 m"
+      },
+      "r1": {
+       "o": 1,
+       "s": "Δt = 1 s"
+      },
+      "r2": {
+       "o": 1,
+       "s": "Δx = 11 m"
+      },
+      "r3": {
+       "s": "ort. sürat = 11 m/s"
+      },
+      "seq": {
+       "s": "sonuçlar: 14 → 12 → 11",
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Δt = 0,1 s'de 1,01 m, ortalama <b>10,1 m/s</b>. Sonuçlar bir değere yaklaşıyor: 10 m/s.",
+     "ms": 1100,
+     "d": {
+      "q": {
+       "o": 1,
+       "x1": 69,
+       "x2": 69
+      },
+      "hay": {
+       "o": 0.35,
+       "x": 35
+      },
+      "br": {
+       "o": 1,
+       "x2": 69
+      },
+      "brT": {
+       "o": 1,
+       "x": 66.5,
+       "s": "1,01 m"
+      },
+      "r1": {
+       "o": 1,
+       "s": "Δt = 0,1 s"
+      },
+      "r2": {
+       "o": 1,
+       "s": "Δx = 1,01 m"
+      },
+      "r3": {
+       "s": "ort. sürat = 10,1 m/s"
+      },
+      "seq": {
+       "s": "sonuçlar: 14 → 12 → 11 → 10,1",
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Bu değer aracın P anındaki <b>anlık sürati</b>: 10 m/s. Göstergenin ve radarın ölçtüğü budur. Yönünü de eklersen (10 m/s doğuya) <b>anlık hız</b> olur.",
+     "ms": 800,
+     "d": {
+      "r3": {
+       "s": "anlık sürat = 10 m/s",
+       "renk": "ok"
+      },
+      "seq": {
+       "s": "sonuçlar: 14 → 12 → 11 → 10,1 → 10",
+       "renk": "ok",
+       "kalin": true
+      },
+      "r1": {
+       "s": "Δt çok küçük"
+      },
+      "r2": {
+       "o": 0
+      },
+      "brT": {
+       "o": 0
+      },
+      "br": {
+       "o": 0
+      },
+      "q": {
+       "o": 0
+      },
+      "hay": {
+       "o": 0
+      }
+     }
+    }
+   ]
+  }
+ ]
 }
