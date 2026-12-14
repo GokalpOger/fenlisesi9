@@ -110,7 +110,7 @@ SEC=r'''
     <li>ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ (H3). ℚ ⊄ ℤ: 1/2 ∈ ℚ ama 1/2 ∉ ℤ.</li>
     <li>[0, 2] ⊂ [−1, 3) ve (−1, 3) ⊂ [−1, 3]. Ama [−1, 3] ⊄ (−1, 3): −1 soldakinde var, sağdakinde yok.</li>
   </ul>
-  <p>Boş kümenin her kümenin alt kümesi olması garip görünebilir. A ⊄ ∅ demek için ∅'de olup A'da olmayan bir eleman göstermek gerekirdi; ∅'nin hiç elemanı yok, böyle bir eleman bulunamaz.</p>
+  <p>Boş kümenin her kümenin alt kümesi olması garip görünebilir. ∅ ⊄ A demek için ∅'de olup A'da olmayan bir eleman göstermek gerekirdi; ∅'nin hiç elemanı yok, böyle bir eleman bulunamaz.</p>
   <div class="box warn"><div class="t">Tuzak: ∈ ile ⊂ karışması</div>∈ bir elemanı kümeye, ⊂ bir kümeyi kümeye bağlar. 2 ∈ {1, 2, 3} doğru; {2} ⊂ {1, 2, 3} doğru. Ama "2 ⊂ {1, 2, 3}" anlamsızdır (2 bir küme değil) ve {2} ∈ {1, 2, 3} yanlıştır ({1, 2, 3}'ün elemanları sayılardır, kümeler değil).</div>
   <div class="box warn"><div class="t">Fen lisesi derinliği (program dışı)</div>{a, b, c} kümesinin alt kümelerini sayalım: ∅, {a}, {b}, {c}, {a, b}, {a, c}, {b, c}, {a, b, c}. Sekiz tane. Bir alt küme kurarken her eleman için iki seçenek var: "al" ya da "alma". Üç eleman için 2 · 2 · 2 = 8 seçenek. Genel olarak n elemanlı bir kümenin 2<sup>n</sup> alt kümesi vardır. Bu formül 9. sınıf programında yer almıyor; testte sorulmaz.</div>
 
