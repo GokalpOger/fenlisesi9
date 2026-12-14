@@ -2618,12 +2618,15 @@
      "ms": 800,
      "d": {
       "lB": {
-       "s": "Beroe: o da yabancı",
+       "s": "Beroe da yabancı",
        "renk": "warn",
-       "x": 338.2
+       "x": 346.3
       },
       "cB": {
        "renk": "warn"
+      },
+      "vB": {
+       "o": 0
       }
      }
     }
