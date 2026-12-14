@@ -126,5 +126,2150 @@
   "fen lisesi",
   "açık uçlu",
   "açık uçlu"
+ ],
+ "gorsel": [
+  {
+   "bolum": "3.1",
+   "yer": "Bilimsel yanıltma",
+   "baslik": "Veriyle oynamak sonucu nasıl değiştirir?",
+   "vb": [
+    420,
+    305
+   ],
+   "nesne": [
+    {
+     "id": "ax",
+     "t": "cizgi",
+     "x1": 50,
+     "y1": 212,
+     "x2": 395,
+     "y2": 212,
+     "renk": "line",
+     "kal": 2
+    },
+    {
+     "id": "ay",
+     "t": "cizgi",
+     "x1": 50,
+     "y1": 30,
+     "x2": 50,
+     "y2": 212,
+     "renk": "line",
+     "kal": 2
+    },
+    {
+     "id": "axT",
+     "t": "yazi",
+     "x": 395,
+     "y": 234,
+     "s": "doz →",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag"
+    },
+    {
+     "id": "ayT",
+     "t": "yazi",
+     "x": 58,
+     "y": 38,
+     "s": "etki",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sol"
+    },
+    {
+     "id": "tr",
+     "t": "cizgi",
+     "x1": 70,
+     "y1": 145,
+     "x2": 375,
+     "y2": 130,
+     "renk": "ink2",
+     "kal": 2.5,
+     "kesik": true,
+     "bilgi": "Eğilim çizgisi: ölçümlerin genel yönünü gösterir. Dikse doz arttıkça etki de artıyor demektir."
+    },
+    {
+     "id": "p0",
+     "t": "daire",
+     "cx": 85,
+     "cy": 170,
+     "r": 7,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1.5
+    },
+    {
+     "id": "p1",
+     "t": "daire",
+     "cx": 130,
+     "cy": 105,
+     "r": 7,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1.5
+    },
+    {
+     "id": "p2",
+     "t": "daire",
+     "cx": 175,
+     "cy": 150,
+     "r": 7,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1.5
+    },
+    {
+     "id": "p3",
+     "t": "daire",
+     "cx": 220,
+     "cy": 180,
+     "r": 7,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1.5
+    },
+    {
+     "id": "p4",
+     "t": "daire",
+     "cx": 265,
+     "cy": 115,
+     "r": 7,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1.5
+    },
+    {
+     "id": "p5",
+     "t": "daire",
+     "cx": 310,
+     "cy": 90,
+     "r": 7,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1.5
+    },
+    {
+     "id": "p6",
+     "t": "daire",
+     "cx": 355,
+     "cy": 165,
+     "r": 7,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1.5
+    },
+    {
+     "id": "f0",
+     "t": "daire",
+     "cx": 130,
+     "cy": 160,
+     "r": 7,
+     "renk": "bad",
+     "dolgu": "yok",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "f1",
+     "t": "daire",
+     "cx": 220,
+     "cy": 126,
+     "r": 7,
+     "renk": "bad",
+     "dolgu": "yok",
+     "kal": 2.5,
+     "o": 0,
+     "bilgi": "Uydurulmuş ölçüm: böyle bir deney hiç yapılmadı, nokta grafiğe elle eklendi."
+    },
+    {
+     "id": "f2",
+     "t": "daire",
+     "cx": 355,
+     "cy": 82,
+     "r": 7,
+     "renk": "bad",
+     "dolgu": "yok",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "st",
+     "t": "kutu",
+     "x": 72,
+     "y": 36,
+     "w": 200,
+     "h": 48,
+     "rx": 6,
+     "renk": "bad",
+     "dolgu": "paper",
+     "kal": 3.5,
+     "rot": -6,
+     "o": 0
+    },
+    {
+     "id": "stT",
+     "t": "yazi",
+     "x": 172,
+     "y": 68,
+     "s": "GERİ ÇEKİLDİ",
+     "renk": "bad",
+     "fs": 22,
+     "kalin": true,
+     "rot": -6,
+     "o": 0
+    },
+    {
+     "id": "h1",
+     "t": "yazi",
+     "x": 220,
+     "y": 266,
+     "s": "Gerçek ölçümler",
+     "renk": "ink",
+     "fs": 17,
+     "kalin": true
+    },
+    {
+     "id": "h2",
+     "t": "yazi",
+     "x": 220,
+     "y": 290,
+     "s": "eğilim düz: etki belirsiz",
+     "renk": "ink2",
+     "fs": 14
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Bir deneyde yedi ölçüm yapıldı. Noktalar dağınık, eğilim çizgisi neredeyse düz: dozun etkisi <b>belirsiz</b>. Dürüst rapor bunu olduğu gibi yazar."
+    },
+    {
+     "yazi": "<b>Çarpıtma:</b> beklentiye uymayan üç ölçüm sessizce atılır. Kalan noktalarla çizgi dikleşir, sonuç \"güçlü etki\" gibi görünür. Veri gerçek, ama seçilerek <b>yanıltıcı</b> hâle geldi.",
+     "ms": 1300,
+     "d": {
+      "p1": {
+       "renk": "bad",
+       "dolgu": "yok",
+       "kesik": true,
+       "o": 0.45
+      },
+      "p3": {
+       "renk": "bad",
+       "dolgu": "yok",
+       "kesik": true,
+       "o": 0.45
+      },
+      "p6": {
+       "renk": "bad",
+       "dolgu": "yok",
+       "kesik": true,
+       "o": 0.45
+      },
+      "tr": {
+       "x1": 70,
+       "y1": 180,
+       "x2": 375,
+       "y2": 73,
+       "renk": "bad"
+      },
+      "h1": {
+       "s": "Çarpıtma: 3 ölçüm atıldı",
+       "renk": "bad"
+      },
+      "h2": {
+       "s": "çizgi dikleşti: \"güçlü etki\""
+      }
+     }
+    },
+    {
+     "yazi": "<b>Uydurma:</b> hiç yapılmamış ölçümler çizginin üstüne eklenir; grafik daha \"ikna edici\" görünür. Bu grafiği kaynak göstermeden kendi işi gibi sunan biri de <b>intihal</b> yapmış olur.",
+     "ms": 1100,
+     "d": {
+      "f0": {
+       "o": 1
+      },
+      "f1": {
+       "o": 1
+      },
+      "f2": {
+       "o": 1
+      },
+      "h1": {
+       "s": "Uydurma: 3 sahte ölçüm"
+      },
+      "h2": {
+       "s": "hiç yapılmamış deneyler"
+      }
+     }
+    },
+    {
+     "yazi": "Yanıltma anlaşılınca dergi makaleyi <b>geri çeker</b>. Makale silinmez; \"geri çekildi\" bildirimiyle kalır ki okur uyarılsın. Kural: veri, işine gelsin gelmesin <b>olduğu gibi</b> raporlanır.",
+     "ms": 900,
+     "d": {
+      "st": {
+       "o": 1
+      },
+      "stT": {
+       "o": 1
+      },
+      "h1": {
+       "s": "Makale geri çekilir"
+      },
+      "h2": {
+       "s": "silinmez, uyarıyla kalır"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.3",
+   "yer": "1951'de ABD'nin",
+   "baslik": "Bir doku örneği nasıl dünyaya yayıldı?",
+   "vb": [
+    420,
+    290
+   ],
+   "nesne": [
+    {
+     "id": "hh",
+     "t": "daire",
+     "cx": 45,
+     "cy": 70,
+     "r": 12,
+     "renk": "ink2",
+     "dolgu": "ink2",
+     "kal": 1
+    },
+    {
+     "id": "hb",
+     "t": "yol",
+     "d": "M25 110 Q25 86 45 86 Q65 86 65 110 Z",
+     "renk": "ink2",
+     "dolgu": "ink2",
+     "kal": 1
+    },
+    {
+     "id": "hT",
+     "t": "yazi",
+     "x": 45,
+     "y": 132,
+     "s": "hasta",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "a1",
+     "t": "ok",
+     "x1": 72,
+     "y1": 96,
+     "x2": 146,
+     "y2": 96,
+     "renk": "navy",
+     "kal": 2.5
+    },
+    {
+     "id": "a1T",
+     "t": "yazi",
+     "x": 109,
+     "y": 82,
+     "s": "doku",
+     "renk": "navy",
+     "fs": 13
+    },
+    {
+     "id": "on",
+     "t": "yazi",
+     "x": 109,
+     "y": 118,
+     "s": "onam yok",
+     "renk": "bad",
+     "fs": 13,
+     "kalin": true,
+     "bilgi": "Onam: Doku, hastanın bilgisi ve onamı olmadan araştırmaya verildi. 1951'de bu yasal bir zorunluluk değildi."
+    },
+    {
+     "id": "dish",
+     "t": "elips",
+     "cx": 205,
+     "cy": 96,
+     "rx": 52,
+     "ry": 30,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "heT",
+     "t": "yazi",
+     "x": 205,
+     "y": 54,
+     "s": "HeLa",
+     "renk": "navy",
+     "fs": 17,
+     "kalin": true,
+     "bilgi": "HeLa: laboratuvarda sürekli bölünerek çoğalan ilk insan hücre hattı. Adı, hastanın adının ve soyadının ilk iki harfinden gelir."
+    },
+    {
+     "id": "c0",
+     "t": "daire",
+     "cx": 205,
+     "cy": 96,
+     "r": 8,
+     "renk": "koyu",
+     "dolgu": "gold2",
+     "kal": 1.5,
+     "o": 1
+    },
+    {
+     "id": "c1",
+     "t": "daire",
+     "cx": 205,
+     "cy": 96,
+     "r": 8,
+     "renk": "koyu",
+     "dolgu": "gold2",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "c2",
+     "t": "daire",
+     "cx": 205,
+     "cy": 96,
+     "r": 8,
+     "renk": "koyu",
+     "dolgu": "gold2",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "c3",
+     "t": "daire",
+     "cx": 205,
+     "cy": 96,
+     "r": 8,
+     "renk": "koyu",
+     "dolgu": "gold2",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "c4",
+     "t": "daire",
+     "cx": 205,
+     "cy": 96,
+     "r": 8,
+     "renk": "koyu",
+     "dolgu": "gold2",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "c5",
+     "t": "daire",
+     "cx": 205,
+     "cy": 96,
+     "r": 8,
+     "renk": "koyu",
+     "dolgu": "gold2",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "c6",
+     "t": "daire",
+     "cx": 205,
+     "cy": 96,
+     "r": 8,
+     "renk": "koyu",
+     "dolgu": "gold2",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "c7",
+     "t": "daire",
+     "cx": 205,
+     "cy": 96,
+     "r": 8,
+     "renk": "koyu",
+     "dolgu": "gold2",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "l0",
+     "t": "kutu",
+     "x": 310,
+     "y": 38,
+     "w": 96,
+     "h": 34,
+     "rx": 6,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "l0T",
+     "t": "yazi",
+     "x": 358,
+     "y": 60,
+     "s": "aşı",
+     "renk": "navy",
+     "fs": 14,
+     "o": 0
+    },
+    {
+     "id": "la0",
+     "t": "ok",
+     "x1": 258,
+     "y1": 96,
+     "x2": 304,
+     "y2": 55,
+     "renk": "navy",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "l1",
+     "t": "kutu",
+     "x": 310,
+     "y": 88,
+     "w": 96,
+     "h": 34,
+     "rx": 6,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "l1T",
+     "t": "yazi",
+     "x": 358,
+     "y": 110,
+     "s": "kanser",
+     "renk": "navy",
+     "fs": 14,
+     "o": 0
+    },
+    {
+     "id": "la1",
+     "t": "ok",
+     "x1": 258,
+     "y1": 96,
+     "x2": 304,
+     "y2": 105,
+     "renk": "navy",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "l2",
+     "t": "kutu",
+     "x": 310,
+     "y": 138,
+     "w": 96,
+     "h": 34,
+     "rx": 6,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "l2T",
+     "t": "yazi",
+     "x": 358,
+     "y": 160,
+     "s": "genetik",
+     "renk": "navy",
+     "fs": 14,
+     "o": 0
+    },
+    {
+     "id": "la2",
+     "t": "ok",
+     "x1": 258,
+     "y1": 96,
+     "x2": 304,
+     "y2": 155,
+     "renk": "navy",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "fh",
+     "t": "daire",
+     "cx": 45,
+     "cy": 212,
+     "r": 11,
+     "renk": "ink2",
+     "dolgu": "ink2",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "fb",
+     "t": "yol",
+     "d": "M27 250 Q27 228 45 228 Q63 228 63 250 Z",
+     "renk": "ink2",
+     "dolgu": "ink2",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "fT",
+     "t": "yazi",
+     "x": 45,
+     "y": 272,
+     "s": "aile",
+     "renk": "ink2",
+     "fs": 13,
+     "o": 0
+    },
+    {
+     "id": "fa",
+     "t": "ok",
+     "x1": 168,
+     "y1": 122,
+     "x2": 72,
+     "y2": 215,
+     "renk": "bad",
+     "kal": 2,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "faT",
+     "t": "yazi",
+     "x": 154,
+     "y": 198,
+     "s": "1970'ler",
+     "renk": "bad",
+     "fs": 13,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "ga",
+     "t": "ok",
+     "x1": 205,
+     "y1": 128,
+     "x2": 205,
+     "y2": 204,
+     "renk": "navy",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "gaT",
+     "t": "yazi",
+     "x": 214,
+     "y": 170,
+     "s": "2013: genom",
+     "renk": "navy",
+     "fs": 13,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "k",
+     "t": "kutu",
+     "x": 135,
+     "y": 208,
+     "w": 140,
+     "h": 50,
+     "rx": 8,
+     "renk": "ok",
+     "dolgu": "paper",
+     "kal": 2.5,
+     "o": 0,
+     "bilgi": "2013 anlaşması: HeLa genom verisine erişim başvuruyla ve aileden temsilcilerin de yer aldığı bir kurulun değerlendirmesiyle sağlanır."
+    },
+    {
+     "id": "kT1",
+     "t": "yazi",
+     "x": 205,
+     "y": 229,
+     "s": "kurul",
+     "renk": "ok",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "kT2",
+     "t": "yazi",
+     "x": 205,
+     "y": 249,
+     "s": "aile + NIH",
+     "renk": "ink",
+     "fs": 13,
+     "o": 0
+    },
+    {
+     "id": "ka",
+     "t": "ok",
+     "x1": 279,
+     "y1": 226,
+     "x2": 352,
+     "y2": 178,
+     "renk": "ok",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "kaT",
+     "t": "yazi",
+     "x": 352,
+     "y": 226,
+     "s": "başvuruyla",
+     "renk": "ok",
+     "fs": 13,
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "1951: kanser tedavisi sırasında tümörden doku örneği alındı ve hastanın <b>bilgisi ve onamı olmadan</b> hastanedeki araştırmacılara verildi."
+    },
+    {
+     "yazi": "Hücreler laboratuvarda durmadan bölünerek çoğaldı: sürekli çoğalan <b>ilk insan hücre hattı</b>, HeLa. Hasta ise aynı yıl hayatını kaybetti.",
+     "ms": 1300,
+     "d": {
+      "c0": {
+       "cx": 176,
+       "cy": 84,
+       "o": 1
+      },
+      "c1": {
+       "cx": 196,
+       "cy": 84,
+       "o": 1
+      },
+      "c2": {
+       "cx": 216,
+       "cy": 84,
+       "o": 1
+      },
+      "c3": {
+       "cx": 236,
+       "cy": 84,
+       "o": 1
+      },
+      "c4": {
+       "cx": 176,
+       "cy": 108,
+       "o": 1
+      },
+      "c5": {
+       "cx": 196,
+       "cy": 108,
+       "o": 1
+      },
+      "c6": {
+       "cx": 216,
+       "cy": 108,
+       "o": 1
+      },
+      "c7": {
+       "cx": 236,
+       "cy": 108,
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Hücreler dünyanın dört bir yanındaki laboratuvarlara dağıtıldı: çocuk felci aşısının denenmesi, kanser, virüs ve genetik araştırmaları. <b>Büyük bilimsel yarar.</b>",
+     "ms": 1000,
+     "d": {
+      "l0": {
+       "o": 1
+      },
+      "l0T": {
+       "o": 1
+      },
+      "la0": {
+       "o": 1
+      },
+      "l1": {
+       "o": 1
+      },
+      "l1T": {
+       "o": 1
+      },
+      "la1": {
+       "o": 1
+      },
+      "l2": {
+       "o": 1
+      },
+      "l2T": {
+       "o": 1
+      },
+      "la2": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Aile, hücrelerin varlığını ancak <b>1970'lerde</b> öğrendi. Hastanın adı ve tıbbi bilgileri kamuya yayılmıştı; hücreler ticari olarak da satılmış, aile pay almamıştı.",
+     "ms": 1000,
+     "d": {
+      "fh": {
+       "o": 1
+      },
+      "fb": {
+       "o": 1
+      },
+      "fT": {
+       "o": 1
+      },
+      "fa": {
+       "o": 1
+      },
+      "faT": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "2013: genom dizisi yayımlandı; veri yaşayan aile üyeleri hakkında da ipucu verebilirdi. Anlaşmayla erişim <b>başvuruyla</b> ve aileden temsilcilerin de yer aldığı bir <b>kurulun</b> kararıyla sağlandı.",
+     "ms": 1000,
+     "d": {
+      "ga": {
+       "o": 1
+      },
+      "gaT": {
+       "o": 1
+      },
+      "k": {
+       "o": 1
+      },
+      "kT1": {
+       "o": 1
+      },
+      "kT2": {
+       "o": 1
+      },
+      "ka": {
+       "o": 1
+      },
+      "kaT": {
+       "o": 1
+      },
+      "la0": {
+       "o": 0.35
+      },
+      "la1": {
+       "o": 0.35
+      },
+      "la2": {
+       "o": 0.35
+      },
+      "fa": {
+       "o": 0.35
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.3",
+   "yer": "Bilimsel yarar",
+   "baslik": "Büyük yarar, onamın yerine geçer mi?",
+   "vb": [
+    420,
+    280
+   ],
+   "nesne": [
+    {
+     "id": "post",
+     "t": "cizgi",
+     "x1": 210,
+     "y1": 70,
+     "x2": 210,
+     "y2": 215,
+     "renk": "ink2",
+     "kal": 4
+    },
+    {
+     "id": "base",
+     "t": "kutu",
+     "x": 165,
+     "y": 213,
+     "w": 90,
+     "h": 10,
+     "rx": 4,
+     "renk": "ink2",
+     "dolgu": "ink2",
+     "kal": 1
+    },
+    {
+     "id": "beam",
+     "t": "cizgi",
+     "x1": 100,
+     "y1": 70,
+     "x2": 320,
+     "y2": 70,
+     "renk": "ink2",
+     "kal": 5,
+     "rot": 0
+    },
+    {
+     "id": "sL1",
+     "t": "cizgi",
+     "x1": 100,
+     "y1": 70,
+     "x2": 60,
+     "y2": 150,
+     "renk": "line",
+     "kal": 1.5
+    },
+    {
+     "id": "sL2",
+     "t": "cizgi",
+     "x1": 100,
+     "y1": 70,
+     "x2": 140,
+     "y2": 150,
+     "renk": "line",
+     "kal": 1.5
+    },
+    {
+     "id": "sR1",
+     "t": "cizgi",
+     "x1": 320,
+     "y1": 70,
+     "x2": 280,
+     "y2": 150,
+     "renk": "line",
+     "kal": 1.5
+    },
+    {
+     "id": "sR2",
+     "t": "cizgi",
+     "x1": 320,
+     "y1": 70,
+     "x2": 360,
+     "y2": 150,
+     "renk": "line",
+     "kal": 1.5
+    },
+    {
+     "id": "pL",
+     "t": "kutu",
+     "x": 50,
+     "y": 150,
+     "w": 100,
+     "h": 8,
+     "rx": 4,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 1
+    },
+    {
+     "id": "pR",
+     "t": "kutu",
+     "x": 270,
+     "y": 150,
+     "w": 100,
+     "h": 8,
+     "rx": 4,
+     "renk": "bad",
+     "dolgu": "bad",
+     "kal": 1
+    },
+    {
+     "id": "pLT",
+     "t": "yazi",
+     "x": 100,
+     "y": 182,
+     "s": "yarar",
+     "renk": "ok",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "pRT",
+     "t": "yazi",
+     "x": 320,
+     "y": 182,
+     "s": "onam",
+     "renk": "bad",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "w1",
+     "t": "kutu",
+     "x": 56,
+     "y": 124,
+     "w": 40,
+     "h": 24,
+     "rx": 4,
+     "renk": "ok",
+     "dolgu": "paper",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "w1T",
+     "t": "yazi",
+     "x": 76,
+     "y": 141,
+     "s": "aşı",
+     "renk": "ok",
+     "fs": 13,
+     "o": 0
+    },
+    {
+     "id": "w2",
+     "t": "kutu",
+     "x": 100,
+     "y": 124,
+     "w": 46,
+     "h": 24,
+     "rx": 4,
+     "renk": "ok",
+     "dolgu": "paper",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "w2T",
+     "t": "yazi",
+     "x": 123,
+     "y": 141,
+     "s": "virüs",
+     "renk": "ok",
+     "fs": 13,
+     "o": 0
+    },
+    {
+     "id": "w3",
+     "t": "kutu",
+     "x": 66,
+     "y": 98,
+     "w": 68,
+     "h": 24,
+     "rx": 4,
+     "renk": "ok",
+     "dolgu": "paper",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "w3T",
+     "t": "yazi",
+     "x": 100,
+     "y": 115,
+     "s": "kanser",
+     "renk": "ok",
+     "fs": 13,
+     "o": 0
+    },
+    {
+     "id": "x1",
+     "t": "cizgi",
+     "x1": 60,
+     "y1": 40,
+     "x2": 360,
+     "y2": 230,
+     "renk": "bad",
+     "kal": 6,
+     "o": 0
+    },
+    {
+     "id": "x2",
+     "t": "cizgi",
+     "x1": 360,
+     "y1": 40,
+     "x2": 60,
+     "y2": 230,
+     "renk": "bad",
+     "kal": 6,
+     "o": 0
+    },
+    {
+     "id": "cap",
+     "t": "yazi",
+     "x": 210,
+     "y": 262,
+     "s": "\"Yarar büyük, sorun yok\" mu?",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "cA",
+     "t": "kutu",
+     "x": 18,
+     "y": 20,
+     "w": 180,
+     "h": 210,
+     "rx": 10,
+     "renk": "ok",
+     "dolgu": "paper",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "cAh",
+     "t": "yazi",
+     "x": 108,
+     "y": 50,
+     "s": "Yarar",
+     "renk": "ok",
+     "fs": 18,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "a1",
+     "t": "yazi",
+     "x": 34,
+     "y": 88,
+     "s": "✓ çocuk felci aşısı",
+     "renk": "ink",
+     "fs": 14,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "a2",
+     "t": "yazi",
+     "x": 34,
+     "y": 120,
+     "s": "✓ kanser, virüs",
+     "renk": "ink",
+     "fs": 14,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "a3",
+     "t": "yazi",
+     "x": 34,
+     "y": 152,
+     "s": "✓ genetik",
+     "renk": "ink",
+     "fs": 14,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "a4",
+     "t": "yazi",
+     "x": 34,
+     "y": 184,
+     "s": "✓ 3R: yerine koyma",
+     "renk": "ink",
+     "fs": 14,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "cB",
+     "t": "kutu",
+     "x": 222,
+     "y": 20,
+     "w": 180,
+     "h": 210,
+     "rx": 10,
+     "renk": "bad",
+     "dolgu": "paper",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "cBh",
+     "t": "yazi",
+     "x": 312,
+     "y": 50,
+     "s": "Hak ihlali",
+     "renk": "bad",
+     "fs": 18,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "b1",
+     "t": "yazi",
+     "x": 238,
+     "y": 88,
+     "s": "✗ onam",
+     "renk": "ink",
+     "fs": 14,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "b2",
+     "t": "yazi",
+     "x": 238,
+     "y": 120,
+     "s": "✗ bilgilendirme",
+     "renk": "ink",
+     "fs": 14,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "b3",
+     "t": "yazi",
+     "x": 238,
+     "y": 152,
+     "s": "✗ gizlilik",
+     "renk": "ink",
+     "fs": 14,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "b4",
+     "t": "yazi",
+     "x": 238,
+     "y": 184,
+     "s": "✗ yararın paylaşımı",
+     "renk": "ink",
+     "fs": 14,
+     "hiza": "sol",
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Sık yapılan bir hata: HeLa vakasında yararı ve onamı <b>aynı teraziye</b> koymak."
+    },
+    {
+     "yazi": "Yarar kefesi ağırlaşır: aşı, kanser, virüs araştırmaları. Terazi \"yarar ağır bastı, öyleyse sorun yok\" der gibi görünür.",
+     "ms": 1300,
+     "d": {
+      "beam": {
+       "rot": -10
+      },
+      "sL1": {
+       "y1": 89,
+       "x1": 102,
+       "y2": 169
+      },
+      "sL2": {
+       "y1": 89,
+       "x1": 102,
+       "y2": 169
+      },
+      "sR1": {
+       "y1": 51,
+       "x1": 318,
+       "y2": 131
+      },
+      "sR2": {
+       "y1": 51,
+       "x1": 318,
+       "y2": 131
+      },
+      "pL": {
+       "y": 169
+      },
+      "pR": {
+       "y": 131
+      },
+      "pLT": {
+       "y": 201
+      },
+      "pRT": {
+       "y": 163
+      },
+      "w1": {
+       "y": 143,
+       "o": 1
+      },
+      "w1T": {
+       "y": 160,
+       "o": 1
+      },
+      "w2": {
+       "y": 143,
+       "o": 1
+      },
+      "w2T": {
+       "y": 160,
+       "o": 1
+      },
+      "w3": {
+       "y": 117,
+       "o": 1
+      },
+      "w3T": {
+       "y": 134,
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Ama bu terazi <b>yanlış bir model</b>. Risk ve yarar, onamı alınmış bir araştırmanın içinde tartılır; onamın kendisi teraziye konmaz, yararla takas edilemez.",
+     "ms": 900,
+     "d": {
+      "x1": {
+       "o": 0.8
+      },
+      "x2": {
+       "o": 0.8
+      },
+      "cap": {
+       "s": "Onam tartıya konmaz",
+       "renk": "bad"
+      }
+     }
+    },
+    {
+     "yazi": "Doğrusu: yarar ve hak ihlalleri <b>ayrı ayrı yazılır</b>. HeLa hem tıbbın en önemli araçlarından biridir, hem de onam, bilgilendirme ve gizlilik ilkelerinin neden gerektiğini gösterir.",
+     "ms": 1100,
+     "d": {
+      "post": {
+       "o": 0
+      },
+      "base": {
+       "o": 0
+      },
+      "beam": {
+       "o": 0
+      },
+      "sL1": {
+       "o": 0
+      },
+      "sL2": {
+       "o": 0
+      },
+      "sR1": {
+       "o": 0
+      },
+      "sR2": {
+       "o": 0
+      },
+      "pL": {
+       "o": 0
+      },
+      "pR": {
+       "o": 0
+      },
+      "pLT": {
+       "o": 0
+      },
+      "pRT": {
+       "o": 0
+      },
+      "w1": {
+       "o": 0
+      },
+      "w1T": {
+       "o": 0
+      },
+      "w2": {
+       "o": 0
+      },
+      "w2T": {
+       "o": 0
+      },
+      "w3": {
+       "o": 0
+      },
+      "w3T": {
+       "o": 0
+      },
+      "x1": {
+       "o": 0
+      },
+      "x2": {
+       "o": 0
+      },
+      "cA": {
+       "o": 1
+      },
+      "cAh": {
+       "o": 1
+      },
+      "a1": {
+       "o": 1
+      },
+      "a2": {
+       "o": 1
+      },
+      "a3": {
+       "o": 1
+      },
+      "a4": {
+       "o": 1
+      },
+      "cB": {
+       "o": 1
+      },
+      "cBh": {
+       "o": 1
+      },
+      "b1": {
+       "o": 1
+      },
+      "b2": {
+       "o": 1
+      },
+      "b3": {
+       "o": 1
+      },
+      "b4": {
+       "o": 1
+      },
+      "cap": {
+       "s": "İkisi ayrı ayrı yazılır",
+       "renk": "ink"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.4",
+   "yer": "Bilgilendirilmiş onam ve gönüllülük",
+   "baslik": "Kura ve çift kör: aşının etkisi nasıl ölçülür?",
+   "vb": [
+    420,
+    295
+   ],
+   "nesne": [
+    {
+     "id": "top",
+     "t": "yazi",
+     "x": 210,
+     "y": 28,
+     "s": "gönüllüler: yazılı onam verdi",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "gA",
+     "t": "kutu",
+     "x": 25,
+     "y": 108,
+     "w": 170,
+     "h": 124,
+     "rx": 10,
+     "renk": "line",
+     "dolgu": "bg",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "gB",
+     "t": "kutu",
+     "x": 225,
+     "y": 108,
+     "w": 170,
+     "h": 124,
+     "rx": 10,
+     "renk": "line",
+     "dolgu": "bg",
+     "kal": 2,
+     "o": 0,
+     "bilgi": "Plasebo: görünüşte aşıya benzeyen ama etkisi olmayan uygulama (ör. tuzlu su)."
+    },
+    {
+     "id": "gAT",
+     "t": "yazi",
+     "x": 110,
+     "y": 136,
+     "s": "Grup A",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "gBT",
+     "t": "yazi",
+     "x": 310,
+     "y": 136,
+     "s": "Grup B",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "v0",
+     "t": "daire",
+     "cx": 45,
+     "cy": 62,
+     "r": 9,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "v1",
+     "t": "daire",
+     "cx": 75,
+     "cy": 62,
+     "r": 9,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "v2",
+     "t": "daire",
+     "cx": 105,
+     "cy": 62,
+     "r": 9,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "v3",
+     "t": "daire",
+     "cx": 135,
+     "cy": 62,
+     "r": 9,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "v4",
+     "t": "daire",
+     "cx": 165,
+     "cy": 62,
+     "r": 9,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "v5",
+     "t": "daire",
+     "cx": 195,
+     "cy": 62,
+     "r": 9,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "v6",
+     "t": "daire",
+     "cx": 225,
+     "cy": 62,
+     "r": 9,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "v7",
+     "t": "daire",
+     "cx": 255,
+     "cy": 62,
+     "r": 9,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "v8",
+     "t": "daire",
+     "cx": 285,
+     "cy": 62,
+     "r": 9,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "v9",
+     "t": "daire",
+     "cx": 315,
+     "cy": 62,
+     "r": 9,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "v10",
+     "t": "daire",
+     "cx": 345,
+     "cy": 62,
+     "r": 9,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "v11",
+     "t": "daire",
+     "cx": 375,
+     "cy": 62,
+     "r": 9,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "kura",
+     "t": "yazi",
+     "x": 210,
+     "y": 95,
+     "s": "kura",
+     "renk": "navy",
+     "fs": 13,
+     "o": 0
+    },
+    {
+     "id": "rA",
+     "t": "yazi",
+     "x": 110,
+     "y": 258,
+     "s": "hastalanan: 1",
+     "renk": "ok",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "rB",
+     "t": "yazi",
+     "x": 310,
+     "y": 258,
+     "s": "hastalanan: 4",
+     "renk": "bad",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "note",
+     "t": "yazi",
+     "x": 210,
+     "y": 284,
+     "s": "(sayılar örnektir)",
+     "renk": "ink2",
+     "fs": 13,
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Gönüllüler amacı, riskleri ve <b>plasebo grubuna düşebileceklerini</b> öğrenip yazılı onam verir. İstedikleri an, hiçbir cezaya uğramadan ayrılabilirler."
+    },
+    {
+     "yazi": "Gönüllüler <b>kurayla</b> iki gruba ayrılır: biri aşı, öteki plasebo alır. Kimin hangi gruba düşeceğine kimse karar vermez; böylece gruplar birbirine benzer olur.",
+     "ms": 1500,
+     "d": {
+      "v0": {
+       "cx": 70,
+       "cy": 170
+      },
+      "v3": {
+       "cx": 110,
+       "cy": 170
+      },
+      "v4": {
+       "cx": 150,
+       "cy": 170
+      },
+      "v7": {
+       "cx": 70,
+       "cy": 205
+      },
+      "v9": {
+       "cx": 110,
+       "cy": 205
+      },
+      "v10": {
+       "cx": 150,
+       "cy": 205
+      },
+      "v1": {
+       "cx": 270,
+       "cy": 170
+      },
+      "v2": {
+       "cx": 310,
+       "cy": 170
+      },
+      "v5": {
+       "cx": 350,
+       "cy": 170
+      },
+      "v6": {
+       "cx": 270,
+       "cy": 205
+      },
+      "v8": {
+       "cx": 310,
+       "cy": 205
+      },
+      "v11": {
+       "cx": 350,
+       "cy": 205
+      },
+      "gA": {
+       "o": 1
+      },
+      "gB": {
+       "o": 1
+      },
+      "gAT": {
+       "o": 1
+      },
+      "gBT": {
+       "o": 1
+      },
+      "kura": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "<b>Çift kör:</b> ne gönüllü ne araştırmacı kimin ne aldığını bilir. Beklentiler, kimin hasta sayılacağını ve sonuçların değerlendirilmesini etkileyemez.",
+     "ms": 800,
+     "d": {
+      "gAT": {
+       "s": "Grup A: ?"
+      },
+      "gBT": {
+       "s": "Grup B: ?"
+      },
+      "kura": {
+       "o": 0
+      }
+     }
+    },
+    {
+     "yazi": "Gönüllüler aylarca izlenir, hastalananlar sayılır. Bu örnekte A grubunda 1, B grubunda 4 kişi hastalandı.",
+     "ms": 1000,
+     "d": {
+      "v7": {
+       "dolgu": "bad",
+       "renk": "bad"
+      },
+      "v2": {
+       "dolgu": "bad",
+       "renk": "bad"
+      },
+      "v5": {
+       "dolgu": "bad",
+       "renk": "bad"
+      },
+      "v8": {
+       "dolgu": "bad",
+       "renk": "bad"
+      },
+      "v11": {
+       "dolgu": "bad",
+       "renk": "bad"
+      },
+      "rA": {
+       "o": 1
+      },
+      "rB": {
+       "o": 1
+      },
+      "note": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Kör açılır: A aşı, B plasebo grubuymuş. Aradaki fark aşının <b>koruduğunu</b> gösterir. Gerçek faz 3 çalışmaları bunu binlerce gönüllüyle yapar.",
+     "ms": 900,
+     "d": {
+      "gAT": {
+       "s": "A: aşı",
+       "renk": "ok"
+      },
+      "gBT": {
+       "s": "B: plasebo",
+       "renk": "bad"
+      },
+      "gA": {
+       "renk": "ok"
+      },
+      "gB": {
+       "renk": "bad"
+      }
+     }
+    },
+    {
+     "yazi": "Peki hastalığın <b>etkili, onaylı bir aşısı zaten varsa</b>? B grubunu korumasız bırakmak tartışmalıdır; yeni aşı çoğunlukla onaylı aşıyla karşılaştırılır.",
+     "ms": 1000,
+     "d": {
+      "v2": {
+       "dolgu": "sky",
+       "renk": "navy"
+      },
+      "v5": {
+       "dolgu": "sky",
+       "renk": "navy"
+      },
+      "v7": {
+       "dolgu": "sky",
+       "renk": "navy"
+      },
+      "v8": {
+       "dolgu": "sky",
+       "renk": "navy"
+      },
+      "v11": {
+       "dolgu": "sky",
+       "renk": "navy"
+      },
+      "gBT": {
+       "s": "B: onaylı aşı",
+       "renk": "navy"
+      },
+      "gB": {
+       "renk": "navy"
+      },
+      "rA": {
+       "o": 0
+      },
+      "rB": {
+       "o": 0
+      },
+      "note": {
+       "o": 0
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.5",
+   "yer": "Hız ile güvenlik dengesi",
+   "baslik": "Aşı nasıl hızlandı, ne atlanmadı?",
+   "vb": [
+    420,
+    280
+   ],
+   "nesne": [
+    {
+     "id": "hd",
+     "t": "yazi",
+     "x": 245,
+     "y": 26,
+     "s": "Olağan sıra",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "r0",
+     "t": "yazi",
+     "x": 12,
+     "y": 63,
+     "s": "Faz 1",
+     "renk": "ink2",
+     "fs": 14,
+     "hiza": "sol"
+    },
+    {
+     "id": "r1",
+     "t": "yazi",
+     "x": 12,
+     "y": 103,
+     "s": "Faz 2",
+     "renk": "ink2",
+     "fs": 14,
+     "hiza": "sol"
+    },
+    {
+     "id": "r2",
+     "t": "yazi",
+     "x": 12,
+     "y": 143,
+     "s": "Faz 3",
+     "renk": "ink2",
+     "fs": 14,
+     "hiza": "sol"
+    },
+    {
+     "id": "r3",
+     "t": "yazi",
+     "x": 12,
+     "y": 183,
+     "s": "Üretim",
+     "renk": "ink2",
+     "fs": 14,
+     "hiza": "sol"
+    },
+    {
+     "id": "r4",
+     "t": "yazi",
+     "x": 12,
+     "y": 223,
+     "s": "İzleme",
+     "renk": "ink2",
+     "fs": 14,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "g2",
+     "t": "kutu",
+     "x": 155,
+     "y": 86,
+     "w": 70,
+     "h": 24,
+     "rx": 5,
+     "renk": "line",
+     "dolgu": "yok",
+     "kal": 2,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "g3",
+     "t": "kutu",
+     "x": 240,
+     "y": 126,
+     "w": 110,
+     "h": 24,
+     "rx": 5,
+     "renk": "line",
+     "dolgu": "yok",
+     "kal": 2,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "g4",
+     "t": "kutu",
+     "x": 350,
+     "y": 166,
+     "w": 60,
+     "h": 24,
+     "rx": 5,
+     "renk": "line",
+     "dolgu": "yok",
+     "kal": 2,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "b1",
+     "t": "kutu",
+     "x": 80,
+     "y": 46,
+     "w": 60,
+     "h": 24,
+     "rx": 5,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "b2",
+     "t": "kutu",
+     "x": 155,
+     "y": 86,
+     "w": 70,
+     "h": 24,
+     "rx": 5,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "b3",
+     "t": "kutu",
+     "x": 240,
+     "y": 126,
+     "w": 110,
+     "h": 24,
+     "rx": 5,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "b4",
+     "t": "kutu",
+     "x": 350,
+     "y": 166,
+     "w": 60,
+     "h": 24,
+     "rx": 5,
+     "renk": "koyu",
+     "dolgu": "gold2",
+     "kal": 2
+    },
+    {
+     "id": "b5",
+     "t": "kutu",
+     "x": 290,
+     "y": 206,
+     "w": 120,
+     "h": 24,
+     "rx": 5,
+     "renk": "def",
+     "dolgu": "def2",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "k1",
+     "t": "cizgi",
+     "x1": 147,
+     "y1": 40,
+     "x2": 147,
+     "y2": 116,
+     "renk": "gold",
+     "kal": 4,
+     "bilgi": "Güvenlik kapısı: bağımsız kurul önceki aşamanın güvenlik verisini inceler. Sonraki aşama ancak bu incelemeden sonra başlar."
+    },
+    {
+     "id": "k2",
+     "t": "cizgi",
+     "x1": 232,
+     "y1": 80,
+     "x2": 232,
+     "y2": 156,
+     "renk": "gold",
+     "kal": 4,
+     "bilgi": "Güvenlik kapısı: bağımsız kurul önceki aşamanın güvenlik verisini inceler. Sonraki aşama ancak bu incelemeden sonra başlar."
+    },
+    {
+     "id": "ax",
+     "t": "ok",
+     "x1": 80,
+     "y1": 246,
+     "x2": 410,
+     "y2": 246,
+     "renk": "line",
+     "kal": 2
+    },
+    {
+     "id": "axT",
+     "t": "yazi",
+     "x": 80,
+     "y": 268,
+     "s": "zaman",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sol"
+    },
+    {
+     "id": "ac",
+     "t": "cizgi",
+     "x1": 290,
+     "y1": 40,
+     "x2": 290,
+     "y2": 240,
+     "renk": "ok",
+     "kal": 3,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "acT",
+     "t": "yazi",
+     "x": 300,
+     "y": 268,
+     "s": "acil kullanım onayı",
+     "renk": "ok",
+     "fs": 13,
+     "kalin": true,
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Olağan süreçte aşamalar <b>sırayla</b> yürür. Her fazın güvenlik verisi incelenir (kalın dikey çizgiler), sonra sonraki faza geçilir; üretim en sonda başlar."
+    },
+    {
+     "yazi": "Salgında aşamalar <b>örtüştürülür</b>: sonraki faz, öncekinin güvenlik verisi bağımsız kurulca incelenince başlar. Önceki yılların araştırmaları ve öncelikli izinler de süreyi kısaltır.",
+     "ms": 1400,
+     "d": {
+      "g2": {
+       "o": 1
+      },
+      "g3": {
+       "o": 1
+      },
+      "hd": {
+       "s": "Salgında: örtüşen aşamalar"
+      },
+      "b2": {
+       "x": 125
+      },
+      "b3": {
+       "x": 175
+      },
+      "k1": {
+       "x1": 125,
+       "x2": 125
+      },
+      "k2": {
+       "x1": 175,
+       "x2": 175
+      }
+     }
+    },
+    {
+     "yazi": "Üretim, aşının başarısız olma <b>riski göze alınarak</b> önceden başlar. Göze alınan risk paradır: aşı işe yaramazsa üretilen dozlar boşa gider.",
+     "ms": 1200,
+     "d": {
+      "g4": {
+       "o": 1
+      },
+      "b4": {
+       "x": 150,
+       "w": 140
+      }
+     }
+    },
+    {
+     "yazi": "Faz 3'ün ara sonuçlarında yararın riskten büyük olduğu görülünce düzenleyici kurumlar <b>acil kullanım onayı</b> verebilir. Güvenlik izlemesi bundan sonra da sürer.",
+     "ms": 1000,
+     "d": {
+      "ac": {
+       "o": 1
+      },
+      "acT": {
+       "o": 1
+      },
+      "b5": {
+       "o": 1
+      },
+      "r4": {
+       "o": 1
+      },
+      "b3": {
+       "w": 115
+      }
+     }
+    },
+    {
+     "yazi": "Kesikli kutular olağan sırayı gösterir: süre kısaldı ama <b>hiçbir aşama ve hiçbir güvenlik kapısı atlanmadı</b>. Kısaltılan bekleme süreleridir; güvenlik ölçütleri kısaltılmaz.",
+     "ms": 900,
+     "d": {
+      "k1": {
+       "kal": 7
+      },
+      "k2": {
+       "kal": 7
+      },
+      "hd": {
+       "s": "Aşama atlanmaz"
+      }
+     }
+    }
+   ]
+  }
  ]
 }
