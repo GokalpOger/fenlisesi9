@@ -698,7 +698,7 @@ function ikDraw(){const d=ELJ[IK.z],z=IK.z,e=IK.e,q=z-e,svg=$('#ikSvg');svg.inne
   /* açıklama */
   let msg='<b>'+lb+'</b>: '+e+' elektron, dizilim '+cfgStr(c)+'. Proton sayısı '+z+' (değişmez).';
   if(q>0){const diff=ORBS.filter(o=>(m[o]||0)!==(m0[o]||0));msg+=' Verilen '+q+' elektron '+diff.slice().reverse().join(' ve ')+' orbitalinden ayrıldı (en dış katmandan).';}
-  if(q<0){const diff=ORBS.filter(o=>(m[o]||0)!==(m0[o]||0));msg+=' Alınan '+(-q)+' elektron '+diff.join(' ve ')+' orbitaline girdi'+(diff.some(o=>+o[0]>sh0.length)?' — yeni bir katman açıldı!':' (aynı katman).');}
+  if(q<0){const diff=ORBS.filter(o=>(m[o]||0)!==(m0[o]||0));msg+=' Alınan '+(-q)+' elektron '+diff.join(' ve ')+' orbitaline girdi'+(diff.some(o=>+o[0]>sh0.length)?': yeni bir katman açıldı!':' (aynı katman).');}
   if(nob)msg+='<br>✔ '+NOBG[e]+' dizilimi: bütün alt kabuklar tam dolu.';
   else if(e>0)msg+='<br>Soy gaz dizilimi değil'+(iso.length?'; aynı dizilime sahip '+iso.join(', ')+' ile izoelektronik, ama bu kararlılık demek değildir.':'.');
   if(d.s==='H')msg+='<br><b>H:</b> 1A\'da yer alır ama bir ametaldir: H⁺ (elektronu olmayan bir proton) ya da H⁻ (1s², He dizilimi) oluşturabilir.';

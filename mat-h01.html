@@ -246,8 +246,8 @@ details.k6txt>summary{font-weight:600}
   <p class="lead">Kâğıt 0,1 mm kalınlığında. Her katlamada kalınlık ikiye katlanıyor. 42 katlamada kalınlık 2<sup>42</sup> × 0,1 mm ≈ 440 000 km olur; Ay ortalama 384 400 km uzakta. Bu "ikiye katlama" işi, üslü ifadelerin ta kendisi.</p>
   <div class="card">
     <p>Bu hafta iki gösterimi öğreniyoruz:</p>
-    <p><b>Üslü gösterim</b> — aynı sayıyı tekrar tekrar çarpmanın kısa yolu: 2·2·2·2·2 yerine 2<sup>5</sup>. Telefonunun 256 GB'ı, bakterilerin çoğalması, deprem enerjisi, bilgisayarların sayı sistemi… hepsi üslü.</p>
-    <p><b>Köklü gösterim</b> — üslü işlemin tersi: "Karesi 50 olan sayı kaç?" sorusunun cevabı <span class="rad"><i>50</i></span>. Kare bahçenin kenarı, ekranın köşegeni, bir cismin düşme süresi… hepsi köklü.</p>
+    <p><b>Üslü gösterim</b>: aynı sayıyı tekrar tekrar çarpmanın kısa yolu: 2·2·2·2·2 yerine 2<sup>5</sup>. Telefonunun 256 GB'ı, bakterilerin çoğalması, deprem enerjisi, bilgisayarların sayı sistemi… hepsi üslü.</p>
+    <p><b>Köklü gösterim</b>: üslü işlemin tersi: "Karesi 50 olan sayı kaç?" sorusunun cevabı <span class="rad"><i>50</i></span>. Kare bahçenin kenarı, ekranın köşegeni, bir cismin düşme süresi… hepsi köklü.</p>
   </div>
   <div class="box life"><div class="t">Merak sorusu</div>
     Kocaeli'de 1999'da 7,4 büyüklüğünde deprem oldu. 6,4 büyüklüğünde bir deprem "bir küçük" gibi görünür. Oysa açığa çıkan enerji yaklaşık <b>32 kat</b> daha az. Bu 32 nereden geliyor? Cevap 4. sekmede: 10<sup>1,5</sup>.
@@ -277,7 +277,7 @@ details.k6txt>summary{font-weight:600}
   <h2>Konu anlatımı</h2>
 
   <h3>3.1 Üslü ifade nedir, neden var?</h3>
-  <p>Matematikte yeni bir gösterim, her zaman bir tekrarı kısaltmak için doğar. 2·2·2·2·2·2·2·2·2·2 yazmak yerine 2<sup>10</sup> yazarız ve "2'nin 10. kuvveti" deriz. Değeri 1024'tür — telefonundaki "1 GB = 1024 MB" bu yüzden.</p>
+  <p>Matematikte yeni bir gösterim, her zaman bir tekrarı kısaltmak için doğar. 2·2·2·2·2·2·2·2·2·2 yazmak yerine 2<sup>10</sup> yazarız ve "2'nin 10. kuvveti" deriz. Değeri 1024'tür; telefonundaki "1 GB = 1024 MB" bu yüzden.</p>
   <div class="box def"><div class="t">Tanım</div>a ∈ ℝ ve n ∈ ℕ<sup>+</sup> için a<sup>n</sup> = a · a · … · a (n çarpan). a'ya <b>taban</b>, n'ye <b>üs</b> (kuvvet) denir.</div>
 
   <h3>3.2 Kurallar ve gerekçeleri</h3>
@@ -663,7 +663,7 @@ function drawRule(){const i=+$('#rSel').value,a=+$('#ra').value,b=+$('#rb').valu
   svg.appendChild(el('text',{x:360,y:90,'text-anchor':'middle','font-size':'26','font-weight':'700',fill:eq?ok:bad},eq?'=':'≠'));
   svg.appendChild(el('text',{x:220,y:132,'text-anchor':'middle','font-size':'13',fill:css('--ink2')},'sol taraf'));
   svg.appendChild(el('text',{x:500,y:132,'text-anchor':'middle','font-size':'13',fill:css('--ink2')},'sağ taraf'));
-  $('#ruleOut').innerHTML=(eq?'<b style="color:var(--ok)">Bu değerlerde tutuyor.</b> ':'<b style="color:var(--bad)">Karşı örnek bulundu — eşitlik bozuldu.</b> ')+R.ok;}
+  $('#ruleOut').innerHTML=(eq?'<b style="color:var(--ok)">Bu değerlerde tutuyor.</b> ':'<b style="color:var(--bad)">Karşı örnek bulundu: eşitlik bozuldu.</b> ')+R.ok;}
 $('#rSel').innerHTML=RULES.map((r,i)=>'<option value="'+i+'">'+r.t+'</option>').join('');
 ['#rSel','#ra','#rb'].forEach(x=>$(x).addEventListener('input',drawRule));
 /* --- Keşif: çarpan sayma --- */
