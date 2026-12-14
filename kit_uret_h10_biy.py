@@ -189,11 +189,12 @@ SEC=r'''
   <h2>Etkileşimli materyal</h2>
   <div class="sim">
     <h3>Kim katkı verdi? Yazarlık terazisi</h3>
-    <div class="hint">Kurgusal bir araştırma ekibinin makalesi yayıma hazırlanıyor. Dokuz kişi ya da kurum araştırmaya farklı biçimlerde katkı verdi. Her biri için "Yazar", "Teşekkür", "Kaynakça" (atıf) ya da "Yer almaz" seç. Terazinin sol kefesi verilen emeği, sağ kefesi tanınmayı gösterir: emeği tanınmayan katkılar sol kefeyi, hak etmeden yazar yapılanlar sağ kefeyi ağırlaştırır. Hepsini doğru yerleştirince terazi dengeye gelir.</div>
+    <div class="hint">Kurgusal bir araştırma ekibinin makalesi yayıma hazırlanıyor. Dokuz kişi ya da kurum araştırmaya farklı biçimlerde katkı verdi. Her biri için "Yazar", "Teşekkür", "Kaynakça" (atıf) ya da "Yer almaz" seç. Terazinin sol kefesi verilen emeği, sağ kefesi tanınmayı gösterir: emeği tanınmayan katkılar sol kefeyi, hak etmeden yazar yapılanlar sağ kefeyi ağırlaştırır. Her seçiminden sonra o katkı için ✔ ya da ✘ görürsün; puan, her katkıda <b>ilk</b> seçimine göre sayılır. Hepsini doğru yerleştirince terazi dengeye gelir.</div>
+    <style>#ytWrap{background:var(--paper);z-index:5;padding:4px 0}@media(max-width:699px){#ytWrap{position:sticky;border-bottom:1px solid var(--line)}#ytWrap svg{max-height:130px}#ytOut{font-size:14px!important}}.ytfb{font-size:14px;margin-top:6px}</style>
+    <div id="ytWrap"><div class="svgwrap" style="margin:0"><svg id="ytSvg" viewBox="-10 -20 380 200" role="img" aria-label="Emek ve tanınma terazisi" style="max-width:480px;margin:auto"></svg></div>
+    <div class="readout" id="ytOut" style="display:block;font-size:15px;margin:4px 0 0"></div></div>
     <div id="ytList"></div>
-    <div class="ctrl"><button id="ytShow" class="alt">Doğru dağılımı göster</button><button id="ytReset" class="alt">Sıfırla</button></div>
-    <div class="svgwrap"><svg id="ytSvg" viewBox="0 0 360 170" role="img" aria-label="Emek ve tanınma terazisi" style="max-width:480px;margin:auto"></svg></div>
-    <div class="readout" id="ytOut" style="display:block;font-size:15px"></div>
+    <div class="ctrl"><button id="ytShow" class="alt">Doğru dağılımı göster</button><button id="ytReset" class="alt">Yeniden dene</button></div>
   </div>
   <div class="box def"><div class="t">Bu simülasyon neyi gösteriyor?</div>Yazarlığın bir unvan değil, <b>bilimsel katkı ve sorumluluk</b> olduğunu. Fikir, tasarım, veri, analiz ya da yorumla katkı verip metni gözden geçirenler yazardır; bilimsel karara katılmadan destek verenler (teknisyen, dil düzeltmesi, malzeme gönderen laboratuvar) teşekkür bölümünde; daha önce yayımlanmış yöntem ve veriler kaynakçada yer alır. Katkısı olmayan yöneticiyi yazar yapmak teraziyi sağa (hak edilmemiş tanınma), katkı vereni yok saymak sola (tanınmayan emek) eğer. Franklin vakasında yayımlanmamış veri, sahibinin izni olmadan kullanıldı ve katkısı yayında açıkça belirtilmedi: terazi sol kefeye eğikti.</div>
   <div class="sim">
@@ -392,22 +393,31 @@ function evDraw(){$$('#evCases button').forEach((b,i)=>b.className=i===EV.c?'':'
   const c=EVC[EV.c];$('#evText').innerHTML='<b>'+c.n+'</b><br>'+c.t;
   $('#evList').innerHTML=EVI.map((x,i)=>'<label><input type="checkbox" id="evk'+i+'"> '+(i+1)+'. '+x+'</label>').join('');
   $('#evOut').innerHTML='Vakayı oku; ilkesinin çiğnendiğini düşündüğün maddeleri işaretle ve "Değerlendir"e dokun. Hiçbir ilke çiğnenmemişse hiçbirini işaretlemeden değerlendir.';}
-function evFb(){const c=EVC[EV.c];let ok=0,tot=0,h='';
-  EVI.forEach((x,i)=>{const v=c.v.includes(i),u=c.u.includes(i),m=$('#evk'+i).checked;let s;
+function evFb(){const c=EVC[EV.c];let f=0,ms=0,fa=0,V=0,any=0,h='';
+  EVI.forEach((x,i)=>{const v=c.v.includes(i),u=c.u.includes(i),m=$('#evk'+i).checked;let s;if(m)any++;
     if(u)s='<b>Koşullu</b> · <b>'+x+'</b>: iki cevap da kabul. ';
-    else{tot++;if(m===v){ok++;s='✔ ';}else s='✘ ';s+='<b>'+x+'</b>: '+(v?'ilke çiğnenmiş. ':'bu vakada bir sorun belirtilmiyor. ');}
+    else{if(v)V++;
+      if(v&&m){f++;s='✔ <b>Buldun</b> · ';}else if(v){ms++;s='✘ <b>Gözden kaçtı</b> · ';}else if(m){fa++;s='✘ <b>Yanlış alarm</b> · ';}else s='';
+      s+='<b>'+x+'</b>: '+(v?'ilke çiğnenmiş. ':'bu vakada bir sorun belirtilmiyor. ');}
     if(c.f[i])s+=c.f[i];if(v||u||m)h+='<li>'+s+'</li>';});
-  $('#evOut').innerHTML='<b>'+ok+' / '+tot+'</b> madde doğru'+(ok===tot?' · tam isabet!':'')+(c.v.length===0?'<br>Bu vakada ilke ihlali yok: her araştırma bir ihlal değildir.':'')+(h?'<ul style="margin:6px 0;padding-left:20px">'+h+'</ul>':'')+(c.not?'<p style="margin:4px 0">'+c.not+'</p>':'')+'<p style="margin:4px 0"><b>Doğrulamak için:</b> '+c.d+'</p>';}
+  if(V>0&&!any){$('#evOut').innerHTML='<b>Hiçbir maddeyi işaretlemedin.</b> Bu vakada en az bir ilke çiğnenmiş. Vakayı yeniden oku, ilkesinin çiğnendiğini düşündüğün maddeleri işaretle ve yeniden "Değerlendir"e dokun.';return;}
+  let top;
+  if(V===0)top=fa===0?'<b style="color:var(--ok)">Doğru:</b> bu vakada ilke ihlali yok. Her araştırma bir ihlal değildir.':'<b>'+fa+'</b> yanlış alarm: bu vakada ilke ihlali yok. Her araştırma bir ihlal değildir.';
+  else top='Bulunan ihlal: <b>'+f+' / '+V+'</b> · gözden kaçan: <b>'+ms+'</b> · yanlış alarm: <b>'+fa+'</b>'+(f===V&&fa===0?' · <span style="color:var(--ok)">tam isabet!</span>':'');
+  $('#evOut').innerHTML=top+(h?'<ul style="margin:6px 0;padding-left:20px">'+h+'</ul>':'')+(c.not?'<p style="margin:4px 0">'+c.not+'</p>':'')+'<p style="margin:4px 0"><b>Doğrulamak için:</b> '+c.d+'</p>';}
 /* --- Yazarlık terazisi --- */
 const YTI=__YTI__, YTC=['Yazar','Teşekkür','Kaynakça','Yer almaz'], YTL=[2,1,1,0];
-let YT=[];
-function ytInit(){YT=YTI.map(()=>null);$('#ytReset').onclick=()=>{YT=YTI.map(()=>null);ytDraw();};$('#ytShow').onclick=()=>{YT=YTI.map(x=>x.c);ytDraw();};ytDraw();}
+let YT=[],YF=[];
+function ytInit(){YT=YTI.map(()=>null);YF=YTI.map(()=>null);$('#ytReset').onclick=()=>{YT=YTI.map(()=>null);YF=YTI.map(()=>null);ytDraw();};$('#ytShow').onclick=()=>{YF=YF.map(f=>f===null?-1:f);YT=YTI.map(x=>x.c);ytDraw();};ytDraw();}
 function ytDraw(){
-  $('#ytList').innerHTML=YTI.map((x,i)=>'<div class="q" style="padding:10px;margin:8px 0"><div style="font-size:15px">'+(i+1)+') '+x.t+'</div><div class="ctrl" style="margin:6px 0 0">'+YTC.map((c,k)=>'<button class="'+(YT[i]===k?'':'alt')+'" data-i="'+i+'" data-k="'+k+'" style="min-height:34px;padding:4px 10px;font-size:14px">'+c+'</button>').join('')+'</div></div>').join('');
-  $$('#ytList button').forEach(b=>b.onclick=()=>{YT[+b.dataset.i]=+b.dataset.k;ytDraw();});
-  let d=0,ok=0,n=0;const msg=[];
-  YTI.forEach((x,i)=>{const a=YT[i];if(a!==null)n++;d+=YTL[x.c]-(a===null?0:YTL[a]);if(a===x.c)ok++;else if(a!==null)msg.push((i+1)+') '+YTC[a]+' değil, <b>'+YTC[x.c]+'</b>: '+x.w);});
-  const th=Math.max(-25,Math.min(25,d*4))*Math.PI/180,svg=$('#ytSvg');svg.innerHTML='';
+  const nv0=document.querySelector('nav.tabs');$('#ytWrap').style.top=(nv0?nv0.offsetHeight:0)+'px';
+  $('#ytList').innerHTML=YTI.map((x,i)=>{const a=YT[i];let fb='';
+    if(a!==null)fb='<div class="ytfb" style="color:var('+(a===x.c?'--ok':'--bad')+')">'+(a===x.c?'✔ Doğru · <b>'+YTC[x.c]+'</b>: ':'✘ '+YTC[a]+' değil, <b>'+YTC[x.c]+'</b>: ')+x.w+(YF[i]===-1?' <i>(gösterildi)</i>':'')+'</div>';
+    return '<div class="q" style="padding:10px;margin:8px 0"><div style="font-size:15px">'+(i+1)+') '+x.t+'</div><div class="ctrl" style="margin:6px 0 0">'+YTC.map((c,k)=>'<button class="'+(a===k?'':'alt')+'" data-i="'+i+'" data-k="'+k+'" style="min-height:34px;padding:4px 10px;font-size:14px">'+c+'</button>').join('')+'</div>'+fb+'</div>';}).join('');
+  $$('#ytList button').forEach(b=>b.onclick=()=>{const i=+b.dataset.i,k=+b.dataset.k;YT[i]=k;if(YF[i]===null)YF[i]=k;ytDraw();});
+  let d=0,ok=0,n=0,f1=0,fn=0;
+  YTI.forEach((x,i)=>{const a=YT[i];if(a!==null)n++;d+=YTL[x.c]-(a===null?0:YTL[a]);if(a===x.c)ok++;if(YF[i]!==null){fn++;if(YF[i]===x.c)f1++;}});
+  const th=Math.max(-20,Math.min(20,d*4))*Math.PI/180,svg=$('#ytSvg');svg.innerHTML='';
   const ink=css('--ink'),nv=css('--navy2'),gd=css('--gold'),cx=180,cy=42,L=130;
   const lx=cx-L*Math.cos(th),ly=cy+L*Math.sin(th),rx=cx+L*Math.cos(th),ry=cy-L*Math.sin(th);
   svg.appendChild(el('polygon',{points:(cx-26)+',160 '+(cx+26)+',160 '+cx+','+cy,fill:css('--line')}));
@@ -415,12 +425,12 @@ function ytDraw(){
   svg.appendChild(el('circle',{cx,cy,r:6,fill:ink}));
   [[lx,ly,nv,'Emek'],[rx,ry,gd,'Tanınma']].forEach(p=>{svg.appendChild(el('line',{x1:p[0],y1:p[1],x2:p[0]-26,y2:p[1]+40,stroke:ink}));svg.appendChild(el('line',{x1:p[0],y1:p[1],x2:p[0]+26,y2:p[1]+40,stroke:ink}));
     svg.appendChild(el('path',{d:'M'+(p[0]-34)+' '+(p[1]+40)+' Q'+p[0]+' '+(p[1]+62)+' '+(p[0]+34)+' '+(p[1]+40)+' Z',fill:p[2]}));tx(svg,p[0],p[1]+76,p[3],{fill:ink,'font-weight':'700'});});
-  let h='Yerleştirilen: <b>'+n+' / '+YTI.length+'</b> · doğru: <b>'+ok+'</b>';
-  if(d>0)h+='<br>Terazi <b>emek</b> tarafına eğik: bazı katkılar hak ettiği kadar tanınmıyor.';
+  let h='Yerleştirilen: <b>'+n+' / '+YTI.length+'</b> · ilk denemede doğru: <b>'+f1+' / '+fn+'</b>';
+  if(n===0)h+='<br>Her katkı için bir seçim yap; terazi seçimlerine göre eğilir.';
+  else if(d>0)h+='<br>Terazi <b>emek</b> tarafına eğik: bazı katkılar hak ettiği kadar tanınmıyor.';
   else if(d<0)h+='<br>Terazi <b>tanınma</b> tarafına eğik: katkısı olmayan biri hak etmediği bir tanınma alıyor.';
   else if(ok===YTI.length)h+='<br><span style="color:var(--ok)">Terazi dengede: her katkı doğru biçimde tanındı.</span>';
   else h+='<br>Terazi dengede görünüyor ama bazı katkılar yanlış yerde (teşekkür ile kaynakça karıştı).';
-  if(msg.length)h+='<ul style="margin:6px 0;padding-left:20px">'+msg.map(m=>'<li>'+m+'</li>').join('')+'</ul>';
   $('#ytOut').innerHTML=h;}
 /* --- Aşı araştırması faz tasarlayıcı --- */
 const FZN=__FZN__, FZK=['fzPre','fzEk','fzOn','fzAy','fzIz','fzYa','fzAt'];
