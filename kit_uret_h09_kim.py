@@ -4,7 +4,7 @@ J=lambda x:json.dumps(x,ensure_ascii=False)
 fmt1=lambda v:f'{v:.1f}'.replace('.',',')
 
 # =====================================================================
-# 1) Kimya motoru: dizilim, iyon dizilimi, Hund kutuları — metindeki BÜTÜN dizilimler buradan üretilir
+# 1) Kimya motoru: dizilim, iyon dizilimi, Hund kutuları; metindeki BÜTÜN dizilimler buradan üretilir
 #    Program sınırı: ilk 20 element. Fe ve Zn yalnız "Fen lisesi derinliği (program dışı)" kutusunda.
 #    Elektron ilgisi ve metalik özellik programda yok: pakette kullanılmaz (betikte assert).
 #    İyon yarıçapı, İE ve elektronegatiflik değerleri Hafta 7-8 paketleriyle aynı (yaklaşık).
@@ -88,7 +88,7 @@ for s,q in EXP.items():
 for z in range(1,21):
     for q in range(1,min(z,4)+1): assert ion_cfg(z,q)==aufbau(z-q),(z,q)
 assert rem_seq(13,3)[1]==['3p','3s','3s'] and rem_seq(11,1)[1]==['3s'] and rem_seq(19,1)[1]==['4s'] and rem_seq(20,2)[1]==['4s','4s']
-# Fen lisesi derinliği: Fe, Zn (Z > 20) — 4s önce boşalır, "son giren ilk çıkar" bozulur
+# Fen lisesi derinliği: Fe, Zn (Z > 20); 4s önce boşalır, "son giren ilk çıkar" bozulur
 assert short(ion_cfg(26,2))=='[Ar] 3d⁶' and short(ion_cfg(26,3))=='[Ar] 3d⁵' and short(ion_cfg(30,2))=='[Ar] 3d¹⁰'
 assert ion_cfg(26,2)!=aufbau(24) and rem_seq(26,2)[1]==['4s','4s']
 # Hund: eşleşmemiş elektron sayıları
@@ -670,7 +670,7 @@ function ikDraw(){const d=ELJ[IK.z],z=IK.z,e=IK.e,q=z-e,svg=$('#ikSvg');svg.inne
   /* açıklama */
   let msg='<b>'+lb+'</b>: '+e+' elektron, dizilim '+cfgStr(c)+'. Proton sayısı '+z+' (değişmez).';
   if(q>0){const diff=ORBS.filter(o=>(m[o]||0)!==(m0[o]||0));msg+=' Verilen '+q+' elektron '+diff.slice().reverse().join(' ve ')+' orbitalinden ayrıldı (en dış katmandan).';}
-  if(q<0){const diff=ORBS.filter(o=>(m[o]||0)!==(m0[o]||0));msg+=' Alınan '+(-q)+' elektron '+diff.join(' ve ')+' orbitaline girdi'+(diff.some(o=>+o[0]>sh0.length)?' — yeni bir katman açıldı!':' (aynı katman).');}
+  if(q<0){const diff=ORBS.filter(o=>(m[o]||0)!==(m0[o]||0));msg+=' Alınan '+(-q)+' elektron '+diff.join(' ve ')+' orbitaline girdi'+(diff.some(o=>+o[0]>sh0.length)?': yeni bir katman açıldı!':' (aynı katman).');}
   if(nob)msg+='<br>✔ '+NOBG[e]+' dizilimi: bütün alt kabuklar tam dolu.';
   else if(e>0)msg+='<br>Soy gaz dizilimi değil'+(iso.length?'; aynı dizilime sahip '+iso.join(', ')+' ile izoelektronik, ama bu kararlılık demek değildir.':'.');
   if(d.s==='H')msg+='<br><b>H:</b> 1A\'da yer alır ama bir ametaldir: H⁺ (elektronu olmayan bir proton) ya da H⁻ (1s², He dizilimi) oluşturabilir.';

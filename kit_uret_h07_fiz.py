@@ -5,7 +5,7 @@ close=lambda a,b,t=1e-6:abs(a-b)<t
 # Bu pakette g gerekmiyor (yalnız kinematik). Hatırlatmadaki H6 sorusu da g kullanmıyor.
 
 # ---------- sayısal doğrulamalar (metindeki her sayı burada yeniden hesaplanır) ----------
-# Neden: merak sorusu — tepe yolu 3 km, çıkış 10 km/sa, iniş 30 km/sa
+# Neden: merak sorusu; tepe yolu 3 km, çıkış 10 km/sa, iniş 30 km/sa
 assert close(3/10,0.3) and close(3/30,0.1) and close(6/(3/10+3/30),15) and (10+30)/2==20
 assert close(3/10*60,18) and close(3/30*60,6) and close((3/10+3/30)*60,24)
 # 3.2 bisikletli: −200 → +600 → +400

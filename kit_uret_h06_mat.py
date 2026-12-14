@@ -147,7 +147,7 @@ SEC=r'''
   <table>
     <tr><th>Grafikte</th><th>Tarife (ücret–kullanım)</th><th>Hız-zaman</th><th>Sıcaklık</th></tr>
     <tr><td>Eğim a</td><td>Birim ücret (TL/GB, TL/sa)</td><td>Hızın saniyedeki değişimi (m/s her saniye)</td><td>°F/°C dönüşüm oranı, °C/km soğuma</td></tr>
-    <tr><td>Artan / azalan / sabit</td><td>Kullanıma bağlı / — / sınırsız paket</td><td>Hızlanma / yavaşlama / sabit hız</td><td>Isınma / soğuma / sabit sıcaklık</td></tr>
+    <tr><td>Artan / azalan / sabit</td><td>Kullanıma bağlı / yok / sınırsız paket</td><td>Hızlanma / yavaşlama / sabit hız</td><td>Isınma / soğuma / sabit sıcaklık</td></tr>
     <tr><td>y-kesişimi (0, b)</td><td>Sabit ücret</td><td>Başlangıç hızı</td><td>Başlangıç sıcaklığı</td></tr>
     <tr><td>x-kesişimi</td><td>Çoğunlukla anlamsız</td><td>Durma anı</td><td>0 °C'ye ulaşılan an ya da yükseklik</td></tr>
     <tr><td>İki doğrunun kesişimi</td><td>Eşit ücret (başa baş) noktası</td><td>Hızların eşit olduğu an</td><td>İki ölçeğin aynı sayıyı gösterdiği sıcaklık</td></tr>

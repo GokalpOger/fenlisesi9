@@ -8,7 +8,7 @@ SEC=r'''
   <div class="card">
     <p><b>Skaler</b> nicelik yalnız büyüklükle (sayı ve birimle) tam olarak belirtilir. <b>Vektörel</b> nicelik için büyüklüğün yanında <b>doğrultu</b> ve <b>yön</b> de gerekir; ok ile gösterilir. Bu hafta okların dilini öğreneceğiz: bir vektörün ögeleri, eşit ve zıt vektörler, bir vektörü sayıyla çarpmak ve aynı doğrultudaki vektörleri toplamak. Ünite 2 "Kuvvet ve Hareket"in bütün hesapları bu dile dayanır: kuvvet, hız, ivme hep vektördür.</p>
   </div>
-  <div class="box life"><div class="t">Merak sorusu</div>Bir bisikletli sabah İzmit'ten Sapanca'ya 45 km pedal çeviriyor, öğleden sonra aynı yoldan dönüyor. Akşam telefonundaki uygulama "90 km" yazıyor; GPS'in başlangıç ve bitiş noktası ise aynı: "yer değiştirme 0". Hangisi haklı? İkisi de — çünkü biri skaler, öbürü vektörel bir şeyi ölçüyor. Ayrıntı 4. sekmede.</div>
+  <div class="box life"><div class="t">Merak sorusu</div>Bir bisikletli sabah İzmit'ten Sapanca'ya 45 km pedal çeviriyor, öğleden sonra aynı yoldan dönüyor. Akşam telefonundaki uygulama "90 km" yazıyor; GPS'in başlangıç ve bitiş noktası ise aynı: "yer değiştirme 0". Hangisi haklı? İkisi de, çünkü biri skaler, öbürü vektörel bir şeyi ölçüyor. Ayrıntı 4. sekmede.</div>
   <div class="box def"><div class="t">Bu haftanın hedefleri (MEB Ünite 2 · Kuvvet ve Hareket)</div>Skaler ve vektörel nicelikleri özellikleriyle karşılaştırmak, benzerlik ve farklarını listelemek · bir vektörü büyüklük, doğrultu ve yön ile göstermek · eşit ve zıt vektörleri ayırt etmek · bir vektörün sayıyla çarpımını yorumlamak · aynı doğrultudaki vektörlerin yön ve büyüklükleri hakkında çıkarım yapmak (bileşke) · uzaklık–yer değiştirme ve sürat–hız çiftlerini ayırt etmek.</div>
   <div class="nextbtn"><button class="btn" data-done="1" data-go="2">Anladım, hatırlatmaya geç →</button></div>
 </section>
@@ -27,7 +27,7 @@ SEC=r'''
 <section class="tab" id="t3" role="tabpanel" aria-labelledby="tab3">
   <h2>Konu anlatımı</h2>
   <h3>3.1 Skaler ve vektörel nicelikler: "yön" sorusu eksik mi, saçma mı?</h3>
-  <p>Bir niceliğin skaler mi vektörel mi olduğunu anlamak için basit bir test var: değerin sonuna bir yön ekle. <em>"Kütle 5 kg kuzeye"</em> — saçma; kütle skalerdir. <em>"Kuvvet 10 N"</em> — eksik: hangi yöne? Kuvvet vektöreldir. Skalerde yön anlamsız, vektörde yön zorunludur.</p>
+  <p>Bir niceliğin skaler mi vektörel mi olduğunu anlamak için basit bir test var: değerin sonuna bir yön ekle. <em>"Kütle 5 kg kuzeye"</em>: saçma; kütle skalerdir. <em>"Kuvvet 10 N"</em>: eksik, hangi yöne? Kuvvet vektöreldir. Skalerde yön anlamsız, vektörde yön zorunludur.</p>
   <table>
     <tr><th>Skaler (yalnız büyüklük)</th><th>Vektörel (büyüklük + doğrultu + yön)</th></tr>
     <tr><td>kütle (70 kg)</td><td>kuvvet (20 N doğuya)</td></tr>
@@ -75,7 +75,7 @@ SEC=r'''
 
   <h3>3.4 Bir vektörü sayıyla çarpmak</h3>
   <p>k bir gerçek sayı (skaler) olsun. k·a⃗ vektörünün büyüklüğü |k|·|a⃗| olur; doğrultusu a⃗ ile aynıdır; yönü k pozitifse a⃗ ile aynı, negatifse terstir. k = −1 için −a⃗ (zıt vektör); k = 0 için <b>sıfır vektörü</b>: büyüklüğü 0, yönü tanımsız.</p>
-  <div class="formula"><div class="m">|k·a⃗| = |k|·|a⃗| &nbsp;·&nbsp; k &gt; 0: aynı yön &nbsp;·&nbsp; k &lt; 0: zıt yön</div><div class="why">Skaler × vektör = vektör. Fizikte en ünlü örnek: kuvvet = kütle × ivme (F⃗ = m·a⃗) — kütle skaler, ivme vektör, kuvvet ivme yönünde bir vektör.</div></div>
+  <div class="formula"><div class="m">|k·a⃗| = |k|·|a⃗| &nbsp;·&nbsp; k &gt; 0: aynı yön &nbsp;·&nbsp; k &lt; 0: zıt yön</div><div class="why">Skaler × vektör = vektör. Fizikte en ünlü örnek: kuvvet = kütle × ivme (F⃗ = m·a⃗). Kütle skaler, ivme vektör, kuvvet ivme yönünde bir vektör.</div></div>
   <div class="sim">
     <h3>Vektörü sayıyla çarp</h3>
     <div class="hint">k'yi −3 ile 3 arasında kaydır; k·a⃗ vektörünün uzunluğu ve yönü nasıl değişiyor? k = 0'da ne kaldığına, k = −1'de neye dönüştüğüne bak.</div>
@@ -83,7 +83,7 @@ SEC=r'''
     <div class="svgwrap"><svg id="kSvg" viewBox="0 0 720 200" role="img" aria-label="Vektörün sayıyla çarpımı"></svg></div>
     <div class="readout" id="kOut" style="display:block"></div>
   </div>
-  <div class="box def"><div class="t">Bu simülasyon neyi gösteriyor?</div>Sayıyla çarpma vektörü aynı doğru üzerinde tutar: yalnız uzunluk ve yön değişir, doğrultu asla. Bu yüzden k·a⃗ ile a⃗ daima "aynı doğrultuda"dır — bir sonraki bölümün konusu.</div>
+  <div class="box def"><div class="t">Bu simülasyon neyi gösteriyor?</div>Sayıyla çarpma vektörü aynı doğru üzerinde tutar: yalnız uzunluk ve yön değişir, doğrultu asla. Bu yüzden k·a⃗ ile a⃗ daima "aynı doğrultuda"dır (bir sonraki bölümün konusu).</div>
 
   <h3>3.5 Aynı doğrultudaki vektörler: sayı doğrusu gibi</h3>
   <p>Aynı doğru üzerindeki vektörler için bir <b>işaret sistemi</b> seçilir: örneğin doğu +, batı −. O andan itibaren vektörler işaretli sayılar gibi toplanır. Aynı yönlü vektörlerde büyüklükler toplanır; zıt yönlülerde farkı alınır ve sonuç büyük olanın yönündedir. Bir vektörle zıttının toplamı sıfır vektörüdür: a⃗ + (−a⃗) = 0⃗. Sonuç vektöre <b>bileşke</b> denir.</p>
@@ -117,11 +117,11 @@ SEC=r'''
   <div class="card"><h3 style="margin-top:0">1 · Bisiklet uygulaması 90 km diyor, GPS 0 m: kim haklı?</h3>
     <p><b>Durum:</b> İzmit → Sapanca 45 km, aynı yoldan dönüş 45 km. Gidiş 3 saat (yokuş), dönüş 2 saat.</p>
     <p><b>Kavramla bağ:</b> Uygulama tekerleğin döndüğü mesafeyi toplar: alınan yol, skaler, 90 km. GPS başlangıç ile bitişi karşılaştırır: yer değiştirme, vektör, 0.</p>
-    <p><b>Hesap:</b> Ortalama sürat = 90 km / 5 sa = 18 km/sa. Ortalama hız = 0 / 5 sa = 0. Gidişteki ortalama sürat 15 km/sa, dönüşte 22,5 km/sa; ikisinin ortalaması 18,75 <em>değil</em> 18'dir — çünkü yavaş bölümde daha uzun süre geçti.</p>
+    <p><b>Hesap:</b> Ortalama sürat = 90 km / 5 sa = 18 km/sa. Ortalama hız = 0 / 5 sa = 0. Gidişteki ortalama sürat 15 km/sa, dönüşte 22,5 km/sa; ikisinin ortalaması 18,75 <em>değil</em> 18'dir, çünkü yavaş bölümde daha uzun süre geçti.</p>
     <p><b>Sonuç:</b> İki cihaz iki farklı niceliği ölçüyor; antrenman için yol ve sürat, konum için yer değiştirme ve hız anlamlıdır.</p></div>
   <div class="card"><h3 style="margin-top:0">2 · 1999 depremi: "büyüklük" kelimesinin iki anlamı</h3>
     <p><b>Durum:</b> 17 Ağustos 1999'da Kuzey Anadolu Fayı'nın iki tarafı birbirine göre yaklaşık 4 m kaydı; depremin büyüklüğü 7,4 olarak ölçüldü.</p>
-    <p><b>Kavramla bağ:</b> Fay boyunca kayma bir <em>yer değiştirme</em>dir: doğrultusu fay hattı (yaklaşık doğu-batı), yönü belirli (sağ yanal atım: karşı taraf sağa kayar), büyüklüğü 4 m — tam bir vektör. "Büyüklük 7,4" ise açığa çıkan enerjiyle ilgili yönsüz bir ölçek değeri: skaler.</p>
+    <p><b>Kavramla bağ:</b> Fay boyunca kayma bir <em>yer değiştirme</em>dir: doğrultusu fay hattı (yaklaşık doğu-batı), yönü belirli (sağ yanal atım: karşı taraf sağa kayar), büyüklüğü 4 m: tam bir vektör. "Büyüklük 7,4" ise açığa çıkan enerjiyle ilgili yönsüz bir ölçek değeri: skaler.</p>
     <p><b>Analiz:</b> Aynı kelime ("büyüklük") bir vektörün uzunluğunu da, bir skalerin değerini de adlandırabilir. Fizikte kavramı kelime değil, "yön sorusu" belirler: 4 m'nin yönü vardır, 7,4'ün yoktur.</p>
     <p><b>Sonuç:</b> Deprem haritalarındaki oklar kayma vektörleridir; renk ölçekleri ise skaler büyüklük ve şiddet değerleridir.</p></div>
   <div class="card"><h3 style="margin-top:0">3 · Telefonun içindeki skalerler ve vektörler</h3>
@@ -169,7 +169,7 @@ SEC=r'''
   <div class="card"><h3 style="margin-top:0">Fen lisesi · 3 km doğuya, sonra 4 km kuzeye yürüyen birinin yolu ve yer değiştirmesi</h3>
     <ol class="steps"><li>Yol = 3 + 4 = 7 km.</li><li>Yer değiştirme başlangıçtan bitişe çizilen ok: dik kenarları 3 ve 4 olan dik üçgenin hipotenüsü. Pisagor: √(3² + 4²) = √25 = 5 km. Yön: kuzeydoğu tarafı (doğuya 3, kuzeye 4).</li><li>Karşılaştır: 5 &lt; 7. Yer değiştirmenin büyüklüğü yolu ancak düz çizgide yürüyünce yakalar.<div class="why">Aynı doğrultuda olmayan vektörlerde büyüklükler doğrudan toplanmaz; gelecek hafta bunun genel yöntemini (uç uca ekleme, paralelkenar) öğreneceksin. Burada dik açı sayesinde Pisagor yetti.</div></li></ol></div>
   <div class="card"><h3 style="margin-top:0">Fen lisesi · Gidiş 3 saat, dönüş 2 saat, tek yön 45 km: ortalama sürat neden 18,75 değil?</h3>
-    <ol class="steps"><li>Gidiş sürati 45/3 = 15 km/sa; dönüş 45/2 = 22,5 km/sa. Aritmetik ortalama 18,75 km/sa — <em>yanlış</em> yol.</li><li>Tanım: ortalama sürat = toplam yol / toplam süre = 90/5 = 18 km/sa.</li><li>Neden farklı? Yavaş bölüm (15 km/sa) 3 saat, hızlı bölüm 2 saat sürdü; süreler eşit olmadığından süratlerin ortalaması ağırlıksız kalır. Ortalama hız ise 0/5 = 0: yer değiştirme sıfır.<div class="why">Süratlerin ortalaması yalnızca <em>eşit sürelerde</em> ortalama sürate eşittir; eşit yollarda değil.</div></li></ol></div>
+    <ol class="steps"><li>Gidiş sürati 45/3 = 15 km/sa; dönüş 45/2 = 22,5 km/sa. Aritmetik ortalama 18,75 km/sa: <em>yanlış</em> yol.</li><li>Tanım: ortalama sürat = toplam yol / toplam süre = 90/5 = 18 km/sa.</li><li>Neden farklı? Yavaş bölüm (15 km/sa) 3 saat, hızlı bölüm 2 saat sürdü; süreler eşit olmadığından süratlerin ortalaması ağırlıksız kalır. Ortalama hız ise 0/5 = 0: yer değiştirme sıfır.<div class="why">Süratlerin ortalaması yalnızca <em>eşit sürelerde</em> ortalama sürate eşittir; eşit yollarda değil.</div></li></ol></div>
   <div class="nextbtn"><button class="btn" data-done="6" data-go="7">Kendini sına →</button></div>
 </section>
 <section class="tab" id="t7" role="tabpanel" aria-labelledby="tab7">
@@ -181,7 +181,7 @@ SEC=r'''
 <section class="tab" id="t8" role="tabpanel" aria-labelledby="tab8">
   <h2>Özet ve tuzaklar</h2>
   <div class="summary">
-    <div class="card"><b>Skaler / vektörel</b>Skaler: yalnız büyüklük (kütle, zaman, sıcaklık, sürat, yol, enerji, basınç). Vektörel: büyüklük + doğrultu + yön (kuvvet, hız, ivme, yer değiştirme, ağırlık). Test: yön ekle — saçma mı, eksik mi?</div>
+    <div class="card"><b>Skaler / vektörel</b>Skaler: yalnız büyüklük (kütle, zaman, sıcaklık, sürat, yol, enerji, basınç). Vektörel: büyüklük + doğrultu + yön (kuvvet, hız, ivme, yer değiştirme, ağırlık). Test: yön ekle; saçma mı, eksik mi?</div>
     <div class="card"><b>Vektörün ögeleri</b>Ok: uzunluk = büyüklük (|a⃗| ≥ 0), doğru = doğrultu, uç = yön. Bir doğrultunun iki yönü vardır. Paralel taşıma vektörü değiştirmez.</div>
     <div class="card"><b>Eşit, zıt, k·a⃗</b>Eşit: üç öge aynı. Zıt: büyüklük ve doğrultu aynı, yön ters (−a⃗). k·a⃗: büyüklük |k|·|a⃗|; k &lt; 0 yönü çevirir; k = 0 sıfır vektörü.</div>
     <div class="card"><b>Aynı doğrultuda toplama</b>İşaret sistemi seç (doğu +), işaretli topla. Aynı yön: büyüklükler toplanır; zıt yön: fark, büyük olanın yönünde. a⃗ + (−a⃗) = 0⃗. Ort. sürat = yol/süre; ort. hız = yer değiştirme/süre.</div>
@@ -194,12 +194,12 @@ SEC=r'''
     <li>Gidip dönen için "yer değiştirme = 90 km" demek: yer değiştirme başlangıç-bitiş vektörüdür, sıfır.</li>
     <li>Süratlerin aritmetik ortalamasını ortalama sürat sanmak: doğrusu toplam yol / toplam süre.</li>
   </ol>
-  <div class="box life"><div class="t">Gelecek haftaya köprü</div>Bu hafta yalnız aynı doğru üzerindeki vektörleri topladık. Peki 3 km doğu + 4 km kuzey nasıl 5 km oldu? Gelecek hafta: <b>vektörlerde işlemler</b> — uç uca ekleme, paralelkenar yöntemi, bileşenlere ayırma ve bileşkenin alabileceği en küçük/en büyük değer. Hazırlık: 5 N ve 3 N iki kuvvetin bileşkesi 2 N ile 8 N arasında olmalı — neden 9 N olamaz, neden 1 N olamaz?</div>
+  <div class="box life"><div class="t">Gelecek haftaya köprü</div>Bu hafta yalnız aynı doğru üzerindeki vektörleri topladık. Peki 3 km doğu + 4 km kuzey nasıl 5 km oldu? Gelecek hafta: <b>vektörlerde işlemler</b> (uç uca ekleme, paralelkenar yöntemi, bileşenlere ayırma ve bileşkenin alabileceği en küçük/en büyük değer). Hazırlık: 5 N ve 3 N iki kuvvetin bileşkesi 2 N ile 8 N arasında olmalı. Neden 9 N olamaz, neden 1 N olamaz?</div>
   <div class="nextbtn"><button class="btn" data-done="8" data-go="1">Haftayı tamamladım ✓</button></div>
 </section>'''
 MINI_L=[
  {"s":'<span class="tag">Geçen hafta</span> 90 km/sa kaç m/s\'dir?',"o":['25 m/s','90 m/s','324 m/s','9 m/s'],"a":0,"e":'km/sa → m/s için 3,6\'ya böl: 90/3,6 = 25. Bu hafta 25 m/s\'nin yalnız "ne kadar hızlı" dediğini, "hangi yöne" demediğini göreceğiz.'},
- {"s":'<span class="tag">2 hafta önce</span> Fizik açısından "bu araba hızlı" ifadesi neden yetersizdir?',"o":['Ölçülmüş bir sayı ve birim içermez','Araba fiziğin konusu değildir','Hız skaler olduğu için','Cümle çok kısa olduğu için'],"a":0,"e":'Fizik ölçerek konuşur: "hızlı" yerine "25 m/s" — ve bu haftadan sonra "25 m/s kuzeye".'},
+ {"s":'<span class="tag">2 hafta önce</span> Fizik açısından "bu araba hızlı" ifadesi neden yetersizdir?',"o":['Ölçülmüş bir sayı ve birim içermez','Araba fiziğin konusu değildir','Hız skaler olduğu için','Cümle çok kısa olduğu için'],"a":0,"e":'Fizik ölçerek konuşur: "hızlı" yerine "25 m/s" (ve bu haftadan sonra "25 m/s kuzeye").'},
  {"s":'<span class="tag">Matematik H1 köprüsü</span> √((−5)²) işleminin sonucu kaçtır?',"o":['5','−5','±5','25'],"a":0,"e":'√(x²) = |x|: kare kök işareti siler, sonuç 5. Bu hafta aynı fikir: eksi işareti yönü, mutlak değer büyüklüğü söyler; −5 m yer değiştirmenin büyüklüğü 5 m\'dir.'}]
 QUIZ_L=[
  {"s":'Aşağıdaki niceliklerden hangisi skalerdir?',"o":['Sıcaklık','Hız','Kuvvet','Yer değiştirme'],"a":0,"e":'Sıcaklığın büyüklüğü vardır, yönü yoktur; "20 °C kuzeye" anlamsızdır. Diğer üçü yön gerektirir.'},
@@ -250,7 +250,7 @@ function drawEZ(){const sx=+$('#ezsx').value,sy=+$('#ezsy').value,bx=+$('#ezbx')
   h+='<b>Hüküm:</b> '+(isEq?'B⃗ = A⃗ (eşit vektörler)':isOp?'B⃗ = −A⃗ (zıt vektörler)':'ne eşit ne zıt')+'. ';
   if(task==='eq')h+=isEq?'<span style="color:var(--ok)">Görev tamam. Başlangıç noktasını kaydır: hüküm değişmez.</span>':'<span style="color:var(--gold)">Görev: eşit yap → bileşenler (3, 2) olmalı; başlangıç serbest.</span>';
   else if(task==='op')h+=isOp?'<span style="color:var(--ok)">Görev tamam: B⃗ = −A⃗. Başlangıç noktası yine önemsiz.</span>':'<span style="color:var(--gold)">Görev: zıt yap → bileşenler (−3, −2) olmalı.</span>';
-  else h+='<span style="color:var(--ink2)">(6, 4) dene: doğrultu ve yön aynı ama büyüklük iki katı — eşit değil, B⃗ = 2A⃗.</span>';
+  else h+='<span style="color:var(--ink2)">(6, 4) dene: doğrultu ve yön aynı ama büyüklük iki katı: eşit değil, B⃗ = 2A⃗.</span>';
   $('#ezOut').innerHTML=h;}
 ['#ezsx','#ezsy','#ezbx','#ezby','#ezTask'].forEach(s=>$(s).addEventListener('input',drawEZ));
 /* --- k·a --- */
@@ -258,7 +258,7 @@ function drawK(){const k=+$('#kk').value;$('#kko').value=fmtN(k);const svg=$('#k
   svg.appendChild(el('line',{x1:20,y1:oy,x2:700,y2:oy,stroke:ln}));for(let i=-4;i<=4;i++){svg.appendChild(el('line',{x1:ox+i*ax,y1:oy-5,x2:ox+i*ax,y2:oy+5,stroke:ink}));svg.appendChild(el('text',{x:ox+i*ax,y:oy+22,'text-anchor':'middle','font-size':'11',fill:css('--ink2')},i));}
   arrow(svg,ox,oy-40,ox+ax,oy-40,ink,3);svg.appendChild(el('text',{x:ox+ax+8,y:oy-36,'font-size':'14',fill:ink},'a⃗ (1 birim, doğu)'));
   arrow(svg,ox,oy+45,ox+k*ax,oy+45,k<0?gd:nv,5);svg.appendChild(el('text',{x:ox+(k*ax)+(k>=0?10:-10),y:oy+50,'text-anchor':k>=0?'start':'end','font-size':'14','font-weight':'700',fill:k<0?gd:nv},k+'·a⃗'));
-  $('#kOut').innerHTML='k = '+fmtN(k)+' → |k·a⃗| = |'+fmtN(k)+'|·1 = <b>'+fmtN(Math.abs(k))+' birim</b>, yön: <b>'+(k>0?'doğu (a⃗ ile aynı)':k<0?'batı (a⃗ ile zıt)':'tanımsız — sıfır vektörü')+'</b>'+(k===-1?' — bu tam olarak −a⃗, zıt vektör.':'')+(k===1?' — a⃗\'nın kendisi.':'')+'<br><span style="color:var(--ink2)">Doğrultu hiç değişmedi: yatay. Değişen yalnız uzunluk ve yön.</span>';}
+  $('#kOut').innerHTML='k = '+fmtN(k)+' → |k·a⃗| = |'+fmtN(k)+'|·1 = <b>'+fmtN(Math.abs(k))+' birim</b>, yön: <b>'+(k>0?'doğu (a⃗ ile aynı)':k<0?'batı (a⃗ ile zıt)':'tanımsız (sıfır vektörü)')+'</b>'+(k===-1?'. Bu tam olarak −a⃗, zıt vektör.':'')+(k===1?', a⃗\'nın kendisi.':'')+'<br><span style="color:var(--ink2)">Doğrultu hiç değişmedi: yatay. Değişen yalnız uzunluk ve yön.</span>';}
 $('#kk').addEventListener('input',drawK);
 /* --- Aynı doğrultuda bileşke --- */
 function drawBL(){const f=[+$('#f1').value,+$('#f2').value,+$('#f3').value];$('#f1o').value=fmtN(f[0]);$('#f2o').value=fmtN(f[1]);$('#f3o').value=fmtN(f[2]);const svg=$('#blSvg');svg.innerHTML='';const nv=css('--navy2'),gd=css('--gold'),ok=css('--ok'),ink=css('--ink'),ln=css('--line');const ox=360,pk=[0,f[0],f[0]+f[1],f[0]+f[1]+f[2]].map(Math.abs),sc=Math.min(14,330/Math.max(10,...pk));
@@ -266,7 +266,7 @@ function drawBL(){const f=[+$('#f1').value,+$('#f2').value,+$('#f3').value];$('#
   let cur=0;const cols=[nv,gd,'#7a4d00'];f.forEach((v,i)=>{const y=40+i*26;if(v){arrow(svg,ox+cur*sc,y,ox+(cur+v)*sc,y,cols[i],4);svg.appendChild(el('text',{x:ox+(cur+v/2)*sc,y:y-8,'text-anchor':'middle','font-size':'12',fill:cols[i]},'F'+(i+1)+' = '+fmtN(v)));}else svg.appendChild(el('text',{x:ox+cur*sc,y:y+4,'font-size':'12',fill:cols[i]},'F'+(i+1)+' = 0'));cur+=v;});
   const R=f[0]+f[1]+f[2];if(R){arrow(svg,ox,205,ox+R*sc,205,ok,6);svg.appendChild(el('text',{x:ox+R*sc/2,y:228,'text-anchor':'middle','font-size':'13','font-weight':'700',fill:ok},'bileşke = '+fmtN(R)+' N'));}else{svg.appendChild(el('circle',{cx:ox,cy:205,r:6,fill:ok}));svg.appendChild(el('text',{x:ox,y:228,'text-anchor':'middle','font-size':'13','font-weight':'700',fill:ok},'bileşke = 0 (denge)'));}
   const absSum=Math.abs(f[0])+Math.abs(f[1])+Math.abs(f[2]);
-  $('#blOut').innerHTML='Bileşke = ('+f.map(fmtN).join(') + (')+') = <b>'+fmtN(R)+' N</b> → '+(R>0?'<b>'+fmtN(R)+' N doğuya</b>':R<0?'<b>'+fmtN(-R)+' N batıya</b>':'<b>sıfır: kuvvetler dengede</b>')+'. Büyüklüklerin toplamı '+absSum+' N'+(absSum!==Math.abs(R)?' — bileşkeden farklı, çünkü yönler farklı.':' — hepsi aynı yönde olduğundan bileşkeye eşit.');}
+  $('#blOut').innerHTML='Bileşke = ('+f.map(fmtN).join(') + (')+') = <b>'+fmtN(R)+' N</b> → '+(R>0?'<b>'+fmtN(R)+' N doğuya</b>':R<0?'<b>'+fmtN(-R)+' N batıya</b>':'<b>sıfır: kuvvetler dengede</b>')+'. Büyüklüklerin toplamı '+absSum+' N'+(absSum!==Math.abs(R)?', bileşkeden farklı, çünkü yönler farklı.':', hepsi aynı yönde olduğundan bileşkeye eşit.');}
 ['#f1','#f2','#f3'].forEach(s=>$(s).addEventListener('input',drawBL));
 /* --- Skaler mi vektörel mi? --- */
 const GB=['Skaler','Vektörel'];
