@@ -93,12 +93,13 @@ SEC=r'''
   </table>
   <div class="sim">
     <h3>Maya balonu deneyi</h3>
-    <div class="hint">Bir şişeye ılık su, şeker ve kuru maya konup ağzına balon geçiriliyor. Su sıcaklığını, şeker miktarını ve süreyi değiştir; balonun şişmesini ve sağdaki "toplanan gaz - sıcaklık" eğrisini izle. "Maya ekle" kutusunu kapatırsan kontrol şişesini görürsün. Değerler yaklaşıktır; model basitleştirilmiştir.</div>
+    <div class="hint">Bir şişeye ılık su, şeker ve kuru maya konup ağzına balon geçiriliyor. Su sıcaklığını, şeker miktarını ve süreyi değiştir; balonun şişmesini ve sağdaki "toplanan gaz - sıcaklık" eğrisini izle. "Maya ekle" kutusunu kapatırsan kontrol şişesini görürsün. Şişe, mayanın başına geleni hatırlar: maya bir kez ölürse soğutmak onu geri getirmez; taze maya için "↺ Yeni şişe". Değerler yaklaşıktır; model basitleştirilmiştir.</div>
     <div class="ctrl">
       <label>Su sıcaklığı <input type="range" id="mbT" min="0" max="80" step="1" value="35"><output id="mbTo">35</output> °C</label>
       <label>Şeker <input type="range" id="mbS" min="0" max="20" step="1" value="10"><output id="mbSo">10</output> g</label>
       <label>Süre <input type="range" id="mbD" min="0" max="60" step="5" value="30"><output id="mbDo">30</output> dk</label>
       <label><input type="checkbox" id="mbY" checked> Maya ekle</label>
+      <button class="alt" id="mbNew">↺ Yeni şişe</button>
     </div>
     <div class="svgwrap"><svg id="mbSvg" viewBox="0 0 420 215" role="img" aria-label="Maya balonu deneyi" style="max-width:640px;margin:auto"></svg></div>
     <div class="readout" id="mbOut" style="display:block"></div>
@@ -353,11 +354,13 @@ $('#myNext').onclick=()=>{MYi=(MYi+1)%MY.length;drawMY();};$('#myPrev').onclick=
 /* --- Maya balonu deneyi --- */
 function mbRate(T){return (T<=4||T>=55)?0:Math.exp(-Math.pow((T-35)/12,2));}
 function mbVol(T,s,t,y){return y?600*mbRate(T)*(s/(s+4))*t/60:0;}
+let MB={dead:false};
 function drawMB(){const T=+$('#mbT').value,s=+$('#mbS').value,t=+$('#mbD').value,y=$('#mbY').checked;$('#mbTo').value=T;$('#mbSo').value=s;$('#mbDo').value=t;
-  const V=mbVol(T,s,t,y);const svg=$('#mbSvg');svg.innerHTML='';const ink=css('--ink'),ink2=css('--ink2'),nv=css('--navy2'),bad=css('--bad');
+  if(y&&T>=55&&t>0)MB.dead=true;const dead=y&&MB.dead,vol=(tt)=>dead?0:mbVol(tt,s,t,y);
+  const V=vol(T);const svg=$('#mbSvg');svg.innerHTML='';const ink=css('--ink'),ink2=css('--ink2'),nv=css('--navy2'),bad=css('--bad');
   svg.appendChild(el('path',{d:'M60 110 L60 125 Q30 135 30 155 L30 190 Q30 197 37 197 L103 197 Q110 197 110 190 L110 155 Q110 135 80 125 L80 110 Z',fill:css('--sky'),stroke:ink2,'stroke-width':2}));
   svg.appendChild(el('rect',{x:32,y:160,width:76,height:35,fill:'#f1dfb6',opacity:.9}));
-  if(y)for(let i=0;i<14;i++)svg.appendChild(el('circle',{cx:38+((i*23)%66),cy:191-((i*11)%28),r:1.6,fill:T>=55?'#9a8a70':'#b8862f'}));
+  if(y)for(let i=0;i<14;i++)svg.appendChild(el('circle',{cx:38+((i*23)%66),cy:191-((i*11)%28),r:1.6,fill:(T>=55||dead)?'#9a8a70':'#b8862f'}));
   const nb=Math.min(12,Math.round(V/30));for(let i=0;i<nb;i++)svg.appendChild(el('circle',{cx:40+((i*19)%62),cy:150-((i*13)%22),r:2.5,fill:'none',stroke:ink2}));
   const r=V<1?0:Math.max(10,10*Math.cbrt(V/8));
   if(r)svg.appendChild(el('ellipse',{cx:70,cy:110-r*0.95,rx:r,ry:r*1.05,fill:'#e8735f',opacity:.85,stroke:bad}));
@@ -371,17 +374,19 @@ function drawMB(){const T=+$('#mbT').value,s=+$('#mbS').value,t=+$('#mbD').value
   svg.appendChild(el('text',{x:ox+w,y:oy+27,'text-anchor':'end','font-size':'10',fill:ink2},'su sıcaklığı (°C)'));
   [0,250,500].forEach(v=>svg.appendChild(el('text',{x:ox-3,y:Y(v)+4,'text-anchor':'end','font-size':'10',fill:ink2},v+'')));
   svg.appendChild(el('text',{x:ox+4,y:oy-h-4,'font-size':'10',fill:ink2},'CO₂ (mL)'));
-  let d='';for(let tt=0;tt<=80;tt++)d+=(tt?' L':'M')+X(tt)+' '+Y(mbVol(tt,s,t,y));svg.appendChild(el('path',{d,fill:'none',stroke:nv,'stroke-width':2.5}));
+  let d='';for(let tt=0;tt<=80;tt++)d+=(tt?' L':'M')+X(tt)+' '+Y(vol(tt));svg.appendChild(el('path',{d,fill:'none',stroke:nv,'stroke-width':2.5}));
   svg.appendChild(el('circle',{cx:X(T),cy:Y(V),r:5,fill:bad}));
   let m;if(!y)m='Kontrol şişesi: maya yok, gaz da yok. Gazın kaynağının canlı maya olduğunu gösterir.';
   else if(T>=55)m='Maya hücreleri öldü: enzim proteinleri bozuldu. Şişeyi soğutsan da gaz çıkmaz.';
+  else if(dead)m='Bu şişedeki maya daha önce 55 °C üstünde öldü. Su soğudu ama ölü hücreler yeniden çalışmaz: eğri ve balon sıfırda kalır. Taze maya için "↺ Yeni şişe".';
   else if(T<=4)m='Maya canlı ama metabolizması neredeyse durdu (buzdolabı sıcaklığı). Isınınca yeniden çalışır.';
   else if(s===0)m='Şeker yok: maya parçalayacak besin bulamıyor, gaz çıkmıyor.';
   else if(t===0)m='Süre sıfır: henüz gaz birikmedi.';
   else if(Math.abs(T-35)<=5)m='Optimuma yakın: maya enzimleri en hızlı bu aralıkta çalışır.';
   else m=T<35?'Soğukta enzim tepkimeleri yavaş: gaz az.':'Sıcaklık optimumu geçti: enzimler bozulmaya başlıyor, gaz azalıyor.';
   $('#mbOut').innerHTML='<b>Yaklaşık '+Math.round(V)+' mL CO₂</b> ('+t+' dakikada, '+s+' g şeker, '+T+' °C). '+m+'<br><span style="color:var(--ink2)">Fermantasyon: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ (glikoz → etil alkol + karbondioksit).</span>';}
-['#mbT','#mbS','#mbD'].forEach(s=>$(s).addEventListener('input',drawMB));$('#mbY').addEventListener('change',drawMB);
+['#mbT','#mbS','#mbD'].forEach(s=>$(s).addEventListener('input',drawMB));$('#mbY').addEventListener('change',()=>{if($('#mbY').checked)MB.dead=false;drawMB();});
+$('#mbNew').addEventListener('click',()=>{MB.dead=false;$('#mbT').value=35;$('#mbS').value=10;$('#mbD').value=30;$('#mbY').checked=true;drawMB();});
 /* --- Mikoriza ortaklığı --- */
 function mkModel(P,W,M){const up=1-Math.exp(-3*P/100*(M?5:1)),uw=1-Math.exp(-3*W/100*(M?1.5:1));return {up,uw,g:Math.min(up,uw)*(M?0.88:1)};}
 function drawMK(){const P=+$('#mkP').value,W=+$('#mkW').value,M=$('#mkM').checked;$('#mkPo').value=P;$('#mkWo').value=W;

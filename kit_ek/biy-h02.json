@@ -1,0 +1,105 @@
+{
+ "paket": "biy-h02",
+ "kontrol": [
+  {
+   "bolum": "3.2",
+   "s": "Balık, kurbağa, tavuk ve insan embriyolarında gelişimin erken evresinde solungaç yarıkları görülür. Doğal sınıflandırma bu gözlemi nasıl yorumlar?",
+   "o": [
+    "Bu canlıların ortak bir atadan geldiğinin kanıtı olarak",
+    "Bu canlıların atalarının hep suda yaşadığının kanıtı olarak",
+    "Embriyoların bir süre balık olarak geliştiğinin kanıtı olarak",
+    "Yaşam ortamına göre gruplamanın ölçütü olarak"
+   ],
+   "a": 0,
+   "ipucu": "Doğal sınıflandırmanın kanıtlar listesine bak: embriyo benzerliği hangi soruya cevap verir, ortama mı akrabalığa mı?",
+   "e": "Embriyo gelişimindeki benzerlik köken birliğini, yani ortak atayı gösterir. Embriyo balık değildir, yalnız ortak atadan kalan bir gelişim düzenini taşır; yaşam ortamı ise yapay sınıflandırmanın ölçütüdür."
+  },
+  {
+   "bolum": "3.3",
+   "s": "Penguenin yüzmeye yarayan kanadı ile insan kolu için hangisi doğrudur?",
+   "o": [
+    "Homologdur; işlevleri farklı olsa da kemik planları ortak atadan gelir",
+    "Analogdur; biri yüzmeye, öbürü tutmaya yaradığı için ortak kökenleri yoktur",
+    "Analogdur; penguen kanadı işlevce balık yüzgecine benzer",
+    "Karşılaştırılamaz; biri kanat, öbürü koldur"
+   ],
+   "a": 0,
+   "ipucu": "Homolog ile analogu ayıran ölçüt işlev mi, köken ve kemik planı mı? İki yapının iskeletini düşün.",
+   "e": "Penguen kanadı da insan kolu da omurgalı ön üyesidir: üst kol, iki ön kol kemiği, bilek ve parmak kemikleri ortak atadan gelir, bu yüzden homologdur. Penguen kanadının balık yüzgeciyle işlev benzerliği ise ayrı bir çifttir ve analogdur."
+  },
+  {
+   "bolum": "3.4",
+   "s": "X canlısı Y ile aynı familyada, Z ile ise yalnız aynı sınıfta yer alıyor. Buna göre Y ile Z için kesin olarak söylenebilecek olan hangisidir?",
+   "o": [
+    "Aynı sınıftadırlar",
+    "Aynı takımdadırlar",
+    "Aynı familyadadırlar",
+    "Farklı şubelerdedirler"
+   ],
+   "a": 0,
+   "ipucu": "Kutu içinde kutu düşün: aynı familyada olan iki canlı hangi büyük kutuları da paylaşmak zorundadır?",
+   "e": "Y, X ile aynı familyada olduğu için X'in sınıfındadır; Z de o sınıftadır. Takım ya da familya ortaklığı kesin değildir, çünkü Z ile X yalnız sınıfı paylaşır; aynı sınıftakiler aynı şubededir."
+  },
+  {
+   "bolum": "3.5",
+   "s": "Aynı gölde yaşayan iki kurbağa grubu birbirine çok benziyor; ancak üreme dönemleri farklı aylarda olduğu için doğada hiç çiftleşmiyorlar. Biyolojik tür kavramına göre bu gruplar için ne söylenir?",
+   "o": [
+    "Doğal koşullarda döl vermedikleri için ayrı tür sayılırlar",
+    "Görünüşleri çok benzediği için aynı türdürler",
+    "Aynı gölde yaşadıkları için aynı türün iki ırkıdırlar",
+    "Laboratuvarda verimli yavru alınabiliyorsa yine de aynı tür sayılırlar"
+   ],
+   "a": 0,
+   "ipucu": "Mayr'ın tanımındaki iki parçayı ayrı ayrı uygula: kim kiminle, hangi koşullarda verimli döl veriyor?",
+   "e": "Tanım doğal koşullarda verimli döl vermeyi arar; bu gruplar doğada hiç çiftleşmediği için ayrı türdür. Görünüş ve yaşam ortamı tür ölçütü değildir, laboratuvarda zorla elde edilen yavru da doğal koşul sayılmaz."
+  },
+  {
+   "bolum": "3.6",
+   "s": "Bir öğrenci raporunda boz ayıdan (<i>Ursus arctos</i>) söz ederken yalnız \"<i>arctos</i>\" yazıyor. Bu kullanımın sorunu nedir?",
+   "o": [
+    "Tür belirteci tek başına anlamsızdır; cins adı da yazılmalıdır",
+    "Tür belirteci büyük harfle başlamalı ve italik olmalıdır",
+    "Bilimsel ad yerine raporda Türkçe adı olan boz ayı yazılmalıdır",
+    "Alt tür adı da eklenmeden bir canlının türü belirtilemez"
+   ],
+   "a": 0,
+   "ipucu": "İkili adlandırma kurallarında tür adının kaç kelimeden oluştuğuna ve hangi kelimenin hangi bilgiyi taşıdığına bak.",
+   "e": "Tür adı cins ve tür belirteci birlikte yazılınca anlam kazanır; aynı belirteç başka cinslerde de kullanılabilir. Tür belirteci küçük harfle yazılır; alt tür adı yalnız alt türden söz ederken gerekir."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "Kutu içinde kutu",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: Canlı 1 olarak ev kedisini, Canlı 2 olarak aslanı seç. İki canlının en yakın ortak düzeyi (vurgulanan en küçük kutu) hangisi çıkar?",
+   "o": [
+    "Cins",
+    "Familya",
+    "Takım"
+   ],
+   "a": 1,
+   "e": "İlk 6 kutu ortaktır; en yakın ortak düzey Familya (Felidae) olur. Cins adları farklıdır (<i>Felis</i> ve <i>Panthera</i>), bu yüzden ortaklık cins düzeyine inmez; takım (Etçiller) ise daha büyük bir kutudur."
+  }
+ ],
+ "gozlem": [
+  "İnsan ile kedinin ilk 4 kutusu ortaktır, en yakın ortak düzey Sınıf (Memeliler) çıkar; kedi ile geyiğin de en yakın ortak düzeyi yine Sınıf'tır. Bu hiyerarşiye göre iki çift aynı düzeyde akrabadır; takımları farklı olduğu için hiçbiri ötekinden daha yakın görünmez.",
+  "Çoğu öğrenci görünüş tuzağına takılır: Chihuahua ile Kangal ya da erkek ve dişi tavus kuşu çok farklı görünse de aynı türdür; yunus ile köpek balığı benzer ortamda yaşayıp benzer görünse de farklı sınıflardadır. Ölçüt ne görünüş ne ortamdır, doğal koşullarda verimli döl verebilmektir.",
+  "Örneğin fesleğenin adı <i>Ocimum basilicum</i>'dur. Cins adı <i>Ocimum</i>, onun aynı cinsteki öbür fesleğen türleriyle (ör. <i>Ocimum tenuiflorum</i>) çok yakın akraba olduğunu söyler; tür belirteci ise bu türü cins içinde ayırır."
+ ],
+ "hesap": [],
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "fen lisesi",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ]
+}

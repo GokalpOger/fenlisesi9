@@ -1,0 +1,133 @@
+{
+ "paket": "fiz-h08",
+ "kontrol": [
+  {
+   "bolum": "3.1",
+   "s": "Bir cismin hız-zaman grafiği bir süre boyunca t ekseninin altında, t eksenine paralel bir doğrudur. Bu sürede cisim ne yapmaktadır?",
+   "o": [
+    "−x yönünde sabit hızla gidiyor",
+    "Duruyor",
+    "−x yönünde yavaşlıyor",
+    "+x yönünde sabit hızla gidiyor"
+   ],
+   "a": 0,
+   "ipucu": "Önce eksenlerin adını oku: bu bir konum-zaman değil, hız-zaman grafiği. Yatay doğru hız hakkında ne söyler? t ekseninin altında olmak hızın işareti hakkında ne söyler?",
+   "e": "Hız-zaman grafiğinde yatay doğru sabit hız, t ekseninin altı negatif hız demektir: cisim −x yönünde sabit hızla gider. \"Grafik yatay, cisim duruyor\" yargısı yalnız konum-zaman grafiği için doğrudur."
+  },
+  {
+   "bolum": "3.2",
+   "s": "22 m/s hızla giden bir araç sabit 4 m/s² ivmeyle yavaşlıyor. 3 s sonra aracın hızı kaç m/s olur?",
+   "o": [
+    "10 m/s",
+    "34 m/s",
+    "18 m/s",
+    "≈ 7,3 m/s"
+   ],
+   "a": 0,
+   "ipucu": "v = v₀ + a·t bağıntısını kullan. Araç yavaşladığına göre ivmeyi hangi işaretle yazmalısın? \"4 m/s²\" her saniye neyin ne kadar değiştiğini söyler?",
+   "e": "Hız her saniye 4 m/s azalır: v = 22 − 4 · 3 = 10 m/s. 34 m/s ivmeyi hızla aynı yönde almaktır; 18 m/s yalnız bir saniyelik değişimi çıkarmaktır; 7,3 ise hızı süreye bölmektir."
+  },
+  {
+   "bolum": "3.3",
+   "s": "Bir cismin hız-zaman grafiği bir aralıkta t ekseninin üstünde ve t eksenine doğru alçalan bir doğrudur. Bu aralıkta cisim için hangisi doğrudur?",
+   "o": [
+    "+x yönünde gidiyor ve yavaşlıyor",
+    "−x yönünde gidiyor",
+    "+x yönünde gidiyor ve hızlanıyor",
+    "Geri dönmüş, ters yönde gidiyor"
+   ],
+   "a": 0,
+   "ipucu": "Grafiği okumanın dört sorusunu sor: t ekseninin üstünde olmak yön hakkında ne söyler? Grafik t ekseninden uzaklaşıyor mu, ona yaklaşıyor mu?",
+   "e": "Grafik t ekseninin üstünde olduğu için hız pozitiftir, cisim +x yönünde gider; eksene yaklaştığı için sürat azalır, cisim yavaşlar. Yön değişimi ancak grafik t eksenini kestiğinde olur."
+  },
+  {
+   "bolum": "3.4",
+   "s": "Bir cismin hız-zaman grafiği 0–2 s arasında 0'dan 6 m/s'ye düzgün artıyor, 2–5 s arasında 6 m/s'de sabit kalıyor. 0–5 s arasındaki yer değiştirme kaç m'dir?",
+   "o": [
+    "24 m",
+    "30 m",
+    "15 m",
+    "18 m"
+   ],
+   "a": 0,
+   "ipucu": "Grafiğin altını tanıdık şekillere böl: ilk bölüm hangi şekil, ikinci bölüm hangi şekil? Her birinin alanını ayrı bul ve topla.",
+   "e": "Üçgen ½ · 2 · 6 = 6 m, dikdörtgen 3 · 6 = 18 m; toplam 24 m. 30 m her yerde 6 m/s varsaymaktır; 15 m ise hız düzgün değişmediği hâlde (0 + 6)/2 ortalamasını bütün süreye uygulamaktır."
+  },
+  {
+   "bolum": "3.5",
+   "s": "Doğu + seçildiğinde, doğuya giderken fren yapan bir aracın hızı pozitif, ivmesi negatiftir. Pozitif yön batı olarak değiştirilirse ne olur?",
+   "o": [
+    "İki işaret de değişir; araç yine yavaşlıyordur",
+    "Yalnız hızın işareti değişir; araç hızlanıyordur",
+    "İşaretler değişmez; araç yine yavaşlıyordur",
+    "İvme pozitif olur; bu yüzden araç hızlanıyordur"
+   ],
+   "a": 0,
+   "ipucu": "İşaret yalnızca yönü, yön de seçtiğin pozitif yönü söyler. Hızlanma ya da yavaşlamaya karar verirken hangi karşılaştırmayı yapıyorsun?",
+   "e": "Pozitif yön ters çevrilince bütün hız ve ivmelerin işareti değişir: hız negatif, ivme pozitif olur. Hız ile ivme hâlâ zıt işaretli olduğu için araç yine yavaşlar; \"pozitif ivme = hızlanma\" yanılgısıdır."
+  },
+  {
+   "bolum": "3.6",
+   "s": "Bir cismin konum-zaman grafiği bir anda tepe yapıyor (yükselmeden alçalmaya geçiyor). Hız-zaman grafiği o anda ne yapar?",
+   "o": [
+    "t eksenini keser",
+    "O da tepe yapar",
+    "En büyük değerine ulaşır",
+    "Değişmeden yatay kalır"
+   ],
+   "a": 0,
+   "ipucu": "x-t grafiğinin eğimi neyi verir? Tepe noktasında teğet nasıldır, eğimi kaçtır? Şekli kopyalama tuzağına dikkat.",
+   "e": "Tepede teğet yataydır, eğim yani hız sıfırdır; önce pozitif olan hız negatife geçtiği için v-t grafiği t eksenini keser. \"x-t tepe yapıyorsa v-t de tepe yapar\" şekli kopyalama hatasıdır."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "Durma mesafesi laboratuvarı",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: Varsayılan ayarlarda (20 m/s, tepki 1 s, fren 5 m/s²) durma mesafesi 60 m. \"Hızı yarıya indir\" düğmesine basarsan (10 m/s) durma mesafesi ne olur?",
+   "o": [
+    "Yarıya iner: 30 m",
+    "Üçte birine iner: 20 m",
+    "Dörtte birine iner: 15 m"
+   ],
+   "a": 1,
+   "e": "Tepki yolu hızla orantılıdır: 20 m'den 10 m'ye iner. Fren yolu hızın karesiyle değişir: 40 m'den 10 m'ye iner. Toplam 20 m, yani önceki 60 m'nin üçte biri."
+  }
+ ],
+ "gozlem": [
+  "Evet, varsayılan ayarlarda durma mesafesi 20 + 40 = 60 m'dir; araç engelden 10 m önce durur. \"Telefona bakıyor\" işaretlenince tepki süresi 2 s olur: tepki yolu 40 m, fren 40 m'de başlar ve kalan 30 m'de hız ancak √(20² − 2 · 5 · 30) = 10 m/s'ye iner. Araç engele 10 m/s, yani 36 km/sa hızla çarpar.",
+  "Hız t = 2,5 s'de ve t = 7,5 s'de sıfırdan geçip işaret değiştirdiği için cisim iki kez yön değiştirir. Her 2,5 s'lik bölümün alanı ½ · 2,5 · 4 = 5 m'dir ve sırasıyla +5, −5, −5, +5 m olur: 10 s sonunda yer değiştirme 0, alınan yol 20 m.",
+  "v = −8 + 2t olduğundan araç t = 4 s'de bir an durup yön değiştirir. 8 s sonundaki konum x = −8 · 8 + ½ · 2 · 8² = −64 + 64 = 0, yani başladığı yere döner. Yavaşladığı ilk 4 s'de ivme pozitifti (+2 m/s²); hız negatif, ivme pozitif, yani zıt yönlüydüler."
+ ],
+ "hesap": [
+  {
+   "kart": 2,
+   "s": "Önce sen hesapla: 20 m/s ile giden otomobil için durma mesafesi kaç m'dir? (Tepki yolu = hız × tepki süresi; fren süresi = hız / fren ivmesi; fren yolu = ½ × fren süresi × hız.)",
+   "cevap": 60,
+   "tol": 0.5,
+   "birim": "m"
+  },
+  {
+   "kart": 3,
+   "s": "Önce sen hesapla: Hız düzgün değiştiği için hız-zaman grafiğinin altı bir yamuktur: Δx = (v₀ + v)/2 · Δt. Bisikletlinin bu 10 s'de gerçekte aldığı yol kaç m'dir?",
+   "cevap": 90,
+   "tol": 0.5,
+   "birim": "m"
+  }
+ ],
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "fen lisesi",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ]
+}

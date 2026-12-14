@@ -25,6 +25,29 @@
 - [ ] Depoya commit edildi; Netlify deploy "ready"; https://fenlisesi9.netlify.app/ açılıyor, yeni hafta kartı görünüyor
 - [ ] Notion "Ders Paketleri" satırları: Durum=Done, Dosya, Etkileşimler, Test soru sayısı, Notlar
 
+## Öğrenme akışı (İyileştirme 2, s4.13'ten itibaren)
+- [ ] `kit_ek/<paket>.json` yazıldı ve `python3 kit_ek_dogrula.py <paket>` → "tamam". İçinde:
+  - `kontrol`: Konu'nun her ana 3.x bölümü için 1 "Dur ve dene" sorusu (3–6 soru); `a:0`; 4 seçenek; `ipucu` doğru cevabı söylemiyor; MINI, test ya da çözümlü örneklerin kopyası değil
+  - `tahmin`: 1–2 "Önce tahmin et" sorusu; `sim` bir `.sim` başlığıyla birebir aynı; doğru cevap simülasyon kodunda sınandı
+  - `gozlem`: Etkileşim'deki "Gözlem soruları" kutusundaki her soru için örnek cevap (sayı eşit). Kutuda sorular `1) … &nbsp; 2) … &nbsp; 3) …` biçiminde: numara yalnız başta ya da `&nbsp;` sonrasında
+  - `hesap`: Günlük yaşam kartlarından 0–2 "Önce sen hesapla"; `cevap` kartın kendi sonucuyla aynı, `tol` makul
+  - `duzey`: testteki her soru için `temel` / `orta` / `fen lisesi` / `açık uçlu` (açık uçlu sorular yalnız `açık uçlu`)
+- [ ] Doğru seçenek en uzun seçenek olan soru oranı ≤ %30 (Dur ve dene ve test); doğrulayıcı uyarısı kalmadı
+- [ ] Kelime bütçesi: paket ≤ 5.000 kelime, Konu sekmesi ≤ 1.800 kelime (SVG ve etkileşimli bileşenler hariç). H01–H10'da uyarı, H11'den itibaren kapı
+- [ ] Süre rozeti (`~N dk`) ve paket planı (≈ k × 20 dk oturum) mantıklı; CATALOG'daki `dk` değeriyle çelişmiyor
+
+## Görsel ve simülasyon bileşen kiti (İyileştirme 3, s4.13'ten itibaren)
+- [ ] `node kit_qa_tasarim.js <paket>` → "Kapı geçti" (açık ve koyu tema, 390 px): JS hatası yok, yatay taşma yok, SVG yazısı etkin ≥ 11 px ya da "⤢ Büyüt" düğmesi çıkıyor
+- [ ] SVG'de yazı `font-size` ≥ 11 (viewBox birimi); yeni şekillerde viewBox genişliği 390 px'te okunacak biçimde seçildi (ör. 360–480)
+- [ ] Renkler yalnız CSS değişkenlerinden: `--def`/`--def2` (tanım), `--warn`/`--warn2` (uyarı), `--ok`, `--bad`, `--gold`, `--navy2`. Kodda sabit renk (`#1f8a4c` gibi) yok; beyaz yazı zeminlerinde AA kontrast ≥ 4,5
+- [ ] Satır içi `style="…"` yerine sınıf; `kit_qa_tasarim.js` uyarısı (> 40 öğe) yok
+- [ ] Animasyonlar zaman damgalı (`requestAnimationFrame(ts)` ve sınırlı dt): hız şeridi (0,5× · 1× · 2×) yalnız bunlarda çalışır; `setInterval` ile animasyon yok
+- [ ] Her simülasyonda "↺ Sıfırla" var: ya paketin kendi düğmesi ya da şablonun genel düğmesi. Genel düğme yalnız durumu tamamen kaydırıcı/seçimlerde tutan simülasyonlara eklenir; seçmeli düğme grupları ortak bir `data-*` özelliği taşır ve seçili olan `.alt` değildir. Kendi sıfırlaması olmayan, durumu düğmelerde tutan simülasyona paket kendi "↺ Sıfırla" düğmesini koyar
+- [ ] Sürükleme için `k5drag(svg,el,cb)`, seçmeli düğme grubu için `k5seg(box,etiketler,seçili,cb)` kullanıldı (klavye ve `aria-pressed` hazır)
+- [ ] İki deneme kuralı: anında geri bildirimli sorularda (mini, Dur ve dene) ilk yanlışta ipucu + ikinci hak; bunun için `ipucu` alanı dolu
+- [ ] Dar ekranda ≥ 3 sütunlu tablolar karta dönüşüyor (başlık satırı `th`, `rowspan`/`colspan` yok); dönüşmesi istenmeyen tablo `.sim` içinde
+- [ ] Bütün paketler tek komutla yeniden üretilebiliyor: `python3 kit_uret_hepsi.py` (H01/H02 için `kit_h0102/*.json` + `kit_uret_h0102.py`)
+
 ---
 
 # Ara değerlendirme (AD) kalite listesi

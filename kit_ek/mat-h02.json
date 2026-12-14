@@ -1,0 +1,124 @@
+{
+ "paket": "mat-h02",
+ "kontrol": [
+  {
+   "bolum": "3.1",
+   "s": "2,3 ile 2,4 arasında kaç gerçek sayı vardır?",
+   "o": [
+    "Sonsuz sayıda",
+    "Hiç yoktur",
+    "9 tane",
+    "Yalnız 1 tane: 2,35"
+   ],
+   "a": 0,
+   "ipucu": "Seçtiğin herhangi iki farklı sayının ortalamasını alırsan ne olduğunu düşün; bu işlem kaç kez tekrarlanabilir?",
+   "e": "İki farklı gerçek sayının ortalaması her zaman aralarındadır ve bu sonsuza dek tekrarlanabilir: 2,31; 2,301; 2,3001 … \"9 tane\" diyen yalnız bir ondalık basamaklı sayıları (2,31 … 2,39) saymıştır."
+  },
+  {
+   "bolum": "3.2",
+   "s": "\"x en az −1\" koşulunun aralık gösterimi hangisidir?",
+   "o": [
+    "[−1, ∞)",
+    "[−1, ∞]",
+    "(−1, ∞)",
+    "(−∞, −1]"
+   ],
+   "a": 0,
+   "ipucu": "\"En az\" ucun dahil mi hariç mi olduğunu söyler; sonsuz tarafına hangi ayracın yazıldığını tablodan kontrol et.",
+   "e": "\"En az −1\" demek x ≥ −1 demektir: −1 dahil (köşeli), sonsuz tarafı her zaman yuvarlak. [−1, ∞] yazan, ∞'u bir sayıymış gibi dahil etmiştir."
+  },
+  {
+   "bolum": "3.4",
+   "s": "A = [0, 2] ve B = (3, 5) için A ∪ B hangisidir?",
+   "o": [
+    "[0, 2] ∪ (3, 5)",
+    "[0, 5)",
+    "[0, 5]",
+    "∅"
+   ],
+   "a": 0,
+   "ipucu": "İki aralığı sayı doğrusunda alt alta çiz; aralarında hiçbir kümeye girmeyen bir parça kalıyor mu?",
+   "e": "A ile B örtüşmez; 2 ile 3 arasındaki sayılar hiçbirinde yoktur. Bu yüzden birleşim iki parçalıdır ve tek aralık olarak yazılamaz. [0, 5) yazan, aradaki boşluğu da kümeye katmıştır."
+  },
+  {
+   "bolum": "3.5",
+   "s": "[−1, 3) aralığı için hangisi doğrudur?",
+   "o": [
+    "En küçük elemanı −1'dir, en büyük elemanı yoktur",
+    "En küçük elemanı −1, en büyük elemanı 3'tür",
+    "En küçük elemanı yoktur, en büyük elemanı 2,999… sayısıdır",
+    "Ne en küçük ne de en büyük elemanı vardır"
+   ],
+   "a": 0,
+   "ipucu": "Her uç için ayrı düşün: uç dahilse o uç elemandır; uç hariçse, aralıktaki bir sayı ile o ucun ortalamasını almayı dene.",
+   "e": "−1 dahil olduğu için en küçük elemandır. 3 hariçtir ve aralıktaki her sayı ile 3'ün ortalaması daha büyük bir eleman verir; en büyük eleman yoktur. 2,999… = 3 olduğundan o sayı aralıkta bile değildir."
+  },
+  {
+   "bolum": "3.6",
+   "s": "Aşağıdakilerden hangisi boş kümedir?",
+   "o": [
+    "(2, 2]",
+    "[2, 2]",
+    "[2, 3)",
+    "(2, 3)"
+   ],
+   "a": 0,
+   "ipucu": "Uçları eşit olan aralıklarda bir sayının hem büyük-eşit hem küçük-eşit koşulunu aynı anda sağlayıp sağlamadığına bak.",
+   "e": "(2, 2] demek 2 < x ≤ 2 demektir; hiçbir sayı bunu sağlamaz. [2, 2] = {2} tek elemanlıdır; (2, 3) ise sonsuz eleman içerir, boş değildir."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "Aralık oluşturucu",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: a ve b'yi 3'e getir; \"a dahil\" işaretli, \"b dahil\" işaretsiz kalsın. Aralık ne olur?",
+   "o": [
+    "{3}, tek elemanlı küme",
+    "∅, boş küme",
+    "[3, 3), tek elemanlı küme"
+   ],
+   "a": 1,
+   "e": "Simülasyon ∅ yazar: 3 ≤ x < 3 koşulunu hiçbir sayı sağlamaz. Uçlar eşitken yalnız iki uç da dahilse (kapalı aralık) tek eleman {3} kalır."
+  },
+  {
+   "sim": "Kesişim ve birleşim laboratuvarı",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: A = [−3, 4] kalsın, B'nin sol ucunu 1'den 5'e çıkar: B = (5, 7). Kesişim ve birleşim ne olur?",
+   "o": [
+    "Kesişim [4, 5], birleşim [−3, 7)",
+    "Kesişim boş, birleşim yine tek aralık [−3, 7)",
+    "Kesişim boş, birleşim iki ayrı parça"
+   ],
+   "a": 2,
+   "e": "A 4'te biter, B 5'ten sonra başlar; ortak sayı kalmaz, A ∩ B = ∅. Aradaki 4 ile 5 arası hiçbir kümede olmadığından birleşim [−3, 4] ∪ (5, 7) diye iki parça yazılır."
+  }
+ ],
+ "gozlem": [
+  "Oyunda en sık uç nokta tuzağına düşülür: (0, 1) içinde 1 ya da (5, 5) içinde 5 sorulduğunda yuvarlak ayraç ucun dahil olmadığını söyler. ∞ tuzağında [−3, ∞) aralığının 1000'i de içerdiği, tam sayı tuzağında ise 0,5 ve 2,999 gibi ondalıkların da aralıkta olduğu unutulur.",
+  "Avcı, yazdığın sayı ile 8'in ortalamasını alır: (senin sayın + 8) / 2. Bu sayı her zaman seninkinden büyük ve 8'den küçüktür; 8'e uzaklık her turda yarıya iner ama hiç sıfır olmaz, bu yüzden en büyük eleman bulunamaz.",
+  "[7, 8] aralığında 8 dahildir, dolayısıyla en büyük eleman 8'dir. 8 yazınca ortalama (8 + 8) / 2 = 8 olur, daha büyük bir eleman üretilemez ve oyun ilk denemede biter. Kapalı uç, en büyük elemanın var olmasını sağlar."
+ ],
+ "hesap": [
+  {
+   "kart": 2,
+   "s": "Güvenli basınç aralığı [35, 50] psi. Konfor için bu aralığın alt yarısı hedefleniyor. Alt yarının üst ucu, yani [35, 50] aralığının orta noktası kaç psi'dir? (Orta nokta = (alt uç + üst uç) / 2)",
+   "cevap": 42.5,
+   "tol": 0.05,
+   "birim": "psi"
+  }
+ ],
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "fen lisesi",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ]
+}

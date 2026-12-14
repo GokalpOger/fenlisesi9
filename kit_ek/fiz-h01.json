@@ -1,0 +1,116 @@
+{
+ "paket": "fiz-h01",
+ "kontrol": [
+  {
+   "bolum": "3.1",
+   "s": "Uzun süredir kullanılan bir modelin öngörüsü, dikkatle tekrarlanan deneylerde tutmuyor. Fizikçinin yapması gereken nedir?",
+   "o": [
+    "Modeli düzeltir ya da yerine yeni bir model kurar",
+    "Model bir teori olduğu için deney sonucunu yok sayar",
+    "Modeli eski ve ünlü olduğu için kesin doğru kabul eder",
+    "Deneyi bırakıp yalnız gözlemle karar verir"
+   ],
+   "a": 0,
+   "ipucu": "Konu anlatımındaki döngüyü hatırla: gözlem, ölçüm, model, öngörü ve deneyle sınama. Öngörü tutmayınca döngüde hangi adıma dönülür?",
+   "e": "Fizikte model ancak \"şimdiye kadar yanlışlanmamış\" olduğu sürece geçerlidir; öngörüsü deneyle tutmayan model değiştirilir. \"Teori olduğu için doğrudur\" ya da \"ünlüdür, doğrudur\" demek, deneyi kanıtın merkezine koyan bilimsel yöntemle çelişir."
+  },
+  {
+   "bolum": "3.2",
+   "s": "Bir ultrason cihazı, vücuda gönderdiği ses dalgalarının yansımasından görüntü oluşturuyor. Bu ilke en çok hangi alt dalın konusudur?",
+   "o": [
+    "Dalgalar ve akustik",
+    "Atom ve nükleer fizik",
+    "Optik",
+    "Termodinamik"
+   ],
+   "a": 0,
+   "ipucu": "Cihazın kullandığı şeyin ne olduğuna bak: ışık mı, ısı mı, çekirdek mi, yoksa titreşim mi? Alt dal tablosunda o türü inceleyen satırı bul.",
+   "e": "Ultrason, işitilemeyecek kadar yüksek frekanslı ses dalgasıdır; titreşim ve dalga yayılımı dalgalar ve akustiğin konusudur. \"Hastanede kullanılıyor, öyleyse nükleer\" düşüncesi yanlıştır: ultrason radyasyon kullanmaz."
+  },
+  {
+   "bolum": "3.3",
+   "s": "Elektrikli bir bisiklet için hangi ifade en doğrudur?",
+   "o": [
+    "Motoru, bataryası ve freni farklı alt dallarla birlikte açıklanır",
+    "Hareket ettiği için yalnızca mekaniğin konusudur",
+    "Bataryası olduğu için yalnızca elektrik ve manyetizmanın konusudur",
+    "Bir taşıt olduğu için fiziğin değil mühendisliğin konusudur"
+   ],
+   "a": 0,
+   "ipucu": "Deprem örneğinde tek bir olayın kaç alt dala ayrıldığını hatırla. Bisikletin her parçası için \"bu parça ne yapıyor?\" diye sor.",
+   "e": "Motor elektrik ve manyetizma, tekerlek ve vites mekanik, frende ısınma termodinamik, bataryanın içi katıhal fiziğidir: bir teknoloji birçok dalın kesişimidir. Olayı tek dala kilitlemek, \"Sık yapılan 5 hata\" listesindeki tipik hatadır."
+  },
+  {
+   "bolum": "3.4",
+   "s": "Newton'un fizik tarihindeki katkısını \"ne değişti?\" sorusuyla en iyi anlatan ifade hangisidir?",
+   "o": [
+    "Yere düşen cisimle gökteki Ay'ın hareketini aynı yasayla açıkladı",
+    "Düşme ivmesinin cismin kütlesinden bağımsız olduğunu eğik düzlemde ölçümle gösterdi",
+    "Elektrik, manyetizma ve ışığı tek bir kuramda birleştirdi",
+    "Görmenin cisimden gelen ışıkla olduğunu deneyle kanıtladı"
+   ],
+   "a": 0,
+   "ipucu": "Zaman çizelgesinde Newton kartına git ve \"Ne değişti?\" satırını oku. Diğer seçeneklerin hangi öncülere ait olduğunu da düşün.",
+   "e": "Newton'un hareket yasaları ve evrensel kütle çekimi, yerdeki ve gökteki hareketi tek bir açıklamada topladı. Düşme ivmesinin kütleden bağımsızlığı Galileo'nun, elektromanyetik birleşme Maxwell'in, görme açıklaması İbn-i Heysem'in katkısıdır."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "Model sınama: ağır cisim daha hızlı mı düşer?",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: Hava direnci kapalı, sol kütle 1 kg, sağ kütle 10 kg. Bırak'a basınca ne olur?",
+   "o": [
+    "10 kg'lık cisim yere belirgin biçimde önce iner",
+    "İkisi aynı anda yere iner",
+    "1 kg'lık cisim yere önce iner"
+   ],
+   "a": 1,
+   "e": "Havasız ortamda iki cisim de g ≈ 9,8 m/s² ivmeyle düşer; düşme ivmesi kütleden bağımsız olduğu için aynı anda yere iner. Simülasyon \"Havasız ortam: ikisi aynı anda indi\" mesajını verir."
+  },
+  {
+   "sim": "Model sınama: ağır cisim daha hızlı mı düşer?",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: Hava direncini aç, iki kütleyi de 5 kg yap ve sağdakini yassı seç. Bırak'a basınca ne olur?",
+   "o": [
+    "İkisi aynı anda iner, çünkü kütleleri eşit",
+    "Yassı olan önce iner, çünkü yüzeyi geniş",
+    "Yassı olan daha geç iner"
+   ],
+   "a": 2,
+   "e": "Kütleler eşit olsa da yassı cismin geniş yüzeyine etki eden hava direnci daha büyüktür; bu yüzden daha yavaş düşer ve yere daha geç iner. Fark kütleden değil, şekil ve direnç kuvvetinden gelir."
+  }
+ ],
+ "gozlem": [
+  "Örneğin \"Kablosuz şarjın telefonu ısıtması\" iki dala girer: enerji indüksiyonla aktarılır (elektrik ve manyetizma), kaybolan enerji ısıya döner (termodinamik). \"Röntgen filminde kemiğin görünmesi\" de görüntü olduğu için optik sanılabilir ama X-ışınlarının atomlarca soğurulması atom/nükleer fiziğin konusudur. İkilem, çoğu olayın birden fazla dalın kesişiminde olmasından doğar.",
+  "Örnek: alarmın çalması (dalgalar ve akustik), aynada bakınma (optik), çaydanlıkta suyun kaynaması (termodinamik), servise binip hızlanmak (mekanik), telefonu şarja takmak (elektrik ve manyetizma). Her olayda \"ne oluyor?\" sorusunun cevabı dalı belirler.",
+  "Neredeyse hepsi ölçülebilir büyüklük içerir: suyun sıcaklığı (°C), servisin sürati (m/s), alarm sesinin şiddeti (dB), şarj akımı (A). Fizikte \"sıcak\", \"hızlı\" gibi sözcükler yerine sayı ve birimle konuşulur."
+ ],
+ "hesap": [
+  {
+   "kart": 2,
+   "s": "Önce sen hesapla: Sürücü ile bisikletin toplam kütlesi 72 kg ve sabit hızla 100 m yükseklikten iniyorlar. Potansiyel enerjinin tamamı frende ısıya dönüyorsa kaç joule ısı oluşur? (Potansiyel enerji = m · g · h, g ≈ 10 m/s² al.)",
+   "cevap": 72000,
+   "tol": 500,
+   "birim": "J"
+  },
+  {
+   "kart": 3,
+   "s": "Önce sen hesapla: P dalgası yaklaşık 6 km/s, S dalgası yaklaşık 3,5 km/s hızla yayılıyor. Merkez üssü 60 km uzaktaysa P dalgasının gelişinden S dalgasının gelişine kadar kaç saniye geçer? (süre = yol / hız)",
+   "cevap": 7.1,
+   "tol": 0.5,
+   "birim": "s"
+  }
+ ],
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "orta",
+  "açık uçlu",
+  "açık uçlu"
+ ]
+}

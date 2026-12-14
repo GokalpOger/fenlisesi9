@@ -1,0 +1,43 @@
+{
+ "paket": "biy-h03",
+ "kontrol": [
+  {"bolum": "3.2", "s": "Aşağıdaki özelliklerden hangisi arke ve ökaryot hücrelerinde bulunup bakteri hücresinde bulunmaz?",
+   "o": ["DNA'ya bağlı histon proteini", "Zarla çevrili çekirdek", "Peptidoglikanlı hücre duvarı", "Mitokondri gibi zarlı organeller"], "a": 0,
+   "ipucu": "Tablodaki satırları tek tek tara: Arkeler ve Ökaryotlar sütunlarında \"Var\", Bakteriler sütununda \"Yok\" yazan satırı bul.",
+   "e": "Histon arke ve ökaryotta vardır, bakteride yoktur; bu, arkelerin ökaryotlara daha yakın olmasının kanıtlarından biridir. Çekirdek ve zarlı organeller arkede de yoktur; peptidoglikan ise yalnız bakteride bulunur."},
+  {"bolum": "3.3", "s": "Bakteri hücresinde mitokondri bulunmadığı hâlde birçok bakteri oksijenli solunum yapabilir. Bu nasıl açıklanır?",
+   "o": ["Solunum enzimleri hücre zarında bulunur", "Solunum ribozomlarda gerçekleşir", "Solunum nükleoid bölgesinde gerçekleşir", "Solunum enzimleri kapsülde bulunur"], "a": 0,
+   "ipucu": "Bakteri yapıları tablosunda her yapının görevine bak: mitokondrinin işini hangi yapı üstlenir?",
+   "e": "Mitokondrisi olmayan bakteride solunum enzimleri hücre zarındadır. Ribozom protein sentezi yapar, nükleoid DNA'nın bulunduğu bölgedir, kapsül ise koruma ve tutunma sağlar."},
+  {"bolum": "3.4", "s": "Mikroskopta ikişer ikişer yan yana dizilmiş çubuk şeklinde bakteriler görülüyor. Bu bakteriler şekil ve dizilişlerine göre nasıl adlandırılır?",
+   "o": ["Diplobasil", "Diplokok", "Streptobasil", "Stafilokok"], "a": 0,
+   "ipucu": "Adı iki parçada kur: önce şeklin kökünü (küre mi, çubuk mu?), sonra dizilişin ön ekini (ikili, zincir, salkım) seç.",
+   "e": "Çubuk şekli basil, ikili diziliş diplo- ön ekiyle anlatılır: diplobasil. Diplokok ikili kürelerdir; streptobasil zincir hâlinde çubuklar, stafilokok salkım hâlinde kürelerdir."},
+  {"bolum": "3.5", "s": "Baklagil köklerinde yaşayan <i>Rhizobium</i>, bitkiden besin alır ve karşılığında bitkiye azot bileşikleri sağlar. Bu bakteri beslenme bakımından hangi gruptadır?",
+   "o": ["Mutualist heterotrof", "Parazit heterotrof", "Kemosentetik ototrof", "Çürükçül heterotrof"], "a": 0,
+   "ipucu": "Önce besini kendisi mi üretiyor, hazır mı alıyor diye karar ver; sonra konağa zarar mı veriyor, yarar mı sağlıyor diye bak.",
+   "e": "Besini bitkiden hazır aldığı için heterotroftur; bitkiye azot sağlayarak karşılıklı yarar ilişkisi kurduğu için mutualisttir. Parazit konağa zarar verir; çürükçül ise ölü organik maddeyle beslenir."},
+  {"bolum": "3.7", "s": "Gribe yakalanan biri evdeki antibiyotiği kullanıyor ama hastalığın seyri değişmiyor. Bunun en doğru açıklaması hangisidir?",
+   "o": ["Grip etkeni virüstür; antibiyotiğin hedeflediği yapılar virüste yoktur", "Grip bakterileri antibiyotiğe ilk dozda direnç kazanmıştır", "Antibiyotikler yalnız bağırsaktaki bakterilere etki eder", "Antibiyotik, grip etkenini öldürmek için yeterince uzun kullanılmamıştır"], "a": 0,
+   "ipucu": "Antibiyotiğin neye etki ettiğini ve grip etkeninin hangi tür etken olduğunu düşün; o etkende duvar, ribozom, metabolizma var mı?",
+   "e": "Grip bir virüs hastalığıdır; virüsün hücre duvarı, ribozomu ve metabolizması olmadığı için antibiyotik ona etki etmez. Sorun süre ya da direnç değil, yanlış etkene ilaç verilmesidir; gereksiz kullanım üstelik bakterilerde direnci artırır."}
+ ],
+ "tahmin": [
+  {"sim": "Bölünme sayacı", "s": "Simülasyonu çalıştırmadan önce tahmin et: bölünme süresi 20 dk, başlangıç 1 hücre kalsın; geçen süreyi 6 saatten 24 saate çıkar. Düz çizgi (besin sınırlı, gerçekçi büyüme) ne yapar?",
+   "o": ["Kesikli çizgiyle birlikte aynı hızla yükselmeyi sürdürür", "Bir süre yükselip sonra azalmaya başlar", "Bir tavana (yaklaşık 10<sup>9</sup>) ulaşıp düzleşir"], "a": 2,
+   "e": "Düz çizgi birkaç saat kesikli çizgiyle birlikte yükselir, sonra 10<sup>9</sup> tavanına dayanıp düzleşir; kesikli çizgi ise 2<sup>72</sup> ≈ 4,7 × 10<sup>21</sup>'e kadar çıkar. Besin, atık ve alan sınırı büyümeyi durdurur (sabit evre); bu yüzden dünya bakteriyle kaplanmaz."},
+  {"sim": "Antibiyotik direnci evrim simülasyonu", "s": "Simülasyonu çalıştırmadan önce tahmin et: başlangıç dirençli %1, tam doz, 7 gün seç ve \"Tedaviyi ve 4 gün takibi çalıştır\"a bas; sonra \"Yarıda bırak\" kutusunu işaretleyip tekrarla. Yarım kürde en sık hangi sonuç görülür?",
+   "o": ["Sonuç tam kürle aynı olur, çünkü ilaç ve doz değişmemiştir", "Enfeksiyon çoğunlukla geri gelir ve dirençli oranı başlangıçtakinden yükselir", "Enfeksiyon biter ve geriye yalnız duyarlı hücreler kalır"], "a": 1,
+   "e": "Tam kürde enfeksiyon çoğu çalıştırmada biter. Yarım kürde ilaç duyarlıları azaltır ama sayı 10'un altına inmeden kesilir; kalanlar ikiye katlanarak nüks eder ve dirençli oranı %1'den genellikle %10-20'lere çıkar. Sonuç rastgele değişir ama eğilim değişmez: ilaç direnç yaratmaz, seçer."}
+ ],
+ "gozlem": [
+  "Evet, ama nadiren: en kolay düşük doz ve uzun tedaviyle (ör. düşük doz, 10 gün) olur; enfeksiyon bitmez ve dirençli oranı %0'dan onlarca yüzdeye çıkabilir. Simülasyonda duyarlı hücreler her gün küçük bir olasılıkla (%0,4) rastgele mutasyonla dirençli olur; ilaç duyarlıları elerken bu yeni dirençliler seçilir ve çoğalır.",
+  "10 saatte 20 dk ile 30 bölünme (2<sup>30</sup> ≈ 1,1 × 10<sup>9</sup>), 40 dk ile 15 bölünme (2<sup>15</sup> ≈ 3,3 × 10<sup>4</sup>) olur; sınırsız büyümede fark 2<sup>15</sup> = 32 768 kattır. Bölünme süresi iki katına çıkınca sayı yarıya değil, üs yarıya iner. Gerçekçi eğride 20 dk tavana yaklaştığı için (≈ 5,2 × 10<sup>8</sup>) fark yaklaşık 16 000 kata düşer.",
+  "Kartların çoğunda kararı peptidoglikan verir. Bakteri ile arke ikisi de prokaryottur, yani çekirdek ve mikroskop görüntüsü onları ayırmaz; peptidoglikan yalnız bakteride, histon ise yalnız arkede (ve ökaryotta) bulunduğu için bu iki moleküler özellik ayrımın anahtarıdır."
+ ],
+ "hesap": [
+  {"kart": 1, "s": "Yoğurt bakterileri 45 °C'de yaklaşık 20 dakikada bir ikiye bölünüyor. n bölünme sonra sayı 2<sup>n</sup> katına çıkar. 6 saatlik mayalanmada bakteri sayısı kaç kat artar?", "cevap": 262144, "tol": 3000, "birim": "kat"},
+  {"kart": 3, "s": "1000 bakterinin %0,1'i (1 hücre) dirençli. İlaç her yarım kürde duyarlıların %99'unu öldürüyor, dirençlilere dokunmuyor; iki kür arasında herkes 200 kat çoğalıyor. İki yarım kürden sonra dirençlilerin oranı yüzde kaç olur?", "cevap": 91, "tol": 1, "birim": "%"}
+ ],
+ "duzey": ["temel","temel","temel","temel","orta","orta","orta","orta","orta","fen lisesi","fen lisesi","fen lisesi","açık uçlu","açık uçlu"]
+}

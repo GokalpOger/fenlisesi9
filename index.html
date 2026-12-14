@@ -35,6 +35,11 @@ label{display:block;font-size:14px;color:var(--ink2);margin:10px 0 4px}
 .tile .t{font-weight:700}.tile .m{font-size:13px;color:var(--ink2)}.tile .bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden}.tile .bar i{display:block;height:100%;background:var(--c)}
 .tile .score{font-weight:700;color:var(--c)}.tile a{margin-top:auto;text-decoration:none}
 .tile.locked{opacity:.6}
+.week.now{border:2px solid var(--navy2,#2f4aa8)}.week .nowtag{display:inline-block;font-size:12px;font-weight:700;background:var(--gold);color:#3a2a00;border-radius:999px;padding:2px 9px;margin-right:8px;vertical-align:2px}
+.tel{border:1.5px dashed var(--line);border-radius:var(--r);background:var(--paper);padding:12px 16px;margin:12px 0}.tel>.h{font-weight:700;font-size:17px}
+.tel ul{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:6px}.tel li a{display:flex;align-items:center;gap:4px 10px;flex-wrap:wrap;border-left:5px solid var(--c);padding:7px 10px;background:var(--bg);border-radius:8px;color:var(--ink);text-decoration:none;min-height:44px}
+.tel li .m{font-size:13px;color:var(--ink2)}.tel li .go{margin-left:auto;font-weight:700;color:var(--navy2,#2f4aa8);white-space:nowrap}
+.wkh{font-size:14px;color:var(--ink2);margin:18px 0 4px;font-weight:700}
 .adbox{grid-column:1/-1;border:2px solid var(--gold);background:#fff8e6;border-radius:12px;padding:12px;margin-top:4px}[data-theme="dark"] .adbox{background:#3a2d0f}
 .adbox>.h{font-weight:700;margin-bottom:4px}.adbox .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin-top:8px}.adbox .tile{background:var(--paper)}
 /* rozet / lider */
@@ -256,18 +261,22 @@ function render(){$('#hName').textContent=P.ad;$('#hLevel').textContent=P.level+
   $('#xpText').textContent=next?(next-P.xp)+' puan sonra bir üst seviye':'En üst seviyedesin!';
   $('#sXp').textContent=P.xp;$('#sMin').textContent=P.totalMin;$('#sBadge').textContent=P.badges.length;$('#sStreak').textContent=P.streak;
   const rank=P.board.findIndex(b=>b.me||(b.id&&b.id===P.id));$('#sRank').textContent=rank>=0?(rank+1)+'.':'–';
-  /* haftalar */
-  const wk=$('#weeks');wk.innerHTML='';let firstOpenSet=false;
-  CATALOG.forEach((w,wi)=>{const avail=w.paketler.filter(p=>p.dosya);const done=avail.length?Math.round(avail.reduce((a,p)=>a+pct(p),0)/avail.length):0;
-    const prev=wi>0?CATALOG[wi-1]:null;const prevDone=prev?Math.round(prev.paketler.filter(p=>p.dosya).reduce((a,p)=>a+pct(p),0)/Math.max(1,prev.paketler.filter(p=>p.dosya).length)):100;
-    const soft=prev&&prevDone<70;
-    const d=document.createElement('div');d.className='week'+((!firstOpenSet&&done<100&&avail.length)?' open':'');if(d.classList.contains('open'))firstOpenSet=true;
-    d.innerHTML='<button aria-expanded="'+d.classList.contains('open')+'"><span>'+w.baslik+'</span><span class="pct">'+(avail.length?'%'+done+' tamamlandı':'henüz yayınlanmadı')+' ▾</span></button><div class="body"></div>';
+  /* haftalar: "Bu hafta" üstte ve açık; geçmiş haftalar kapalı; telafi listesi */
+  const wk=$('#weeks');wk.innerHTML='';const today=new Date().toISOString().slice(0,10);
+  const pub=CATALOG.filter(w=>w.paketler.some(p=>p.dosya));
+  const dated=pub.filter(w=>w.baslangic&&w.baslangic<=today);
+  const cur=dated.length?dated[dated.length-1]:pub[pub.length-1];
+  const ci=CATALOG.indexOf(cur);
+  const left=pk=>{const p=P.progress[pk.id];return 8-(p?Math.min(8,p.done.length):0);};
+  const ses=dk=>Math.max(1,Math.round(dk/20));
+  function weekEl(w,isNow){const avail=w.paketler.filter(p=>p.dosya);const done=avail.length?Math.round(avail.reduce((a,p)=>a+pct(p),0)/avail.length):0;
+    const d=document.createElement('div');d.className='week'+(isNow?' open now':'');
+    d.innerHTML='<button aria-expanded="'+isNow+'"><span>'+(isNow?'<span class="nowtag">Bu hafta</span>':'')+w.baslik+'</span><span class="pct">'+(avail.length?'%'+done+' tamamlandı':'henüz yayınlanmadı')+' ▾</span></button><div class="body"></div>';
     d.querySelector('button').onclick=()=>{d.classList.toggle('open');d.querySelector('button').setAttribute('aria-expanded',d.classList.contains('open'));};
     const body=d.querySelector('.body');
     w.paketler.forEach(pk=>{const p=P.progress[pk.id];const pc=pct(pk);const t=document.createElement('div');t.className='tile'+(pk.dosya?'':' locked');t.style.setProperty('--c',pk.c);
       const sc=p&&p.quizSubmitted?'<span class="score">Test: '+p.quizScore+'/'+p.quizOf+' 🔒</span>':'<span class="m">Test: kaydedilmedi</span>';
-      t.innerHTML='<div class="t">'+pk.ders+'</div><div class="m">'+pk.konu+' · ~'+pk.dk+' dk</div>'+progLine(pk)+'<div class="bar"><i style="width:'+pc+'%"></i></div><div class="m">%'+pc+' · '+(p?p.xp:0)+' puan</div>'+sc+
+      t.innerHTML='<div class="t">'+pk.ders+'</div><div class="m">'+pk.konu+' · ~'+pk.dk+' dk ≈ '+ses(pk.dk)+' × 20 dk</div>'+progLine(pk)+'<div class="bar"><i style="width:'+pc+'%"></i></div><div class="m">%'+pc+' · '+(p?p.xp:0)+' puan</div>'+sc+
         (pk.dosya?'<a class="btn sm" href="'+pk.dosya+'">'+(pc===0?'Başla':pc===100?'Tekrar et':'Devam et')+' →</a>':'<span class="m">Yakında</span>');
       body.appendChild(t);});
     if(w.ad){const ab=document.createElement('div');ab.className='adbox';
@@ -278,11 +287,21 @@ function render(){$('#hName').textContent=P.ad;$('#hLevel').textContent=P.level+
         t.innerHTML='<div class="t">'+pk.ders+'</div><div class="m">'+pk.soru+' soru · '+pk.dk+' dk</div>'+st+(pk.dosya?'<a class="btn sm'+(p&&p.quizSubmitted?' alt':'')+'" href="'+pk.dosya+'">'+(p&&p.quizSubmitted?'Haritamı gör':'Sınava git')+' →</a>':'<span class="m">Yakında</span>');
         ab.querySelector('.grid').appendChild(t);});
       body.appendChild(ab);}
-    if(soft&&avail.length){const n=document.createElement('div');n.className='note';n.style.gridColumn='1/-1';n.textContent='Öneri: önce '+prev.baslik.split(' ·')[0]+'\'yı %70\'in üzerine çıkar.';body.prepend(n);}
-    wk.appendChild(d);});
-  /* hedef */
-  const nextPk=CATALOG.flatMap(w=>w.paketler).find(p=>p.dosya&&pct(p)<100);
-  if(nextPk){const p=P.progress[nextPk.id];const left=8-(p?Math.min(8,p.done.length):0);$('#goalT').textContent='Bugünün hedefi: '+nextPk.ders+' · '+nextPk.konu;$('#goalD').textContent=left+' bölüm kaldı; 25 dakikada 1-2 bölüm bitir, +10 puan/bölüm.';$('#goalBtn').href=nextPk.dosya;}
+    return d;}
+  if(cur)wk.appendChild(weekEl(cur,true));
+  /* telafi: geçmiş haftalarda yarım kalan paketler */
+  const tel=CATALOG.slice(0,Math.max(0,ci)).flatMap(w=>w.paketler.filter(p=>p.dosya&&pct(p)<100).map(p=>Object.assign({h:w.hafta},p))).sort((a,b)=>(pct(b)>0)-(pct(a)>0)||a.h-b.h);
+  if(tel.length){const tb=document.createElement('div');tb.className='tel';
+    const nS=tel.filter(p=>pct(p)>0).length;
+    tb.innerHTML='<div class="h">🧩 Telafi listesi</div><div class="note">'+(nS?'Önce yarım bıraktıklarını bitir; ':'')+'acele yok, her oturumda bir iki bölüm yeter. Bitirdikçe listeden düşer.</div><ul>'+
+      tel.slice(0,4).map(p=>'<li><a href="'+p.dosya+'" style="--c:'+p.c+'"><b>'+p.ders+'</b><span class="m">'+p.h+'. hafta · '+p.konu+' · '+(pct(p)?'%'+pct(p):'başlanmadı')+'</span><span class="go">'+(pct(p)===0?'Başla':'Devam et')+' →</span></a></li>').join('')+'</ul>'+(tel.length>4?'<div class="note">Toplam '+tel.length+' paket; hepsi aşağıdaki "Önceki haftalar" bölümünde.</div>':'');
+    wk.appendChild(tb);}
+  const past=CATALOG.slice(0,Math.max(0,ci)).reverse(),fut=CATALOG.slice(ci+1);
+  if(past.length){const h=document.createElement('div');h.className='wkh';h.textContent='Önceki haftalar';wk.appendChild(h);past.forEach(w=>wk.appendChild(weekEl(w,false)));}
+  if(fut.length){const h=document.createElement('div');h.className='wkh';h.textContent='Sıradaki';wk.appendChild(h);fut.forEach(w=>wk.appendChild(weekEl(w,false)));}
+  /* hedef: önce bu haftanın yarım paketi, yoksa telafi */
+  const nextPk=(cur?cur.paketler:[]).find(p=>p.dosya&&pct(p)<100)||tel[0]||CATALOG.flatMap(w=>w.paketler).find(p=>p.dosya&&pct(p)<100);
+  if(nextPk){$('#goalT').textContent='Bugünün hedefi: '+nextPk.ders+' · '+nextPk.konu+(tel.includes(nextPk)?' (telafi)':'');$('#goalD').textContent=left(nextPk)+' bölüm kaldı; 20-25 dakikalık bir oturumda 1-2 bölüm bitir, +10 puan/bölüm.';$('#goalBtn').href=nextPk.dosya;$('#goalBtn').style.display='';}
   else{$('#goalT').textContent='Tüm yayınlanan paketler tamam!';$('#goalD').textContent='Testlerde %90 üstü için tekrar edebilirsin.';$('#goalBtn').style.display='none';}
   /* rozetler */
   const have=new Set(P.badges.map(b=>b.k));$('#badges').innerHTML=ALLBADGES.map(([k,n])=>{const b=P.badges.find(x=>x.k===k);return '<span class="badge'+(b?'':' off')+'" title="'+(b?b.d:'')+'">'+(b?'🏅 ':'🔒 ')+n+'</span>';}).join('');

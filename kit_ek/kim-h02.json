@@ -1,0 +1,103 @@
+{
+ "paket": "kim-h02",
+ "kontrol": [
+  {
+   "bolum": "3.2",
+   "s": "Suda hidrojen ile oksijenin kütlece birleşme oranı 1 : 8'dir. 4 g hidrojen ile 40 g oksijen tepkimeye sokulursa en çok kaç gram su oluşur?",
+   "o": [
+    "36 g",
+    "44 g",
+    "32 g",
+    "8 g"
+   ],
+   "a": 0,
+   "ipucu": "Önce 4 g hidrojenin kaç gram oksijenle birleşebileceğini bul. Oksijenin hepsi kullanılabiliyor mu?",
+   "e": "4 g hidrojen 1 : 8 oranına göre 32 g oksijenle birleşir; 4 + 32 = 36 g su oluşur ve 8 g oksijen artar. 44 g demek, artan oksijeni de suya katmaktır; sabit oranlar yasasına göre fazla madde tepkimeye girmez."
+  },
+  {
+   "bolum": "3.3",
+   "s": "Thomson, katot ışını taneciklerinin yük/kütle oranını hidrojen iyonununkinden yaklaşık 1800 kat büyük buldu. Yükün büyüklüğü aynı kabul edilirse buradan hangi sonuç çıkar?",
+   "o": [
+    "Tanecik hidrojen atomundan çok daha hafiftir",
+    "Tanecik hidrojen iyonundan 1800 kat ağırdır",
+    "Taneciğin yükü hidrojen iyonununkinden 1800 kat büyüktür",
+    "Tanecik ile hidrojen iyonunun kütlesi aynıdır"
+   ],
+   "a": 0,
+   "ipucu": "Oranın paydasında kütle var. Pay (yük) aynı kalırken oranın büyük çıkması paydanın nasıl olmasını gerektirir?",
+   "e": "Yük aynıysa oranın 1800 kat büyük olması kütlenin yaklaşık 1800 kat küçük olmasını gerektirir: bu tanecik atomdan da hafif olan elektrondur. \"1800 kat ağır\" demek, kesrin ters okunmasıdır."
+  },
+  {
+   "bolum": "3.4",
+   "s": "Altın yaprak deneyinde birkaç alfa taneciğinin geri sekmesini en iyi açıklayan ifade hangisidir?",
+   "o": [
+    "Ağır ve pozitif alfa tanecikleri, küçük ve yoğun pozitif bir merkezce itilir",
+    "Negatif alfa tanecikleri, atomdaki elektronlarca geri itilir",
+    "Elektronlar alfa taneciklerini çekip kendi yörüngelerine sokar",
+    "Alfa tanecikleri yüksüz olduğu için altın atomlarına çarpıp seker"
+   ],
+   "a": 0,
+   "ipucu": "Alfa taneciği nedir: yükü ve kütlesi ne? Böyle bir taneciği geri döndürebilecek şey hafif elektronlar olabilir mi?",
+   "e": "Alfa taneciği +2 yüklü ve ağır bir helyum çekirdeğidir; onu geri çevirebilecek tek şey, kütlenin ve pozitif yükün toplandığı küçük çekirdektir. Elektronlar çok hafif olduğu için alfa taneciğini geri döndüremez; ayrıca alfa negatif değildir."
+  },
+  {
+   "bolum": "3.5",
+   "s": "Aşağıdaki deney, model sahibi ve sonuç eşleştirmelerinden hangisi doğrudur?",
+   "o": [
+    "Altın yaprak, Rutherford, küçük ve yoğun pozitif çekirdek",
+    "Katot ışını tüpü, Rutherford, atomun içinde elektron vardır",
+    "Altın yaprak, Thomson, pozitif bulut içinde elektronlar",
+    "Katot ışını tüpü, Dalton, elementler sabit oranla birleşir"
+   ],
+   "a": 0,
+   "ipucu": "Sık yapılan hatalar listesinin ilk maddesine bak: hangi iki deney sık sık birbirine karıştırılıyor?",
+   "e": "Altın yaprak deneyini Rutherford yaptı ve çekirdeği buldu; katot ışını tüpüyle elektronu bulan Thomson'dur. Katot ışınını Rutherford'a, altın yaprağı Thomson'a bağlamak en sık yapılan karışıklıktır."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "Altın yaprak deneyi",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: Modeli Thomson modeline getirip alfa taneciklerini gönderirsen kaç tanecik geri seker?",
+   "o": [
+    "Yaklaşık yarısı geri seker",
+    "Hiçbiri geri sekmez; hepsi geçer",
+    "Hepsi geri seker"
+   ],
+   "a": 1,
+   "e": "Thomson modelinde pozitif yük atomun bütün hacmine yayılmıştır; alfa taneciğini geri çevirecek yoğun bir merkez yoktur, tanecikler sapmadan geçer. Geri sekme ancak Rutherford modelindeki küçük ve yoğun çekirdekle ortaya çıkar."
+  },
+  {
+   "sim": "Katot ışını tüpü",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: Plakalar arasındaki elektrik alanını açarsan ışın nasıl davranır?",
+   "o": [
+    "Pozitif (+) plakaya doğru sapar",
+    "Negatif (−) plakaya doğru sapar",
+    "Düz gitmeye devam eder"
+   ],
+   "a": 0,
+   "e": "Katot ışını negatif yüklü elektronlardan oluşur; zıt yükler birbirini çektiği için ışın pozitif plakaya doğru sapar. Metali değiştirsen de sapma değişmez: bütün metallerden aynı elektron çıkar."
+  }
+ ],
+ "gozlem": [
+  "Çekirdek boyutu 6 iken geri seken oranı belirgin artar; 200 alfa taneciğinden yaklaşık 14'ü, yani yaklaşık %7'si geri seker (boyut 1 iken neredeyse hiçbiri). Gerçek atomda çekirdek atomdan yaklaşık 10<sup>4</sup> kat küçük olduğu için alfa taneciklerinin ancak yaklaşık 8000'de 1'i çekirdeğe yeterince yaklaşıp geri seker.",
+  "Farklı metallerden aynı yük/kütle oranına sahip tanecikler çıktı. Bu, taneciğin tek bir maddeye özgü olmadığını, bütün atomlarda bulunan ortak bir parçacık (elektron) olduğunu gösterdi.",
+  "Çekirdeğin çevresinde dolanan elektron ivmeli hareket eden bir yüktür; böyle bir yük sürekli ışık yayıp enerji kaybeder ve spiral çizerek çekirdeğe düşmelidir. Atomlar kararlı olduğuna göre model eksiktir; elektronun yalnız belirli enerji düzeylerinde bulunabileceği (Bohr modeli) beklenebilir."
+ ],
+ "hesap": [],
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "fen lisesi",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ]
+}

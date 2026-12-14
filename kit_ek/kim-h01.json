@@ -1,0 +1,91 @@
+{
+ "paket": "kim-h01",
+ "kontrol": [
+  {
+   "bolum": "3.1",
+   "s": "Kömür, elmas ve DNA molekülündeki karbon atomları aynı tür atomlardır. Bu üç maddenin bu kadar farklı olmasının nedeni nedir?",
+   "o": [
+    "Karbon atomlarının diziliş ve bağlanma biçimi farklıdır",
+    "Elmastaki karbon atomları kömürdekilerden daha ağırdır",
+    "DNA canlıda bulunduğu için içindeki karbon farklı türdendir",
+    "Kömürdeki karbon atomlarının proton sayısı daha azdır"
+   ],
+   "a": 0,
+   "ipucu": "Konu anlatımındaki \"atomları yeniden dizmek\" fikrini hatırla: atomun kendisi mi değişiyor, yoksa atomların birbirine nasıl bağlandığı mı?",
+   "e": "Üç maddede de aynı karbon atomu vardır; özellik farkını atomların nasıl dizildiği ve neye bağlandığı yaratır. \"Canlıdaki karbon başka türdür\" düşüncesi yanlıştır: aynı element her yerde aynı protona sahip aynı atomdur."
+  },
+  {
+   "bolum": "3.2",
+   "s": "Bir cam fabrikasında kimyacı, camın rengini ve dayanıklılığını belirleyen metal oksitlerin oranını ayarlıyor. Bu çalışma en çok hangi alt disiplinin konusudur?",
+   "o": [
+    "Anorganik kimya",
+    "Organik kimya",
+    "Biyokimya",
+    "Polimer kimyası"
+   ],
+   "a": 0,
+   "ipucu": "Cam ve metal oksitlerde karbon zincirleri var mı? Alt disiplin tablosunda karbon temelli olmayan maddeleri inceleyen satırı bul.",
+   "e": "Cam ve metal oksitler karbon zinciri içermeyen maddelerdir; bunları anorganik kimya inceler. Polimer kimyası uzun zincirli moleküllerle (plastik, lastik) ilgilenir; cam bu sınıfa girmez."
+  },
+  {
+   "bolum": "3.4",
+   "s": "Etiketinde \"%100 doğal bitki özü\" yazan bir böcek ilacının üzerinde kuru kafa piktogramı var. Doğru yorum hangisidir?",
+   "o": [
+    "Ürün akut zehirlidir; sembol kaynağa değil özelliğe göre konur",
+    "Doğal olduğu için zararsızdır; sembol yalnızca yasal bir zorunluluktur",
+    "Kuru kafa yalnızca hafif tahriş anlamına gelir; eldiven yeterlidir",
+    "Ürün yalnızca ısıtıldığında tehlikeli olur; oda sıcaklığında güvenlidir"
+   ],
+   "a": 0,
+   "ipucu": "Sık yapılan hatalar listesinde \"doğal\" kelimesiyle ilgili madde ile ünlem ve kuru kafa sembollerinin farkını anlatan maddeyi oku.",
+   "e": "Kuru kafa akut zehirlilik demektir ve tehlike sembolü maddenin kaynağına değil özelliğine göre konur: zehirli mantar da doğaldır. Hafif tahriş anlamına gelen sembol ünlemdir; kuru kafa ile karıştırılmamalıdır."
+  },
+  {
+   "bolum": "3.5",
+   "s": "Laboratuvarda bir sıvının kokusunu kontrol etmen gerekiyor. Doğru yöntem hangisidir?",
+   "o": [
+    "Kabı yüzünden uzak tutup buharı elinle kendine doğru yelpazelemek",
+    "Kabı burnuna yaklaştırıp kısa ama derin bir nefes çekmek",
+    "Kokuyu tanımak için önce sıvının çok az bir tadına bakmak",
+    "Sıvıyı biraz ısıtıp çıkan buharı doğrudan koklamak"
+   ],
+   "a": 0,
+   "ipucu": "Laboratuvar kurallarının \"neden\"lerine bak: buhar doğrudan ve derişik olarak burna gelirse ne olur?",
+   "e": "Buhar zehirli ya da tahriş edici olabileceği için doğrudan koklanmaz; elle yelpazelenerek seyreltik hâlde ve az miktarda koklanır. Kabı burna yaklaştırıp derin nefes almak, derişik buharın doğrudan solunmasına yol açar."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "Rafineri simülatörü: ham petrol nasıl ayrılır?",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: Kule sıcaklığını 100 °C'ye düşürürsen hangi ürünler kulede buhar olarak ayrılmaya devam eder?",
+   "o": [
+    "Yalnızca rafineri gazı ve benzin",
+    "Bütün ürünler, yalnızca daha yavaş",
+    "Hiçbir ürün ayrılmaz",
+    "Yalnızca yağlar ve bitüm"
+   ],
+   "a": 0,
+   "e": "Bir ürün, kule sıcaklığı kaynama aralığının alt sınırına ulaştığında buharlaşır. Rafineri gazı (−40 °C'den) ve benzin (20 °C'den) 100 °C'de buharlaşır; nafta 120 °C'de başladığı için ayrılmaz. Yağlar ve bitüm en yüksek kaynama aralığına sahiptir, en son ayrılır."
+  }
+ ],
+ "gozlem": [
+  "Cevap evine göre değişir. Örneğin çamaşır suyunda aşındırıcı ve çevre için tehlikeli, kolonyada alev (yanıcı), bulaşık deterjanında ünlem (tahriş edici) piktogramı görülür. Her piktogram ürünün kaynağını değil hangi özelliği nedeniyle tehlikeli olduğunu gösterir.",
+  "Genellikle patlayıcı (patlayan bomba) ve gaz tüpü piktogramları ev ürünlerinde görülmez. Bu tehlikeleri taşıyan maddeler evde kullanılmak için satılmaz ya da satışı sınırlıdır; evde bulunan ürünler daha çok yanıcı, tahriş edici ya da aşındırıcıdır.",
+  "Çamaşır suyu ve kireç çözücü gibi ürünlerde genellikle \"başka ürünlerle karıştırmayın\" uyarısı bulunur. Neden: çamaşır suyundaki hipoklorit asitli bir temizleyiciyle karışınca zehirli klor gazı açığa çıkar; bu yüzden iki ürün aynı anda kullanılmamalıdır."
+ ],
+ "hesap": [],
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "temel",
+  "açık uçlu",
+  "açık uçlu"
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "paket": "mat-h08",
+ "kontrol": [
+  {
+   "bolum": "3.1",
+   "s": "4x − 3 = 9 denklemine aşağıdaki işlemlerden hangisi uygulanırsa çözüm kümesi değişebilir?",
+   "o": [
+    "İki tarafı 0 ile çarpmak",
+    "İki tarafa 3 eklemek",
+    "İki tarafı 4'e bölmek",
+    "İki taraftan da x çıkarmak"
+   ],
+   "a": 0,
+   "ipucu": "Terazi ilkesinde hangi işlemin yanında bir koşul yazıyordu? O işlemi uygularsan denklemden geriye ne kalır?",
+   "e": "0 ile çarpınca denklem 0 = 0 olur ve \"x = 3\" bilgisi kaybolur; her x çözümmüş gibi görünür. Aynı sayıyı eklemek, sıfırdan farklı bir sayıya bölmek ya da iki taraftan aynı terimi çıkarmak denk denklem verir."
+  },
+  {
+   "bolum": "3.2",
+   "s": "x/3 − 2 = 5 denkleminin iki tarafı 3 ile çarpılınca hangi denklem elde edilir?",
+   "o": [
+    "x − 6 = 15",
+    "x − 2 = 15",
+    "x − 6 = 5",
+    "x − 2 = 5"
+   ],
+   "a": 0,
+   "ipucu": "Çarpma terazinin bütün kefesine uygulanır: iki taraftaki her terimi, paydası olmayanlar dahil, 3 ile çarp.",
+   "e": "3 · (x/3) = x, 3 · 2 = 6 ve 3 · 5 = 15: x − 6 = 15, buradan x = 21. \"x − 2 = 15\" yazan yalnız kesirli terimi çarpmış, −2'yi unutmuştur (o zaman x = 17 bulunur ve kontrol tutmaz)."
+  },
+  {
+   "bolum": "3.4",
+   "s": "3x < −12 eşitsizliğinin çözüm kümesi hangisidir?",
+   "o": [
+    "(−∞, −4)",
+    "(−4, ∞)",
+    "(−∞, −4]",
+    "(−∞, 4)"
+   ],
+   "a": 0,
+   "ipucu": "Hangi sayıya bölüyorsun, o sayı pozitif mi negatif mi? Yönü yalnız bölen sayının işareti belirler; sağ taraftaki sayının işareti değil.",
+   "e": "Pozitif 3'e bölünce yön korunur: x < −4, yani (−∞, −4). (−4, ∞) yazan sağ taraf negatif diye gereksiz yere yönü çevirmiştir; kesin eşitsizlikte −4 dahil değildir."
+  },
+  {
+   "bolum": "3.5",
+   "s": "1 < 3x − 2 ≤ 7 eşitsizliğinin çözüm kümesi hangisidir?",
+   "o": [
+    "(1, 3]",
+    "[1, 3)",
+    "(3, 9]",
+    "(1/3, 3]"
+   ],
+   "a": 0,
+   "ipucu": "Üç tarafa aynı işlemleri uygula: önce sabiti, sonra katsayıyı kaldır. Her ucun açık mı kapalı mı olduğunu o ucun yanındaki sembol belirler.",
+   "e": "Üç tarafa 2 ekle: 3 < 3x ≤ 9; üç tarafı 3'e böl: 1 < x ≤ 3 → (1, 3]. (3, 9] 3'e bölmeyi unutmaktır; [1, 3) ise uçların sembollerini karıştırmaktır."
+  },
+  {
+   "bolum": "3.6",
+   "s": "\"x < 0 veya x > 3\" sisteminin çözüm kümesi hangisidir?",
+   "o": [
+    "(−∞, 0) ∪ (3, ∞)",
+    "∅",
+    "(0, 3)",
+    "ℝ"
+   ],
+   "a": 0,
+   "ipucu": "\"veya\" bağlacı hangi küme işlemine karşılık gelir? İki ışını sayı doğrusunda gölgeleyip en az birinin bulunduğu yerleri al.",
+   "e": "\"veya\" birleşimdir: iki ayrı parça (−∞, 0) ∪ (3, ∞). ∅, \"ve\" ile kesişim almaktır; (0, 3) ise gölgelenmeyen aradaki bölgedir. x = 1 iki koşulu da sağlamaz, kümede olmamalı."
+  },
+  {
+   "bolum": "3.7",
+   "s": "3(x + 1) > 3x + 3 eşitsizliğinin çözüm kümesi hangisidir?",
+   "o": [
+    "∅",
+    "ℝ",
+    "(0, ∞)",
+    "{0}"
+   ],
+   "a": 0,
+   "ipucu": "Parantezi açıp x'leri sadeleştir; geriye kalan sayı eşitsizliği doğru mu yanlış mı? Kesin (>) ile kesin olmayan (≥) eşitsizliğin farkına dikkat et.",
+   "e": "Düzenlenince 3x + 3 > 3x + 3, yani 0 > 0 kalır: yanlış, hiçbir x sağlamaz. Sembol ≥ olsaydı 0 ≥ 0 doğru olur ve çözüm kümesi ℝ olurdu."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "Terazi modeli: dengeyi koruyarak x'i yalnız bırak",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: Denklem olarak 2x + 4 = 2x + 4'ü seç ve \"Kutunun ağırlığı (x)\" kaydırıcısını 0'dan 6'ya kadar gezdir. Terazi hangi ağırlıklarda dengede olur?",
+   "o": [
+    "Yalnız x = 0'da",
+    "Her ağırlıkta",
+    "Hiçbir ağırlıkta",
+    "Yalnız x = 2'de"
+   ],
+   "a": 1,
+   "e": "İki kefede aynı şey var; x'ler çıkarılınca 4 = 4 kalır. Kutu ne kadar ağır olursa olsun iki kefe eşit ağırlıktadır: her x çözümdür, çözüm kümesi ℝ."
+  },
+  {
+   "sim": "Eşitsizlik yön değiştirici",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: a = 2, b = 5 iken işlem olarak \"iki tarafı k ile çarp\" seç, k'yi 0 yap ve Uygula'ya bas. Ne olur?",
+   "o": [
+    "Yön korunur: 0 < 0 yazılır",
+    "Yön değişir: noktalar yer değiştirir",
+    "İki nokta da 0'a gider; kesin eşitsizlik eşitliğe dönüşür"
+   ],
+   "a": 2,
+   "e": "2 · 0 = 5 · 0 = 0: iki nokta aynı yere toplanır ve simülasyon 0 = 0 yazar. Sıradaki bilgi silinir; bu yüzden bir eşitsizliğin iki tarafı 0 ile çarpılmaz."
+  }
+ ],
+ "gozlem": [
+  "Sonuç değişmez, adım sayısı da aynı kalır: iki sırada da iki kez birim, bir kez x çıkarılır ve iki kefe 2'ye bölünür, x = 3 bulunur. Her yasal işlem denk bir denklem verdiği için hangi sırayla yapıldığı çözümü etkilemez.",
+  "−2x + 1 ≥ −3 → −2x ≥ −4 → x ≤ 2: negatife bölünce yön döner ve gölge 2'den sola bakar, (−∞, 2]. İlişki \"≤\" yapılınca x ≥ 2 olur ve gölge 2'den sağa döner, [2, ∞); 2 iki durumda da dahildir.",
+  "m = 1'de ikisi de 0 · x ile başlar. (m − 1)x > 2(m − 1) ifadesi 0 > 0'a iner, bu yanlış olduğu için ∅ çıkar. mx + 1 ≥ x + m ise 0 ≥ 0'a iner, bu doğru olduğu için ℝ çıkar. Fark yalnız > ile ≥ sembolüdür."
+ ],
+ "hesap": [
+  {
+   "kart": 1,
+   "s": "Sol kefede 3 özdeş kavanoz ve 200 g, sağ kefede 1 kavanoz ve 1 kg (1000 g) var; terazi dengede. Bir kavanoz kaç gramdır?",
+   "cevap": 400,
+   "tol": 0,
+   "birim": "g"
+  },
+  {
+   "kart": 2,
+   "s": "Ekran açıkken şarj saatte 12, kapalıyken 2 puan azalıyor; gün 16 saat ve şarj %100'den başlıyor. Ekran s saat açık kalırsa akşamki şarj 100 − 12s − 2(16 − s) olur. Akşam en az %20 kalması için ekran en fazla kaç saat açık kalabilir?",
+   "cevap": 4.8,
+   "tol": 0.05,
+   "birim": "sa"
+  }
+ ],
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "fen lisesi",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "paket": "kim-h06",
+ "kontrol": [
+  {
+   "bolum": "3.1",
+   "s": "Newlands'in \"her sekizinci element bir öncekine benzer\" kuralı hafif elementlerde işledi ama ağır elementlerde bozuldu. Bugünkü bilgiyle bunun nedeni nedir?",
+   "o": [
+    "Sonraki periyotlar 8 değil 18 ya da daha çok elementlidir",
+    "Ağır elementlerin atom kütleleri o dönemde yanlış ölçülmüştü",
+    "Ağır elementler kendi gruplarındaki elementlere hiç benzemez",
+    "Soy gazlar bilindiği için sayım her seferinde bir kayıyordu"
+   ],
+   "a": 0,
+   "ipucu": "\"Sekizde bir tekrar\" fikrinin doğru çekirdeği hangi periyotların uzunluğundan geliyordu? 4. periyotta kaç element var?",
+   "e": "2. ve 3. periyotlar 8'er elementli olduğu için tekrar her sekizde bir görülür; 4. periyottan itibaren d bloğu eklenince periyot 18 elementli olur ve kural bozulur. Soy gazlar Newlands'in döneminde henüz bilinmiyordu; bu yüzden son seçenek tarihsel olarak da yanlıştır."
+  },
+  {
+   "bolum": "3.2",
+   "s": "Mendeleyev'in tablosunu kendinden önceki düzenleme denemelerinden ayıran en önemli özellik hangisidir?",
+   "o": [
+    "Boş yerler bırakıp bulunmamış elementlerin özelliklerini öngörmesi",
+    "Elementleri atom numarasına göre sıralayıp boşluksuz dizmesi",
+    "Bilinen bütün elementleri hiç boşluk bırakmadan yerleştirmesi",
+    "Elementleri oda koşulundaki katı, sıvı, gaz hâllerine göre gruplaması"
+   ],
+   "a": 0,
+   "ipucu": "Galyum, skandiyum ve germanyum bulunmadan önce tabloda neredeydi? Tablo yalnız bilineni mi düzenledi?",
+   "e": "Mendeleyev'in tablosu sınanabilir öngörüler üretti: boşluklara gelecek elementlerin kütle, yoğunluk ve oksit formülünü öngördü ve bunlar doğrulandı. Atom numarasına göre sıralama yapamazdı; elektron ve çekirdek henüz bilinmiyordu."
+  },
+  {
+   "bolum": "3.3",
+   "s": "Moseley, atom numarası 43 olan elementin henüz bulunmadığını ölçümlerinden nasıl çıkarabildi?",
+   "o": [
+    "√f düzenli artarken bir yerde iki adımlık sıçrama vardı",
+    "43 numaralı elementin X-ışını çizgisi çok zayıf ölçüldü",
+    "Komşu elementlerin kütleleri arasında büyük bir fark vardı",
+    "Mendeleyev o yere daha önce eka-bor adını vermişti"
+   ],
+   "a": 0,
+   "ipucu": "Frekansın karekökü sıra numarasıyla nasıl değişiyordu? Her adımda aynı miktarda artan bir dizide bir eleman eksikse grafikte ne görülür?",
+   "e": "√f atom numarasıyla doğrusal arttığı için ardışık iki ölçüm arasında iki adımlık artış görülmesi, arada bir atom numarasının boş kaldığını gösterir. Kütle farklarına bakmak güvenilir değildir; kütle sırası zaten bazı yerlerde (Ar-K, Co-Ni) özellik sırasıyla çelişir. Eka-bor ise skandiyumdur."
+  },
+  {
+   "bolum": "3.4",
+   "s": "Aşağıdakilerden hangisi metal ve ametal özelliklerinin genel tablosuna bir istisnadır?",
+   "o": [
+    "Grafitin ametal olduğu hâlde elektriği iletmesi",
+    "Sodyumun bir metal olduğu hâlde elektriği iletmesi",
+    "Kükürdün ametal olduğu hâlde kırılgan olması",
+    "Neonun soy gaz olduğu hâlde tek atomlu olması"
+   ],
+   "a": 0,
+   "ipucu": "Özellik tablosundaki \"iletkenlik\" satırını oku. Hangi seçenekte sınıf ile özellik tablonun beklediğiyle uyuşmuyor?",
+   "e": "Ametaller genelde kötü iletkendir; karbonun grafit hâli ise elektriği iletir, bu yüzden istisnadır. Sodyumun iletmesi metal için beklenen davranıştır; kükürdün kırılganlığı ve neonun tek atomlu olması da kendi sınıflarına uygundur."
+  },
+  {
+   "bolum": "3.5",
+   "s": "Aynı periyottaki alkali metal ile toprak alkali metal karşılaştırılırsa toprak alkali metal için hangisi doğrudur?",
+   "o": [
+    "Daha serttir ve suyla daha az etkin tepkime verir",
+    "Daha yumuşaktır ve suyla daha şiddetli tepkime verir",
+    "Alkali metal gibi bir elektron vererek X⁺ oluşturur",
+    "Oda koşulunda gaz hâlindedir ve tepkimeye girmez"
+   ],
+   "a": 0,
+   "ipucu": "Grup aileleri tablosunda Na ve Mg'nin erime noktalarını ve suyla tepkimelerini karşılaştır.",
+   "e": "Toprak alkali metaller aynı periyottaki alkali metalden daha sert, erime noktası daha yüksek (Na 97,8 °C, Mg 650 °C) ve daha az etkindir; ns² desenleri nedeniyle iki elektron vererek X<sup>2+</sup> oluştururlar. \"Daha yumuşak ve etkin\" ifadesi alkali metalleri anlatır."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "Sıralama ölçütü: atom kütlesi mi, atom numarası mı?",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: \"Atom kütlesine göre\" sıralamaya geçersen kartların sütunlarında ne olur?",
+   "o": [
+    "Sıra hiç değişmez; bütün kartlar yerinde kalır",
+    "K ile Ar ve Co ile Ni yer değiştirir",
+    "Bütün geçiş metallerinin sırası karışır"
+   ],
+   "a": 1,
+   "e": "Ar (39,95) K'den (39,10), Co (58,93) Ni'den (58,69) ağırdır; kütleye göre dizilince bu iki çift yer değiştirir ve K soy gaz sütununa, Ar alkali metal sütununa düşer. Diğer bütün elementlerde kütle sırası atom numarası sırasıyla aynıdır."
+  },
+  {
+   "sim": "Grup aileleri kartları",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: 1A kartlarında Li'den Na'ya, sonra K'ye inersen suyla tepkimenin şiddeti nasıl değişir?",
+   "o": [
+    "Şiddetlenir",
+    "Değişmez; üçü aynı şiddette tepkime verir",
+    "Zayıflar"
+   ],
+   "a": 0,
+   "e": "Alkali metallerde grupta aşağı inildikçe suyla tepkime şiddetlenir: Li yavaş, Na hızlı, K alevle tepkime verir. \"Aynı desen, aynı şiddet\" düşüncesi yanlıştır: değerlik deseni tepkime türünü belirler, şiddeti grupta değişir."
+  }
+ ],
+ "gozlem": [
+  "Kütle sırasında iki kırılma görülür. Biri K-Ar çiftinde (K 39,10 < Ar 39,95), öbürü Ni-Co çiftindedir (Ni 58,69 < Co 58,93); bu yerlerde √f doğrusu bozulur. Atom numarasına göre sıralayınca doğru kırılmadan ilerler.",
+  "Dört komşunun ortalaması ölçülen değere daha yakındır. Eka-alüminyumda dört komşu ortalaması 69,95, üst-alt ortalaması 70,90; ölçülen 69,72 (fark yaklaşık %0,3 ve %1,7). Eka-silisyumda 72,86 ve 73,40; ölçülen 72,63 (%0,3 ve %1,1). Neden: dört yön (üst, alt, sol, sağ) birbirinin sapmalarını dengeler.",
+  "Aşağı doğru hâl gazdan katıya geçer: F₂ ve Cl₂ gaz, Br₂ sıvı, I₂ katıdır. Bütün üyelerde aynı kalan özellik değerlik desenidir (ns² np⁵): hepsi bir elektron alarak X⁻ iyonu oluşturur ve ametaldir.",
+  "2. periyotta 13. sütunda başlar: B bir yarımetaldir. 3. ve 4. periyotlarda 14. sütunda başlar (Si ve Ge yarımetal); aynı periyotların 13. sütunundaki Al ve Ga metaldir. Merdiven çizgisi aşağı indikçe sağa kayar."
+ ],
+ "hesap": [
+  {
+   "kart": 2,
+   "s": "Önce sen hesapla: Aynı koşulda argonun yoğunluğu 1,784 g/L, havanınki 1,293 g/L'dir. Argon havadan kaç kat yoğundur?",
+   "cevap": 1.38,
+   "tol": 0.01,
+   "birim": "kat"
+  },
+  {
+   "kart": 4,
+   "s": "Önce sen hesapla: Lityumun yoğunluğu 0,534 g/cm³, demirinki 7,874 g/cm³'tür. Aynı hacimdeki demir, lityumdan kaç kat ağırdır?",
+   "cevap": 14.7,
+   "tol": 0.1,
+   "birim": "kat"
+  }
+ ],
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "fen lisesi",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ]
+}

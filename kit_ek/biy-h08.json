@@ -1,0 +1,145 @@
+{
+ "paket": "biy-h08",
+ "kontrol": [
+  {
+   "bolum": "3.1",
+   "s": "Aynı büyüklükte iki orman var: A yalnız tek bir ağaç türünden oluşan bir plantasyon, B ise birçok ağaç türünden oluşan doğal bir orman. Yalnız bir ağaç türüne saldıran yeni bir zararlı iki ormana da ulaşıyor. Hangisi beklenir?",
+   "o": [
+    "B daha az etkilenir; zararlının saldırmadığı türler ormanın işlevlerini sürdürür",
+    "A daha az etkilenir; aynı türden ağaçlar birbirine benzediği için birlikte direnç gösterir",
+    "İkisi aynı ölçüde etkilenir; zararlının yayılması yalnız ormanın büyüklüğüne bağlıdır",
+    "A daha az etkilenir; tek türlü ormanda besin için rekabet olmadığından ağaçlar daha güçlüdür"
+   ],
+   "a": 0,
+   "ipucu": "Zararlı yalnız bir türe saldırıyor. Hangi ormanda o türün dışında ağaç kalır?",
+   "e": "Çeşitli ekosistemlerde aynı işi yapan birden çok tür bulunur; bir tür zarar görünce ötekiler işi üstlenir. Tek türlü plantasyonda zararlının saldırabileceği ağaç her yerdedir, bu yüzden bütün orman risk altındadır."
+  },
+  {
+   "bolum": "3.2",
+   "s": "Buzul dönemlerinin Anadolu'nun bugünkü tür zenginliğine katkısı aşağıdakilerden hangisiyle en iyi açıklanır?",
+   "o": [
+    "Avrupa'nın büyük bölümü buz ve soğuk bozkırla kaplıyken pek çok tür Anadolu'nun daha ılıman ortamlarında yaşamını sürdürdü",
+    "Buzullar Anadolu'yu kaplayıp eridikten sonra geride bıraktığı verimli topraklarda çok sayıda yeni tür kendiliğinden ortaya çıktı",
+    "Soğuk iklim canlıların üreme hızını artırdığı için Anadolu'daki türlerin birey ve tür sayısı birlikte yükseldi",
+    "Buzullar Anadolu'yu çevredeki kıtalardan ayırıp bir ada hâline getirdi ve göçmen türlerin gelişini durdurdu"
+   ],
+   "a": 0,
+   "ipucu": "Buzul döneminde Avrupa'nın büyük bölümü nasıl bir ortamdı? Oradaki türler nereye çekilebilirdi?",
+   "e": "Anadolu buzul dönemlerinde birçok tür için sığınak oldu; türler burada yaşamını sürdürüp sonra yeniden yayıldı. Anadolu'nun büyük bölümü buzla kaplanmadı ve bir ada da olmadı; tersine, kıtalar arasında köprü olması zenginliği artırır."
+  },
+  {
+   "bolum": "3.3",
+   "s": "İzmit Körfezi'nde atık su arıtma tesisleri kurulup denetimler artınca su kalitesinde iyileşme bildirildi; ancak 2021'de Marmara'da ve Körfez'de yine müsilaj görüldü. Bu iki bilgi birlikte nasıl yorumlanır?",
+   "o": [
+    "Kirletici girişi azalsa da dip çamurunda birikmiş kirleticiler ve süren baskılar Körfez'i hâlâ hassas tutar",
+    "Arıtma tesisleri işe yaramamıştır; çünkü arıtılan su denize arıtılmayan sudan daha çok azot ve fosfor taşır",
+    "Müsilaj kirlilikle ilgisi olmayan bir olaydır; yalnız deprem gibi doğal afetlerden sonra deniz tabanından yükselir",
+    "Körfez tamamen iyileşmiştir; müsilaj yalnız Karadeniz'den gelen akıntılarla taşınan dış kaynaklı bir sorundur"
+   ],
+   "a": 0,
+   "ipucu": "Ekosistemler kirlilik kaynağı kesildiğinde ne kadar hızlı toparlanır? Yıllarca dibe çökmüş maddeler nereye gider?",
+   "e": "Kirleticiyi kaynağında azaltmak iyileşme başlatır ama dip çamurunda yıllarca birikmiş maddeler ve sürdüğü bilinen baskılar (atık, sıcak ve durgun su) yüzünden toparlanma yıllar sürer ve kalıcı değildir. Arıtma, azot ve fosfor girişini azaltır; müsilajın ötrofikasyonla bağlantısı da bilinmektedir."
+  },
+  {
+   "bolum": "3.4",
+   "s": "Balıkçılıkta her tür için bir en küçük av boyu belirlenir ve bu boyun altındaki balıkların avlanması yasaktır. Bu kuralın biyolojik amacı hangisidir?",
+   "o": [
+    "Balıkların avlanmadan önce en az bir kez üreyip popülasyona yavru katabilmesini sağlamak",
+    "Küçük balıkların vücudunda kirleticiler daha çok biriktiği için tüketicilerin sağlığını korumak",
+    "Küçük balıkların besin değeri düşük olduğundan pazarda yalnız besleyici balıkların satılmasını sağlamak",
+    "Küçük balıklar ağ gözlerine takılıp ağları yırttığı için balıkçıların av araçlarını korumak"
+   ],
+   "a": 0,
+   "ipucu": "Bir popülasyonun gelecekte de sürmesi için bireylerin ölmeden önce ne yapmış olması gerekir?",
+   "e": "Üreyemeden avlanan küçük balıklar popülasyonun geleceğini götürür; en küçük av boyu aşırı kullanıma karşı bir önlemdir. Biyolojik birikimde kirletici derişimi tersine, uzun yaşayan ve besin zincirinin üstündeki büyük canlılarda daha yüksektir."
+  },
+  {
+   "bolum": "3.5",
+   "s": "Domates, patates ve mısır Amerika kökenlidir ve insan eliyle bütün dünyaya taşınmıştır; buna karşın Türkiye'de istilacı tür sayılmazlar. Bunun nedeni aşağıdakilerden hangisidir?",
+   "o": [
+    "Yeni ortamlarında doğada kendiliğinden hızla yayılıp yerli türleri baskılamazlar",
+    "Yüzyıllardır yetiştirildikleri için artık Türkiye'nin yerli türleri arasında sayılırlar",
+    "Bitkiler hayvanlar gibi besin ve alan için yarışmadıkları için istilacı olamazlar",
+    "Zehirli ya da yırtıcı olmadıkları için yerli türlere hiçbir biçimde zarar veremezler"
+   ],
+   "a": 0,
+   "ipucu": "Bir yabancı türün istilacı sayılması için yeni yerine taşınmış olması yeterli midir? Yeni ortamında ne yapması gerekir?",
+   "e": "İstilacılık türün nereden geldiğinden değil, yeni ortamda doğal düşmanının olmaması ve hızla çoğalıp yerli türlere zarar vermesinden gelir. Bitkiler de istilacı olabilir (ör. su bitkileri); zararın zehirlilik ya da yırtıcılıkla ilgisi yoktur: taraklı medüza ikisi de olmadığı hâlde istilacıdır."
+  },
+  {
+   "bolum": "3.6",
+   "s": "Bir hayvanat bahçesinde birkaç kuşaktır küçük bir grup olarak üretilen nadir bir kuş türü doğaya geri salınmak isteniyor. Yer dışı korumanın hangi sınırlılığı burada sorun çıkarabilir?",
+   "o": [
+    "Yapay koşullarda uyum sürmediği ve genetik çeşitlilik azalabildiği için bireyler doğaya zor uyum sağlar",
+    "Hayvanat bahçesinde birkaç kuşak üretilen bireyler zamanla başka bir türe dönüştüğü için doğadakilerle çiftleşemez",
+    "Yer dışında üretilen bireyler kısır olduğundan doğaya salındıklarında yeni yavrular oluşturamazlar",
+    "Yer dışında üretilen bireyler türün yasal kaydına girmediği için koruma alanlarına bırakılamazlar"
+   ],
+   "a": 0,
+   "ipucu": "Hayvanat bahçesindeki küçük bir grup ile doğadaki büyük bir popülasyon arasında hangi süreçler farklı işler?",
+   "e": "Yapay ortamda doğal seçilim işlemez ve küçük grupta genetik çeşitlilik azalabilir; bu yüzden salınan bireyler beslenme, yırtıcıdan kaçma gibi yaban koşullarına zor uyum sağlayabilir. Birkaç kuşakta yeni tür oluşmaz ve yer dışında üretilen bireyler kısır değildir; kelaynaklar bu yolla çoğaltılır."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "Tehdit senaryosu: habitat kaybı ve parçalanma",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: habitat kaybını %0'da bırak, kenar etkisini 100 m'ye, yol sayısını 3'e getir ve orman içi tür sayısını not et. Sonra \"Ekolojik köprü\" kutusunu işaretlersen orman içi tür sayısı ne olur?",
+   "o": [
+    "Belirgin biçimde artar; köprüler dört parçayı birbirine bağlar",
+    "Değişmez; iç habitat yalnız tek bir parçada kalmıştır",
+    "Azalır; köprüler ormanda yeni kenarlar oluşturur"
+   ],
+   "a": 1,
+   "e": "100 m'lik kenar etkisiyle dar parçaların her yeri kenar olur; iç habitat yalnız en geniş parçada (4 ha) kalır ve orman içi türleri köprülü de köprüsüz de 20'dir. Köprü, iç habitatı olan parçaları birbirine bağladığında işe yarar; kenar etkisiyle yok olmuş iç habitatı geri getiremez."
+  },
+  {
+   "sim": "İstilacı tür yayılımı",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: üreme hızı %80 ve ekip 6. yılda başlarken istila 7. yılda söner. Doğal düşman kutusu kapalıyken üreme hızını %100'e çıkarırsan (ekip yine 6. yılda başlıyor) ne olur?",
+   "o": [
+    "İstila yine 6. ya da 7. yılda söner; ekip her yıl aynı alanı temizler",
+    "İstila birkaç yıl gecikmeyle, 10. yıl dolaylarında söner",
+    "Ekip yetişemez; alan birkaç yıl yavaş, sonra hızla büyür ve gölün neredeyse tamamını kaplar"
+   ],
+   "a": 2,
+   "e": "Üreme hızı %100 iken alan 6. yılda yaklaşık 62 ha'ya ulaşır; ekip 30 ha temizlese de kalan 32 ha'nın yıllık büyümesi 30 ha'yı geçer. Alan önce yavaşça (33, 35, 39 ha), sonra hızla büyür ve 20. yılda yaklaşık 969 ha olur. Büyüme alanla orantılı, temizleme sabit olduğu için eşik aşılınca ekip yalnız yavaşlatabilir."
+  }
+ ],
+ "gozlem": [
+  "Yol sayısı 0'dan 3'e çıkınca orman alanı 100 ha'dan 85 ha'ya iner (%15 azalma), genel türler 60'tan yalnız 58'e düşer. Orman içi türleri ise 40'tan 26'ya iner (%35 azalma): orman dört parçaya bölünür, iç habitat 81 ha'dan 40,5 ha'ya, en büyük parçadaki iç habitat 13,5 ha'ya düşer. Köprüler açılınca türler bütün iç habitatı kullanabildiği için sayı 34'e çıkar; ama kenar etkisiyle kaybolan iç habitat geri gelmediğinden 40'a dönmez.",
+  "Ekip 7. yılda başlarsa o yıl alan yaklaşık 59 ha'ya büyür, 30 ha temizlenince 29 ha kalır; bu büyüklükte yıllık büyüme 30 ha'dan az olduğu için alan her yıl küçülür ve istila 10. yılda söner. 8. yılda başlarsa alan önce yaklaşık 104 ha'ya büyür ve temizlikten sonra 74 ha kalır; alan yaklaşık 39 ha'yı geçince yıllık büyüme 30 ha'yı aştığından istila sürer ve 20. yılda gölün yaklaşık %96'sını kaplar. Doğal düşman açıkken büyüme yavaşlar, 8. yılda alan yalnız yaklaşık 14,5 ha olur ve ekip istilayı aynı yıl söndürür: evet, yeterli olur.",
+  "Bütün bütçe tohum bankasına verilince ekosistem hizmetleri göstergesi 0'a düşer, türlerin korunması 31'de kalır, yalnız geleceğe güvence yüksektir (78): tohum bankası genleri saklar ama ormanın suyu tutmasını ya da gölün içme suyu vermesini sağlayamaz. Bütün bütçe orman koruma alanına verilince hiçbir gösterge sıfır olmaz (72, 55, 39) ama geleceğe güvence en düşük göstergedir; kirlilik, istilacı türler ve genetik yedek karşılıksız kalır. Eşit dağıtım 92, 82 ve 88 verir: tek bir yönteme yığılmak yerine tehditlere birlikte karşılık vermek gerekir.",
+  "Yerinde koruma, türü doğadaki popülasyonuyla kendi yaşam alanında korumaktır; doğada tükenmiş bir türün doğada hiç bireyi kalmadığı için korunacak bir doğal popülasyon yoktur. Tür ancak yer dışında yaşatılıp çoğaltılabilir; yaşam alanı onarılıp korunursa sonra doğaya yeniden kazandırılabilir, bu aşamada yeniden yerinde korumaya gerek duyulur."
+ ],
+ "hesap": [
+  {
+   "kart": 1,
+   "s": "Kenar etkisinin yolun iki yanında 100'er metre içeri uzandığını kabul et (1 ha = 10<sup>4</sup> m²). Kenar etkisi altındaki şerit (yol boyunca 200 m genişliğinde) 400 hektarlık ormanın yüzde kaçıdır?",
+   "cevap": 10,
+   "tol": 0.5,
+   "birim": "%"
+  },
+  {
+   "kart": 4,
+   "s": "Bitkinin kapladığı alan 0. yılda 1 m² ve her yıl iki katına çıksın. Öbek 8. yılda fark edilip temizlenirse, 2. yılda fark edilmesine göre kaç kat daha fazla alan temizlemek gerekir?",
+   "cevap": 64,
+   "tol": 0.5,
+   "birim": "kat"
+  }
+ ],
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "fen lisesi",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ]
+}

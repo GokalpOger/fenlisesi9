@@ -1,0 +1,124 @@
+{
+ "paket": "kim-h05",
+ "kontrol": [
+  {
+   "bolum": "3.1",
+   "s": "Dizilimi [Ar] 4s² 3d⁵ olan element hangi periyottadır?",
+   "o": [
+    "4. periyot",
+    "3. periyot, çünkü son elektron 3d'ye girmiştir",
+    "5. periyot, çünkü [Ar] sonrası 5 d elektronu vardır",
+    "7. periyot, çünkü [Ar] sonrası 7 elektron vardır"
+   ],
+   "a": 0,
+   "ipucu": "Periyot numarası dizilimdeki en büyük n değerine eşittir. Bu dizilimde n'si en büyük alt kabuk hangisi?",
+   "e": "En büyük baş kuantum sayısı 4s'deki 4'tür; element 4. periyottadır. Periyodu son alt kabuğun (3d) n'sinden okumak, d bloğunda sık yapılan hatadır."
+  },
+  {
+   "bolum": "3.2",
+   "s": "p bloğu periyodik tabloda neden 6 sütun genişliğindedir?",
+   "o": [
+    "p alt kabuğu en çok 6 elektron alır",
+    "p bloğunda 6 periyot bulunur",
+    "Her p elementinin 6 değerlik elektronu vardır",
+    "p alt kabuğunda 6 ayrı orbital vardır"
+   ],
+   "a": 0,
+   "ipucu": "Bir bloktaki her sütun, o alt kabuğa bir elektron daha eklenmesine karşılık gelir. p alt kabuğunun kaç orbitali ve kapasitesi var?",
+   "e": "p alt kabuğunda 3 orbital vardır ve en çok 6 elektron alır; p¹'den p⁶'ya her sütun bir elektron ekler. \"6 orbital\" yanıtı yanlıştır: 6, orbital sayısı değil elektron kapasitesidir."
+  },
+  {
+   "bolum": "3.3",
+   "s": "₂₈Ni atomunun dizilimi [Ar] 4s² 3d⁸'dir. Ni hangi gruptadır?",
+   "o": [
+    "10. grup (8B)",
+    "8. grup (8B)",
+    "2. grup (2A)",
+    "10. grup (2B)"
+   ],
+   "a": 0,
+   "ipucu": "d bloğunda grup numarası için ns ve (n−1)d elektronları birlikte sayılır. 8B kaç sütundan oluşuyordu?",
+   "e": "2 + 8 = 10: Ni 10. gruptadır; 8B üç sütundur (8, 9, 10), Ni bunların sonuncusudur. Yalnız d elektronlarını saymak 8, yalnız s elektronlarını saymak 2 verir."
+  },
+  {
+   "bolum": "3.4",
+   "s": "2. periyotta, 17. grupta bulunan elementin atom numarası kaçtır?",
+   "o": [
+    "9",
+    "17",
+    "19",
+    "7"
+   ],
+   "a": 0,
+   "ipucu": "Dizilimi yaz: 2. periyot, p bloğunun 5. sütunu (17 − 12). Önceki soy gazın elektron sayısına ekle.",
+   "e": "Dizilim 1s² 2s² 2p⁵'tir: 2 + 2 + 5 = 9 (F). 17 yanıtı grup numarasını atom numarası sanmaktır; 17, 3. periyottaki klorun atom numarasıdır."
+  },
+  {
+   "bolum": "3.5",
+   "s": "₃₄Se atomu ([Ar] 4s² 3d¹⁰ 4p⁴) soy gaz dizilimine en kolay nasıl ulaşır?",
+   "o": [
+    "2 elektron alır; Se<sup>2−</sup> Kr ile izoelektroniktir",
+    "6 elektron verir; Se<sup>6+</sup> Ar ile izoelektroniktir",
+    "2 elektron verir; Se<sup>2+</sup> Kr ile izoelektroniktir",
+    "2 elektron alır; Se<sup>2−</sup> Ar ile izoelektroniktir"
+   ],
+   "a": 0,
+   "ipucu": "Se hangi grupta? Bir sonraki soy gaza kaç elektron uzak, bir öncekine kaç?",
+   "e": "Se 16. gruptadır (4p⁴); 2 elektron alınca 36 elektronlu olur ve aynı periyodun sonundaki Kr ile izoelektroniktir. Ar 18 elektronludur; 2 elektron alan Se 36 elektronlu olacağından Ar ile izoelektronik olamaz."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "Dizilim → tabloda ışık",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: Z = 20'den (Ca) Z = 21'e geçersen ışık tabloda nereye kayar?",
+   "o": [
+    "Ca'nın sağındaki 13. gruba, p bloğuna",
+    "d bloğunun ilk sütununa, 3. gruba (3B)",
+    "Bir alt periyodun 1. grubuna"
+   ],
+   "a": 1,
+   "e": "21. elektron 4s'den sonra 3d'ye girer: Sc [Ar] 4s² 3d¹. Bu yüzden Sc, p bloğuna değil d bloğunun ilk sütununa, 3. gruba (3B) yerleşir. p bloğu 4. periyotta ancak Z = 31'de (Ga) başlar."
+  },
+  {
+   "sim": "Grup numarası çevirici",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: 12. grubu seçersen hangi değerlik deseni ve blok görünür?",
+   "o": [
+    "ns² np⁶, p bloğu (8A)",
+    "ns², s bloğu (2A)",
+    "ns² (n−1)d¹⁰, d bloğu (2B)"
+   ],
+   "a": 2,
+   "e": "12. grup d bloğunun son sütunudur: değerlik deseni ns² (n−1)d¹⁰, eski adı 2B. Desende ns² olsa da 2A ile karıştırılmamalıdır; 2A grubunda d elektronu sayılmaz."
+  }
+ ],
+ "gozlem": [
+  "Üçü de ns¹ ile biter, yani 1. grupta (1A) yer alır: Z = 11 [Ne] 3s¹, Z = 19 [Ar] 4s¹, Z = 37 [Kr] 5s¹. 19 − 11 = 8, çünkü 3. periyotta 8 element vardır; 37 − 19 = 18, çünkü 4. periyotta d bloğu da eklenir ve 18 element vardır.",
+  "3. grup d bloğunun ilk sütunudur ve d bloğu 4. periyotta başlar; 1-36 arasında bu sütunda yalnız Sc (Z = 21) vardır. 13. grup p bloğundadır; p bloğu 2. periyotta başladığı için 1-36 arasında B, Al ve Ga olmak üzere üç üyesi vardır.",
+  "He hücresi hatalı çıkar. Helyumun dizilimi 1s²'dir; p elektronu yoktur, bu yüzden s bloğuna aittir. Soy gazlarla benzer özellik gösterdiği için 18. sütuna yerleştirilir."
+ ],
+ "hesap": [
+  {
+   "kart": 2,
+   "s": "Önce sen hesapla: Kriptonun atom numarası 36'dır ve 4. periyodun son elementidir. 5. periyotta 18 element vardır. İyot 5. periyotta, 17. gruptadır. İyotun atom numarası kaçtır?",
+   "cevap": 53,
+   "tol": 0,
+   "birim": ""
+  }
+ ],
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "fen lisesi",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ]
+}

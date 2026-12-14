@@ -1,0 +1,145 @@
+{
+ "paket": "biy-h07",
+ "kontrol": [
+  {
+   "bolum": "3.1",
+   "s": "Ivanovsky, tütün mozaik hastalığının etkeninin bakterileri tutan çok ince bir süzgeçten geçtiğini gösterdi. Bu bulgu etken hakkında neyi gösterir?",
+   "o": [
+    "Bakterilerden daha küçük olduğunu",
+    "Hücre yapısında olduğunu",
+    "Genomunun DNA değil RNA olduğunu",
+    "Antibiyotiğe dirençli bir bakteri olduğunu"
+   ],
+   "a": 0,
+   "ipucu": "Süzgeç neyi tutuyor, neyi geçiriyor? Süzgeçten geçebilmek için bir yapının hangi özelliği önemlidir?",
+   "e": "Bakterileri tutan süzgeçten geçen etken bakterilerden küçük olmalıdır. Süzme deneyi genomun türünü ya da hücre yapısını göstermez; etken bakteri olsaydı süzgeçte kalırdı."
+  },
+  {
+   "bolum": "3.2",
+   "s": "Bakteriyofajlar insan hücrelerini enfekte etmez. Bunun temel nedeni hangisidir?",
+   "o": [
+    "İnsan hücrelerinde fajın bağlanabileceği reseptör yoktur",
+    "İnsan hücreleri bakterilerden çok büyük olduğu için faj içine giremez",
+    "İnsan hücrelerinde ribozom olmadığı için faj çoğalamaz",
+    "Faj genomu DNA'dır, insan virüslerininki RNA olmalıdır"
+   ],
+   "a": 0,
+   "ipucu": "\"Yüzey proteinleri ve konak özgüllüğü\" paragrafındaki anahtar-kilit benzetmesini düşün.",
+   "e": "Virüs ancak yüzey yapılarının uyduğu reseptörü taşıyan hücreye tutunabilir; fajın kuyruk iplikleri bakteri yüzeyindeki reseptörlere uyar. İnsan hücrelerinde ribozom vardır ve birçok insan virüsü (uçuk, HPV) DNA genomludur."
+  },
+  {
+   "bolum": "3.3",
+   "s": "Bir hayvan hücresine giren virüs nasıl çoğalır?",
+   "o": [
+    "Genomunu ve proteinlerini hücreye ayrı ayrı ürettirip birleştirir",
+    "Hücre içinde büyüyüp bakteriler gibi ikiye bölünerek sayısını artırır",
+    "Hücre zarıyla kaynaşıp hücreyle birlikte mitozla bölünür",
+    "Hücrenin besinini alıp kendi ribozomlarında protein üretir"
+   ],
+   "a": 0,
+   "ipucu": "Çoğalma döngüsünün \"Kopyalama ve sentez\" ile \"Birleşme\" basamaklarına bak: virüsün kendi ribozomu var mı?",
+   "e": "Virüs bölünmez; genomu kopyalanır, proteinleri konağın ribozomlarında üretilir ve parçalar birleşerek yeni virüsler oluşur. Virüsün ribozomu ve metabolizması olmadığı için kendi başına protein yapamaz."
+  },
+  {
+   "bolum": "3.4",
+   "s": "Antiviral ilaç geliştirmek antibiyotik geliştirmekten neden daha zordur?",
+   "o": [
+    "Virüs konağın düzeneğini kullanır; konağa zarar vermeden durdurmak güçtür",
+    "Virüsler antibiyotiklere karşı bakterilerden çok daha hızlı direnç geliştirir",
+    "Virüslerin kalın hücre duvarı ilacın içeri girmesini engeller",
+    "Virüslerin genomu olmadığından hedeflenecek bir virüs enzimi yoktur"
+   ],
+   "a": 0,
+   "ipucu": "Antibiyotiğin seçici olabilmesinin nedenini hatırla; virüs çoğalırken kimin ribozomunu ve enzimlerini kullanıyor?",
+   "e": "Antibiyotik bakteriye özgü yapıları hedefler; virüs ise çoğalmak için konak hücrenin kendi ribozomunu ve enzimlerini kullanır, bu yüzden virüse özgü hedef azdır. Virüslerde hücre duvarı yoktur ve her virüsün bir genomu vardır."
+  },
+  {
+   "bolum": "3.5",
+   "s": "mRNA aşıları için hangisi doğrudur?",
+   "o": [
+    "Hücreye bir virüs proteininin tarifini verir; mRNA kısa sürede parçalanır",
+    "mRNA hücrenin DNA'sına eklenir ve kalıcı olarak kopyalanır",
+    "Hastalık yapma gücü azaltılmış canlı virüs içerir",
+    "Kana geçen mRNA'nın kendisi antikor gibi virüse bağlanıp onu etkisizleştirir"
+   ],
+   "a": 0,
+   "ipucu": "Aşı türlerinin anlatıldığı paragrafta mRNA'nın hücrede ne yaptığını ve ne yapmadığını oku.",
+   "e": "mRNA aşısı hücreye bir virüs proteininin tarifini verir; hücre proteini üretir, bağışıklık sistemi onu tanımayı öğrenir. mRNA çekirdeğe girmez, DNA'ya dönüşmez ve kısa sürede parçalanır; canlı virüs içeren aşılar zayıflatılmış aşılardır."
+  },
+  {
+   "bolum": "3.7",
+   "s": "Endemik türler en çok hangi tür yerlerde görülür ve bunun nedeni nedir?",
+   "o": [
+    "Ada, dağ gibi yalıtılmış yerlerde; ayrı kalan popülasyonlar kendi yollarında evrimleşir",
+    "Geniş ovalarda; çok sayıda tür bir arada yaşadığı ve rekabet sürekli yeni tür ürettiği için",
+    "Kalabalık şehirlerde; insan etkisi yeni türlerin oluşmasını hızlandırdığı için",
+    "Tropik kıyılarda; deniz akıntıları türleri uzak bölgelere taşıyıp yerleştirdiği için"
+   ],
+   "a": 0,
+   "ipucu": "Bölümün ikinci paragrafında verilen örnek yerlerin (Madagaskar, Galápagos, Van Gölü) ortak özelliğini bul.",
+   "e": "Yalıtılmış yerlerdeki popülasyonlar çevreden uzun süre ayrı kaldıkları için yalnız oraya özgü türlere evrimleşir. Akıntıların türleri taşıması tersine yalıtımı azaltır; tür sayısının çok olması da endemizm demek değildir."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "Virüs çoğalma döngüsü",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: patlama büyüklüğünü 100 virüs/hücre bırak; döngü sayısını 3'ten 4'e çıkar. Toplam virüs sayısı nasıl değişir?",
+   "o": [
+    "Yaklaşık üçte bir artar, çünkü bir döngü eklendi",
+    "100 kat artar",
+    "İki katına çıkar"
+   ],
+   "a": 1,
+   "e": "3 döngüde 100<sup>3</sup> = 10<sup>6</sup>, 4 döngüde 100<sup>4</sup> = 10<sup>8</sup> virüs olur: her döngü sayıyı patlama büyüklüğüyle çarpar. Çoğalma toplamsal değil üslüdür."
+  },
+  {
+   "sim": "Biyoçeşitlilik sayacı",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: \"Fen lisesi: Simpson indeksi\" kutusunu işaretle; mısır tarlası (4 tür) ile park çimini (3 tür) karşılaştır. Hangisinin Simpson indeksi daha yüksek çıkar?",
+   "o": [
+    "Mısır tarlası, çünkü tür sayısı daha fazladır",
+    "İkisi eşit çıkar, çünkü ikisinde de bir tür baskındır",
+    "Park çimi"
+   ],
+   "a": 2,
+   "e": "Park çiminde D ≈ 0,41, mısır tarlasında D ≈ 0,27 çıkar. Mısır tarlasında bir tür daha fazladır ama bireylerin %85'i mısırdır; park çiminde baskın türün payı %75'tir. Simpson indeksi zenginliği de eşitliği de hesaba katar."
+  }
+ ],
+ "gozlem": [
+  "Litik döngünün 3. basamağında faj DNA'sı bakteri içinde serbesttir, hemen kopyalanır ve bakterinin düzeneği faj parçaları üretir; bakteri sonunda patlayıp ölür. Lizogenik döngünün 3. basamağında faj DNA'sı bakteri kromozomuna katılır (profaj); yeni faj üretilmez ve bakteri yaşamını sürdürür.",
+  "Aşısız kişide virüs yaklaşık 1024 birime çıkar ve yaklaşık 5 gün belirti eşiğinin üstünde kalır; aşılı kişide en çok yaklaşık 8 birime çıkar ve belirti eşiğine ulaşmadan temizlenir. 100. günde antikor düzeyi 0,05'e düşmüş olsa da bellek hücreleri vardır: ikincil yanıt 2 gün içinde başlayıp çok yüksek düzeye çıktığı için virüs yine belirti yapacak sayıya ulaşamaz.",
+  "Toplum bağışıklığı eşiği R₀ = 4 için 1 − 1/4 = %75'tir. İlk toplum düzeninde (\"Yeni\" düğmesine basmadan) aşı olamayan 20 kişiden %50'de yaklaşık 15'i, %70'te 6'sı hastalanır; %80'de hiçbiri hastalanmaz. Oran eşiğin üstüne çıkınca her hasta birden az kişiye bulaştırır ve salgın sönerek aşı olamayanları da korur (sayılar yeni toplum düzenlerinde biraz değişir).",
+  "Tür zenginliği 4'te kalır, çünkü tür sayısı değişmez. Baskın türün payı %25 iken bireyler 10-10-10-10 dağılır ve D = 0,75 olur; %85'te dağılım 34-2-2-2'dir ve D yaklaşık 0,27'ye düşer. Eşitlik azaldığı için rastgele seçilen iki bitkinin farklı türden olma olasılığı düşer."
+ ],
+ "hesap": [
+  {
+   "kart": 1,
+   "s": "Grip virüsü yaklaşık 100 nm, bir bakteri yaklaşık 1 μm boyundadır (1 μm = 1000 nm). Bakteri virüsten kaç kat büyüktür?",
+   "cevap": 10,
+   "tol": 0.1,
+   "birim": "kat"
+  },
+  {
+   "kart": 4,
+   "s": "Simpson çeşitlilik indeksi D = 1 − Σ(n<sub>i</sub> / N)<sup>2</sup> ile hesaplanır (n<sub>i</sub>: bir türün birey sayısı, N: toplam birey sayısı). Çayırdaki D değeri kaçtır?",
+   "cevap": 0.775,
+   "tol": 0.005,
+   "birim": ""
+  }
+ ],
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "fen lisesi",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ]
+}

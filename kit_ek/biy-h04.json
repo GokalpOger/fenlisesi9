@@ -1,0 +1,137 @@
+{
+ "paket": "biy-h04",
+ "kontrol": [
+  {
+   "bolum": "3.1",
+   "s": "Sağlıklı bir insanın bağırsağından alınan örnekte metan üreten, çekirdeksiz bir canlı bulunuyor. Bu canlı için en doğru yorum hangisidir?",
+   "o": [
+    "Bir arkedir; arkeler sıradan ortamlarda da yaşayabilir",
+    "Bağırsak aşırı bir ortam olmadığı için bir bakteridir",
+    "Metan ürettiğine göre oksijensiz yaşayan bir protisttir",
+    "Hastalık yapan bir arkedir, bağırsakta bulunmamalıdır"
+   ],
+   "a": 0,
+   "ipucu": "Tablonun \"Metan üretimi\" satırına bak; sonra \"yalnız aşırı ortamda yaşar\" düşüncesi için bölümün ilk paragrafının sonunu oku.",
+   "e": "Metan üretimi yalnız arkelere özgüdür; bağırsaktaki metanojen arkeler florasının olağan üyeleridir. \"Aşırı ortam değilse arke olamaz\" düşüncesi yanılgıdır; protistler ökaryottur, çekirdeksiz olamaz."
+  },
+  {
+   "bolum": "3.2",
+   "s": "Aşırı halofil arkeler, deniz suyundan yaklaşık 9 kat tuzlu suda büzülmeden nasıl yaşar?",
+   "o": [
+    "Hücre içinde potasyum biriktirip iç yoğunluğu dışarıyla dengeleyerek",
+    "Hücreye sürekli giren tuzu kontraktil kofulla hızla dışarı pompalayarak",
+    "Kalın peptidoglikan hücre duvarıyla su kaybını engelleyerek",
+    "Ortamdaki tuzu besin olarak parçalayıp yoğunluğu azaltarak"
+   ],
+   "a": 0,
+   "ipucu": "Tablonun \"Hayatta kalma hilesi\" sütununu oku. Hücre su kaybetmesin diye iç ve dış yoğunluk arasındaki farkla ne yapmalıdır?",
+   "e": "Halofil arke hücre içine potasyum iyonu biriktirerek iç yoğunluğunu dışarıyla eşitler; böylece ozmozla su kaybetmez. Arkelerde peptidoglikan yoktur; kontraktil koful ise tuz değil su atar ve tatlı su canlılarında görülür."
+  },
+  {
+   "bolum": "3.4",
+   "s": "Protistler âlemi en doğru biçimde nasıl tanımlanır?",
+   "o": [
+    "Ökaryot olup hayvan, bitki ya da mantar olmayan canlılar",
+    "Tek hücreli bütün ökaryotlar; tek hücreli mantarlar da bu âleme girer",
+    "Zarla çevrili çekirdeği olmayan tek hücreliler",
+    "Suda yaşayan ve fotosentez yapan tek hücreliler"
+   ],
+   "a": 0,
+   "ipucu": "Bölümün ilk cümlesine bak: protistler ortak bir özellikle mi, yoksa bir dışlamayla mı tanımlanıyor?",
+   "e": "Protistler bir dışlamayla tanımlanır: ökaryot olup hayvan, bitki, mantar olmayanlar. Bazı algler çok hücrelidir, maya gibi tek hücreli mantarlar ise protist değildir; çekirdeksizler prokaryottur, birçok protist de heterotroftur."
+  },
+  {
+   "bolum": "3.5",
+   "s": "<i>Plasmodium</i> ve <i>Toxoplasma</i>'nın içinde bulunduğu grubun \"sporlular\" diye adlandırılmasının nedeni hangisidir?",
+   "o": [
+    "Yaşam döngülerinde çok sayıda bulaştırıcı hücre üretmeleri",
+    "Sporlarını hareket organeli olarak kullanmaları",
+    "Bakteriler gibi dayanıklı endospor oluşturmaları",
+    "Spor üreten gerçek mantarlarla aynı atadan gelen yakın akrabalar olmaları"
+   ],
+   "a": 0,
+   "ipucu": "Bölümdeki \"Tuzak\" kutusunu oku: ad, hareketten mi, akrabalıktan mı, yoksa yaşam döngüsündeki bir evreden mi geliyor?",
+   "e": "Ad, yaşam döngüsünde üretilen çok sayıdaki bulaştırıcı hücreden (sporozoit) gelir. Sporlularda yetişkin evrede hareket organeli yoktur; endospor bakterilere özgüdür ve adlarındaki \"spor\" mantarlarla akrabalık bildirmez."
+  },
+  {
+   "bolum": "3.7",
+   "s": "Sıtma görülen bir ülkeden dönen bir yolcu, yolculuk boyunca sağlıklıdır; dönüşünden iki hafta sonra ateşlenir. Belirtilerin bu kadar geç başlamasının nedeni hangisidir?",
+   "o": [
+    "Parazit önce karaciğerde belirti vermeden çoğalır",
+    "Parazit önce insan kanında eşeyli ürer, döllenme zaman alır",
+    "Ateş yalnız gametositler sivrisineğe geçince başlar",
+    "Sporozoitler önce tükürük bezlerinde olgunlaşmalıdır"
+   ],
+   "a": 0,
+   "ipucu": "Döngüde insandaki evreleri sırayla izle: hangi evre sessizdir ve ne kadar sürer?",
+   "e": "Sporozoitler önce karaciğer hücrelerinde eşeysiz çoğalır; bu evre belirti vermez ve genellikle 1-4 hafta sürer. Eşeyli üreme insanda değil sivrisinekte olur; ateş ise alyuvarların patlamasıyla başlar."
+  },
+  {
+   "bolum": "3.8",
+   "s": "Amip kisti ile bakteri endosporu karşılaştırıldığında hangisi doğrudur?",
+   "o": [
+    "İkisi de dayanma yapısıdır; kist kaynatmayla ölür, endospor dayanır",
+    "İkisi de üreme yapısıdır; oluşunca hücre sayısı artar",
+    "İkisi de dayanma yapısıdır; kist kaynatmaya dayanır, endospor ise kaynatmayla ölür",
+    "İkisi de prokaryot hücrelerde oluşan dayanma yapılarıdır"
+   ],
+   "a": 0,
+   "ipucu": "\"Karşılaştır: kist ve endospor\" kutusunu ve geçen haftanın endospor bilgisini birlikte düşün: hangisi hangi sıcaklığa dayanır, kimde oluşur?",
+   "e": "İkisi de olumsuz koşula dayanma yapısıdır; protist kisti kaynatmayla ölür, bakteri endosporu 100 °C'ye saatlerce dayanır (121 °C gerekir). Kist ökaryot bir protistte oluşur; ikisi de hücre sayısını artırmaz."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "Aşırı ortam haritası",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: tuz, pH ve oksijeni değiştirmeden sıcaklığı 37 °C'den 70 °C'ye çıkar. Alttaki sıcaklık şeridinde hangi grup ya da gruplar çoğalamaz (✕) olur?",
+   "o": [
+    "Yalnız ökaryotlar",
+    "Ökaryotlar ve bakteriler",
+    "Hiçbiri, üçü de çoğalabilir"
+   ],
+   "a": 0,
+   "e": "70 °C'de ökaryot şeridi ✕ olur (sınır yaklaşık 60 °C); bakteriler (≈ 95 °C'ye kadar) ve arkeler (≈ 122 °C'ye kadar) çoğalabilir. Simülasyon \"Arkeler ve bazı bakteriler; ökaryot yok\" der."
+  },
+  {
+   "sim": "Öglena ışık deneyi",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: ışığı kapat, organik besini aç (Tüp C) ve günleri 14'e kadar ilerlet. Hücre sayısı ve tek bir öglenanın kloroplastları nasıl değişir?",
+   "o": [
+    "Hücre sayısı azalır, kloroplastlar küçülür",
+    "Hücre sayısı artar, kloroplastlar değişmez",
+    "Hücre sayısı artar, kloroplastlar küçülür"
+   ],
+   "a": 2,
+   "e": "Karanlıkta öglena glikozu zarından emerek heterotrof beslenir: sayı 100'den 14. günde yaklaşık 800'e çıkar. Işık olmadığı için kloroplastlar günler içinde küçülür (10'dan 1'e iner); ışığa dönünce yeniden gelişir."
+  }
+ ],
+ "gozlem": [
+  "Kan evresi ilacı alyuvardaki çoğalmayı durdurduğu için nöbet de gametosit oluşumu da kesilir. Sivrisinek hastadan kan emse bile gametosit alamaz; döllenme ve sporozoit üretimi olmaz, yani zincir sivrisinek tarafında da kırılır.",
+  "100 °C'de ökaryot (≈ 60 °C) ve bakteri (≈ 95 °C) sınırı aşıldığı için simülasyon \"Yalnız bazı arkeler çoğalabilir\" der: yalnız Arke üst âlemi. Ortam oksijensiz olduğu için metan üretimi beklenir; metanojen arkeler için oksijen zehirdir, metan üretimi de yalnız arkelere özgüdür.",
+  "C (karanlık + glikoz) ile D (karanlık, glikoz yok) karşılaştırılmalıdır: ikisi de karanlıktadır, yalnız glikoz farklıdır; C'de sayı artar, D'de azalır. A ile D'de hem ışık hem glikoz farklıdır; büyümenin hangisinden geldiği ayırt edilemez."
+ ],
+ "hesap": [
+  {
+   "kart": 1,
+   "s": "Deniz suyu yaklaşık %3,5, buharlaşan tuz gölü suyu ise yaklaşık %30 tuz içeriyor. Göl suyu deniz suyundan kaç kat tuzludur?",
+   "cevap": 8.6,
+   "tol": 0.5,
+   "birim": "kat"
+  }
+ ],
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "fen lisesi",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ]
+}

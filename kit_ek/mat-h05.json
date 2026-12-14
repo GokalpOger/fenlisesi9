@@ -1,0 +1,131 @@
+{
+ "paket": "mat-h05",
+ "kontrol": [
+  {
+   "bolum": "3.1",
+   "s": "A = {1, 2, 3} ve B = {4, 5} olsun. Aşağıdakilerden hangisi A'dan B'ye bir fonksiyondur?",
+   "o": [
+    "{(1, 4), (2, 4), (3, 4)}",
+    "{(1, 4), (2, 5)}",
+    "{(1, 4), (1, 5), (2, 4), (3, 5)}",
+    "{(1, 4), (2, 5), (3, 6)}"
+   ],
+   "a": 0,
+   "ipucu": "Tanımdaki iki şartı ayrı ayrı denetle: A'nın her elemanı eşlenmiş mi, hiçbir eleman iki yere gidiyor mu? Çıktıların B'de olup olmadığına da bak.",
+   "e": "İlkinde A'nın her elemanı B'nin tek bir elemanına gidiyor; hepsinin 4'e gitmesi serbesttir (sabit fonksiyon). İkincide 3 eşlenmemiş, üçüncüde 1 iki elemana gidiyor, dördüncüde 6 ∉ B."
+  },
+  {
+   "bolum": "3.2",
+   "s": "f(x) = 2x + 3 için f(a − 1) hangisidir?",
+   "o": [
+    "2a + 1",
+    "2a + 2",
+    "2a − 2",
+    "a + 2"
+   ],
+   "a": 0,
+   "ipucu": "Kuraldaki her x'in yerine parantez içindekini bütün olarak, kendi parantezi ile yaz; sonra dağıt.",
+   "e": "f(a − 1) = 2(a − 1) + 3 = 2a − 2 + 3 = 2a + 1. 2a + 2 yazan parantezi unutup 2a − 1 + 3 hesaplamıştır."
+  },
+  {
+   "bolum": "3.3",
+   "s": "Bir kumbarada başlangıçta 20 TL var ve her hafta 15 TL ekleniyor. h hafta sonraki para miktarını veren P(h) hangisidir?",
+   "o": [
+    "P(h) = 15h + 20",
+    "P(h) = 20h + 15",
+    "P(h) = 35h",
+    "P(h) = 15h"
+   ],
+   "a": 0,
+   "ipucu": "Sözel anlatımda \"başlangıçta\" ve \"her … başına\" sözcüklerinin formülde hangi sayıya karşılık geldiğini düşün; h = 0 iken ne olmalı?",
+   "e": "Her hafta eklenen 15 TL birim değişim (a), başlangıçtaki 20 TL başlangıç değeridir (b): P(0) = 20 olmalı. 20h + 15 bu iki rolü karıştırır; 35h ise başlangıç parasını her hafta yeniden ekler."
+  },
+  {
+   "bolum": "3.4",
+   "s": "h(x) = 10 − 4x fonksiyonu için hangisi doğrudur?",
+   "o": [
+    "x 1 artınca h(x) 4 azalır",
+    "x 1 artınca h(x) 4 artar",
+    "Grafik y-eksenini (0, −4) noktasında keser",
+    "x 1 artınca h(x) 10 azalır"
+   ],
+   "a": 0,
+   "ipucu": "Önce a'yı (x'in katsayısı, işaretiyle) ve b'yi (sabit terim) ayır; sonra her birinin grafikte ve tabloda neyi anlattığını hatırla.",
+   "e": "a = −4 olduğundan x 1 artınca h(x) 4 azalır; b = 10 olduğundan grafik y-eksenini (0, 10)'da keser. Terimlerin sırası a'yı değiştirmez; \"4 artar\" diyen eksi işaretini görmemiştir."
+  },
+  {
+   "bolum": "3.6",
+   "s": "x: 0, 2, 3, 5 değerleri için y: 1, 5, 7, 11 ölçülmüştür. Bu veri için hangisi doğrudur?",
+   "o": [
+    "Doğrusaldır, çünkü Δy/Δx her yerde 2'dir",
+    "Doğrusal değildir, çünkü y farkları eşit değildir",
+    "Doğrusal değildir, çünkü x adımları eşit değildir",
+    "Doğrusaldır, çünkü y farkları hep 4'tür"
+   ],
+   "a": 0,
+   "ipucu": "x adımlarının eşit olup olmadığına bak; eşit değilse farkları değil, her aralıkta y farkının x farkına oranını karşılaştır.",
+   "e": "Δy/Δx = 4/2, 2/1, 4/2: hep 2, veri y = 2x + 1 doğrusuna uyar. y farkları (4, 2, 4) eşit görünmüyor ama x adımları da eşit değil; yalnız farklara bakmak yanıltır."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "Dikey doğru testi: fonksiyon mu?",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: İlişki olarak x² + y² = 16 (çember) seç ve x kaydırıcısını 5'e götür. Dikey çizgi grafiği kaç noktada keser?",
+   "o": [
+    "İki noktada; çizgi kırmızı olur",
+    "Tek noktada; çizgi yeşil olur",
+    "Hiçbir noktada; bu x tanım kümesinde değildir"
+   ],
+   "a": 2,
+   "e": "Çemberin yarıçapı 4'tür; |x| > 4 için x² + y² = 16'yı sağlayan y yoktur. Simülasyon \"hiç y yok\" yazar; bu fonksiyonluğu tek başına bozmaz. Çemberi fonksiyon olmaktan çıkaran, |x| < 4 iken iki y düşmesidir."
+  },
+  {
+   "sim": "Parametre kaydırıcı: hedef doğruyu yakala",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: a'yı sabit tutup yalnız b kaydırıcısını değiştirirsen mavi doğru nasıl hareket eder?",
+   "o": [
+    "Dikliği değişmeden yukarı aşağı kayar",
+    "(0, b) noktası çevresinde döner",
+    "Yalnız y-eksenini kestiği nokta sabit kalır, dikliği değişir"
+   ],
+   "a": 0,
+   "e": "b, f(0)'ı yani y-eksenini kestiği noktayı belirler; a aynı kaldığı için yeşil basamak (x 1 artınca y'nin değişimi) değişmez. Doğru kendine paralel olarak yukarı ya da aşağı kayar; dönme a değişince olur."
+  }
+ ],
+ "gozlem": [
+  "Değişmeyen nokta (0, b)'dir; b = 0 iken (0, 0). x = 0 için y = a · 0 + b = b olduğundan bu nokta a'ya bağlı değildir; a değişince doğru bu noktanın çevresinde döner.",
+  "Örneğin bisiklet verisinde y farkları 1,5; 3; 1,5; 3 eşit görünmediği için \"doğrusal değil\" denebilir. Ama x adımları 5, 10, 5, 10 dk olduğundan Δy/Δx her sütunda 0,3 km/dk'dır: veri doğrusaldır. Şarj verisinde ise oran 2; 1,6; 1; yaklaşık 0,47 diye son sütunlara doğru bozulur.",
+  "V(t) = 1200 − 15t'de a = −15 olduğu için grafik soldan sağa aşağı inen bir doğrudur; her 1 dakikalık basamakta 15 L aşağı iner. Sözel olarak: \"Depoda başta 1200 L su var ve depo her dakika 15 L boşalıyor.\""
+ ],
+ "hesap": [
+  {
+   "kart": 2,
+   "s": "18 °C'lik su her dakika 8 °C ısınıyor: T(t) = 8t + 18. Su kaç dakikada 100 °C'ye ulaşır?",
+   "cevap": 10.25,
+   "tol": 0.05,
+   "birim": "dk"
+  },
+  {
+   "kart": 3,
+   "s": "P dalgası saniyede 6 km, S dalgası 3,5 km yol alıyor. İstasyon S dalgasını P'den 5 s sonra kaydediyor. Uzaklık d için d/3,5 − d/6 = 5 eşitliğini çözerek istasyonun merkez üssüne uzaklığını bul.",
+   "cevap": 42,
+   "tol": 0.5,
+   "birim": "km"
+  }
+ ],
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "fen lisesi",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ]
+}

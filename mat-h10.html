@@ -153,6 +153,64 @@ table.scrollx{box-shadow:inset -12px 0 10px -10px rgba(0,0,0,.35)}
 .btn.link{background:none;border:0;color:var(--ink2);text-decoration:underline;padding:0 4px;font-size:14px}
 #toast{position:fixed;left:50%;bottom:18px;transform:translate(-50%,16px);background:var(--ink);color:var(--paper);padding:10px 18px;border-radius:999px;font-size:15px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:50;max-width:92vw;text-align:center}
 #toast.on{opacity:1;transform:translate(-50%,0)}
+/* s5: sabit anlamsal renkler (ders paleti yalnız marka renklerini değiştirir) */
+:root{--def:#2f4aa8;--def2:#e3eaff;--warn:#a85b00;--warn2:#fff1d6}
+[data-theme="dark"]{--def:#8ea6ff;--def2:#1c2850;--warn:#f0b642;--warn2:#3a2d0f}
+.box,.box.def{border-left-color:var(--def);background:var(--def2)}
+.box.warn{border-left-color:var(--warn);background:var(--warn2)}
+.box.life{border-left-color:var(--ok);background:var(--ok2)}
+.opts label:has(input:checked){border-color:var(--ink2);background:var(--bg);box-shadow:inset 0 0 0 1px var(--ink2)}
+h3{scroll-margin-top:64px}
+.sub{font-weight:400;font-size:14px;color:var(--ink2)}
+/* s5: iki deneme */
+.q.try .fb{display:block;background:var(--warn2);border-left:4px solid var(--warn)}
+.opts label.off{opacity:.55;text-decoration:line-through}
+.opts input:disabled+span{cursor:default}
+/* s5: Dur ve dene */
+.dvd{margin:18px 0;border:2px dashed var(--def);border-radius:var(--r);padding:10px 12px 4px;background:var(--paper)}
+.dvdh{font-weight:700;color:var(--def);display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.dvd .q{border:0;padding:6px 0;margin:6px 0}
+nav.secchips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 14px;align-items:center}
+nav.secchips a{font-size:14px;border:1.5px solid var(--line);border-radius:999px;padding:6px 12px;text-decoration:none;color:var(--ink);background:var(--paper);min-height:36px;display:inline-flex;align-items:center;gap:4px}
+nav.secchips a.ok{border-color:var(--ok)}
+nav.secchips a.ok::after{content:"✓";color:var(--ok);font-weight:700}
+/* s5: tahmin, gözlem, hesap */
+.pred{border:1.5px solid var(--def);background:var(--def2);border-radius:8px;padding:10px 12px;margin:10px 0}
+.predh,.calch{font-weight:700;margin-bottom:4px}
+.pred .ctrl button{text-align:left}
+.predr{margin-top:8px;padding:8px 10px;border-radius:6px;background:var(--paper)}
+.predr.ok{border-left:4px solid var(--ok)}.predr.no{border-left:4px solid var(--warn)}
+.goz{margin:10px 0;padding-top:8px;border-top:1px solid var(--line)}
+.goz textarea{width:100%;min-height:70px;margin-top:6px}
+.goz .ans{background:var(--paper);border-left:4px solid var(--ok);padding:8px 10px;border-radius:0 6px 6px 0}
+.calc{border:1.5px solid var(--def);background:var(--def2);border-radius:8px;padding:10px 12px;margin:10px 0}
+.calc input{width:140px;font-size:16px;min-height:44px}
+.calcfb{font-size:15px;min-height:1.2em}
+.okc{color:var(--ok);font-weight:700}.noc{color:var(--bad);font-weight:700}
+/* s5: süre, düzey, hafta özeti */
+.dk{display:inline-block;font-size:13px;font-weight:600;color:var(--ink2);border:1px solid var(--line);border-radius:999px;padding:1px 9px;margin-left:8px;vertical-align:4px;white-space:nowrap}
+.plan{font-size:15px;color:var(--ink2);margin:6px 0 12px}
+.q .lv{display:inline-block;font-size:12px;font-weight:600;border-radius:10px;padding:1px 8px;margin-right:6px;vertical-align:1px;border:1px solid var(--line);color:var(--ink2)}
+.q .lv.l1{border-color:var(--ok);color:var(--ok)}.q .lv.l2{border-color:var(--def);color:var(--def)}.q .lv.l3{border-color:var(--warn);color:var(--warn)}
+.wk .wkg{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:8px 0}
+.wk .wkg div{background:var(--bg);border-radius:8px;padding:8px 10px;font-size:14px;color:var(--ink2)}
+.wk .wkg b{display:block;font-size:19px;color:var(--ink)}
+/* s5: bileşen kiti */
+.spd{margin:4px 0 8px}.spd button{min-width:56px}
+.zrow{display:flex;justify-content:flex-end;margin-top:4px}
+.zbtn{background:var(--paper);color:var(--ink);border:1.5px solid var(--line);border-radius:8px;font:inherit;font-size:14px;padding:6px 12px;min-height:40px;cursor:pointer}
+#k5zoom{position:fixed;inset:0;z-index:60;background:var(--bg);display:flex;flex-direction:column}
+#k5zoom .zbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 12px;background:var(--paper);border-bottom:1px solid var(--line);font-size:14px;color:var(--ink2)}
+#k5zoom .zin{flex:1;overflow:auto;padding:10px;-webkit-overflow-scrolling:touch}
+#k5zoom .zin svg{max-height:none;margin:0}
+.stickyfig{position:sticky;top:56px;z-index:5;background:var(--paper)}
+@media(max-width:600px){
+ table.tcards,table.tcards tbody{display:block;border:0;box-shadow:none;overflow:visible}
+ table.tcards thead,table.tcards tr.k5hr{display:none}
+ table.tcards tr{display:block;border:1px solid var(--line);border-radius:8px;margin:8px 0;padding:6px 10px;background:var(--paper)}
+ table.tcards td,table.tcards th{display:block;border:0;padding:3px 0;background:none;color:inherit;text-align:left}
+ table.tcards [data-th]::before{content:attr(data-th);display:block;font-size:12px;font-weight:700;color:var(--ink2)}
+}
 </style>
 </head>
 <body data-theme="light" data-motion="on">
@@ -518,8 +576,8 @@ function go(i){$$('section.tab').forEach(s=>s.classList.remove('active'));$('#t'
   $$('#tabbar button').forEach((b,j)=>{b.setAttribute('aria-selected',j===i-1);b.classList.toggle('done',state.done.includes(j+1));});
   window.scrollTo({top:0,behavior:motionOn()?'smooth':'auto'});location.hash='b'+i;renderProg();
   const tb=$('#tab'+i),bx=$('#tabbar');if(tb&&bx){const r=tb.getBoundingClientRect(),br=bx.getBoundingClientRect();bx.scrollLeft+=r.left-br.left-(br.width-r.width)/2;}
-  const c=$('#tabCnt');if(c)c.textContent=i+'/8';state.last={t:i,y:0};save();setTimeout(k4tblHints,40);}
-function k4tblHints(){const sec=$('section.tab.active');if(!sec)return;sec.querySelectorAll('table').forEach(t=>{const sc=t.scrollWidth>t.clientWidth+4,h=t.previousElementSibling,has=!!(h&&h.classList.contains('tblhint'));
+  const c=$('#tabCnt');if(c)c.textContent=i+'/8';state.last={t:i,y:0};save();setTimeout(k4tblHints,40);k5onTab(i);}
+function k4tblHints(){const sec=$('section.tab.active');if(!sec)return;k5tables(sec);sec.querySelectorAll('table').forEach(t=>{const sc=t.scrollWidth>t.clientWidth+4,h=t.previousElementSibling,has=!!(h&&h.classList.contains('tblhint'));
   if(sc&&!has)t.insertAdjacentHTML('beforebegin','<div class="tblhint">↔ Tablo yana kayıyor: kaydırarak tamamını gör</div>');else if(!sc&&has)h.remove();t.classList.toggle('scrollx',sc);});}
 window.addEventListener('resize',()=>{clearTimeout(k4tblHints.t);k4tblHints.t=setTimeout(k4tblHints,200);});
 function k4toast(t){let e=$('#toast');if(!e){e=document.createElement('div');e.id='toast';e.setAttribute('role','status');document.body.appendChild(e);}e.textContent=t;e.classList.add('on');clearTimeout(e.t);e.t=setTimeout(()=>e.classList.remove('on'),2800);}
@@ -531,13 +589,14 @@ function syncProgress(){if(!S||!WEBHOOK)return;clearTimeout(syncT);syncT=setTime
 function renderProg(){const p=Math.round(state.done.length/8*100);$('#progBar').style.width=p+'%';$('nav.tabs').style.setProperty('--p',p+'%');$('#progText').textContent='İlerleme %'+p;
   $$('#tabbar button').forEach((b,j)=>b.classList.toggle('done',state.done.includes(j+1)));}
 $$('[data-go]').forEach(b=>b.onclick=()=>{markDone(+b.dataset.done);go(+b.dataset.go);});
-$('#resetAll').onclick=()=>{if(confirm('Tüm ilerleme ve test sonuçları silinsin mi?')){state.done=[];state.quiz={};state.mini={};state.session.resets=(state.session.resets||0)+1;save();renderQuiz();renderMini();go(1);}};
+$('#resetAll').onclick=()=>{if(confirm('Tüm ilerleme ve test sonuçları silinsin mi?')){state.done=[];state.quiz={};state.mini={};state.chk={};state.pred={};state.goz={};state.hes={};state.last={t:1,y:0};state.session.resets=(state.session.resets||0)+1;save();location.hash='b1';location.reload();}};
 
 /* mini test */
 const MINI=[{"s": "<span class='tag'>Geçen hafta</span> \"Her x gerçek sayısı için 2x &gt; x\" önermesi için hangisi doğrudur?", "o": ["Yanlıştır; x = −1 için −2 &gt; −1 sağlanmaz, bu bir karşı örnektir", "Doğrudur; x = 3 için 6 &gt; 3 sağlanır", "Doğrudur; çünkü 2 &gt; 1 olduğundan 2x her zaman x'ten büyüktür", "Yanlıştır; çünkü x = 3 için 6 &gt; 3 sağlanır"], "a": 0, "e": "Bir \"her\" önermesi tek karşı örnekle çürür: x = −1 için −2 &gt; −1 yanlıştır (x = 0 için de 0 &gt; 0 yanlış). Bir örnek (x = 3) \"her\"i kanıtlamaz; \"2 &gt; 1\" gerekçesi x negatifken çöker: x &lt; 0 iken 2x, x'ten küçüktür. Son seçenek, önermeyi destekleyen bir örneği karşı örnek sanmaktır. Bu hafta: \"her a &gt; 0 için g artandır\" önermesini örnekle değil, keyfî x₁ &lt; x₂ ile ispatlayacağız."}, {"s": "<span class='tag'>2 hafta önce</span> −2x + 6 &gt; 0 eşitsizliğinin çözüm kümesi hangisidir?", "o": ["(−∞, 3)", "(3, ∞)", "(−∞, −3)", "(−∞, 3]"], "a": 0, "e": "−2x &gt; −6; negatif −2'ye bölünce yön döner: x &lt; 3 → (−∞, 3). (3, ∞) yönü çevirmemektir; (−∞, −3) bölmede işaret hatasıdır; (−∞, 3] kesin eşitsizlikte 3'ü dahil etmektir. Bu hafta: g(x) = −2x + 6'nın işaret tablosunda sıfır 3'tür ve a &lt; 0 olduğu için sıfırın solu pozitiftir; aynı sonuç tablodan okunur."}, {"s": "<span class='tag'>3 hafta önce</span> f(x) = |x + 3| − 2 fonksiyonunun grafiği, y = |x| grafiğinden hangi ötelemelerle elde edilir?", "o": ["3 birim sola ve 2 birim aşağı", "3 birim sağa ve 2 birim aşağı", "3 birim sola ve 2 birim yukarı", "2 birim sola ve 3 birim aşağı"], "a": 0, "e": "Tepe noktası, içerinin sıfır olduğu x + 3 = 0 → x = −3'te ve y = −2'de: (−3, −2). Yani 3 birim sola, 2 birim aşağı. \"3 birim sağa\" eksi görünce sola, artı görünce sağa sanmaktır; \"yukarı\" k'nin işaretini kaçırmaktır; son seçenek iki sayının görevini karıştırmaktır. Bu hafta aynı kurallar f(x) = x için: g(x) = (x + 3) − 2 = x + 1."}];
 function renderMini(){const box=$('#miniQuiz');box.innerHTML='';MINI.forEach((q,i)=>box.appendChild(makeQ(q,'m'+i,state.mini,true)));}
 /* ana test */
 const QUIZ=[{"s": "g(x) = 2 · f(x − 3) + 1 fonksiyonunun ax + b biçimi hangisidir?", "o": ["g(x) = 2x − 5", "g(x) = 2x − 2", "g(x) = 2x + 7", "g(x) = 2x − 7"], "a": 0, "e": "2(x − 3) + 1 = 2x − 6 + 1 = 2x − 5. 2x − 2, 2'yi yalnız x ile çarpmaktır (2x − 3 + 1); 2x + 7, f(x − 3)'ü f(x + 3) okumaktır (2x + 6 + 1); 2x − 7 ise k'nin işaretini değiştirmektir (2x − 6 − 1)."}, {"s": "f(x) = x fonksiyonunun grafiği önce x eksenine göre yansıtılıp sonra 2 birim yukarı ötelenirse hangi fonksiyonun grafiği elde edilir?", "o": ["g(x) = −x + 2", "g(x) = −x − 2", "g(x) = x − 2", "g(x) = −2x"], "a": 0, "e": "x eksenine göre yansıma: a = −1, y = −x. 2 birim yukarı: +2. Sonuç g(x) = −x + 2. −x − 2 ötelemeyi aşağı yapmaktır; x − 2 yansımayı unutup ötelemeyi ters yapmaktır; −2x ise ötelemeyi katsayı sanmaktır (bu, 2 kat uzama ve yansımadır)."}, {"s": "g(x) = −3x + 6 fonksiyonunun işareti için hangisi doğrudur?", "o": ["x &lt; 2 için pozitif, x &gt; 2 için negatif", "x &lt; 2 için negatif, x &gt; 2 için pozitif", "x &lt; −2 için pozitif, x &gt; −2 için negatif", "Her x için negatif"], "a": 0, "e": "Sıfır: −3x + 6 = 0 → x = 2. a = −3 &lt; 0 olduğundan sıfırın sağında negatif, solunda pozitif. Kontrol: g(0) = 6 &gt; 0, g(3) = −3 &lt; 0. İkinci seçenek a'nın işaretini hesaba katmamaktır; −2, sıfırı x = b/a diye işaret hatasıyla bulmaktır; \"her x için negatif\" a'nın negatif olmasını değerlerin negatif olması sanmaktır."}, {"tag": "bağlam", "s": "İzmit sahilindeki bir bisiklet kiralama noktası, t saatlik kiralama için U(t) = 15t + 20 TL ücret alıyor; kiralama en az 1, en çok 6 saat yapılabiliyor (t ∈ [1, 6]). Ödenebilecek en az ve en çok ücret hangisidir?", "o": ["En az 35 TL, en çok 110 TL", "En az 20 TL, en çok 110 TL", "En az 35 TL, en çok ücret yoktur", "En az 15 TL, en çok 90 TL"], "a": 0, "e": "U artan (a = 15 &gt; 0) ve aralık kapalı: en az U(1) = 35 TL, en çok U(6) = 90 + 20 = 110 TL. 20 TL, tanım kümesinde olmayan t = 0'ı kullanmaktır; \"en çok yoktur\" kapalı ucu açık sanmaktır; 15 ve 90 TL sabit ücreti (20) unutmaktır."}, {"s": "Grafiği, f(x) = x grafiğinin 3 birim sola ve 2 birim aşağı ötelenmesiyle elde edilen fonksiyon hangisidir?", "o": ["g(x) = x + 1", "g(x) = x − 5", "g(x) = x + 5", "g(x) = x − 1"], "a": 0, "e": "3 birim sola: f(x + 3) = x + 3; 2 birim aşağı: x + 3 − 2 = x + 1. x − 5, sola yerine sağa ötelemektir (x − 3 − 2); x + 5, aşağı yerine yukarı ötelemektir; x − 1 ise iki yönü de ters almaktır (x − 3 + 2). Not: sonuç y = x'in 1 birim yukarı ötelenmişiyle aynıdır; doğruda yatay ve dikey öteleme birbirinin yerine geçebilir."}, {"s": "g(x) = −2x + 5 fonksiyonunun (−1, 3] aralığındaki en büyük ve en küçük değeri için hangisi doğrudur?", "o": ["En küçük değer −1; en büyük değer yoktur", "En küçük değer −1; en büyük değer 7", "En büyük değer 7; en küçük değer yoktur", "En küçük ve en büyük değeri yoktur"], "a": 0, "e": "a = −2 &lt; 0: azalan; en büyük değer sol uçta, en küçük sağ uçta aranır. Sağ uç 3 kapalı: g(3) = −1 en küçük değer. Sol uç −1 açık: değerler g(−1) = 7'ye yaklaşır ama 7 alınmaz, en büyük değer yok. \"En büyük 7\" açık ucu kapalı saymaktır; üçüncü seçenek artan fonksiyon gibi düşünüp uçları karıştırmaktır; son seçenek kapalı ucu da açık saymaktır."}, {"s": "Aşağıdaki fonksiyonlardan hangisi bire bir <b>değildir</b>?", "o": ["p(x) = 3(x − 1) − 3x", "q(x) = −(x + 4)", "r(x) = 0,5x", "s(x) = 2 − 3(x − 1)"], "a": 0, "e": "p(x) = 3x − 3 − 3x = −3: sabit fonksiyon; p(0) = p(1) = −3 ama 0 ≠ 1, bire bir değil. q(x) = −x − 4 (a = −1), r(x) = 0,5x (a = 0,5), s(x) = 5 − 3x (a = −3): a ≠ 0 olan doğrusal fonksiyonlar bire birdir. Önce sadeleştirmeden karar vermek hatalıdır: p'nin içinde x göründüğü hâlde x'ler birbirini götürür."}, {"tag": "bağlam", "s": "<b>Bilgi:</b> −20 °C'deki buzun sabit ateşte ısıtılmasında sıcaklık (°C), dakika cinsinden t zamanına bağlı olarak T(t) = 4t − 20 (0 ≤ t ≤ 5), T(t) = 0 (5 &lt; t ≤ 45), T(t) = 2(t − 45) (45 &lt; t ≤ 75) parçalı fonksiyonuyla modelleniyor. Sıcaklık hangi anda 30 °C olur?", "o": ["60. dakikada", "12,5. dakikada", "15. dakikada", "75. dakikada"], "a": 0, "e": "30 °C yalnız 3. parçada alınır (1. parçanın değerleri −20 ile 0 arasında): 2(t − 45) = 30 → t − 45 = 15 → t = 60. 12,5, 1. parçanın formülünü tanım aralığına bakmadan kullanmaktır (4t − 20 = 30); 15, ötelemeyi unutmaktır (2t = 30); 75, 2 katsayısını unutmaktır (t − 45 = 30)."}, {"tag": "bağlam", "s": "Mutfak termometrelerinde görülen Fahrenheit ölçeği ile Celsius ölçeği arasında F(C) = 1,8C + 32 ilişkisi vardır. F'nin grafiği f(C) = C grafiğinden hangi dönüşümlerle elde edilir?", "o": ["1,8 kat dikey uzama, ardından 32 birim yukarı öteleme", "1,8 kat dikey sıkışma, ardından 32 birim yukarı öteleme", "32 birim yukarı öteleme, ardından 1,8 kat dikey uzama", "1,8 kat dikey uzama, ardından 32 birim sola öteleme"], "a": 0, "e": "F(C) = 1,8 · f(C) + 32: a = 1,8 &gt; 1 dikey uzama, sonra +32 yukarı. Sıkışma için 0 &lt; a &lt; 1 gerekirdi. Önce 32 yukarı sonra uzatmak 1,8(C + 32) = 1,8C + 57,6 verir: k, çarpmadan sonra eklenir. 32 birim sola öteleme de 1,8(C + 32) verir; aynı yanlış sonuç."}, {"s": "Grafiği (1, 4) ve (3, −2) noktalarından geçen g fonksiyonu g(x) = a · f(x − r) + 1 biçiminde yazılıyor. a + r kaçtır?", "o": ["−1", "5", "−5", "−2/3"], "a": 0, "e": "Eğim a = (−2 − 4)/(3 − 1) = −3; g(x) = −3x + 7. −3(x − r) + 1 = −3x + 3r + 1 = −3x + 7 → 3r = 6 → r = 2. a + r = −3 + 2 = −1. Kontrol: g(1) = −3(−1) + 1 = 4 ✓. 5, eğimin işaretini kaybedip a = 3 almaktır; −5, −3(x − r)'yi −3x − 3r diye açıp r = −2 bulmaktır; −2/3 ise k = 1'i unutup 3r = 7 yazmaktır."}, {"s": "\"Her a &gt; 0 için g(x) = a(x − r) + k fonksiyonu artandır\" önermesinin ispatında aşağıdaki adımlardan hangisi doğrudur?", "o": ["Keyfî x₁ &lt; x₂ için x₁ − r &lt; x₂ − r; a &gt; 0 ile çarpınca a(x₁ − r) &lt; a(x₂ − r) olur", "g(1) &lt; g(2) olduğunu göstermek yeterlidir; bir örnek bütün x'ler için geçerlidir", "x₁ &lt; x₂ ise a &gt; 0 ile çarpınca yön döner ve a(x₁ − r) &gt; a(x₂ − r) olur", "g(x₁) = g(x₂) ise x₁ = x₂ olduğunu göstermek artanlığı kanıtlar"], "a": 0, "e": "İspat keyfî x₁ &lt; x₂ ile başlar; r çıkarmak ve pozitif a ile çarpmak yönü korur, k eklemek de korur. Bir örnek (g(1) &lt; g(2)) \"her\" önermesini kanıtlamaz. Pozitif sayıyla çarpınca yön dönmez; dönseydi g azalan çıkardı. Son seçenek bire birliğin ispatıdır; bire bir olmak artan olmayı göstermez (azalan fonksiyonlar da bire birdir)."}, {"s": "g(x) = −2x + m fonksiyonunun [1, 4] aralığındaki en büyük değeri 5'tir. Bu aralıktaki en küçük değeri kaçtır?", "o": ["−1", "11", "−3", "En küçük değeri yoktur"], "a": 0, "e": "a = −2 &lt; 0: azalan; en büyük değer sol uçta: g(1) = −2 + m = 5 → m = 7. En küçük değer sağ uçta: g(4) = −8 + 7 = −1. 11, fonksiyonu artan sanıp en büyük değeri x = 4'e koymaktır (m = 13, g(1) = 11); −3, m'yi en büyük değere eşit alıp m = 5 yazmaktır (g(4) = −3); aralık kapalı olduğu için en küçük değer vardır."}, {"open": true, "s": "g(x) = −2 · f(x + 1) + 3 fonksiyonu veriliyor. a) g'yi ax + b biçiminde yaz ve grafiğin y = x'ten hangi dönüşümlerle elde edildiğini sırasıyla açıkla. b) g'nin sıfırını bul ve işaret tablosunu yap. c) g'nin azalan olduğunu keyfî x₁ &lt; x₂ ile ispatla. d) g'nin bire bir olduğunu ispatla. e) [−2, 2) aralığında g'nin en büyük ve en küçük değerini bul ya da neden olmadığını açıkla.", "ans": "a) −2(x + 1) + 3 = −2x + 1. 2 kat dikey uzama ve x eksenine göre yansıma, 1 birim sola, 3 birim yukarı öteleme; O(0, 0) → (−1, 3). b) −2x + 1 = 0 → x = 1/2; a = −2 &lt; 0: x &lt; 1/2 için pozitif, x = 1/2'de 0, x &gt; 1/2 için negatif. c) x₁ &lt; x₂ ⇒ x₁ + 1 &lt; x₂ + 1 ⇒ (−2 ile çarp, yön döner) −2(x₁ + 1) &gt; −2(x₂ + 1) ⇒ (+3) g(x₁) &gt; g(x₂). d) g(x₁) = g(x₂) ⇒ −2(x₁ + 1) = −2(x₂ + 1) ⇒ (−2 ≠ 0'a böl) x₁ + 1 = x₂ + 1 ⇒ x₁ = x₂. e) Azalan: en büyük değer sol uçta g(−2) = 5 (−2 dahil); sağ uç 2 açık: değerler g(2) = −3'e yaklaşır ama ulaşmaz, en küçük değer yok. Görüntü kümesi (−3, 5].", "e": "Dağılma ve dönüşüm sırası + sıfır x = 1/2 ve a &lt; 0'a göre tablo + negatifle çarpmada yön değişimiyle azalanlık ispatı + a ≠ 0'a bölmeyle bire birlik ispatı + açık uçta en küçük değerin olmadığının gerekçesi beklenir."}, {"open": true, "s": "<b>Bilgi:</b> Isıtıcı gücü yarıya indirilince buzun sıcaklığı (°C) T(t) = 2t − 20 (0 ≤ t ≤ 10), T(t) = 0 (10 &lt; t ≤ 90), T(t) = t − 90 (90 &lt; t ≤ 150) parçalı fonksiyonuyla modelleniyor (t dakika). a) 1. ve 3. parçayı a · f(t − r) + k biçiminde yaz; a ve r'nin bağlamdaki anlamını açıkla. b) Tanım kümesini, görüntü kümesini, en küçük ve en büyük değeri yaz. c) T bire bir midir? Bir karşı örnekle ya da gerekçeyle açıkla. d) Sıcaklığın 25 °C olduğu anı bul. e) Sıcaklığın negatif olduğu zaman aralığını yaz.", "ans": "a) 1. parça 2 · f(t − 10) (a = 2 °C/dk buzun ısınma hızı, r = 10: 0 °C'ye ulaşılan an); 3. parça f(t − 90) (a = 1 °C/dk suyun ısınma hızı, r = 90: erimenin bittiği an). b) Tanım kümesi [0, 150], görüntü kümesi [−20, 60]; en küçük −20 (t = 0), en büyük 60 (t = 150). c) Bire bir değildir: T(20) = T(50) = 0 ama 20 ≠ 50 (sabit parça). d) 25 °C yalnız 3. parçada: t − 90 = 25 → t = 115 dk. e) 2t − 20 &lt; 0 → t &lt; 10: [0, 10) aralığında negatif.", "e": "Parçaların dönüşüm biçimi ve a, r'nin anlamı + kapalı tanım kümesinde uç değerler + sabit parçadan karşı örnek + doğru parçada denklem çözümü + işaret aralığında 0 ≤ t ve 10'un dahil olmaması beklenir."}];
+const K5EK={"paket":"mat-h10","kontrol":[{"bolum":"3.2","s":"f(x) = x grafiği önce 3 kat dikey uzatılıp sonra 2 birim sola ötelenirse hangi fonksiyonun grafiği elde edilir?","o":["g(x) = 3(x + 2)","g(x) = 3(x − 2)","g(x) = 3x + 2","g(x) = 3x − 2"],"a":0,"ipucu":"Yatay öteleme f'nin içine, yani x'in yerine yazılır: g(x) = a · f(x − r) + k. Sola öteleme için r pozitif mi negatif mi olur? 0 çıktısını veren girdiyi düşün.","e":"Uzatma a = 3, sola 2 birim öteleme r = −2 demektir: g(x) = 3 · f(x + 2) = 3(x + 2) = 3x + 6. g(−2) = 0: referansın orijini 2 birim sola gitmiştir. 3(x − 2) sağa ötelemedir; 3x + 2 ise yatay ötelemeyi dikey öteleme gibi eklemektir."},{"bolum":"3.3","s":"g(x) = −2(x − 4) + 3 fonksiyonunun ax + b biçimi hangisidir?","o":["g(x) = −2x + 11","g(x) = −2x − 1","g(x) = −2x − 5","g(x) = −2x + 5"],"a":0,"ipucu":"−2, parantezin iki terimiyle de çarpılır; (−2) · (−4)'ün işaretine dikkat et. Sonuca 3'ü ekle ve kontrol için g(4)'ün 3 çıktığına bak.","e":"−2(x − 4) = −2x + 8, buna 3 eklenince −2x + 11. Kontrol: g(4) = −8 + 11 = 3 ✓. −2x − 1, −2'yi yalnız x ile çarpmaktır; −2x − 5 ise (−2) · (−4)'ü −8 almaktır."},{"bolum":"3.4","s":"g(x) = 0 · (x − 2) + 5 fonksiyonu için aşağıdakilerden hangisi doğrudur?","o":["Görüntü kümesi {5}'tir","Sıfırı x = 2'dir","Bire birdir","ℝ'de artan bir fonksiyondur"],"a":0,"ipucu":"Parantezin içi ne olursa olsun 0 ile çarpılınca ne kalır? Fonksiyonun her x için aldığı değeri yaz, sonra seçenekleri bu tek değerle sına.","e":"0 · (x − 2) = 0 olduğundan her x için g(x) = 5: sabit fonksiyon, görüntü kümesi tek elemanlı {5}. Hiçbir x için 0 olmadığından sıfırı yoktur; g(1) = g(3) = 5 olduğu için bire bir değildir; ne artan ne azalandır."},{"bolum":"3.5","s":"g(x) = −4x − 6 fonksiyonu hangi aralıkta pozitif değer alır?","o":["(−∞; −1,5)","(−1,5; +∞)","(−∞; 1,5)","(1,5; +∞)"],"a":0,"ipucu":"Önce sıfırı bul: −4x − 6 = 0. Sonra a'nın işaretine bak: sıfırın sağında g, a ile aynı işaretlidir. Bir deneme noktasıyla (ör. x = −5) kontrol et.","e":"Sıfır x = −6/4 = −1,5. a = −4 &lt; 0 olduğu için sıfırın sağında negatif, solunda pozitif: tablo \"+, 0, −\". Kontrol: g(−5) = 20 − 6 = 14 &gt; 0. (−1,5; ∞) tablonun yönünü ters okumak, ±1,5 karışıklığı ise sıfırı 6/4 almaktır."},{"bolum":"3.8","s":"h(x) = −x + 4 fonksiyonunun [−2, 3) aralığındaki görüntü kümesi hangisidir?","o":["(1, 6]","[1, 6)","[1, 6]","(1, 6)"],"a":0,"ipucu":"Uçlardaki değerleri hesapla ve hangisinin gerçekten alındığına bak: aralığa ait olan uç hangisi? h azalan olduğu için hangi uç büyük değeri verir?","e":"h(−2) = 6 ve h(3) = 1. −2 aralıkta olduğu için 6 alınır (en büyük değer); 3 aralıkta olmadığı için 1 alınmaz, en küçük değer yoktur. Azalan fonksiyonda uçlar yer değiştirir: (1, 6]. [1, 6) aralığın ayraçlarını olduğu gibi kopyalamaktır."},{"bolum":"3.9","s":"Buz örneğinde (güç P) sıcaklık T(t) = 4t − 20 (0 ≤ t ≤ 5), T(t) = 0 (5 &lt; t ≤ 45), T(t) = 2(t − 45) (45 &lt; t ≤ 75) ile veriliyor. Termometre hangi anda 10 °C gösterir?","o":["50. dakikada","7,5. dakikada","55. dakikada","5. dakikada"],"a":0,"ipucu":"10 °C değeri hangi parçanın görüntüsünde var? Her parçanın değer aralığına bak; denklemi yalnız o parçada çöz ve bulduğun t'nin o parçanın aralığında olduğunu kontrol et.","e":"1. parçanın değerleri −20 ile 0 arasındadır; 10 °C yalnız 3. parçada alınır: 2(t − 45) = 10 → t = 50, ve 50 ∈ (45, 75] ✓. 4t − 20 = 10'dan çıkan 7,5 ise 1. parçanın tanım aralığının dışındadır; o formül orada geçerli değildir."}],"tahmin":[{"sim":"Dönüşüm tezgâhı: a, r, k","s":"Simülasyonu çalıştırmadan önce tahmin et: r = 1, k = 1 iken a kaydırıcısını 2'den −2'ye getirirsen sarı nokta, yani (r, k), nereye gider?","o":["(−1, −1)'e gider","(1, −1)'e gider: x eksenine göre yansır","Yerinde kalır: (1, 1)","Orijine gider"],"a":2,"e":"Sarı nokta referansın orijininin gittiği yerdir ve yalnız r ile k'ye bağlıdır: (1, 1). a değişince doğru bu noktanın çevresinde döner; eğimi 2'den −2'ye geçer ve g artandan azalana döner. Uzatma ve yansıma 0'ı 0'a götürdüğü için bu noktayı etkilemez."},{"sim":"İşaret tablosu oluşturucu","s":"Simülasyonu çalıştırmadan önce tahmin et: a = −2, b = 6 iken tablo \"+, 0, −\" ve sıfır x = 3. b'yi 6'dan −6'ya getirirsen tablo nasıl olur?","o":["Sıfır −3'e kayar, düzen \"−, 0, +\" olur","Sıfır −3'e kayar, düzen \"+, 0, −\" kalır","Sıfır 3'te kalır, işaretler ters döner","Sıfır kaybolur, her yerde negatif olur"],"a":1,"e":"Sıfır x = −b/a = −(−6)/(−2) = −3 olur. Tablonun düzenini yalnız a'nın işareti belirler: a = −2 &lt; 0 olduğu için sıfırın solunda pozitif, sağında negatif kalır. b yalnız sıfırın yerini kaydırır."}],"gozlem":["Evet, çakışır. g(x) = 1 · (x − 2) + 2 = x. 2 birim sağa öteleme y = x için 2 birim aşağı ötelemeyle aynıdır; ardından 2 birim yukarı öteleme bunu geri alır. Sarı nokta (2, 2) de y = x doğrusunun üstündedir.","g(x) = −x + 2 azalan olduğu için en büyük değer sol uçta, kapalı olan x = −2'de alınır: g(−2) = 4. Sağ uç x = 4 aralıkta değildir; değerler g(4) = −2'ye yaklaşır ama ona ulaşmaz, bu yüzden en küçük değer yoktur. Görüntü kümesi (−2, 4].","P/2'de 3. parça T(t) = 1 · (t − 90), yani T = t − 90 (90 &lt; t ≤ 150). t − 90 = 20 → t = 110 dk; kaydırıcı 110'da 20 °C gösterir. 20 °C yalnız bu parçada alındığı için an tektir."],"hesap":[{"kart":3,"s":"Bisikletli 2. km'den saatte 16 km hızla yola çıkıyor; yol 30. km'de bitiyor. Konum x(t) = 16(t − 9) + 2 (t günün saati). Bisikletli yola çıktıktan kaç saat sonra yolun sonuna ulaşır?","cevap":1.75,"tol":0.01,"birim":"sa"},{"kart":4,"s":"Fener %100 dolu iken açılıyor ve pil saatte 8 puan azalıyor: B(t) = −8t + 100. Pilin en az %20 kalması isteniyorsa fener en çok kaç saat kullanılabilir?","cevap":10,"tol":0,"birim":"sa"}],"duzey":["temel","temel","temel","temel","orta","orta","orta","orta","orta","fen lisesi","fen lisesi","fen lisesi","açık uçlu","açık uçlu"]};
 function makeQ(q,id,store,instant){
   const d=document.createElement('div');d.className='q';d.dataset.id=id;
   let h='<div class="stem">'+q.s+(q.tag?'<span class="tag">Maarif tarzı · bağlam</span>':'')+'</div>';
@@ -545,7 +604,7 @@ function makeQ(q,id,store,instant){
   else{const order=shuf([0,1,2,3],id);h+='<div class="opts">'+order.map(k=>'<label><input type="radio" name="'+id+'" value="'+k+'"'+(store[id]==k?' checked':'')+'> <span>'+q.o[k]+'</span></label>').join('')+'</div><div class="fb"></div>';}
   d.innerHTML=h;
   if(q.open){const ta=d.querySelector('textarea'),fit=()=>{ta.style.height='auto';ta.style.height=Math.max(110,ta.scrollHeight+4)+'px';};ta.oninput=e=>{store[id]=e.target.value;save();fit();};ta.addEventListener('focus',fit);}
-  else{d.querySelectorAll('input').forEach(r=>r.onchange=()=>{store[id]=+r.value;save();if(instant)grade(d,q);});if(instant&&store[id]!=null)grade(d,q);}
+  else{d.querySelectorAll('input').forEach(r=>r.onchange=()=>{if(instant)k5ans(d,q,id,store,+r.value);else{store[id]=+r.value;save();}});if(instant&&store[id]!=null)k5show(d,q,id,store);}
   return d;
 }
 function shuf(arr,seed){let h=2166136261;for(const c of seed)h=Math.imul(h^c.charCodeAt(0),16777619)>>>0;const a=arr.slice();for(let i=a.length-1;i>0;i--){h=(Math.imul(h,1103515245)+12345)>>>0;const j=h%(i+1);[a[i],a[j]]=[a[j],a[i]];}return a;}
@@ -553,7 +612,7 @@ function grade(d,q){const v=d.querySelector('input:checked');if(!v){d.classList.
   const ok=+v.value===q.a;d.classList.toggle('right',ok);d.classList.toggle('wrong',!ok);
   d.querySelector('.fb').innerHTML=(ok?'<b>Doğru.</b> ':'<b>Yanlış.</b> Doğru cevap: '+q.o[q.a]+'. ')+q.e;return ok;}
 function lockQuiz(){const on=!!state.quiz.submitted;$$('#quiz input,#quiz textarea').forEach(i=>i.disabled=on);$('#quizCheck').disabled=on;$('#quizCheck').textContent=on?'Kaydedildi · kilitli 🔒':'Cevapları kaydet';$('#quizReset').style.display=on?'none':'';}
-function renderQuiz(){const box=$('#quiz');box.innerHTML='';QUIZ.forEach((q,i)=>{const d=makeQ(q,'q'+i,state.quiz,false);d.querySelector('.stem').insertAdjacentHTML('afterbegin','<span class="qn">Soru '+(i+1)+'/'+QUIZ.length+'</span>');box.appendChild(d);});lockQuiz();showResults();}
+function renderQuiz(){const box=$('#quiz');box.innerHTML='';QUIZ.forEach((q,i)=>{const d=makeQ(q,'q'+i,state.quiz,false);const LV={'temel':['Temel','l1'],'orta':['Orta','l2'],'fen lisesi':['Fen lisesi','l3'],'açık uçlu':['Açık uçlu','l4']}[(K5EK.duzey||[])[i]];d.querySelector('.stem').insertAdjacentHTML('afterbegin','<span class="qn">Soru '+(i+1)+'/'+QUIZ.length+'</span>'+(LV?'<span class="lv '+LV[1]+'">'+LV[0]+'</span>':''));box.appendChild(d);});lockQuiz();showResults();}
 /* test sonucu: kayıttan hemen sonra puan ve ✔/✘; doğru cevap ve açıklamalar RELEASE_DAYS gün sonra ya da öğretmen açınca */
 const RELEASE_DAYS=3;
 function qStage(){const s=state.quiz.submitted;if(!s)return 0;return (state.quiz.released||Date.now()-new Date(s).getTime()>=RELEASE_DAYS*864e5)?2:1;}
@@ -848,6 +907,146 @@ function setupScreen(){
 }
 if(location.hash==='#kurulum')setTimeout(setupScreen,100);
 window.addEventListener('hashchange',()=>{if(location.hash==='#kurulum')setupScreen();});
+/* ===== s5 · öğrenme akışı (İyileştirme 2) ve bileşen kiti (İyileştirme 3) ===== */
+/* animasyon hızı: requestAnimationFrame ve performance.now sanal saatle (0,5× · 1× · 2×) */
+const k5raf=window.requestAnimationFrame.bind(window),k5pn=performance.now.bind(performance);
+let k5spd=[0.5,1,2].includes(state.spd)?state.spd:1,k5base={r:k5pn(),v:k5pn()},k5evSim=null;
+const k5vnow=r=>k5base.v+(r-k5base.r)*k5spd;
+try{performance.now=()=>k5vnow(k5pn());}catch(e){}
+window.requestAnimationFrame=cb=>{if(k5evSim){k5spdStrip(k5evSim);}return k5raf(t=>cb(k5vnow(t)));};
+['click','input','change','keydown'].forEach(ev=>document.addEventListener(ev,e=>{const s=e.target&&e.target.closest&&e.target.closest('main .sim');if(!s)return;k5evSim=s;setTimeout(()=>{if(k5evSim===s)k5evSim=null;},0);},true));
+function k5setSpd(s){const r=k5pn();k5base={r,v:k5vnow(r)};k5spd=s;state.spd=s;save();$$('.spd button').forEach(b=>{const on=+b.dataset.s===s;b.className=on?'':'alt';b.setAttribute('aria-pressed',on);});}
+function k5spdStrip(sim){if(sim.querySelector('.spd'))return;const d=document.createElement('div');d.className='ctrl spd';d.setAttribute('role','group');d.setAttribute('aria-label','Animasyon hızı');
+  d.innerHTML='<span class="sub">Hız:</span>'+[0.5,1,2].map(s=>'<button type="button" data-s="'+s+'" class="'+(s===k5spd?'':'alt')+'" aria-pressed="'+(s===k5spd)+'">'+String(s).replace('.',',')+'×</button>').join('');
+  d.querySelectorAll('button').forEach(b=>b.onclick=()=>k5setSpd(+b.dataset.s));const cs=sim.querySelectorAll(':scope>.ctrl');const c=cs.length?cs[cs.length-1]:null;if(c)c.after(d);else(sim.querySelector('h3')||sim.firstChild).after(d);}
+['chk','pred','goz','hes'].forEach(k=>{if(!state[k]||typeof state[k]!=='object')state[k]={};});
+const k5pl=h=>{const t=document.createElement('div');t.innerHTML=h;return t.textContent.replace(/\s+/g,' ').trim();};
+const k5heads=()=>{const t3=$('#t3');return t3?[...t3.querySelectorAll('h3')].filter(h=>/^3\.\d+\s/.test(h.textContent.trim())&&!h.closest('.sim')):[];};
+function k5top(n,sec){while(n.parentElement&&n.parentElement!==sec)n=n.parentElement;return n;}
+/* iki deneme: ilk cevap puanlanır; yanlışsa ipucu ve bir hak daha */
+function k5ans(d,q,id,store,v){if(store[id]==null)store[id]=v;else if(+store[id]!==q.a&&store[id+'_2']==null)store[id+'_2']=v;else return;save();k5show(d,q,id,store);if(id[0]==='k')k5chipMarks();}
+function k5show(d,q,id,store){const f=store[id],s2=store[id+'_2'],fb=d.querySelector('.fb'),ins=[...d.querySelectorAll('input')];
+  d.classList.remove('right','wrong','try');ins.forEach(i=>{i.disabled=false;i.closest('label').classList.remove('off','key');});if(f==null)return;
+  if(+f===q.a){d.classList.add('right');ins.forEach(i=>{i.checked=+i.value===q.a;i.disabled=true;});fb.innerHTML='<b>Doğru.</b> '+q.e;return;}
+  if(s2==null){d.classList.add('try');ins.forEach(i=>{if(+i.value===+f){i.checked=false;i.disabled=true;i.closest('label').classList.add('off');}});
+    fb.innerHTML='<b>Henüz değil.</b> '+(q.ipucu?'İpucu: '+q.ipucu:'Hatırlatma notlarını aç, ilgili kartı oku ve yeniden düşün.')+' <span class="sub">Bir hakkın daha var.</span>';return;}
+  ins.forEach(i=>{i.disabled=true;i.checked=+i.value===+s2;if(+i.value===+f)i.closest('label').classList.add('off');});
+  if(+s2===q.a){d.classList.add('right');fb.innerHTML='<b>Doğru (ikinci denemede).</b> '+q.e;}else{d.classList.add('wrong');markKey(d,q);fb.innerHTML='<b>Yanlış.</b> Doğru cevap: '+q.o[q.a]+'. '+q.e;}}
+/* Konu: "Bu bölümde" çipleri ve "Dur ve dene" soruları */
+function k5chips(){const t3=$('#t3'),hs=k5heads();if(!t3||hs.length<3||$('nav.secchips'))return;
+  const nav=document.createElement('nav');nav.className='secchips';nav.setAttribute('aria-label','Bu bölümde');
+  nav.innerHTML='<span class="sub">Bu bölümde:</span>'+hs.map((h,i)=>{if(!h.id)h.id='k5h'+i;const m=h.textContent.trim().match(/^(3\.\d+)\s+(.*)$/);let l=m[2];if(l.length>28)l=l.slice(0,26).replace(/\s+\S*$/,'')+'…';return '<a href="#'+h.id+'" data-h="'+h.id+'" data-b="'+m[1]+'"><b>'+m[1]+'</b> '+l+'</a>';}).join('');
+  const h2=t3.querySelector('h2');if(h2)h2.after(nav);else t3.prepend(nav);
+  nav.querySelectorAll('a').forEach(a=>a.onclick=e=>{e.preventDefault();document.getElementById(a.dataset.h).scrollIntoView({behavior:motionOn()?'smooth':'auto',block:'start'});});k5chipMarks();}
+function k5chipMarks(){const K=K5EK.kontrol||[];$$('nav.secchips a').forEach(a=>{const i=K.findIndex(q=>q.bolum===a.dataset.b);a.classList.toggle('ok',i>=0&&state.chk['k'+i]!=null&&(+state.chk['k'+i]===K[i].a||+state.chk['k'+i+'_2']===K[i].a));});}
+function k5checks(){const t3=$('#t3'),hs=k5heads();if(!t3)return;
+  (K5EK.kontrol||[]).forEach((q,i)=>{const h=hs.find(x=>x.textContent.trim().startsWith(q.bolum+' '));if(!h||$('#dvd'+i))return;
+    let n=k5top(h,t3).nextElementSibling;while(n&&!hs.some(x=>x===n||n.contains(x))&&!n.classList.contains('nextbtn'))n=n.nextElementSibling;
+    const w=document.createElement('div');w.className='dvd';w.id='dvd'+i;w.innerHTML='<div class="dvdh">✋ Dur ve dene <span class="sub">'+q.bolum+' · ilk cevabın sayılır; yanlışsa ipucu ve bir hak daha</span></div>';
+    w.appendChild(makeQ(q,'k'+i,state.chk,true));if(n)n.before(w);else t3.appendChild(w);});}
+/* Etkileşim: önce tahmin et */
+function k5preds(){(K5EK.tahmin||[]).forEach((p,i)=>{const sim=$$('main .sim').find(s=>{const h=s.querySelector('h3');return h&&k5pl(h.innerHTML)===k5pl(p.sim);});if(!sim||sim.querySelector('.pred[data-i="'+i+'"]'))return;
+  const c=document.createElement('div');c.className='pred';c.dataset.i=i;const pv=sim.querySelectorAll('.pred');(pv.length?pv[pv.length-1]:(sim.querySelector(':scope>.hint')||sim.querySelector('h3'))).after(c);k5predDraw(c,p,i);});}
+function k5predDraw(c,p,i){const st=state.pred[i]||{};
+  let h='<div class="predh">🔮 Önce tahmin et</div><div>'+p.s+'</div><div class="ctrl">'+p.o.map((o,k)=>'<button type="button" class="'+(st.c===k?'':'alt')+'" data-k="'+k+'" aria-pressed="'+(st.c===k)+'"'+(st.c!=null?' disabled':'')+'>'+o+'</button>').join('')+'</div>';
+  if(st.c!=null&&!st.r)h+='<div class="sub">Tahminin kaydedildi. Şimdi aşağıda dene; sonra karşılaştır.</div><div class="ctrl"><button type="button" class="alt k5cmp">Simülasyonla karşılaştır</button></div>';
+  if(st.r)h+='<div class="predr '+(st.c===p.a?'ok':'no')+'">'+(st.c===p.a?'✔ Tahminin tuttu. ':'✘ Tahminin tutmadı; tahmin edip yanılmak da öğrenmenin parçası. ')+'<b>Doğrusu:</b> '+p.o[p.a]+'. '+p.e+'</div>';
+  c.innerHTML=h;c.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{if(state.pred[i]&&state.pred[i].c!=null)return;state.pred[i]={c:+b.dataset.k};save();k5predDraw(c,p,i);});
+  const cm=c.querySelector('.k5cmp');if(cm)cm.onclick=()=>{state.pred[i].r=1;save();k5predDraw(c,p,i);};}
+/* Etkileşim: gözlem sorularına yazılı cevap + örnek cevap */
+function k5goz(){const G=K5EK.gozlem;if(!G||!G.length)return;const box=$$('main .box').find(b=>{const t=b.querySelector(':scope>.t');return t&&t.textContent.trim()==='Gözlem soruları';});if(!box||box.querySelector('.goz'))return;
+  const t=box.querySelector(':scope>.t'),raw=box.innerHTML.replace(t.outerHTML,''),parts=raw.split(/(?:^\s*|&nbsp;\s*|\u00a0\s*)(\d)\)\s/),qs=[];
+  for(let k=1;k<parts.length;k+=2)qs.push(parts[k+1].replace(/(?:&nbsp;|\s| )+$/,''));if(qs.length!==G.length)return;
+  box.innerHTML='';box.appendChild(t);box.insertAdjacentHTML('beforeend','<div class="sub">Önce kendi gözlemini ve nedenini yaz; sonra örnek cevapla karşılaştır.</div>');
+  qs.forEach((q,i)=>{const d=document.createElement('div');d.className='goz';const v=state.goz[i]||{};
+    d.innerHTML='<div><b>'+(i+1)+')</b> '+q+'</div><textarea rows="2" placeholder="Gözlemini ve nedenini yaz…" aria-label="'+(i+1)+'. gözlem sorusuna cevabın"></textarea><div class="ctrl" style="margin:6px 0"><button type="button" class="alt">Örnek cevabı gör</button><span class="sub"></span></div><div class="ans" hidden><b>Örnek cevap:</b> '+G[i]+'</div>';
+    const ta=d.querySelector('textarea'),b=d.querySelector('button'),sb=d.querySelector('.ctrl .sub'),an=d.querySelector('.ans');ta.value=v.t||'';
+    const upd=()=>{const ok=ta.value.trim().length>=10;b.disabled=!ok&&!v.s;b.hidden=!!v.s;sb.textContent=v.s||ok?'':'En az bir cümle yaz, sonra karşılaştır.';an.hidden=!v.s;};
+    ta.oninput=()=>{v.t=ta.value;state.goz[i]=v;save();upd();};b.onclick=()=>{v.s=1;state.goz[i]=v;save();upd();};upd();box.appendChild(d);});}
+/* Günlük yaşam: önce sen hesapla */
+function k5num(s){s=String(s).trim().replace(/\s/g,'');if(/,/.test(s)&&/\./.test(s))s=s.replace(/\./g,'');else if(/^\d{1,3}(\.\d{3})+$/.test(s))s=s.replace(/\./g,'');return parseFloat(s.replace(',','.'));}
+function k5hesap(){const cards=$$('#t4 .card');(K5EK.hesap||[]).forEach((x,i)=>{const c=cards[x.kart-1];if(!c||c.querySelector('.calc'))return;
+  const dp=[...c.children].find(p=>p.tagName==='P'&&/Durum:/.test(p.textContent));if(!dp)return;const v=state.hes[i]||{};
+  const box=document.createElement('div');box.className='calc';
+  box.innerHTML='<div class="calch">🧮 Önce sen hesapla</div><div>'+x.s+'</div><div class="ctrl"><input type="text" inputmode="decimal" aria-label="Cevabın"><span>'+(x.birim||'')+'</span><button type="button">Kontrol et</button></div><div class="calcfb" aria-live="polite"></div>';
+  dp.after(box);const rest=[];for(let n=box.nextSibling;n;n=n.nextSibling)rest.push(n);
+  const det=document.createElement('details');det.className='fold';det.innerHTML='<summary>Çözüm ve açıklama <span class="sub">Önce dene, sonra aç</span></summary>';rest.forEach(r=>det.appendChild(r));box.after(det);
+  const inp=box.querySelector('input'),btn=box.querySelector('button'),fb=box.querySelector('.calcfb');
+  const show=()=>{if(v.ok){fb.innerHTML='<span class="okc">✔ Doğru'+(v.n>1?' ('+v.n+'. denemede)':'')+'.</span> Çözümü açıp adımlarını karşılaştır.';inp.value=v.last;inp.disabled=true;btn.disabled=true;}
+    else if(v.n){inp.value=v.last||'';fb.innerHTML='<span class="noc">✘ Henüz değil.</span> '+(v.n>=2?'Çözümü aç, adımları izle; sonra yeniden dene.':'İşlemini ve birimini kontrol edip bir daha dene.');}};
+  btn.onclick=()=>{const num=k5num(inp.value);if(inp.value.trim()===''||isNaN(num)){fb.textContent='Bir sayı yaz (ondalık için virgül kullanabilirsin).';return;}
+    v.n=(v.n||0)+1;v.last=inp.value;v.ok=Math.abs(num-x.cevap)<=(+x.tol||0)+1e-9;if(v.n===1)v.first=v.ok?1:0;state.hes[i]=v;save();show();};
+  inp.addEventListener('keydown',e=>{if(e.key==='Enter')btn.click();});show();});}
+/* süre rozeti: kelime, simülasyon ve soru sayısından */
+function k5minutes(){const per=[];for(let i=1;i<=8;i++){const s=$('#t'+i);if(!s){per.push(0);continue;}
+  const c=s.cloneNode(true);c.querySelectorAll('script,style,svg,.res').forEach(x=>x.remove());const w=(c.textContent.match(/[0-9A-Za-zÇĞİÖŞÜçğıöşüÂÎÛâîû]+/g)||[]).length;
+  let m=w/130+s.querySelectorAll('.sim').length*3+s.querySelectorAll('.q').length*1.2;
+  if(i===7)m=QUIZ.filter(q=>!q.open).length*1.5+QUIZ.filter(q=>q.open).length*5+2;per.push(Math.max(2,Math.round(m)));}return per;}
+function k5time(){const per=k5minutes(),tot=per.reduce((a,b)=>a+b,0);
+  per.forEach((m,i)=>{const s=$('#t'+(i+1));const h=s&&s.querySelector('h1,h2');if(h&&!h.querySelector('.dk'))h.insertAdjacentHTML('beforeend','<span class="dk" title="Tahmini çalışma süresi">~'+m+' dk</span>');const b=$('#tab'+(i+1));if(b)b.title='~'+m+' dk';});
+  const t1=$('#t1');if(t1&&!t1.querySelector('.plan')){const n=Math.max(1,Math.round(tot/20));const a=t1.querySelector('.lead')||t1.querySelector('h1');if(a)a.insertAdjacentHTML('afterend','<div class="plan">⏱ Bu paket yaklaşık <b>'+tot+' dakika</b>: 20 dakikalık yaklaşık <b>'+n+' oturum</b>. Her oturumda 1-2 sekme bitir; kaldığın yeri sayfa hatırlar.</div>');}}
+/* Özet: bu haftanın kişisel özeti */
+function k5summary(){const t8=$('#t8');if(!t8)return;let c=$('#k5sum');if(!c){c=document.createElement('div');c.id='k5sum';c.className='card wk';const h=t8.querySelector('h2');if(h)h.after(c);else t8.prepend(c);}
+  const cnt=(L,st,p)=>L.filter((q,i)=>st[p+i]!=null).length,okc=(L,st,p)=>L.filter((q,i)=>st[p+i]!=null&&+st[p+i]===q.a).length;
+  const K=K5EK.kontrol||[],P=K5EK.tahmin||[],G=K5EK.gozlem||[],H=K5EK.hesap||[];
+  const cells=[['Bölümler',state.done.length+'/8'],['Hatırlatma (ilk deneme)',okc(MINI,state.mini,'m')+'/'+MINI.length+(cnt(MINI,state.mini,'m')<MINI.length?' · '+(MINI.length-cnt(MINI,state.mini,'m'))+' boş':'')]];
+  if(K.length)cells.push(['Dur ve dene (ilk deneme)',okc(K,state.chk,'k')+'/'+K.length+(cnt(K,state.chk,'k')<K.length?' · '+(K.length-cnt(K,state.chk,'k'))+' boş':'')]);
+  if(P.length)cells.push(['Tahminler',P.filter((p,i)=>state.pred[i]&&state.pred[i].c!=null).length+'/'+P.length+' yapıldı']);
+  if(G.length)cells.push(['Gözlemler',G.filter((g,i)=>state.goz[i]&&(state.goz[i].t||'').trim().length>=10).length+'/'+G.length+' yazıldı']);
+  if(H.length)cells.push(['Önce sen hesapla',H.filter((x,i)=>state.hes[i]&&state.hes[i].first).length+'/'+H.length+' ilk denemede']);
+  const qs=qStage();let qt='kaydedilmedi';if(qs){const n=QUIZ.filter(q=>!q.open).length,ok=QUIZ.filter((q,i)=>!q.open&&state.quiz['q'+i]!=null&&+state.quiz['q'+i]===q.a).length;qt=ok+'/'+n;}
+  cells.push(['Test',qt]);cells.push(['Çalışma süresi',fmt(state.session?state.session.activeSec:0)]);
+  const weak=K.map((q,i)=>({q,i})).filter(x=>state.chk['k'+x.i]!=null&&+state.chk['k'+x.i]!==x.q.a);
+  c.innerHTML='<b>Bu haftanın özeti</b><div class="wkg">'+cells.map(x=>'<div><b>'+x[1]+'</b>'+x[0]+'</div>').join('')+'</div>'+
+    (weak.length?'<div class="sub">Yeniden bakman önerilen bölümler: '+weak.map(x=>'<a href="#" data-dvd="'+x.i+'">'+x.q.bolum+'</a>').join(', ')+'</div>':(qs?'':'<div class="sub">Test kaydedilmediyse "Kendini sına" sekmesine dön.</div>'));
+  c.querySelectorAll('a[data-dvd]').forEach(a=>a.onclick=e=>{e.preventDefault();go(3);setTimeout(()=>{const d=$('#dvd'+a.dataset.dvd);if(d)d.scrollIntoView({block:'center'});},120);});}
+/* ---- bileşen kiti ---- */
+/* SVG yazıları: telefonda en az 11 px (en çok 1,4 kat büyütme); yetmiyorsa "⤢ Büyüt" */
+const k5MIN=11,k5CAP=1.4;
+function k5fitOne(svg){if(svg.closest('#k5zoom'))return;const vb=svg.viewBox&&svg.viewBox.baseVal,w=svg.getBoundingClientRect().width;if(!vb||!vb.width||!w)return;const sc=w/vb.width;let minEff=99,n=0;
+  svg.querySelectorAll('text,tspan[font-size]').forEach(t=>{let f0=t.dataset.fs0;if(f0==null){f0=parseFloat(t.getAttribute('font-size'))||parseFloat(t.style.fontSize)||(t.tagName==='text'?parseFloat(getComputedStyle(t).fontSize):0)||0;t.dataset.fs0=f0;}f0=+f0;if(!f0)return;
+    let f=f0;if(f0*sc<k5MIN)f=Math.min(k5MIN/sc,f0*k5CAP);const cur=parseFloat(t.getAttribute('font-size'));if(Math.abs((cur||f0)-f)>0.01){t.setAttribute('font-size',f.toFixed(2));if(t.style.fontSize)t.style.fontSize=f.toFixed(2)+'px';}
+    if(t.textContent.trim()){n++;minEff=Math.min(minEff,f*sc);}});
+  k5zoomBtn(svg,n>0&&minEff<k5MIN-0.6);}
+function k5svgFit(root){const s=root||$('section.tab.active');if(s)s.querySelectorAll('svg').forEach(k5fitOne);}
+function k5zoomBtn(svg,need){let r=svg.k5z;if(!need){if(r)r.hidden=true;return;}if(!r){r=document.createElement('div');r.className='zrow';r.innerHTML='<button type="button" class="zbtn">⤢ Büyüt</button>';r.firstChild.onclick=()=>k5zoom(svg);svg.after(r);svg.k5z=r;}r.hidden=false;}
+function k5zoom(svg){const vb=svg.viewBox.baseVal;let mn=99;svg.querySelectorAll('text').forEach(t=>{const f=parseFloat(t.getAttribute('font-size'))||+t.dataset.fs0||12;if(t.textContent.trim())mn=Math.min(mn,f);});
+  const W=Math.round(Math.min(2600,Math.max(innerWidth*1.15,vb.width*13/mn))),ph=document.createComment('k5z'),o=document.createElement('div');o.id='k5zoom';o.setAttribute('role','dialog');o.setAttribute('aria-label','Büyütülmüş şekil');
+  o.innerHTML='<div class="zbar"><span>Büyütülmüş şekil · parmağınla kaydır</span><button type="button" class="btn">✕ Kapat</button></div><div class="zin"></div>';
+  const keep={w:svg.style.width,mw:svg.style.maxWidth,mh:svg.style.maxHeight};svg.before(ph);document.body.appendChild(o);svg.style.width=W+'px';svg.style.maxWidth='none';svg.style.maxHeight='none';o.querySelector('.zin').appendChild(svg);document.body.style.overflow='hidden';
+  const close=()=>{document.removeEventListener('keydown',esc);ph.replaceWith(svg);svg.style.width=keep.w;svg.style.maxWidth=keep.mw;svg.style.maxHeight=keep.mh;o.remove();document.body.style.overflow='';k5fitOne(svg);};
+  const esc=e=>{if(e.key==='Escape')close();};document.addEventListener('keydown',esc);o.querySelector('.zbar button').onclick=close;o.querySelector('.zbar button').focus();}
+let k5fitQ=new Set();
+new MutationObserver(ms=>{for(const r of ms){const s=r.target.closest?r.target.closest('svg')||(r.target.querySelector&&r.target.querySelector('svg')):null;if(s)k5fitQ.add(s);r.addedNodes.forEach(n=>{if(n.nodeType===1){if(n.tagName==='svg')k5fitQ.add(n);else if(n.closest&&n.closest('svg'))k5fitQ.add(n.closest('svg'));else if(n.querySelectorAll)n.querySelectorAll('svg').forEach(x=>k5fitQ.add(x));}});}
+  /* gözlemci boyamadan önce çalışır: her karede yeniden çizilen animasyonlarda yazı boyu titremez */
+  if(k5fitQ.size){const q=[...k5fitQ];k5fitQ.clear();q.forEach(s=>{if(s.isConnected&&s.closest('section.tab.active'))k5fitOne(s);});}}).observe(document.querySelector('main'),{subtree:true,childList:true});
+window.addEventListener('resize',()=>{clearTimeout(k5fitOne.t);k5fitOne.t=setTimeout(()=>k5svgFit(),200);});
+/* ↺ Sıfırla: sıfırlama düğmesi olmayan simülasyonlara, başlangıç değerlerine dönüş */
+const K5PLAY=/^\W*(oynat|başlat|durdur|duraklat|yürüt|devam|çalıştır|adım)/i;
+function k5resets(){$$('main .sim').forEach(sim=>{if(sim.hasAttribute('data-k5noreset'))return;const bs=[...sim.querySelectorAll('button')].filter(b=>!b.closest('.pred,.spd,.goz,.zrow'));
+  if(bs.some(b=>/sıfırla|baştan|yeniden|temizle|↺|başa dön/i.test(b.textContent)))return;
+  const ins=[...sim.querySelectorAll('input,select')].filter(x=>!x.closest('.pred,.spd,.goz')&&x.type!=='button');if(!ins.length)return;
+  /* seçmeli düğme grupları (biri seçili, diğerleri .alt) başlangıç seçimine döner; başka durum tutan düğme varsa genel sıfırlama güvenli değil */
+  const seg=[],used=new Set();const byKey={};bs.forEach(b=>{const k=Object.keys(b.dataset)[0];if(k)(byKey[k]=byKey[k]||[]).push(b);});
+  Object.values(byKey).forEach(g=>{if(g.length<2)return;const on=g.filter(b=>!b.classList.contains('alt')&&b.getAttribute('aria-pressed')!=='false');
+    if(on.length===1){seg.push(on[0]);g.forEach(b=>used.add(b));}});
+  if(bs.some(b=>!used.has(b)&&!K5PLAY.test(b.textContent.trim())))return;
+  const init=ins.map(x=>({x,v:x.value,c:x.checked}));const b=document.createElement('button');b.type='button';b.className='alt k5reset';b.textContent='↺ Sıfırla';
+  b.onclick=()=>{if(typeof stopAll==='function'){try{stopAll();}catch(e){}}seg.forEach(x=>x.click());init.forEach(o=>{o.x.value=o.v;o.x.checked=o.c;});init.forEach(o=>{if(o.x.type==='radio'&&!o.x.checked)return;o.x.dispatchEvent(new Event('input',{bubbles:true}));o.x.dispatchEvent(new Event('change',{bubbles:true}));});};
+  const cs=sim.querySelectorAll('.ctrl:not(.spd)');(cs.length?cs[cs.length-1]:sim).appendChild(b);});}
+/* dar ekranda taşan tablolar karta dönüşür */
+function k5tables(sec){if(!matchMedia('(max-width:600px)').matches)return;sec.querySelectorAll('table').forEach(t=>{if(t.dataset.k5c||t.closest('.sim')||!t.clientWidth)return;t.dataset.k5c=1;
+  const rows=[...t.rows];if(rows.length<3)return;const hr=rows[0],n=hr.cells.length;if(n<3||![...hr.cells].every(c=>c.tagName==='TH'))return;
+  if(t.querySelector('[rowspan],[colspan]')||rows.some(r=>r.cells.length!==n)||t.scrollWidth<=t.clientWidth+4)return;
+  const hs=[...hr.cells].map(c=>c.textContent.trim());rows.slice(1).forEach(r=>[...r.cells].forEach((c,j)=>{if(hs[j])c.dataset.th=hs[j];}));hr.classList.add('k5hr');t.classList.add('tcards');});}
+/* yeni paketler için yardımcılar: k5drag (SVG'de sürükleme), k5seg (tek seçili düğme grubu) */
+function k5drag(svg,el,cb){el.style.cursor='grab';el.style.touchAction='none';el.addEventListener('pointerdown',e=>{e.preventDefault();el.setPointerCapture(e.pointerId);
+  const mv=ev=>{const p=svg.createSVGPoint();p.x=ev.clientX;p.y=ev.clientY;const q=p.matrixTransform(svg.getScreenCTM().inverse());cb({x:q.x,y:q.y});},up=()=>{el.removeEventListener('pointermove',mv);el.removeEventListener('pointerup',up);};
+  el.addEventListener('pointermove',mv);el.addEventListener('pointerup',up);});}
+function k5seg(box,labels,cur,cb){box.setAttribute('role','group');box.innerHTML=labels.map((l,i)=>'<button type="button" class="'+(i===cur?'':'alt')+'" aria-pressed="'+(i===cur)+'" data-i="'+i+'">'+l+'</button>').join('');
+  box.querySelectorAll('button').forEach(b=>b.onclick=()=>{box.querySelectorAll('button').forEach(x=>{const on=x===b;x.className=on?'':'alt';x.setAttribute('aria-pressed',on);});cb(+b.dataset.i);});}
+function k5onTab(i){setTimeout(()=>{const s=$('#t'+i);if(s)k5svgFit(s);if(i===8)k5summary();},60);}
+function k5init(){k5chips();k5checks();k5preds();k5goz();k5hesap();k5resets();k5time();k5summary();}
 /* başlat */
 if(!S)$('#noLogin').style.display='';setTimeout(syncProgress,1500);applyTheme();applyMotion();renderMini();renderQuiz();dtDraw();isDraw();mmDraw();psLoad();bzLoad();flush();
 function k4enhance(){
@@ -862,7 +1061,7 @@ function k4enhance(){
     if(h3)g.before(h3);g.before(tip);g.before(mq);const d=document.createElement('details');d.className='recall';d.innerHTML='<summary>Hatırlatma notları <span class="sub">Takılırsan aç</span></summary>';g.before(d);d.appendChild(g);}
   const nav=$('nav.tabs');if(nav&&!$('#tabCnt')){const c=document.createElement('span');c.id='tabCnt';c.setAttribute('aria-hidden','true');nav.appendChild(c);}
   const qr=$('#quizReset'),nb=qr&&qr.closest('.nextbtn');if(nb){const w=document.createElement('div');w.className='resetline';nb.after(w);w.appendChild(qr);qr.className='btn link';}}
-const k4LAST=state.last;k4enhance();k4themeFix();
+const k4LAST=state.last;k4enhance();k5init();k4themeFix();
 const k4hh=+(location.hash.replace('#b',''))||0,k4st0=k4hh>=1&&k4hh<=8?k4hh:((k4LAST&&k4LAST.t>=1&&k4LAST.t<=8)?k4LAST.t:1);go(k4st0);
 if(k4LAST&&k4LAST.t===k4st0&&(k4st0>1||k4LAST.y>400)){setTimeout(()=>{if(k4LAST.y>0)window.scrollTo(0,k4LAST.y);},80);k4toast('Kaldığın yerden devam: '+k4st0+'. '+TABS[k4st0-1]);}
 let k4lastSv=0;window.addEventListener('scroll',()=>{const n=Date.now();if(n-k4lastSv<800)return;k4lastSv=n;state.last={t:curTab(),y:Math.round(scrollY)};save();},{passive:true});

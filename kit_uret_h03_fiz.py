@@ -92,9 +92,9 @@ SEC=r'''
     <h3>Aynı doğrultuda bileşke</h3>
     <div class="hint">Üç kuvvet aynı doğru üzerinde bir kutuya etki ediyor (doğu +, batı −). Kaydırıcıları değiştir; oklar uç uca dizilsin ve bileşke altta çizilsin. Bileşkeyi sıfır yapmayı dene: kaç farklı yolla olur?</div>
     <div class="ctrl">
-      <label>F₁ <input type="range" id="f1" min="-10" max="10" value="12" step="1"><output id="f1o">12</output> N</label>
-      <label>F₂ <input type="range" id="f2" min="-10" max="10" value="-7" step="1"><output id="f2o">−7</output> N</label>
-      <label>F₃ <input type="range" id="f3" min="-10" max="10" value="3" step="1"><output id="f3o">3</output> N</label>
+      <label>F₁ <input type="range" id="f1" min="-15" max="15" value="12" step="1"><output id="f1o">12</output> N</label>
+      <label>F₂ <input type="range" id="f2" min="-15" max="15" value="-7" step="1"><output id="f2o">−7</output> N</label>
+      <label>F₃ <input type="range" id="f3" min="-15" max="15" value="3" step="1"><output id="f3o">3</output> N</label>
     </div>
     <div class="svgwrap"><svg id="blSvg" viewBox="0 0 720 240" role="img" aria-label="Aynı doğrultuda bileşke"></svg></div>
     <div class="readout" id="blOut" style="display:block"></div>
@@ -261,7 +261,7 @@ function drawK(){const k=+$('#kk').value;$('#kko').value=fmtN(k);const svg=$('#k
   $('#kOut').innerHTML='k = '+fmtN(k)+' → |k·a⃗| = |'+fmtN(k)+'|·1 = <b>'+fmtN(Math.abs(k))+' birim</b>, yön: <b>'+(k>0?'doğu (a⃗ ile aynı)':k<0?'batı (a⃗ ile zıt)':'tanımsız — sıfır vektörü')+'</b>'+(k===-1?' — bu tam olarak −a⃗, zıt vektör.':'')+(k===1?' — a⃗\'nın kendisi.':'')+'<br><span style="color:var(--ink2)">Doğrultu hiç değişmedi: yatay. Değişen yalnız uzunluk ve yön.</span>';}
 $('#kk').addEventListener('input',drawK);
 /* --- Aynı doğrultuda bileşke --- */
-function drawBL(){const f=[+$('#f1').value,+$('#f2').value,+$('#f3').value];$('#f1o').value=fmtN(f[0]);$('#f2o').value=fmtN(f[1]);$('#f3o').value=fmtN(f[2]);const svg=$('#blSvg');svg.innerHTML='';const nv=css('--navy2'),gd=css('--gold'),ok=css('--ok'),ink=css('--ink'),ln=css('--line');const ox=360,sc=14;
+function drawBL(){const f=[+$('#f1').value,+$('#f2').value,+$('#f3').value];$('#f1o').value=fmtN(f[0]);$('#f2o').value=fmtN(f[1]);$('#f3o').value=fmtN(f[2]);const svg=$('#blSvg');svg.innerHTML='';const nv=css('--navy2'),gd=css('--gold'),ok=css('--ok'),ink=css('--ink'),ln=css('--line');const ox=360,pk=[0,f[0],f[0]+f[1],f[0]+f[1]+f[2]].map(Math.abs),sc=Math.min(14,330/Math.max(10,...pk));
   svg.appendChild(el('line',{x1:20,y1:130,x2:700,y2:130,stroke:ink,'stroke-width':1.5}));svg.appendChild(el('rect',{x:ox-22,y:108,width:44,height:44,rx:6,fill:css('--sky'),stroke:nv}));svg.appendChild(el('text',{x:ox,y:170,'text-anchor':'middle','font-size':'11',fill:css('--ink2')},'kutu'));svg.appendChild(el('text',{x:690,y:120,'text-anchor':'end','font-size':'12',fill:ink},'doğu +'));
   let cur=0;const cols=[nv,gd,'#7a4d00'];f.forEach((v,i)=>{const y=40+i*26;if(v){arrow(svg,ox+cur*sc,y,ox+(cur+v)*sc,y,cols[i],4);svg.appendChild(el('text',{x:ox+(cur+v/2)*sc,y:y-8,'text-anchor':'middle','font-size':'12',fill:cols[i]},'F'+(i+1)+' = '+fmtN(v)));}else svg.appendChild(el('text',{x:ox+cur*sc,y:y+4,'font-size':'12',fill:cols[i]},'F'+(i+1)+' = 0'));cur+=v;});
   const R=f[0]+f[1]+f[2];if(R){arrow(svg,ox,205,ox+R*sc,205,ok,6);svg.appendChild(el('text',{x:ox+R*sc/2,y:228,'text-anchor':'middle','font-size':'13','font-weight':'700',fill:ok},'bileşke = '+fmtN(R)+' N'));}else{svg.appendChild(el('circle',{cx:ox,cy:205,r:6,fill:ok}));svg.appendChild(el('text',{x:ox,y:228,'text-anchor':'middle','font-size':'13','font-weight':'700',fill:ok},'bileşke = 0 (denge)'));}
