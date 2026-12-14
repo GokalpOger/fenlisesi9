@@ -141,5 +141,2478 @@
   "fen lisesi",
   "açık uçlu",
   "açık uçlu"
+ ],
+ "gorsel": [
+  {
+   "bolum": "3.1",
+   "yer": "Dayanıklı ekosistemler",
+   "baslik": "Çeşitlilik bir ormanı neden dayanıklı kılar?",
+   "vb": [
+    420,
+    262
+   ],
+   "nesne": [
+    {
+     "id": "pL",
+     "t": "kutu",
+     "x": 12,
+     "y": 44,
+     "w": 196,
+     "h": 176,
+     "rx": 10,
+     "renk": "line",
+     "dolgu": "paper",
+     "kal": 1.5
+    },
+    {
+     "id": "pR",
+     "t": "kutu",
+     "x": 212,
+     "y": 44,
+     "w": 196,
+     "h": 176,
+     "rx": 10,
+     "renk": "line",
+     "dolgu": "paper",
+     "kal": 1.5
+    },
+    {
+     "id": "hL",
+     "t": "yazi",
+     "x": 110,
+     "y": 30,
+     "s": "çok türlü orman",
+     "renk": "ink",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "hR",
+     "t": "yazi",
+     "x": 310,
+     "y": 30,
+     "s": "tek türlü plantasyon",
+     "renk": "ink",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "tL00",
+     "t": "cizgi",
+     "x1": 50,
+     "y1": 92,
+     "x2": 50,
+     "y2": 108,
+     "renk": "ink2",
+     "kal": 3
+    },
+    {
+     "id": "L00",
+     "t": "daire",
+     "cx": 50,
+     "cy": 78,
+     "r": 19,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 2,
+     "bilgi": "Yuvarlak taçlı tür: zararlının saldırdığı tür. Karışık ormanda ağaçların yalnız üçte biri bu türdendir."
+    },
+    {
+     "id": "tL01",
+     "t": "cizgi",
+     "x1": 110,
+     "y1": 92,
+     "x2": 110,
+     "y2": 108,
+     "renk": "ink2",
+     "kal": 3
+    },
+    {
+     "id": "L01",
+     "t": "yol",
+     "d": "M110 56 L128 94 L92 94 Z",
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2,
+     "bilgi": "Başka bir ağaç türü: zararlı ona dokunmaz. Aynı işi (gölge, toprağı tutma, su tutma) o da yapar."
+    },
+    {
+     "id": "tL02",
+     "t": "cizgi",
+     "x1": 170,
+     "y1": 92,
+     "x2": 170,
+     "y2": 108,
+     "renk": "ink2",
+     "kal": 3
+    },
+    {
+     "id": "L02",
+     "t": "elips",
+     "cx": 170,
+     "cy": 78,
+     "rx": 14,
+     "ry": 21,
+     "renk": "def",
+     "dolgu": "def2",
+     "kal": 2
+    },
+    {
+     "id": "tL10",
+     "t": "cizgi",
+     "x1": 50,
+     "y1": 144,
+     "x2": 50,
+     "y2": 160,
+     "renk": "ink2",
+     "kal": 3
+    },
+    {
+     "id": "L10",
+     "t": "elips",
+     "cx": 50,
+     "cy": 130,
+     "rx": 14,
+     "ry": 21,
+     "renk": "def",
+     "dolgu": "def2",
+     "kal": 2
+    },
+    {
+     "id": "tL11",
+     "t": "cizgi",
+     "x1": 110,
+     "y1": 144,
+     "x2": 110,
+     "y2": 160,
+     "renk": "ink2",
+     "kal": 3
+    },
+    {
+     "id": "L11",
+     "t": "daire",
+     "cx": 110,
+     "cy": 130,
+     "r": 19,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 2
+    },
+    {
+     "id": "tL12",
+     "t": "cizgi",
+     "x1": 170,
+     "y1": 144,
+     "x2": 170,
+     "y2": 160,
+     "renk": "ink2",
+     "kal": 3
+    },
+    {
+     "id": "L12",
+     "t": "yol",
+     "d": "M170 108 L188 146 L152 146 Z",
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "tL20",
+     "t": "cizgi",
+     "x1": 50,
+     "y1": 196,
+     "x2": 50,
+     "y2": 212,
+     "renk": "ink2",
+     "kal": 3
+    },
+    {
+     "id": "L20",
+     "t": "yol",
+     "d": "M50 160 L68 198 L32 198 Z",
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "tL21",
+     "t": "cizgi",
+     "x1": 110,
+     "y1": 196,
+     "x2": 110,
+     "y2": 212,
+     "renk": "ink2",
+     "kal": 3
+    },
+    {
+     "id": "L21",
+     "t": "elips",
+     "cx": 110,
+     "cy": 182,
+     "rx": 14,
+     "ry": 21,
+     "renk": "def",
+     "dolgu": "def2",
+     "kal": 2
+    },
+    {
+     "id": "tL22",
+     "t": "cizgi",
+     "x1": 170,
+     "y1": 196,
+     "x2": 170,
+     "y2": 212,
+     "renk": "ink2",
+     "kal": 3
+    },
+    {
+     "id": "L22",
+     "t": "daire",
+     "cx": 170,
+     "cy": 182,
+     "r": 19,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 2
+    },
+    {
+     "id": "tR00",
+     "t": "cizgi",
+     "x1": 250,
+     "y1": 92,
+     "x2": 250,
+     "y2": 108,
+     "renk": "ink2",
+     "kal": 3
+    },
+    {
+     "id": "R00",
+     "t": "daire",
+     "cx": 250,
+     "cy": 78,
+     "r": 19,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 2
+    },
+    {
+     "id": "tR01",
+     "t": "cizgi",
+     "x1": 310,
+     "y1": 92,
+     "x2": 310,
+     "y2": 108,
+     "renk": "ink2",
+     "kal": 3
+    },
+    {
+     "id": "R01",
+     "t": "daire",
+     "cx": 310,
+     "cy": 78,
+     "r": 19,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 2
+    },
+    {
+     "id": "tR02",
+     "t": "cizgi",
+     "x1": 370,
+     "y1": 92,
+     "x2": 370,
+     "y2": 108,
+     "renk": "ink2",
+     "kal": 3
+    },
+    {
+     "id": "R02",
+     "t": "daire",
+     "cx": 370,
+     "cy": 78,
+     "r": 19,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 2
+    },
+    {
+     "id": "tR10",
+     "t": "cizgi",
+     "x1": 250,
+     "y1": 144,
+     "x2": 250,
+     "y2": 160,
+     "renk": "ink2",
+     "kal": 3
+    },
+    {
+     "id": "R10",
+     "t": "daire",
+     "cx": 250,
+     "cy": 130,
+     "r": 19,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 2
+    },
+    {
+     "id": "tR11",
+     "t": "cizgi",
+     "x1": 310,
+     "y1": 144,
+     "x2": 310,
+     "y2": 160,
+     "renk": "ink2",
+     "kal": 3
+    },
+    {
+     "id": "R11",
+     "t": "daire",
+     "cx": 310,
+     "cy": 130,
+     "r": 19,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 2
+    },
+    {
+     "id": "tR12",
+     "t": "cizgi",
+     "x1": 370,
+     "y1": 144,
+     "x2": 370,
+     "y2": 160,
+     "renk": "ink2",
+     "kal": 3
+    },
+    {
+     "id": "R12",
+     "t": "daire",
+     "cx": 370,
+     "cy": 130,
+     "r": 19,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 2
+    },
+    {
+     "id": "tR20",
+     "t": "cizgi",
+     "x1": 250,
+     "y1": 196,
+     "x2": 250,
+     "y2": 212,
+     "renk": "ink2",
+     "kal": 3
+    },
+    {
+     "id": "R20",
+     "t": "daire",
+     "cx": 250,
+     "cy": 182,
+     "r": 19,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 2
+    },
+    {
+     "id": "tR21",
+     "t": "cizgi",
+     "x1": 310,
+     "y1": 196,
+     "x2": 310,
+     "y2": 212,
+     "renk": "ink2",
+     "kal": 3
+    },
+    {
+     "id": "R21",
+     "t": "daire",
+     "cx": 310,
+     "cy": 182,
+     "r": 19,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 2
+    },
+    {
+     "id": "tR22",
+     "t": "cizgi",
+     "x1": 370,
+     "y1": 196,
+     "x2": 370,
+     "y2": 212,
+     "renk": "ink2",
+     "kal": 3
+    },
+    {
+     "id": "R22",
+     "t": "daire",
+     "cx": 370,
+     "cy": 182,
+     "r": 19,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 2
+    },
+    {
+     "id": "zL00",
+     "t": "daire",
+     "cx": 59,
+     "cy": 70,
+     "r": 4.5,
+     "renk": "bad",
+     "dolgu": "bad",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "zL11",
+     "t": "daire",
+     "cx": 119,
+     "cy": 122,
+     "r": 4.5,
+     "renk": "bad",
+     "dolgu": "bad",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "zL22",
+     "t": "daire",
+     "cx": 179,
+     "cy": 174,
+     "r": 4.5,
+     "renk": "bad",
+     "dolgu": "bad",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "zR00",
+     "t": "daire",
+     "cx": 259,
+     "cy": 70,
+     "r": 4.5,
+     "renk": "bad",
+     "dolgu": "bad",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "zR01",
+     "t": "daire",
+     "cx": 319,
+     "cy": 70,
+     "r": 4.5,
+     "renk": "bad",
+     "dolgu": "bad",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "zR02",
+     "t": "daire",
+     "cx": 379,
+     "cy": 70,
+     "r": 4.5,
+     "renk": "bad",
+     "dolgu": "bad",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "zR10",
+     "t": "daire",
+     "cx": 259,
+     "cy": 122,
+     "r": 4.5,
+     "renk": "bad",
+     "dolgu": "bad",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "zR11",
+     "t": "daire",
+     "cx": 319,
+     "cy": 122,
+     "r": 4.5,
+     "renk": "bad",
+     "dolgu": "bad",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "zR12",
+     "t": "daire",
+     "cx": 379,
+     "cy": 122,
+     "r": 4.5,
+     "renk": "bad",
+     "dolgu": "bad",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "zR20",
+     "t": "daire",
+     "cx": 259,
+     "cy": 174,
+     "r": 4.5,
+     "renk": "bad",
+     "dolgu": "bad",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "zR21",
+     "t": "daire",
+     "cx": 319,
+     "cy": 174,
+     "r": 4.5,
+     "renk": "bad",
+     "dolgu": "bad",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "zR22",
+     "t": "daire",
+     "cx": 379,
+     "cy": 174,
+     "r": 4.5,
+     "renk": "bad",
+     "dolgu": "bad",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "cL",
+     "t": "yazi",
+     "x": 110,
+     "y": 246,
+     "s": "ayakta: 9/9",
+     "renk": "ink",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "cR",
+     "t": "yazi",
+     "x": 310,
+     "y": 246,
+     "s": "ayakta: 9/9",
+     "renk": "ink",
+     "fs": 15,
+     "kalin": true
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Solda aynı işi yapan <b>üç farklı ağaç türü</b>, sağda <b>tek tür</b> var. İki orman da şimdilik sağlıklı."
+    },
+    {
+     "yazi": "Yalnız <b>yuvarlak taçlı türe</b> saldıran bir zararlı gelir.",
+     "ms": 900,
+     "d": {
+      "zL00": {
+       "o": 1
+      },
+      "zL11": {
+       "o": 1
+      },
+      "zL22": {
+       "o": 1
+      },
+      "zR00": {
+       "o": 1
+      },
+      "zR01": {
+       "o": 1
+      },
+      "zR02": {
+       "o": 1
+      },
+      "zR10": {
+       "o": 1
+      },
+      "zR11": {
+       "o": 1
+      },
+      "zR12": {
+       "o": 1
+      },
+      "zR20": {
+       "o": 1
+      },
+      "zR21": {
+       "o": 1
+      },
+      "zR22": {
+       "o": 1
+      },
+      "L00": {
+       "renk": "bad"
+      },
+      "L11": {
+       "renk": "bad"
+      },
+      "L22": {
+       "renk": "bad"
+      },
+      "R00": {
+       "renk": "bad"
+      },
+      "R01": {
+       "renk": "bad"
+      },
+      "R02": {
+       "renk": "bad"
+      },
+      "R10": {
+       "renk": "bad"
+      },
+      "R11": {
+       "renk": "bad"
+      },
+      "R12": {
+       "renk": "bad"
+      },
+      "R20": {
+       "renk": "bad"
+      },
+      "R21": {
+       "renk": "bad"
+      },
+      "R22": {
+       "renk": "bad"
+      }
+     }
+    },
+    {
+     "yazi": "Solda ağaçların yalnız <b>üçte biri</b> kurur. Sağda zararlı <b>bütün ağaçlara</b> yayılır.",
+     "ms": 1300,
+     "d": {
+      "L00": {
+       "dolgu": "line",
+       "renk": "ink2",
+       "ol": 0.55
+      },
+      "L11": {
+       "dolgu": "line",
+       "renk": "ink2",
+       "ol": 0.55
+      },
+      "L22": {
+       "dolgu": "line",
+       "renk": "ink2",
+       "ol": 0.55
+      },
+      "R00": {
+       "dolgu": "line",
+       "renk": "ink2",
+       "ol": 0.55
+      },
+      "R01": {
+       "dolgu": "line",
+       "renk": "ink2",
+       "ol": 0.55
+      },
+      "R02": {
+       "dolgu": "line",
+       "renk": "ink2",
+       "ol": 0.55
+      },
+      "R10": {
+       "dolgu": "line",
+       "renk": "ink2",
+       "ol": 0.55
+      },
+      "R11": {
+       "dolgu": "line",
+       "renk": "ink2",
+       "ol": 0.55
+      },
+      "R12": {
+       "dolgu": "line",
+       "renk": "ink2",
+       "ol": 0.55
+      },
+      "R20": {
+       "dolgu": "line",
+       "renk": "ink2",
+       "ol": 0.55
+      },
+      "R21": {
+       "dolgu": "line",
+       "renk": "ink2",
+       "ol": 0.55
+      },
+      "R22": {
+       "dolgu": "line",
+       "renk": "ink2",
+       "ol": 0.55
+      },
+      "zL00": {
+       "o": 0
+      },
+      "zL11": {
+       "o": 0
+      },
+      "zL22": {
+       "o": 0
+      },
+      "zR00": {
+       "o": 0
+      },
+      "zR01": {
+       "o": 0
+      },
+      "zR02": {
+       "o": 0
+      },
+      "zR10": {
+       "o": 0
+      },
+      "zR11": {
+       "o": 0
+      },
+      "zR12": {
+       "o": 0
+      },
+      "zR20": {
+       "o": 0
+      },
+      "zR21": {
+       "o": 0
+      },
+      "zR22": {
+       "o": 0
+      },
+      "cL": {
+       "s": "ayakta: 6/9"
+      },
+      "cR": {
+       "s": "ayakta: 0/9",
+       "renk": "bad"
+      }
+     }
+    },
+    {
+     "yazi": "Solda öteki türler boşluğu doldurur, orman toparlanır. <b>Çeşitlilik bir sigortadır</b>; tarlada da genetik çeşitliliği düşük ürün tek hastalıkla çökebilir.",
+     "ms": 1300,
+     "d": {
+      "L01": {
+       "ol": 1.22
+      },
+      "L02": {
+       "ol": 1.22
+      },
+      "L10": {
+       "ol": 1.22
+      },
+      "L12": {
+       "ol": 1.22
+      },
+      "L20": {
+       "ol": 1.22
+      },
+      "L21": {
+       "ol": 1.22
+      },
+      "cL": {
+       "s": "orman toparlanır",
+       "renk": "ok"
+      },
+      "cR": {
+       "s": "orman çöker",
+       "renk": "bad"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.2",
+   "yer": "Üç bitki coğrafyası",
+   "baslik": "Türkiye neden bu kadar çok türe ev sahipliği yapar?",
+   "vb": [
+    420,
+    292
+   ],
+   "nesne": [
+    {
+     "id": "base",
+     "t": "yol",
+     "d": "M87.3 104.4 L88.3 99.1 L105.2 100.8 L116.5 99.6 L131.5 97.2 L148.4 87.6 L167.2 80.4 L189.8 80.9 L201.1 79.2 L208.6 87.6 L219.9 88.8 L225.5 97.2 L236.8 100.8 L255.6 104.9 L274.4 103.2 L289.4 104.4 L304.5 103.2 L315.8 97.2 L322.3 91.9 L340.2 93.6 L355.2 99.6 L360.9 109.2 L362.8 123.6 L383.4 135.6 L374 142.8 L372.2 164.4 L379.7 183.6 L383.4 194.4 L370.3 196.8 L338.3 196.8 L315.8 198 L293.2 202.8 L265 204 L248.1 207.6 L231.2 204 L229.3 219.6 L218 228 L216.1 216 L221.8 208.8 L210.5 210 L195.4 205.2 L182.3 217.2 L167.2 220.8 L157.8 223.7 L148.4 214.8 L133.4 206.4 L118.4 203.3 L114.6 214.8 L105.2 218.4 L92 217.2 L84.5 207.6 L71.4 207.6 L60.1 207.6 L54.4 200.4 L56.3 189.6 L52.6 178.8 L36.6 169.2 L45 162 L46.9 152.4 L43.2 144 L31.9 140.4 L33.8 128.4 L37.5 124.8 L48.8 118.8 L63.8 120 L78.9 118.8 L86.4 119.3 L92 112.6 L104.3 111.1 L93.9 108.2 Z",
+     "renk": "yok",
+     "dolgu": "paper"
+    },
+    {
+     "id": "baseT",
+     "t": "yol",
+     "d": "M30.9 111.1 L41.3 97.2 L37.5 86.4 L48.8 79.2 L67.6 81.6 L84.5 97.2 L87 99.6 L86.4 103.9 L77 104.4 L60.1 104.9 L52.6 112.8 L43.2 118.8 L33.8 127.2 L35.6 118.8 L41.3 114 Z",
+     "renk": "yok",
+     "dolgu": "paper"
+    },
+    {
+     "id": "it",
+     "t": "yol",
+     "d": "M87.3 104.4 L88.3 99.1 L105.2 100.8 L116.5 99.6 L131.5 97.2 L148.4 87.6 L167.2 80.4 L189.8 80.9 L201.1 79.2 L208.6 87.6 L219.9 88.8 L225.5 97.2 L236.8 100.8 L255.6 104.9 L274.4 103.2 L289.4 104.4 L304.5 103.2 L315.8 97.2 L322.3 91.9 L340.2 93.6 L355.2 99.6 L360.9 109.2 L362.8 123.6 L383.4 135.6 L374 142.8 L372.2 164.4 L379.7 183.6 L383.4 194.4 L370.3 196.8 L338.3 196.8 L315.8 198 L293.2 202.8 L265 204 L248.1 207.6 L231.2 204 L229.3 219.6 L218 228 L216.1 216 L221.8 208.8 L210.5 210 L195.4 205.2 L182.3 217.2 L167.2 220.8 L157.8 223.7 L148.4 214.8 L133.4 206.4 L118.4 203.3 L114.6 214.8 L105.2 218.4 L92 217.2 L84.5 207.6 L71.4 207.6 L60.1 207.6 L54.4 200.4 L56.3 189.6 L52.6 178.8 L36.6 169.2 L45 162 L46.9 152.4 L43.2 144 L31.9 140.4 L33.8 128.4 L37.5 124.8 L48.8 118.8 L63.8 120 L78.9 118.8 L86.4 119.3 L92 112.6 L104.3 111.1 L93.9 108.2 Z",
+     "renk": "yok",
+     "dolgu": "gold",
+     "o": 0,
+     "bilgi": "İran-Turan bölgesi: İç ve Doğu Anadolu'nun bozkırları. Yazları kurak, kışları soğuk."
+    },
+    {
+     "id": "ak",
+     "t": "yol",
+     "d": "M248.1 207.6 L231.2 204 L229.3 219.6 L218 228 L216.1 216 L221.8 208.8 L210.5 210 L195.4 205.2 L182.3 217.2 L167.2 220.8 L157.8 223.7 L148.4 214.8 L133.4 206.4 L118.4 203.3 L114.6 214.8 L105.2 218.4 L92 217.2 L84.5 207.6 L71.4 207.6 L60.1 207.6 L54.4 200.4 L56.3 189.6 L52.6 178.8 L36.6 169.2 L45 162 L46.9 152.4 L43.2 144 L31.9 140.4 L33.8 128.4 L37.5 124.8 L48.8 118.8 L244.3 190.8 L218 186 L189.8 190.8 L161.6 193.2 L133.4 188.4 L110.8 186 L92 178.8 L78.9 162 L71.4 142.8 L63.8 128.4 Z",
+     "renk": "yok",
+     "dolgu": "warn",
+     "o": 0,
+     "bilgi": "Akdeniz bölgesi: Ege ve Akdeniz kıyıları ile onlara bakan dağ yamaçları."
+    },
+    {
+     "id": "as",
+     "t": "yol",
+     "d": "M87.3 104.4 L88.3 99.1 L105.2 100.8 L116.5 99.6 L131.5 97.2 L148.4 87.6 L167.2 80.4 L189.8 80.9 L201.1 79.2 L208.6 87.6 L219.9 88.8 L225.5 97.2 L236.8 100.8 L255.6 104.9 L274.4 103.2 L289.4 104.4 L304.5 103.2 L315.8 97.2 L322.3 91.9 L340.2 93.6 L336.4 106.8 L321.4 117.6 L293.2 120 L265 121.2 L236.8 114 L208.6 105.6 L180.4 103.2 L152.2 109.2 L129.6 115.2 L109 121.2 L86.4 119.3 L92 112.6 L104.3 111.1 L93.9 108.2 Z",
+     "renk": "yok",
+     "dolgu": "ok",
+     "o": 0,
+     "bilgi": "Avrupa-Sibirya bölgesi: Karadeniz kıyısının ve Kocaeli'nin nemli ormanları."
+    },
+    {
+     "id": "asT",
+     "t": "yol",
+     "d": "M30.9 111.1 L41.3 97.2 L37.5 86.4 L48.8 79.2 L67.6 81.6 L84.5 97.2 L87 99.6 L86.4 103.9 L77 104.4 L60.1 104.9 L52.6 112.8 L43.2 118.8 L33.8 127.2 L35.6 118.8 L41.3 114 Z",
+     "renk": "yok",
+     "dolgu": "ok",
+     "o": 0
+    },
+    {
+     "id": "ol",
+     "t": "yol",
+     "d": "M87.3 104.4 L88.3 99.1 L105.2 100.8 L116.5 99.6 L131.5 97.2 L148.4 87.6 L167.2 80.4 L189.8 80.9 L201.1 79.2 L208.6 87.6 L219.9 88.8 L225.5 97.2 L236.8 100.8 L255.6 104.9 L274.4 103.2 L289.4 104.4 L304.5 103.2 L315.8 97.2 L322.3 91.9 L340.2 93.6 L355.2 99.6 L360.9 109.2 L362.8 123.6 L383.4 135.6 L374 142.8 L372.2 164.4 L379.7 183.6 L383.4 194.4 L370.3 196.8 L338.3 196.8 L315.8 198 L293.2 202.8 L265 204 L248.1 207.6 L231.2 204 L229.3 219.6 L218 228 L216.1 216 L221.8 208.8 L210.5 210 L195.4 205.2 L182.3 217.2 L167.2 220.8 L157.8 223.7 L148.4 214.8 L133.4 206.4 L118.4 203.3 L114.6 214.8 L105.2 218.4 L92 217.2 L84.5 207.6 L71.4 207.6 L60.1 207.6 L54.4 200.4 L56.3 189.6 L52.6 178.8 L36.6 169.2 L45 162 L46.9 152.4 L43.2 144 L31.9 140.4 L33.8 128.4 L37.5 124.8 L48.8 118.8 L63.8 120 L78.9 118.8 L86.4 119.3 L92 112.6 L104.3 111.1 L93.9 108.2 Z",
+     "renk": "ink2",
+     "dolgu": "yok",
+     "kal": 1.5
+    },
+    {
+     "id": "olT",
+     "t": "yol",
+     "d": "M30.9 111.1 L41.3 97.2 L37.5 86.4 L48.8 79.2 L67.6 81.6 L84.5 97.2 L87 99.6 L86.4 103.9 L77 104.4 L60.1 104.9 L52.6 112.8 L43.2 118.8 L33.8 127.2 L35.6 118.8 L41.3 114 Z",
+     "renk": "ink2",
+     "dolgu": "yok",
+     "kal": 1.5
+    },
+    {
+     "id": "koc",
+     "t": "daire",
+     "cx": 103.7,
+     "cy": 110.2,
+     "r": 4,
+     "renk": "ink",
+     "dolgu": "ink",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "kocT",
+     "t": "yazi",
+     "x": 105.7,
+     "y": 134.2,
+     "s": "Kocaeli",
+     "renk": "ink",
+     "fs": 13,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "lAS",
+     "t": "yazi",
+     "x": 245,
+     "y": 40,
+     "s": "Avrupa-Sibirya",
+     "renk": "ok",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "lAS2",
+     "t": "yazi",
+     "x": 245,
+     "y": 60,
+     "s": "nemli orman",
+     "renk": "ink2",
+     "fs": 13,
+     "o": 0
+    },
+    {
+     "id": "lAK",
+     "t": "yazi",
+     "x": 112,
+     "y": 246,
+     "s": "Akdeniz",
+     "renk": "warn",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "lIT",
+     "t": "yazi",
+     "x": 272,
+     "y": 148,
+     "s": "İran-Turan",
+     "renk": "gold",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "lIT2",
+     "t": "yazi",
+     "x": 272,
+     "y": 168,
+     "s": "bozkır",
+     "renk": "ink",
+     "fs": 13,
+     "o": 0
+    },
+    {
+     "id": "cAv",
+     "t": "yazi",
+     "x": 36,
+     "y": 26,
+     "s": "Avrupa",
+     "renk": "navy",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "aAv",
+     "t": "ok",
+     "x1": 40,
+     "y1": 33,
+     "x2": 50.4,
+     "y2": 84.4,
+     "renk": "navy",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "cAs",
+     "t": "yazi",
+     "x": 386,
+     "y": 30,
+     "s": "Asya",
+     "renk": "navy",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "aAs",
+     "t": "ok",
+     "x1": 388,
+     "y1": 38,
+     "x2": 361.1,
+     "y2": 104.0,
+     "renk": "navy",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "cAf",
+     "t": "yazi",
+     "x": 300,
+     "y": 282,
+     "s": "Afrika",
+     "renk": "navy",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "aAf",
+     "t": "ok",
+     "x1": 290,
+     "y1": 268,
+     "x2": 229.6,
+     "y2": 224.8,
+     "renk": "navy",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "goc",
+     "t": "yol",
+     "d": "M83.3 14 Q81.3 62 89.3 148",
+     "renk": "def",
+     "dolgu": "yok",
+     "kal": 2.5,
+     "kesik": true,
+     "o": 0,
+     "bilgi": "Leylekler ve yırtıcı kuşlar uzun deniz geçişinden kaçınır; Avrupa ile Afrika arasında karadan, İstanbul Boğazı üzerinden geçerler."
+    },
+    {
+     "id": "gocT",
+     "t": "yazi",
+     "x": 99.3,
+     "y": 22,
+     "s": "kuş göç yolu",
+     "renk": "def",
+     "fs": 13,
+     "kalin": true,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "m0",
+     "t": "yol",
+     "d": "M107 200 L124 170 L141 200 Z",
+     "renk": "ink2",
+     "dolgu": "paper",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "p00",
+     "t": "daire",
+     "cx": 118.0,
+     "cy": 190.0,
+     "r": 3,
+     "renk": "ink",
+     "dolgu": "ink",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "p01",
+     "t": "daire",
+     "cx": 124.0,
+     "cy": 182.0,
+     "r": 3,
+     "renk": "ink",
+     "dolgu": "ink",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "p02",
+     "t": "daire",
+     "cx": 130.0,
+     "cy": 190.0,
+     "r": 3,
+     "renk": "ink",
+     "dolgu": "ink",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "m1",
+     "t": "yol",
+     "d": "M140.8 204.8 L157.8 174.8 L174.8 204.8 Z",
+     "renk": "ink2",
+     "dolgu": "paper",
+     "kal": 2,
+     "o": 0,
+     "bilgi": "Dağın yüksek kesimindeki popülasyon, vadiler yüzünden komşu dağdakilerle karışamaz."
+    },
+    {
+     "id": "p10",
+     "t": "daire",
+     "cx": 151.8,
+     "cy": 194.8,
+     "r": 3,
+     "renk": "ink",
+     "dolgu": "ink",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "p11",
+     "t": "daire",
+     "cx": 157.8,
+     "cy": 186.8,
+     "r": 3,
+     "renk": "ink",
+     "dolgu": "ink",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "p12",
+     "t": "daire",
+     "cx": 163.8,
+     "cy": 194.8,
+     "r": 3,
+     "renk": "ink",
+     "dolgu": "ink",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "m2",
+     "t": "yol",
+     "d": "M174.7 202.4 L191.7 172.4 L208.7 202.4 Z",
+     "renk": "ink2",
+     "dolgu": "paper",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "p20",
+     "t": "daire",
+     "cx": 185.7,
+     "cy": 192.4,
+     "r": 3,
+     "renk": "ink",
+     "dolgu": "ink",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "p21",
+     "t": "daire",
+     "cx": 191.7,
+     "cy": 184.4,
+     "r": 3,
+     "renk": "ink",
+     "dolgu": "ink",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "p22",
+     "t": "daire",
+     "cx": 197.7,
+     "cy": 192.4,
+     "r": 3,
+     "renk": "ink",
+     "dolgu": "ink",
+     "kal": 1,
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Türkiye küçük bir alanda çok farklı ortamları bir araya getirir. Haritayı bölge bölge boyayalım."
+    },
+    {
+     "yazi": "Kuzeyde <b>Avrupa-Sibirya</b> bölgesi: Karadeniz kıyısının ve Kocaeli'nin nemli ormanları.",
+     "ms": 1000,
+     "d": {
+      "as": {
+       "o": 0.55
+      },
+      "asT": {
+       "o": 0.55
+      },
+      "lAS": {
+       "o": 1
+      },
+      "lAS2": {
+       "o": 1
+      },
+      "koc": {
+       "o": 1
+      },
+      "kocT": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Batıda ve güneyde <b>Akdeniz</b> bölgesi: Ege ve Akdeniz kıyıları.",
+     "ms": 1000,
+     "d": {
+      "ak": {
+       "o": 0.5
+      },
+      "lAK": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "İç ve Doğu Anadolu'da <b>İran-Turan</b> bölgesinin bozkırları. <b>Üç bitki coğrafyası bölgesi</b> Türkiye'de kesişir.",
+     "ms": 1000,
+     "d": {
+      "it": {
+       "o": 0.4
+      },
+      "lIT": {
+       "o": 1
+      },
+      "lIT2": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Türkiye kıtalar arasında bir <b>köprüdür</b>: Avrupa, Asya ve Afrika'nın türleri burada buluşur. Göçmen kuşlar İstanbul Boğazı'ndan geçer.",
+     "ms": 1100,
+     "d": {
+      "cAv": {
+       "o": 1
+      },
+      "aAv": {
+       "o": 1
+      },
+      "cAs": {
+       "o": 1
+      },
+      "aAs": {
+       "o": 1
+      },
+      "cAf": {
+       "o": 1
+      },
+      "aAf": {
+       "o": 1
+      },
+      "goc": {
+       "o": 1
+      },
+      "gocT": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Engebeli yüzey: dağlar ve vadiler popülasyonları birbirinden <b>yalıtır</b>. Her dağın yükseğinde ayrı bir popülasyon yaşar.",
+     "ms": 1000,
+     "d": {
+      "cAv": {
+       "o": 0.25
+      },
+      "aAv": {
+       "o": 0.25
+      },
+      "cAs": {
+       "o": 0.25
+      },
+      "aAs": {
+       "o": 0.25
+      },
+      "cAf": {
+       "o": 0.25
+      },
+      "aAf": {
+       "o": 0.25
+      },
+      "goc": {
+       "o": 0.25
+      },
+      "gocT": {
+       "o": 0.25
+      },
+      "m0": {
+       "o": 1
+      },
+      "m1": {
+       "o": 1
+      },
+      "m2": {
+       "o": 1
+      },
+      "p00": {
+       "o": 1
+      },
+      "p01": {
+       "o": 1
+      },
+      "p02": {
+       "o": 1
+      },
+      "p10": {
+       "o": 1
+      },
+      "p11": {
+       "o": 1
+      },
+      "p12": {
+       "o": 1
+      },
+      "p20": {
+       "o": 1
+      },
+      "p21": {
+       "o": 1
+      },
+      "p22": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Yalıtılmış popülasyonlar zamanla farklılaşır: her dağda <b>yalnız orada yaşayan</b> türler ortaya çıkar. Bu da <b>endemizmi</b> artırır.",
+     "ms": 1100,
+     "d": {
+      "p00": {
+       "renk": "bad",
+       "dolgu": "bad",
+       "r": 3.6
+      },
+      "p01": {
+       "renk": "bad",
+       "dolgu": "bad",
+       "r": 3.6
+      },
+      "p02": {
+       "renk": "bad",
+       "dolgu": "bad",
+       "r": 3.6
+      },
+      "p10": {
+       "renk": "def",
+       "dolgu": "def",
+       "r": 3.6
+      },
+      "p11": {
+       "renk": "def",
+       "dolgu": "def",
+       "r": 3.6
+      },
+      "p12": {
+       "renk": "def",
+       "dolgu": "def",
+       "r": 3.6
+      },
+      "p20": {
+       "renk": "navy",
+       "dolgu": "navy",
+       "r": 3.6
+      },
+      "p21": {
+       "renk": "navy",
+       "dolgu": "navy",
+       "r": 3.6
+      },
+      "p22": {
+       "renk": "navy",
+       "dolgu": "navy",
+       "r": 3.6
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.2",
+   "yer": "Biyoçeşitlilik sıcak noktası",
+   "baslik": "Bir bölge ne zaman sıcak nokta sayılır?",
+   "vb": [
+    420,
+    282
+   ],
+   "nesne": [
+    {
+     "id": "qT",
+     "t": "kutu",
+     "x": 78,
+     "y": 46,
+     "w": 312,
+     "h": 88.0,
+     "renk": "yok",
+     "dolgu": "def2",
+     "o": 0
+    },
+    {
+     "id": "qR",
+     "t": "kutu",
+     "x": 296.4,
+     "y": 46,
+     "w": 93.60000000000002,
+     "h": 176,
+     "renk": "yok",
+     "dolgu": "warn2",
+     "o": 0
+    },
+    {
+     "id": "qH",
+     "t": "kutu",
+     "x": 296.4,
+     "y": 46,
+     "w": 93.60000000000002,
+     "h": 88.0,
+     "rx": 4,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "axX",
+     "t": "ok",
+     "x1": 78,
+     "y1": 222,
+     "x2": 396,
+     "y2": 222,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "axY",
+     "t": "ok",
+     "x1": 78,
+     "y1": 222,
+     "x2": 78,
+     "y2": 38,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "lx",
+     "t": "yazi",
+     "x": 234.0,
+     "y": 268,
+     "s": "kaybedilen bitki örtüsü →",
+     "renk": "ink",
+     "fs": 14
+    },
+    {
+     "id": "ly",
+     "t": "yazi",
+     "x": 30,
+     "y": 134.0,
+     "s": "endemik tür →",
+     "renk": "ink",
+     "fs": 14,
+     "rot": -90
+    },
+    {
+     "id": "t0",
+     "t": "yazi",
+     "x": 78,
+     "y": 242,
+     "s": "%0",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "t100",
+     "t": "yazi",
+     "x": 390,
+     "y": 242,
+     "s": "%100",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "h15",
+     "t": "cizgi",
+     "x1": 78,
+     "y1": 134.0,
+     "x2": 390,
+     "y2": 134.0,
+     "renk": "def",
+     "kal": 2.5,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "h15T",
+     "t": "yazi",
+     "x": 84,
+     "y": 126.0,
+     "s": "1500 endemik bitki türü",
+     "renk": "def",
+     "fs": 13,
+     "kalin": true,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "v70",
+     "t": "cizgi",
+     "x1": 296.4,
+     "y1": 222,
+     "x2": 296.4,
+     "y2": 46,
+     "renk": "warn",
+     "kal": 2.5,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "v70T",
+     "t": "yazi",
+     "x": 296.4,
+     "y": 242,
+     "s": "%70",
+     "renk": "warn",
+     "fs": 13,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "qRT1",
+     "t": "yazi",
+     "x": 343.2,
+     "y": 180,
+     "s": "bozulmuş ama",
+     "renk": "ink2",
+     "fs": 13,
+     "o": 0
+    },
+    {
+     "id": "qRT2",
+     "t": "yazi",
+     "x": 343.2,
+     "y": 198,
+     "s": "endemik az",
+     "renk": "ink2",
+     "fs": 13,
+     "o": 0
+    },
+    {
+     "id": "qHT",
+     "t": "yazi",
+     "x": 343.2,
+     "y": 72,
+     "s": "SICAK NOKTA",
+     "renk": "gold",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "reg",
+     "t": "daire",
+     "cx": 134.2,
+     "cy": 84.1,
+     "r": 11,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 3,
+     "bilgi": "Bir bölge: endemik türü çok, özgün bitki örtüsünün çoğu hâlâ yerinde."
+    },
+    {
+     "id": "regT",
+     "t": "yazi",
+     "x": 152.2,
+     "y": 89.1,
+     "s": "bir bölge",
+     "renk": "navy",
+     "fs": 14,
+     "kalin": true,
+     "hiza": "sol"
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Bir bölgeyi iki soruyla yerleştir: <b>kaç endemik bitki türü</b> var (yukarı) ve özgün bitki örtüsünün <b>ne kadarı kaybolmuş</b> (sağa)?"
+    },
+    {
+     "yazi": "Ölçüt 1, <b>zenginlik</b>: en az 1500 endemik damarlı bitki türü. Bu bölge geçiyor, ama zengin olmak tek başına yetmez.",
+     "ms": 1000,
+     "d": {
+      "qT": {
+       "o": 0.7
+      },
+      "h15": {
+       "o": 1
+      },
+      "h15T": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Ölçüt 2, <b>tehdit</b>: özgün bitki örtüsünün en az %70'i kaybolmuş olmalı. Bozulmuş ama endemik türü az bölge de sıcak nokta değildir.",
+     "ms": 1000,
+     "d": {
+      "qR": {
+       "o": 0.7
+      },
+      "v70": {
+       "o": 1
+      },
+      "v70T": {
+       "o": 1
+      },
+      "qRT1": {
+       "o": 1
+      },
+      "qRT2": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Yaşam alanı yok oldukça bölge sağa kayar. <b>İki ölçüt birlikte</b> sağlanınca sıcak nokta olur: hem zengin hem tehdit altında, korumada öncelikli.",
+     "ms": 1600,
+     "d": {
+      "qH": {
+       "o": 1
+      },
+      "qHT": {
+       "o": 1
+      },
+      "reg": {
+       "dx": 205.90000000000003,
+       "renk": "bad",
+       "dolgu": "gold2"
+      },
+      "regT": {
+       "o": 0
+      }
+     }
+    },
+    {
+     "yazi": "Yani \"sıcak\" sıcaklık değil, <b>zenginlik ve tehdidi</b> birlikte anlatır. Türkiye'de üç sıcak nokta kesişir: Akdeniz Havzası, Kafkasya, İran-Anadolu.",
+     "ms": 800,
+     "d": {
+      "qT": {
+       "o": 0.35
+      },
+      "qR": {
+       "o": 0.35
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.4",
+   "yer": "3. Kirlilik",
+   "baslik": "Fazla gübre suyu nasıl oksijensiz bırakır?",
+   "vb": [
+    420,
+    262
+   ],
+   "nesne": [
+    {
+     "id": "w",
+     "t": "kutu",
+     "x": 20,
+     "y": 78,
+     "w": 306,
+     "h": 160,
+     "renk": "def",
+     "dolgu": "sky",
+     "kal": 1.5
+    },
+    {
+     "id": "sed",
+     "t": "kutu",
+     "x": 20,
+     "y": 238,
+     "w": 306,
+     "h": 12,
+     "renk": "ink2",
+     "dolgu": "line",
+     "kal": 1.5
+    },
+    {
+     "id": "alg",
+     "t": "kutu",
+     "x": 20,
+     "y": 78,
+     "w": 306,
+     "h": 1,
+     "renk": "yok",
+     "dolgu": "ok",
+     "o": 0,
+     "bilgi": "Alg patlaması: fazla azot ve fosforla algler çok hızlı çoğalır."
+    },
+    {
+     "id": "algT",
+     "t": "yazi",
+     "x": 190,
+     "y": 66,
+     "s": "alg patlaması",
+     "renk": "ok",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "inT",
+     "t": "yazi",
+     "x": 22,
+     "y": 28,
+     "s": "azot, fosfor",
+     "renk": "gold",
+     "fs": 14,
+     "kalin": true,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "inA",
+     "t": "ok",
+     "x1": 40,
+     "y1": 38,
+     "x2": 58,
+     "y2": 88,
+     "renk": "gold",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "n0",
+     "t": "daire",
+     "cx": 48,
+     "cy": 100,
+     "r": 3.5,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "n1",
+     "t": "daire",
+     "cx": 72,
+     "cy": 94,
+     "r": 3.5,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "n2",
+     "t": "daire",
+     "cx": 92,
+     "cy": 108,
+     "r": 3.5,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "n3",
+     "t": "daire",
+     "cx": 60,
+     "cy": 118,
+     "r": 3.5,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "n4",
+     "t": "daire",
+     "cx": 110,
+     "cy": 98,
+     "r": 3.5,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "n5",
+     "t": "daire",
+     "cx": 82,
+     "cy": 124,
+     "r": 3.5,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "n6",
+     "t": "daire",
+     "cx": 128,
+     "cy": 112,
+     "r": 3.5,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "o0",
+     "t": "yazi",
+     "x": 60,
+     "y": 200,
+     "s": "O₂",
+     "renk": "def",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "o1",
+     "t": "yazi",
+     "x": 150,
+     "y": 222,
+     "s": "O₂",
+     "renk": "def",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "o2",
+     "t": "yazi",
+     "x": 205,
+     "y": 160,
+     "s": "O₂",
+     "renk": "def",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "o3",
+     "t": "yazi",
+     "x": 272,
+     "y": 214,
+     "s": "O₂",
+     "renk": "def",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "o4",
+     "t": "yazi",
+     "x": 290,
+     "y": 140,
+     "s": "O₂",
+     "renk": "def",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "o5",
+     "t": "yazi",
+     "x": 118,
+     "y": 150,
+     "s": "O₂",
+     "renk": "def",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "f0",
+     "t": "yol",
+     "d": "M146 128 Q160 118 175 128 Q160 138 146 128 Z M147 128 L137 121 L137 135 Z",
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1.5,
+     "bilgi": "Balıklar ve dip canlıları solunum için suda çözünmüş oksijene muhtaçtır."
+    },
+    {
+     "id": "f1",
+     "t": "yol",
+     "d": "M231 188 Q245 178 260 188 Q245 198 231 188 Z M232 188 L222 181 L222 195 Z",
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1.5
+    },
+    {
+     "id": "f2",
+     "t": "yol",
+     "d": "M76 182 Q90 172 105 182 Q90 192 76 182 Z M77 182 L67 175 L67 189 Z",
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1.5
+    },
+    {
+     "id": "d0",
+     "t": "daire",
+     "cx": 50,
+     "cy": 92,
+     "r": 4,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "d1",
+     "t": "daire",
+     "cx": 95,
+     "cy": 90,
+     "r": 4,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "d2",
+     "t": "daire",
+     "cx": 140,
+     "cy": 94,
+     "r": 4,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "d3",
+     "t": "daire",
+     "cx": 185,
+     "cy": 90,
+     "r": 4,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "d4",
+     "t": "daire",
+     "cx": 230,
+     "cy": 93,
+     "r": 4,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "d5",
+     "t": "daire",
+     "cx": 275,
+     "cy": 90,
+     "r": 4,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "d6",
+     "t": "daire",
+     "cx": 305,
+     "cy": 94,
+     "r": 4,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "b0",
+     "t": "elips",
+     "cx": 42,
+     "cy": 233,
+     "rx": 6,
+     "ry": 2.6,
+     "renk": "bad",
+     "dolgu": "bad",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "b1",
+     "t": "elips",
+     "cx": 128,
+     "cy": 233,
+     "rx": 6,
+     "ry": 2.6,
+     "renk": "bad",
+     "dolgu": "bad",
+     "kal": 1,
+     "o": 0,
+     "bilgi": "Ayrıştırıcı bakteriler ölü algleri parçalarken solunumla oksijeni tüketir."
+    },
+    {
+     "id": "b2",
+     "t": "elips",
+     "cx": 214,
+     "cy": 233,
+     "rx": 6,
+     "ry": 2.6,
+     "renk": "bad",
+     "dolgu": "bad",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "b3",
+     "t": "elips",
+     "cx": 300,
+     "cy": 233,
+     "rx": 6,
+     "ry": 2.6,
+     "renk": "bad",
+     "dolgu": "bad",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "mF",
+     "t": "kutu",
+     "x": 352,
+     "y": 78,
+     "w": 36,
+     "h": 160,
+     "rx": 4,
+     "renk": "ink2",
+     "dolgu": "paper",
+     "kal": 1.5
+    },
+    {
+     "id": "mV",
+     "t": "kutu",
+     "x": 352,
+     "y": 78,
+     "w": 36,
+     "h": 160,
+     "rx": 4,
+     "renk": "yok",
+     "dolgu": "def"
+    },
+    {
+     "id": "mT1",
+     "t": "yazi",
+     "x": 370,
+     "y": 46,
+     "s": "dipte",
+     "renk": "ink",
+     "fs": 13
+    },
+    {
+     "id": "mT2",
+     "t": "yazi",
+     "x": 370,
+     "y": 66,
+     "s": "O₂",
+     "renk": "ink",
+     "fs": 14,
+     "kalin": true
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Bir göl ya da körfez: suyun dibinde de <b>oksijen</b> var, balıklar ve dip canlıları yaşıyor."
+    },
+    {
+     "yazi": "Tarlalardan ve atık sulardan suya <b>fazla azot ve fosfor</b> karışır. Algler için bu bir gübredir.",
+     "ms": 1000,
+     "d": {
+      "inT": {
+       "o": 1
+      },
+      "inA": {
+       "o": 1
+      },
+      "n0": {
+       "o": 1
+      },
+      "n1": {
+       "o": 1
+      },
+      "n2": {
+       "o": 1
+      },
+      "n3": {
+       "o": 1
+      },
+      "n4": {
+       "o": 1
+      },
+      "n5": {
+       "o": 1
+      },
+      "n6": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Algler hızla çoğalır: <b>alg patlaması</b>.",
+     "ms": 1200,
+     "d": {
+      "n0": {
+       "o": 0
+      },
+      "n1": {
+       "o": 0
+      },
+      "n2": {
+       "o": 0
+      },
+      "n3": {
+       "o": 0
+      },
+      "n4": {
+       "o": 0
+      },
+      "n5": {
+       "o": 0
+      },
+      "n6": {
+       "o": 0
+      },
+      "alg": {
+       "o": 0.85,
+       "h": 22
+      },
+      "algT": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Ölen algler dibe çöker. Onları ayrıştıran <b>bakteriler oksijeni tüketir</b>.",
+     "ms": 1600,
+     "d": {
+      "d0": {
+       "o": 1,
+       "dy": 134
+      },
+      "d1": {
+       "o": 1,
+       "dy": 136
+      },
+      "d2": {
+       "o": 1,
+       "dy": 132
+      },
+      "d3": {
+       "o": 1,
+       "dy": 136
+      },
+      "d4": {
+       "o": 1,
+       "dy": 133
+      },
+      "d5": {
+       "o": 1,
+       "dy": 136
+      },
+      "d6": {
+       "o": 1,
+       "dy": 132
+      },
+      "b0": {
+       "o": 1
+      },
+      "b1": {
+       "o": 1
+      },
+      "b2": {
+       "o": 1
+      },
+      "b3": {
+       "o": 1
+      },
+      "o0": {
+       "o": 0
+      },
+      "o1": {
+       "o": 0
+      },
+      "o3": {
+       "o": 0
+      },
+      "o5": {
+       "o": 0
+      },
+      "mV": {
+       "y": 173,
+       "h": 65
+      },
+      "alg": {
+       "h": 14
+      }
+     }
+    },
+    {
+     "yazi": "Dipte <b>oksijensizlik</b>: balıklar ve dip canlıları ölür. Sorun zehir değil, <b>oksijenin bitmesidir</b>.",
+     "ms": 1500,
+     "d": {
+      "o2": {
+       "o": 0
+      },
+      "o4": {
+       "o": 0
+      },
+      "mV": {
+       "y": 228,
+       "h": 10,
+       "dolgu": "bad"
+      },
+      "f0": {
+       "renk": "ink2",
+       "dolgu": "ink2",
+       "rot": 180,
+       "dy": 92
+      },
+      "f1": {
+       "renk": "ink2",
+       "dolgu": "ink2",
+       "rot": 180,
+       "dy": 32
+      },
+      "f2": {
+       "renk": "ink2",
+       "dolgu": "ink2",
+       "rot": 180,
+       "dy": 38
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.5",
+   "yer": "Karadeniz'deki öykünün devamı",
+   "katla": [
+    "Karadeniz'deki öykünün devamı"
+   ],
+   "baslik": "Karadeniz'de istilacı medüzayı ne durdurdu?",
+   "vb": [
+    420,
+    262
+   ],
+   "nesne": [
+    {
+     "id": "cH",
+     "t": "yol",
+     "d": "M58 96.2 C64.8 94.5 85.2 85.4 98.8 86.0 C112.4 86.6 128.3 89.7 139.6 99.6 C150.9 109.5 157.7 129.1 166.8 145.5 C175.9 161.9 184.9 188.8 194.0 198.2 C203.1 207.5 209.9 202.4 221.2 201.6 C232.5 200.8 248.4 195.4 262.0 193.1 C275.6 190.8 291.5 192.2 302.8 188.0 C314.1 183.8 320.9 173.8 330.0 167.6 C339.1 161.4 345.9 154.8 357.2 150.6 C368.5 146.3 391.2 143.5 398.0 142.1",
+     "renk": "navy",
+     "dolgu": "yok",
+     "kal": 4,
+     "bilgi": "Hamsi: Karadeniz balıkçılığının en önemli türü."
+    },
+    {
+     "id": "cM",
+     "t": "yol",
+     "d": "M58 218.6 C64.8 218.0 85.2 223.1 98.8 215.2 C112.4 207.3 128.3 193.1 139.6 171.0 C150.9 148.9 160.0 99.6 166.8 82.6 C173.6 65.6 173.6 64.5 180.4 69.0 C187.2 73.5 196.3 100.7 207.6 109.8 C218.9 118.9 234.8 119.4 248.4 123.4 C262.0 127.4 277.9 122.8 289.2 133.6 C300.5 144.4 307.3 176.1 316.4 188.0 C325.5 199.9 330.0 201.6 343.6 205.0 C357.2 208.4 388.9 207.8 398.0 208.4",
+     "renk": "bad",
+     "dolgu": "yok",
+     "kal": 4,
+     "bilgi": "Mnemiopsis: Atlas Okyanusu kökenli taraklı medüza. Zooplanktonu, balık yumurtalarını ve larvalarını yer."
+    },
+    {
+     "id": "cB",
+     "t": "yol",
+     "d": "M289.2 222 C292.6 213.5 302.8 185.2 309.6 171.0 C316.4 156.8 322.1 144.4 330.0 137.0 C337.9 129.6 345.9 127.4 357.2 126.8 C368.5 126.2 391.2 132.5 398.0 133.6",
+     "renk": "ok",
+     "dolgu": "yok",
+     "kal": 4,
+     "kesik": true,
+     "bilgi": "Beroe: başka bir taraklı medüza; yalnız taraklı medüzalarla beslenir."
+    },
+    {
+     "id": "cov",
+     "t": "kutu",
+     "x": 146.4,
+     "y": 32,
+     "w": 265.6,
+     "h": 189,
+     "renk": "yok",
+     "dolgu": "bg"
+    },
+    {
+     "id": "axX",
+     "t": "ok",
+     "x1": 58,
+     "y1": 222,
+     "x2": 406,
+     "y2": 222,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "axY",
+     "t": "ok",
+     "x1": 58,
+     "y1": 222,
+     "x2": 58,
+     "y2": 38,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "ly",
+     "t": "yazi",
+     "x": 66,
+     "y": 30,
+     "s": "bolluk (şematik)",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sol"
+    },
+    {
+     "id": "tk1980",
+     "t": "cizgi",
+     "x1": 58.0,
+     "y1": 222,
+     "x2": 58.0,
+     "y2": 228,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "ty1980",
+     "t": "yazi",
+     "x": 58.0,
+     "y": 246,
+     "s": "1980",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "tk1990",
+     "t": "cizgi",
+     "x1": 194.0,
+     "y1": 222,
+     "x2": 194.0,
+     "y2": 228,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "ty1990",
+     "t": "yazi",
+     "x": 194.0,
+     "y": 246,
+     "s": "1990",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "tk2000",
+     "t": "cizgi",
+     "x1": 330.0,
+     "y1": 222,
+     "x2": 330.0,
+     "y2": 228,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "ty2000",
+     "t": "yazi",
+     "x": 330.0,
+     "y": 246,
+     "s": "2000",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "lH",
+     "t": "yazi",
+     "x": 78.4,
+     "y": 74.0,
+     "s": "hamsi",
+     "renk": "navy",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "lM",
+     "t": "yazi",
+     "x": 107.0,
+     "y": 193.0,
+     "s": "Mnemiopsis",
+     "renk": "bad",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "vB",
+     "t": "cizgi",
+     "x1": 289.2,
+     "y1": 222,
+     "x2": 289.2,
+     "y2": 78,
+     "renk": "ok",
+     "kal": 2,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "vBT",
+     "t": "yazi",
+     "x": 289.2,
+     "y": 66,
+     "s": "Beroe gelir",
+     "renk": "ok",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "lB",
+     "t": "yazi",
+     "x": 359.9,
+     "y": 112.8,
+     "s": "Beroe",
+     "renk": "ok",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "1980'lerin başı: Karadeniz'de <b>hamsi</b> bol. Balast suyuyla gelen taraklı medüza <b>Mnemiopsis</b> henüz az."
+    },
+    {
+     "yazi": "Doğal düşmanı olmayan Mnemiopsis <b>patlar</b>, zooplanktonu ve hamsi yavrularını tüketir. Aşırı avlanma ve ötrofikasyonla birlikte <b>hamsi çöker</b>.",
+     "ms": 1800,
+     "d": {
+      "cov": {
+       "x": 275.6,
+       "w": 136.39999999999998
+      },
+      "lM": {
+       "x": 214.4,
+       "y": 67.0
+      }
+     }
+    },
+    {
+     "yazi": "1990'ların sonunda yine balast suyuyla başka bir taraklı medüza gelir: <b>Beroe</b>. Yalnız taraklı medüzalarla beslenir.",
+     "ms": 900,
+     "d": {
+      "vB": {
+       "o": 1
+      },
+      "vBT": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Beroe'nin gelişinden sonra Mnemiopsis <b>azalır</b>, hamsi <b>kısmen</b> toparlanır.",
+     "ms": 1600,
+     "d": {
+      "cov": {
+       "x": 406.2,
+       "w": 5.800000000000011
+      },
+      "lB": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Ama bilerek yabancı tür salmak (<b>biyolojik mücadele</b>) ancak çok dikkatli araştırmadan sonra yapılabilir: <b>salınan tür de istilacı olabilir</b>.",
+     "ms": 800,
+     "d": {
+      "lB": {
+       "s": "Beroe: o da yabancı",
+       "renk": "warn",
+       "x": 338.2
+      },
+      "cB": {
+       "renk": "warn"
+      },
+      "vBT": {
+       "o": 0
+      }
+     }
+    }
+   ]
+  }
  ]
 }

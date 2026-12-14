@@ -141,5 +141,3002 @@
   "fen lisesi",
   "açık uçlu",
   "açık uçlu"
+ ],
+ "gorsel": [
+  {
+   "bolum": "3.1",
+   "yer": "Sayı doğrusunda −4 ile 4'ü düşün",
+   "baslik": "−4 mü daha uzak, 4 mü? Sıfıra uzaklık",
+   "vb": [
+    420,
+    228
+   ],
+   "nesne": [
+    {
+     "id": "ax",
+     "t": "ok",
+     "x1": 14,
+     "y1": 165,
+     "x2": 408,
+     "y2": 165,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "tk",
+     "t": "yol",
+     "d": "M30 160 L30 170 M60 160 L60 170 M90 160 L90 170 M120 160 L120 170 M150 160 L150 170 M180 160 L180 170 M210 160 L210 170 M240 160 L240 170 M270 160 L270 170 M300 160 L300 170 M330 160 L330 170 M360 160 L360 170 M390 160 L390 170",
+     "renk": "ink2",
+     "kal": 1.2
+    },
+    {
+     "id": "nm6",
+     "t": "yazi",
+     "x": 30,
+     "y": 187,
+     "s": "−6",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "nm5",
+     "t": "yazi",
+     "x": 60,
+     "y": 187,
+     "s": "−5",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "nm4",
+     "t": "yazi",
+     "x": 90,
+     "y": 187,
+     "s": "−4",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "nm3",
+     "t": "yazi",
+     "x": 120,
+     "y": 187,
+     "s": "−3",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "nm2",
+     "t": "yazi",
+     "x": 150,
+     "y": 187,
+     "s": "−2",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "nm1",
+     "t": "yazi",
+     "x": 180,
+     "y": 187,
+     "s": "−1",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n0",
+     "t": "yazi",
+     "x": 210,
+     "y": 187,
+     "s": "0",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n1",
+     "t": "yazi",
+     "x": 240,
+     "y": 187,
+     "s": "1",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n2",
+     "t": "yazi",
+     "x": 270,
+     "y": 187,
+     "s": "2",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n3",
+     "t": "yazi",
+     "x": 300,
+     "y": 187,
+     "s": "3",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n4",
+     "t": "yazi",
+     "x": 330,
+     "y": 187,
+     "s": "4",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n5",
+     "t": "yazi",
+     "x": 360,
+     "y": 187,
+     "s": "5",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n6",
+     "t": "yazi",
+     "x": 390,
+     "y": 187,
+     "s": "6",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "f",
+     "t": "yazi",
+     "x": 210,
+     "y": 40,
+     "s": "−4 ile 4: sıfıra uzaklık?",
+     "renk": "navy",
+     "fs": 19,
+     "kalin": true
+    },
+    {
+     "id": "bL",
+     "t": "cizgi",
+     "x1": 210,
+     "y1": 128,
+     "x2": 90,
+     "y2": 128,
+     "renk": "gold",
+     "kal": 5,
+     "o": 0
+    },
+    {
+     "id": "bR",
+     "t": "cizgi",
+     "x1": 210,
+     "y1": 128,
+     "x2": 330,
+     "y2": 128,
+     "renk": "gold",
+     "kal": 5,
+     "o": 0
+    },
+    {
+     "id": "z",
+     "t": "cizgi",
+     "x1": 210,
+     "y1": 114,
+     "x2": 210,
+     "y2": 165,
+     "renk": "ink2",
+     "kal": 1.2,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "lL",
+     "t": "yazi",
+     "x": 150,
+     "y": 118,
+     "s": "4 birim",
+     "renk": "ink",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "lR",
+     "t": "yazi",
+     "x": 270,
+     "y": 118,
+     "s": "4 birim",
+     "renk": "ink",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "w1",
+     "t": "ok",
+     "x1": 210,
+     "y1": 78,
+     "x2": 300,
+     "y2": 78,
+     "renk": "ink2",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "w2",
+     "t": "ok",
+     "x1": 300,
+     "y1": 96,
+     "x2": 60,
+     "y2": 96,
+     "renk": "ink2",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "w1t",
+     "t": "yazi",
+     "x": 308,
+     "y": 83,
+     "s": "+3",
+     "renk": "ink2",
+     "fs": 14,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "w2t",
+     "t": "yazi",
+     "x": 52,
+     "y": 101,
+     "s": "−8",
+     "renk": "ink2",
+     "fs": 14,
+     "hiza": "sag",
+     "o": 0
+    },
+    {
+     "id": "pA",
+     "t": "daire",
+     "cx": 90,
+     "cy": 165,
+     "r": 8,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 2
+    },
+    {
+     "id": "pB",
+     "t": "daire",
+     "cx": 330,
+     "cy": 165,
+     "r": 8,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 2
+    },
+    {
+     "id": "v",
+     "t": "yazi",
+     "x": 210,
+     "y": 212,
+     "s": "",
+     "renk": "bad",
+     "fs": 16,
+     "kalin": true
+    }
+   ],
+   "katla": [
+    "Sayı doğrusunda −4 ile 4'ü düşün"
+   ],
+   "adim": [
+    {
+     "yazi": "−4 ile 4 sıfırın <b>iki yanında</b>: işaretleri farklı. Peki sıfıra ne kadar uzaklar?"
+    },
+    {
+     "yazi": "İkisi de sıfıra <b>4 birim</b> uzakta. Bir sayının sıfıra uzaklığı onun <b>mutlak değeridir</b>, iki dikey çizgi arasına yazılır: |−4| = |4| = 4.",
+     "ms": 1200,
+     "d": {
+      "bL": {
+       "o": 1
+      },
+      "bR": {
+       "o": 1
+      },
+      "lL": {
+       "o": 1
+      },
+      "lR": {
+       "o": 1
+      },
+      "z": {
+       "o": 1
+      },
+      "f": {
+       "s": "|−4| = 4     |4| = 4"
+      }
+     }
+    },
+    {
+     "yazi": "Sıfıra yaklaşınca uzaklık küçülür: |−2,5| = |2,5| = 2,5. x ile −x sıfıra göre <b>ayna görüntüsü</b>: |−x| = |x|.",
+     "ms": 1300,
+     "d": {
+      "pA": {
+       "cx": 135.0
+      },
+      "pB": {
+       "cx": 285.0
+      },
+      "bL": {
+       "x2": 135.0
+      },
+      "bR": {
+       "x2": 285.0
+      },
+      "lL": {
+       "x": 172.5,
+       "s": "2,5"
+      },
+      "lR": {
+       "x": 247.5,
+       "s": "2,5"
+      },
+      "f": {
+       "s": "|−2,5| = 2,5     |2,5| = 2,5"
+      }
+     }
+    },
+    {
+     "yazi": "İki nokta sıfırda buluşunca uzaklık 0: |0| = 0. Uzaklık negatif olamaz, yani her zaman <b>|x| ≥ 0</b>; 0 olması için x = 0 olmalı.",
+     "ms": 1200,
+     "d": {
+      "pA": {
+       "cx": 210
+      },
+      "pB": {
+       "cx": 210
+      },
+      "bL": {
+       "x2": 210,
+       "o": 0
+      },
+      "bR": {
+       "x2": 210,
+       "o": 0
+      },
+      "lL": {
+       "o": 0,
+       "x": 210
+      },
+      "lR": {
+       "o": 0,
+       "x": 210
+      },
+      "f": {
+       "s": "|0| = 0"
+      }
+     }
+    },
+    {
+     "yazi": "Tuzak: |3 − 8|'de \"eksiyi silip\" 3 + 8 yazma. <b>Önce içeriyi hesapla</b>: 3'ten 8 geri git, −5'e var. Sıfıra uzaklık <b>5</b>.",
+     "ms": 1400,
+     "d": {
+      "pB": {
+       "o": 0
+      },
+      "pA": {
+       "cx": 60
+      },
+      "w1": {
+       "o": 1
+      },
+      "w2": {
+       "o": 1
+      },
+      "w1t": {
+       "o": 1
+      },
+      "w2t": {
+       "o": 1
+      },
+      "bL": {
+       "o": 1,
+       "x2": 60
+      },
+      "lL": {
+       "o": 1,
+       "x": 135.0,
+       "s": "5 birim"
+      },
+      "f": {
+       "s": "|3 − 8| = |−5| = 5"
+      },
+      "v": {
+       "s": "3 + 8 = 11 değil"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.2",
+   "yer": "İçeride bir ifade varsa",
+   "baslik": "x negatifken neden |x| = −x yazılır?",
+   "vb": [
+    420,
+    240
+   ],
+   "nesne": [
+    {
+     "id": "ax",
+     "t": "ok",
+     "x1": 14,
+     "y1": 170,
+     "x2": 408,
+     "y2": 170,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "tk",
+     "t": "yol",
+     "d": "M30 165 L30 175 M60 165 L60 175 M90 165 L90 175 M120 165 L120 175 M150 165 L150 175 M180 165 L180 175 M210 165 L210 175 M240 165 L240 175 M270 165 L270 175 M300 165 L300 175 M330 165 L330 175 M360 165 L360 175 M390 165 L390 175",
+     "renk": "ink2",
+     "kal": 1.2
+    },
+    {
+     "id": "nm6",
+     "t": "yazi",
+     "x": 30,
+     "y": 192,
+     "s": "−6",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "nm5",
+     "t": "yazi",
+     "x": 60,
+     "y": 192,
+     "s": "−5",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "nm4",
+     "t": "yazi",
+     "x": 90,
+     "y": 192,
+     "s": "−4",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "nm3",
+     "t": "yazi",
+     "x": 120,
+     "y": 192,
+     "s": "−3",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "nm2",
+     "t": "yazi",
+     "x": 150,
+     "y": 192,
+     "s": "−2",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "nm1",
+     "t": "yazi",
+     "x": 180,
+     "y": 192,
+     "s": "−1",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n0",
+     "t": "yazi",
+     "x": 210,
+     "y": 192,
+     "s": "0",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n1",
+     "t": "yazi",
+     "x": 240,
+     "y": 192,
+     "s": "1",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n2",
+     "t": "yazi",
+     "x": 270,
+     "y": 192,
+     "s": "2",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n3",
+     "t": "yazi",
+     "x": 300,
+     "y": 192,
+     "s": "3",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n4",
+     "t": "yazi",
+     "x": 330,
+     "y": 192,
+     "s": "4",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n5",
+     "t": "yazi",
+     "x": 360,
+     "y": 192,
+     "s": "5",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n6",
+     "t": "yazi",
+     "x": 390,
+     "y": 192,
+     "s": "6",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "hl",
+     "t": "kutu",
+     "x": 55,
+     "y": 16,
+     "w": 310,
+     "h": 32,
+     "rx": 8,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 1.5
+    },
+    {
+     "id": "r1",
+     "t": "yazi",
+     "x": 210,
+     "y": 38,
+     "s": "x ≥ 0 ise  |x| = x",
+     "renk": "navy",
+     "fs": 17,
+     "kalin": true
+    },
+    {
+     "id": "r2",
+     "t": "yazi",
+     "x": 210,
+     "y": 74,
+     "s": "x < 0 ise  |x| = −x",
+     "renk": "ink2",
+     "fs": 17
+    },
+    {
+     "id": "cm",
+     "t": "yol",
+     "d": "M210 177 L202 191 L218 191 Z",
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "arc",
+     "t": "yol",
+     "d": "M60 158 Q210 52 360 158",
+     "renk": "gold",
+     "kal": 2.5,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "pm",
+     "t": "daire",
+     "cx": 360,
+     "cy": 170,
+     "r": 8,
+     "renk": "gold",
+     "dolgu": "paper",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "pmt",
+     "t": "yazi",
+     "x": 360,
+     "y": 152,
+     "s": "−x = 5",
+     "renk": "gold",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "br",
+     "t": "cizgi",
+     "x1": 210,
+     "y1": 136,
+     "x2": 330,
+     "y2": 136,
+     "renk": "gold",
+     "kal": 5
+    },
+    {
+     "id": "bt",
+     "t": "yazi",
+     "x": 270,
+     "y": 126,
+     "s": "4",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "px",
+     "t": "daire",
+     "cx": 330,
+     "cy": 170,
+     "r": 8,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 2
+    },
+    {
+     "id": "v",
+     "t": "yazi",
+     "x": 210,
+     "y": 226,
+     "s": "x = 4  →  |4| = 4",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true
+    }
+   ],
+   "katla": [
+    "Uzaklık tanımını işlemle yazmak",
+    "İçeride bir ifade varsa"
+   ],
+   "adim": [
+    {
+     "yazi": "x = 4 sıfır ya da pozitif: sıfıra uzaklığı <b>sayının kendisi</b>. x ≥ 0 iken |x| = x."
+    },
+    {
+     "yazi": "x = −5 için uzaklık 5, ama x'in kendisi −5. Uzaklığı bulmak için <b>işaretini değiştir</b>: −x = −(−5) = 5.",
+     "ms": 1300,
+     "d": {
+      "px": {
+       "cx": 60
+      },
+      "br": {
+       "x2": 60
+      },
+      "bt": {
+       "x": 135.0,
+       "s": "5"
+      },
+      "hl": {
+       "y": 52
+      },
+      "r1": {
+       "renk": "ink2",
+       "kalin": false
+      },
+      "r2": {
+       "renk": "navy",
+       "kalin": true
+      },
+      "v": {
+       "s": "x = −5  →  |−5| = −(−5) = 5"
+      }
+     }
+    },
+    {
+     "yazi": "−x, x'in sıfıra göre <b>ayna görüntüsü</b>. x negatifken −x <b>pozitiftir</b>; bu yüzden ikinci satır da hep pozitif sonuç verir.",
+     "ms": 1200,
+     "d": {
+      "arc": {
+       "o": 1
+      },
+      "pm": {
+       "o": 1
+      },
+      "pmt": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "|x − 3|'te durumları ayıran nokta 0 değil, <b>içerinin sıfır olduğu x = 3</b>: kritik nokta (kırılma noktası). x = 1'de içeri −2: 3 − 1 = 2.",
+     "ms": 1400,
+     "d": {
+      "arc": {
+       "o": 0
+      },
+      "pm": {
+       "o": 0
+      },
+      "pmt": {
+       "o": 0
+      },
+      "cm": {
+       "o": 1,
+       "dx": 90
+      },
+      "px": {
+       "cx": 240
+      },
+      "br": {
+       "x1": 300,
+       "x2": 240
+      },
+      "bt": {
+       "x": 270,
+       "s": "2"
+      },
+      "r1": {
+       "s": "x ≥ 3 ise  |x − 3| = x − 3"
+      },
+      "r2": {
+       "s": "x < 3 ise  |x − 3| = 3 − x"
+      },
+      "v": {
+       "s": "x = 1  →  |1 − 3| = 3 − 1 = 2"
+      }
+     }
+    },
+    {
+     "yazi": "x = 6'da içeri 3, pozitif: olduğu gibi çıkar, 6 − 3 = 3. Kural: <b>önce içerinin işaretine bak</b>; sonuç hep pozitif.",
+     "ms": 1200,
+     "d": {
+      "px": {
+       "cx": 390
+      },
+      "br": {
+       "x2": 390
+      },
+      "bt": {
+       "x": 345.0,
+       "s": "3"
+      },
+      "hl": {
+       "y": 16
+      },
+      "r1": {
+       "renk": "navy",
+       "kalin": true
+      },
+      "r2": {
+       "renk": "ink2",
+       "kalin": false
+      },
+      "v": {
+       "s": "x = 6  →  |6 − 3| = 6 − 3 = 3"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.3",
+   "yer": "|x + 2| = |x − (−2)|",
+   "baslik": "|x + 2|: x'in hangi sayıya uzaklığı?",
+   "vb": [
+    420,
+    214
+   ],
+   "nesne": [
+    {
+     "id": "ax",
+     "t": "ok",
+     "x1": 22,
+     "y1": 152,
+     "x2": 398,
+     "y2": 152,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "tk",
+     "t": "yol",
+     "d": "M40 147 L40 157 M70 147 L70 157 M100 147 L100 157 M130 147 L130 157 M160 147 L160 157 M190 147 L190 157 M220 147 L220 157 M250 147 L250 157 M280 147 L280 157 M310 147 L310 157 M340 147 L340 157 M370 147 L370 157",
+     "renk": "ink2",
+     "kal": 1.2
+    },
+    {
+     "id": "nm5",
+     "t": "yazi",
+     "x": 40,
+     "y": 174,
+     "s": "−5",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "nm4",
+     "t": "yazi",
+     "x": 70,
+     "y": 174,
+     "s": "−4",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "nm3",
+     "t": "yazi",
+     "x": 100,
+     "y": 174,
+     "s": "−3",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "nm2",
+     "t": "yazi",
+     "x": 130,
+     "y": 174,
+     "s": "−2",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "nm1",
+     "t": "yazi",
+     "x": 160,
+     "y": 174,
+     "s": "−1",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n0",
+     "t": "yazi",
+     "x": 190,
+     "y": 174,
+     "s": "0",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n1",
+     "t": "yazi",
+     "x": 220,
+     "y": 174,
+     "s": "1",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n2",
+     "t": "yazi",
+     "x": 250,
+     "y": 174,
+     "s": "2",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n3",
+     "t": "yazi",
+     "x": 280,
+     "y": 174,
+     "s": "3",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n4",
+     "t": "yazi",
+     "x": 310,
+     "y": 174,
+     "s": "4",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n5",
+     "t": "yazi",
+     "x": 340,
+     "y": 174,
+     "s": "5",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n6",
+     "t": "yazi",
+     "x": 370,
+     "y": 174,
+     "s": "6",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "f",
+     "t": "yazi",
+     "x": 210,
+     "y": 34,
+     "s": "|x − 3|",
+     "renk": "navy",
+     "fs": 20,
+     "kalin": true
+    },
+    {
+     "id": "f2",
+     "t": "yazi",
+     "x": 210,
+     "y": 64,
+     "s": "x = 1:  |1 − 3| = 2",
+     "renk": "ink",
+     "fs": 16
+    },
+    {
+     "id": "cm",
+     "t": "yol",
+     "d": "M280 159 L272 173 L288 173 Z",
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1
+    },
+    {
+     "id": "cmt",
+     "t": "yazi",
+     "x": 280,
+     "y": 201,
+     "s": "merkez 3",
+     "renk": "ink",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "wm",
+     "t": "yol",
+     "d": "M250 159 L242 173 L258 173 Z",
+     "renk": "bad",
+     "dolgu": "yok",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "wb",
+     "t": "cizgi",
+     "x1": 220,
+     "y1": 92,
+     "x2": 250,
+     "y2": 92,
+     "renk": "bad",
+     "kal": 4,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "wbt",
+     "t": "yazi",
+     "x": 235.0,
+     "y": 82,
+     "s": "1 ✗",
+     "renk": "bad",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "br",
+     "t": "cizgi",
+     "x1": 220,
+     "y1": 118,
+     "x2": 280,
+     "y2": 118,
+     "renk": "gold",
+     "kal": 5
+    },
+    {
+     "id": "bt",
+     "t": "yazi",
+     "x": 250,
+     "y": 108,
+     "s": "2",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "px",
+     "t": "daire",
+     "cx": 220,
+     "cy": 152,
+     "r": 8,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 2
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "|x − 3|, x'in <b>3'e uzaklığıdır</b>. x = 1 için |1 − 3| = 2: sayı doğrusunda 1 ile 3 arası 2 birim."
+    },
+    {
+     "yazi": "x = 5 de 3'e 2 birim uzakta. Merkezin iki yanında <b>eşit uzaklıkta iki nokta</b> var: |x − 3| = 2 ise x = 1 ya da x = 5.",
+     "ms": 1200,
+     "d": {
+      "px": {
+       "cx": 340
+      },
+      "br": {
+       "x2": 340
+      },
+      "bt": {
+       "x": 310
+      },
+      "f2": {
+       "s": "x = 5:  |5 − 3| = 2"
+      }
+     }
+    },
+    {
+     "yazi": "Artıyı \"eksi eksi\" diye oku: x + 2 = x − (−2). Yani |x + 2|, x'in <b>−2'ye</b> uzaklığı. x = 1'de |1 + 2| = 3.",
+     "ms": 1400,
+     "d": {
+      "f": {
+       "s": "|x + 2| = |x − (−2)|"
+      },
+      "cm": {
+       "dx": -150
+      },
+      "cmt": {
+       "x": 130,
+       "s": "merkez −2"
+      },
+      "px": {
+       "cx": 220
+      },
+      "br": {
+       "x1": 130,
+       "x2": 220
+      },
+      "bt": {
+       "x": 175.0,
+       "s": "3"
+      },
+      "f2": {
+       "s": "x = 1:  |1 + 2| = 3"
+      }
+     }
+    },
+    {
+     "yazi": "Merkezi 2 sanırsan x = 1'in uzaklığı 1 çıkar; oysa |1 + 2| = 3. <b>Merkez, içeriyi sıfır yapan sayıdır</b>: x + 2 = 0 → x = −2.",
+     "ms": 1200,
+     "d": {
+      "wm": {
+       "o": 1
+      },
+      "wb": {
+       "o": 1
+      },
+      "wbt": {
+       "o": 1
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.4",
+   "yer": "Noktaları işaretleyince bir",
+   "baslik": "Tablodaki noktalar neden bir V çizer?",
+   "vb": [
+    420,
+    300
+   ],
+   "nesne": [
+    {
+     "id": "ax",
+     "t": "ok",
+     "x1": 63.8,
+     "y1": 176,
+     "x2": 363.0,
+     "y2": 176,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "ay",
+     "t": "ok",
+     "x1": 210,
+     "y1": 288.2,
+     "x2": 210,
+     "y2": 26.4,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "tk",
+     "t": "yol",
+     "d": "M74 172 L74 180 M108 172 L108 180 M142 172 L142 180 M176 172 L176 180 M244 172 L244 180 M278 172 L278 180 M312 172 L312 180 M346 172 L346 180 M206 278 L214 278 M206 244 L214 244 M206 210 L214 210 M206 142 L214 142 M206 108 L214 108 M206 74 L214 74 M206 40 L214 40",
+     "renk": "ink2",
+     "kal": 1.2
+    },
+    {
+     "id": "xlm3",
+     "t": "yazi",
+     "x": 108,
+     "y": 195,
+     "s": "−3",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "xlm2",
+     "t": "yazi",
+     "x": 142,
+     "y": 195,
+     "s": "−2",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "xlm1",
+     "t": "yazi",
+     "x": 176,
+     "y": 195,
+     "s": "−1",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "xl1",
+     "t": "yazi",
+     "x": 244,
+     "y": 195,
+     "s": "1",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "xl2",
+     "t": "yazi",
+     "x": 278,
+     "y": 195,
+     "s": "2",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "xl3",
+     "t": "yazi",
+     "x": 312,
+     "y": 195,
+     "s": "3",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "ylm2",
+     "t": "yazi",
+     "x": 202,
+     "y": 249,
+     "s": "−2",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag"
+    },
+    {
+     "id": "yl2",
+     "t": "yazi",
+     "x": 202,
+     "y": 113,
+     "s": "2",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag"
+    },
+    {
+     "id": "yl4",
+     "t": "yazi",
+     "x": 202,
+     "y": 45,
+     "s": "4",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag"
+    },
+    {
+     "id": "lx",
+     "t": "yazi",
+     "x": 359.0,
+     "y": 167,
+     "s": "x",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "ly",
+     "t": "yazi",
+     "x": 222,
+     "y": 36.4,
+     "s": "y",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sol"
+    },
+    {
+     "id": "qm3",
+     "t": "daire",
+     "cx": 108,
+     "cy": 74,
+     "r": 5.5,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "qm2",
+     "t": "daire",
+     "cx": 142,
+     "cy": 108,
+     "r": 5.5,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "qm1",
+     "t": "daire",
+     "cx": 176,
+     "cy": 142,
+     "r": 5.5,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "q0",
+     "t": "daire",
+     "cx": 210,
+     "cy": 176,
+     "r": 5.5,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "q1",
+     "t": "daire",
+     "cx": 244,
+     "cy": 142,
+     "r": 5.5,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "q2",
+     "t": "daire",
+     "cx": 278,
+     "cy": 108,
+     "r": 5.5,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "q3",
+     "t": "daire",
+     "cx": 312,
+     "cy": 74,
+     "r": 5.5,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "dr",
+     "t": "cizgi",
+     "x1": 210,
+     "y1": 176,
+     "x2": 101.2,
+     "y2": 284.8,
+     "renk": "navy",
+     "kal": 2,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "dl",
+     "t": "cizgi",
+     "x1": 210,
+     "y1": 176,
+     "x2": 318.8,
+     "y2": 284.8,
+     "renk": "gold",
+     "kal": 2,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "ra",
+     "t": "cizgi",
+     "x1": 210,
+     "y1": 176,
+     "x2": 346,
+     "y2": 40,
+     "renk": "navy",
+     "kal": 3.5,
+     "o": 0
+    },
+    {
+     "id": "la",
+     "t": "cizgi",
+     "x1": 210,
+     "y1": 176,
+     "x2": 74,
+     "y2": 40,
+     "renk": "gold",
+     "kal": 3.5,
+     "o": 0
+    },
+    {
+     "id": "rat",
+     "t": "yazi",
+     "x": 326.0,
+     "y": 101.2,
+     "s": "y = x",
+     "renk": "navy",
+     "fs": 16,
+     "kalin": true,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "lat",
+     "t": "yazi",
+     "x": 94.0,
+     "y": 101.2,
+     "s": "y = −x",
+     "renk": "gold",
+     "fs": 16,
+     "kalin": true,
+     "hiza": "sag",
+     "o": 0
+    },
+    {
+     "id": "vx",
+     "t": "cizgi",
+     "x1": 142,
+     "y1": 87.6,
+     "x2": 142,
+     "y2": 264.4,
+     "renk": "ink2",
+     "kal": 1.2,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "lo",
+     "t": "daire",
+     "cx": 142,
+     "cy": 244,
+     "r": 7,
+     "renk": "bad",
+     "dolgu": "paper",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "lot",
+     "t": "yazi",
+     "x": 130,
+     "y": 249,
+     "s": "(−2, −2)",
+     "renk": "bad",
+     "fs": 14,
+     "hiza": "sag",
+     "o": 0
+    },
+    {
+     "id": "hi",
+     "t": "daire",
+     "cx": 142,
+     "cy": 108,
+     "r": 8,
+     "renk": "ok",
+     "dolgu": "yok",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "hit",
+     "t": "yazi",
+     "x": 128,
+     "y": 104,
+     "s": "(−2, 2)",
+     "renk": "ok",
+     "fs": 14,
+     "kalin": true,
+     "hiza": "sag",
+     "o": 0
+    },
+    {
+     "id": "mir",
+     "t": "cizgi",
+     "x1": 108,
+     "y1": 60,
+     "x2": 312,
+     "y2": 60,
+     "renk": "ink2",
+     "kal": 1.5,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "tp",
+     "t": "daire",
+     "cx": 210,
+     "cy": 176,
+     "r": 9,
+     "renk": "bad",
+     "dolgu": "yok",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "tpt",
+     "t": "yazi",
+     "x": 224,
+     "y": 196,
+     "s": "tepe (0, 0)",
+     "renk": "bad",
+     "fs": 14,
+     "kalin": true,
+     "hiza": "sol",
+     "o": 0
+    }
+   ],
+   "katla": [
+    "Noktaları işaretleyince bir"
+   ],
+   "adim": [
+    {
+     "yazi": "f(x) = |x| her x'e sıfıra uzaklığını verir. Tablodaki yedi noktayı koordinat düzlemine işaretleyelim."
+    },
+    {
+     "yazi": "Noktalar bir <b>V</b> çizer: sağda (1, 1), (2, 2), (3, 3); solda (−1, 1), (−2, 2), (−3, 3). Köşe (0, 0).",
+     "ms": 1200,
+     "d": {
+      "qm3": {
+       "o": 1
+      },
+      "qm2": {
+       "o": 1
+      },
+      "qm1": {
+       "o": 1
+      },
+      "q0": {
+       "o": 1
+      },
+      "q1": {
+       "o": 1
+      },
+      "q2": {
+       "o": 1
+      },
+      "q3": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "x ≥ 0'da grafik <b>y = x</b> doğrusunun parçası (eğim 1, artan). x < 0'da <b>y = −x</b> doğrusunun parçası (eğim −1, azalan).",
+     "ms": 1300,
+     "d": {
+      "ra": {
+       "o": 1
+      },
+      "la": {
+       "o": 1
+      },
+      "rat": {
+       "o": 1
+      },
+      "lat": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "İki doğru orijinde kesişir. x = −2'de y = x'in değeri −2, y = −x'in değeri 2. |x| her x için <b>üstte kalanı</b> seçer.",
+     "ms": 1300,
+     "d": {
+      "dr": {
+       "o": 1
+      },
+      "dl": {
+       "o": 1
+      },
+      "vx": {
+       "o": 1
+      },
+      "lo": {
+       "o": 1
+      },
+      "lot": {
+       "o": 1
+      },
+      "hi": {
+       "o": 1
+      },
+      "hit": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Sol kol, sağ kolun <b>y-eksenine göre aynası</b>: |−x| = |x|. En küçük değer 0, sivri köşede, yani <b>tepe noktası (0, 0)</b>'da.",
+     "ms": 1200,
+     "d": {
+      "dr": {
+       "o": 0
+      },
+      "dl": {
+       "o": 0
+      },
+      "vx": {
+       "o": 0
+      },
+      "lo": {
+       "o": 0
+      },
+      "lot": {
+       "o": 0
+      },
+      "hi": {
+       "o": 0
+      },
+      "hit": {
+       "o": 0
+      },
+      "mir": {
+       "o": 1
+      },
+      "tp": {
+       "o": 1
+      },
+      "tpt": {
+       "o": 1
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.5",
+   "yer": "Tuzak: \"eksi görünce sola\"",
+   "baslik": "2|x − 1| − 4: V adım adım nereye gider?",
+   "vb": [
+    420,
+    340
+   ],
+   "nesne": [
+    {
+     "id": "ax",
+     "t": "ok",
+     "x1": 31.2,
+     "y1": 170,
+     "x2": 344.4,
+     "y2": 170,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "ay",
+     "t": "ok",
+     "x1": 150,
+     "y1": 315.8,
+     "x2": 150,
+     "y2": 45.8,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "tk",
+     "t": "yol",
+     "d": "M42 166 L42 174 M69 166 L69 174 M96 166 L96 174 M123 166 L123 174 M177 166 L177 174 M204 166 L204 174 M231 166 L231 174 M258 166 L258 174 M285 166 L285 174 M312 166 L312 174 M146 305 L154 305 M146 278 L154 278 M146 251 L154 251 M146 224 L154 224 M146 197 L154 197 M146 143 L154 143 M146 116 L154 116 M146 89 L154 89 M146 62 L154 62",
+     "renk": "ink2",
+     "kal": 1.2
+    },
+    {
+     "id": "xlm3",
+     "t": "yazi",
+     "x": 69,
+     "y": 189,
+     "s": "−3",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "xlm1",
+     "t": "yazi",
+     "x": 123,
+     "y": 189,
+     "s": "−1",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "xl1",
+     "t": "yazi",
+     "x": 177,
+     "y": 189,
+     "s": "1",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "xl3",
+     "t": "yazi",
+     "x": 231,
+     "y": 189,
+     "s": "3",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "xl5",
+     "t": "yazi",
+     "x": 285,
+     "y": 189,
+     "s": "5",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "ylm4",
+     "t": "yazi",
+     "x": 142,
+     "y": 283,
+     "s": "−4",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag"
+    },
+    {
+     "id": "ylm2",
+     "t": "yazi",
+     "x": 142,
+     "y": 229,
+     "s": "−2",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag"
+    },
+    {
+     "id": "yl2",
+     "t": "yazi",
+     "x": 142,
+     "y": 121,
+     "s": "2",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag"
+    },
+    {
+     "id": "yl4",
+     "t": "yazi",
+     "x": 142,
+     "y": 67,
+     "s": "4",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag"
+    },
+    {
+     "id": "lx",
+     "t": "yazi",
+     "x": 340.4,
+     "y": 161,
+     "s": "x",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "ly",
+     "t": "yazi",
+     "x": 162,
+     "y": 55.8,
+     "s": "y",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sol"
+    },
+    {
+     "id": "g1",
+     "t": "cizgi",
+     "x1": 150,
+     "y1": 170,
+     "x2": 31.2,
+     "y2": 51.2,
+     "renk": "ink2",
+     "kal": 1.5,
+     "kesik": true,
+     "o": 0.55
+    },
+    {
+     "id": "g2",
+     "t": "cizgi",
+     "x1": 150,
+     "y1": 170,
+     "x2": 268.8,
+     "y2": 51.2,
+     "renk": "ink2",
+     "kal": 1.5,
+     "kesik": true,
+     "o": 0.55
+    },
+    {
+     "id": "sx",
+     "t": "cizgi",
+     "x1": 150,
+     "y1": 48.5,
+     "x2": 150,
+     "y2": 313.1,
+     "renk": "ink2",
+     "kal": 1.5,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "L",
+     "t": "cizgi",
+     "x1": 150,
+     "y1": 170,
+     "x2": 31.2,
+     "y2": 51.2,
+     "renk": "gold",
+     "kal": 3.5
+    },
+    {
+     "id": "Rr",
+     "t": "cizgi",
+     "x1": 150,
+     "y1": 170,
+     "x2": 268.8,
+     "y2": 51.2,
+     "renk": "navy",
+     "kal": 3.5
+    },
+    {
+     "id": "T",
+     "t": "daire",
+     "cx": 150,
+     "cy": 170,
+     "r": 6,
+     "renk": "bad",
+     "dolgu": "bad",
+     "kal": 1
+    },
+    {
+     "id": "Tt",
+     "t": "yazi",
+     "x": 162,
+     "y": 190,
+     "s": "T(0, 0)",
+     "renk": "bad",
+     "fs": 14,
+     "kalin": true,
+     "hiza": "sol"
+    },
+    {
+     "id": "yp",
+     "t": "cizgi",
+     "x1": 150,
+     "y1": 224,
+     "x2": 204,
+     "y2": 224,
+     "renk": "ink2",
+     "kal": 1.5,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "y0",
+     "t": "daire",
+     "cx": 150,
+     "cy": 224,
+     "r": 6,
+     "renk": "ok",
+     "dolgu": "paper",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "y2",
+     "t": "daire",
+     "cx": 204,
+     "cy": 224,
+     "r": 6,
+     "renk": "ok",
+     "dolgu": "paper",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "y0t",
+     "t": "yazi",
+     "x": 141,
+     "y": 229,
+     "s": "(0, −2)",
+     "renk": "ok",
+     "fs": 14,
+     "kalin": true,
+     "hiza": "sag",
+     "o": 0
+    },
+    {
+     "id": "y2t",
+     "t": "yazi",
+     "x": 214,
+     "y": 229,
+     "s": "(2, −2)",
+     "renk": "ok",
+     "fs": 14,
+     "kalin": true,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "b1",
+     "t": "cizgi",
+     "x1": 177,
+     "y1": 154,
+     "x2": 123,
+     "y2": 154,
+     "renk": "gold",
+     "kal": 4,
+     "o": 0
+    },
+    {
+     "id": "b2",
+     "t": "cizgi",
+     "x1": 177,
+     "y1": 154,
+     "x2": 231,
+     "y2": 154,
+     "renk": "gold",
+     "kal": 4,
+     "o": 0
+    },
+    {
+     "id": "b1t",
+     "t": "yazi",
+     "x": 150,
+     "y": 146,
+     "s": "2",
+     "renk": "ink",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "b2t",
+     "t": "yazi",
+     "x": 204,
+     "y": 146,
+     "s": "2",
+     "renk": "ink",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "x1",
+     "t": "daire",
+     "cx": 123,
+     "cy": 170,
+     "r": 6,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "x3",
+     "t": "daire",
+     "cx": 231,
+     "cy": 170,
+     "r": 6,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "fb",
+     "t": "kutu",
+     "x": 236,
+     "y": 10,
+     "w": 178,
+     "h": 34,
+     "rx": 8,
+     "renk": "line",
+     "dolgu": "paper",
+     "kal": 1.2
+    },
+    {
+     "id": "f",
+     "t": "yazi",
+     "x": 325,
+     "y": 33,
+     "s": "y = |x|",
+     "renk": "navy",
+     "fs": 17,
+     "kalin": true
+    }
+   ],
+   "katla": [
+    "Eksen kesişimleri.",
+    "Simetri kullanmak."
+   ],
+   "adim": [
+    {
+     "yazi": "Hedef: <b>f(x) = 2|x − 1| − 4</b>. y = |x|'ten başla (kesikli kopyası yerinde kalacak) ve üç sayıyı tek tek uygula."
+    },
+    {
+     "yazi": "İçeri x − 1, <b>x = 1'de sıfır</b>: V 1 birim <b>sağa</b> kayar. Tepe (1, 0), simetri ekseni x = 1.",
+     "ms": 1300,
+     "d": {
+      "L": {
+       "x1": 177,
+       "y1": 170,
+       "x2": 58.2,
+       "y2": 51.2
+      },
+      "Rr": {
+       "x1": 177,
+       "y1": 170,
+       "x2": 295.8,
+       "y2": 51.2
+      },
+      "T": {
+       "cx": 177,
+       "cy": 170
+      },
+      "Tt": {
+       "x": 189,
+       "y": 190,
+       "s": "T(1, 0)"
+      },
+      "f": {
+       "s": "y = |x − 1|"
+      },
+      "sx": {
+       "o": 1,
+       "x1": 177,
+       "x2": 177
+      }
+     }
+    },
+    {
+     "yazi": "a = 2: kollar <b>dikleşir</b>; sağ kolun eğimi 2, sol kolun −2. Tepe yerinde kalır.",
+     "ms": 1200,
+     "d": {
+      "L": {
+       "x1": 177,
+       "y1": 170,
+       "x2": 117.6,
+       "y2": 51.2
+      },
+      "Rr": {
+       "x1": 177,
+       "y1": 170,
+       "x2": 236.4,
+       "y2": 51.2
+      },
+      "f": {
+       "s": "y = 2|x − 1|"
+      }
+     }
+    },
+    {
+     "yazi": "k = −4: V 4 birim <b>aşağı</b> iner. Tepe <b>T(1, −4)</b>; en küçük değer −4.",
+     "ms": 1300,
+     "d": {
+      "L": {
+       "x1": 177,
+       "y1": 278,
+       "x2": 63.6,
+       "y2": 51.2
+      },
+      "Rr": {
+       "x1": 177,
+       "y1": 278,
+       "x2": 290.4,
+       "y2": 51.2
+      },
+      "T": {
+       "cx": 177,
+       "cy": 278
+      },
+      "Tt": {
+       "x": 189,
+       "y": 298,
+       "s": "T(1, −4)"
+      },
+      "f": {
+       "s": "2|x − 1| − 4"
+      }
+     }
+    },
+    {
+     "yazi": "y-ekseni: f(0) = 2 · 1 − 4 = −2 → (0, −2). Simetri ekseninin öbür yanında aynası (2, −2): <b>f(0) = f(2)</b>. Bir kolu çizdiysen öbürünü yansıt.",
+     "ms": 1100,
+     "d": {
+      "yp": {
+       "o": 1
+      },
+      "y0": {
+       "o": 1
+      },
+      "y2": {
+       "o": 1
+      },
+      "y0t": {
+       "o": 1
+      },
+      "y2t": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "x-ekseni: 2|x − 1| − 4 = 0 → |x − 1| = 2, \"1'e uzaklığı 2 olan sayılar\": <b>x = −1 ve x = 3</b>. Genel kural: <b>f(h − t) = f(h + t)</b>.",
+     "ms": 1200,
+     "d": {
+      "b1": {
+       "o": 1
+      },
+      "b2": {
+       "o": 1
+      },
+      "b1t": {
+       "o": 1
+      },
+      "b2t": {
+       "o": 1
+      },
+      "x1": {
+       "o": 1
+      },
+      "x3": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "a > 0 iken tepe eksenin altındaysa (k < 0) iki, üzerindeyse (k = 0) bir, üstündeyse (k > 0) <b>hiç</b> x-kesişimi yok. a < 0'da tersi.",
+     "ms": 1500,
+     "d": {
+      "L": {
+       "x1": 177,
+       "y1": 116,
+       "x2": 144.6,
+       "y2": 51.2
+      },
+      "Rr": {
+       "x1": 177,
+       "y1": 116,
+       "x2": 209.4,
+       "y2": 51.2
+      },
+      "T": {
+       "cx": 177,
+       "cy": 116
+      },
+      "Tt": {
+       "x": 189,
+       "y": 136,
+       "s": "T(1, 2)"
+      },
+      "f": {
+       "s": "2|x − 1| + 2"
+      },
+      "x1": {
+       "o": 0
+      },
+      "x3": {
+       "o": 0
+      },
+      "b1": {
+       "o": 0
+      },
+      "b2": {
+       "o": 0
+      },
+      "b1t": {
+       "o": 0
+      },
+      "b2t": {
+       "o": 0
+      },
+      "y0": {
+       "o": 0
+      },
+      "y2": {
+       "o": 0
+      },
+      "y0t": {
+       "o": 0
+      },
+      "y2t": {
+       "o": 0
+      },
+      "yp": {
+       "o": 0
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.6",
+   "yer": "Üçgen eşitsizliği: yürüyüşle sezgi.",
+   "baslik": "Yürüdüğün yol mu uzun, vardığın uzaklık mı?",
+   "vb": [
+    420,
+    236
+   ],
+   "nesne": [
+    {
+     "id": "ax",
+     "t": "ok",
+     "x1": 36,
+     "y1": 176,
+     "x2": 406,
+     "y2": 176,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "tk",
+     "t": "yol",
+     "d": "M54 171 L54 181 M82 171 L82 181 M110 171 L110 181 M138 171 L138 181 M166 171 L166 181 M194 171 L194 181 M222 171 L222 181 M250 171 L250 181 M278 171 L278 181 M306 171 L306 181 M334 171 L334 181 M362 171 L362 181 M390 171 L390 181",
+     "renk": "ink2",
+     "kal": 1.2
+    },
+    {
+     "id": "nm3",
+     "t": "yazi",
+     "x": 54,
+     "y": 198,
+     "s": "−3",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "nm2",
+     "t": "yazi",
+     "x": 82,
+     "y": 198,
+     "s": "−2",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "nm1",
+     "t": "yazi",
+     "x": 110,
+     "y": 198,
+     "s": "−1",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n0",
+     "t": "yazi",
+     "x": 138,
+     "y": 198,
+     "s": "0",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n1",
+     "t": "yazi",
+     "x": 166,
+     "y": 198,
+     "s": "1",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n2",
+     "t": "yazi",
+     "x": 194,
+     "y": 198,
+     "s": "2",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n3",
+     "t": "yazi",
+     "x": 222,
+     "y": 198,
+     "s": "3",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n4",
+     "t": "yazi",
+     "x": 250,
+     "y": 198,
+     "s": "4",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n5",
+     "t": "yazi",
+     "x": 278,
+     "y": 198,
+     "s": "5",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n6",
+     "t": "yazi",
+     "x": 306,
+     "y": 198,
+     "s": "6",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n7",
+     "t": "yazi",
+     "x": 334,
+     "y": 198,
+     "s": "7",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n8",
+     "t": "yazi",
+     "x": 362,
+     "y": 198,
+     "s": "8",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n9",
+     "t": "yazi",
+     "x": 390,
+     "y": 198,
+     "s": "9",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "h1",
+     "t": "yazi",
+     "x": 210,
+     "y": 30,
+     "s": "yol: |3| + |5| = 8",
+     "renk": "navy",
+     "fs": 17,
+     "kalin": true
+    },
+    {
+     "id": "h2",
+     "t": "yazi",
+     "x": 210,
+     "y": 58,
+     "s": "uzaklık: |3 + 5| = 8",
+     "renk": "gold",
+     "fs": 17,
+     "kalin": true
+    },
+    {
+     "id": "w1",
+     "t": "ok",
+     "x1": 138,
+     "y1": 118,
+     "x2": 222,
+     "y2": 118,
+     "renk": "navy",
+     "kal": 3.5
+    },
+    {
+     "id": "w2",
+     "t": "ok",
+     "x1": 222,
+     "y1": 98,
+     "x2": 362,
+     "y2": 98,
+     "renk": "navy",
+     "kal": 3.5
+    },
+    {
+     "id": "w1t",
+     "t": "yazi",
+     "x": 180.0,
+     "y": 110,
+     "s": "a = 3",
+     "renk": "navy",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "w2t",
+     "t": "yazi",
+     "x": 292.0,
+     "y": 90,
+     "s": "b = 5",
+     "renk": "navy",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "bk",
+     "t": "cizgi",
+     "x1": 222,
+     "y1": 98,
+     "x2": 138,
+     "y2": 98,
+     "renk": "bad",
+     "kal": 7,
+     "o": 0
+    },
+    {
+     "id": "dist",
+     "t": "cizgi",
+     "x1": 138,
+     "y1": 143,
+     "x2": 362,
+     "y2": 143,
+     "renk": "gold",
+     "kal": 5
+    },
+    {
+     "id": "s0",
+     "t": "daire",
+     "cx": 138,
+     "cy": 176,
+     "r": 6,
+     "renk": "ink",
+     "dolgu": "paper",
+     "kal": 2.5
+    },
+    {
+     "id": "E",
+     "t": "daire",
+     "cx": 362,
+     "cy": 176,
+     "r": 8,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 2
+    },
+    {
+     "id": "AB",
+     "t": "cizgi",
+     "x1": 70,
+     "y1": 200,
+     "x2": 240,
+     "y2": 80,
+     "renk": "gold",
+     "kal": 3.5,
+     "o": 0
+    },
+    {
+     "id": "BC",
+     "t": "cizgi",
+     "x1": 240,
+     "y1": 80,
+     "x2": 350,
+     "y2": 200,
+     "renk": "gold",
+     "kal": 3.5,
+     "o": 0
+    },
+    {
+     "id": "AC",
+     "t": "cizgi",
+     "x1": 70,
+     "y1": 200,
+     "x2": 350,
+     "y2": 200,
+     "renk": "navy",
+     "kal": 4,
+     "o": 0
+    },
+    {
+     "id": "A",
+     "t": "daire",
+     "cx": 70,
+     "cy": 200,
+     "r": 7,
+     "renk": "ink",
+     "dolgu": "ink",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "B",
+     "t": "daire",
+     "cx": 240,
+     "cy": 80,
+     "r": 7,
+     "renk": "ink",
+     "dolgu": "ink",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "Cc",
+     "t": "daire",
+     "cx": 350,
+     "cy": 200,
+     "r": 7,
+     "renk": "ink",
+     "dolgu": "ink",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "At",
+     "t": "yazi",
+     "x": 56,
+     "y": 222,
+     "s": "A",
+     "renk": "ink",
+     "fs": 17,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "Bt",
+     "t": "yazi",
+     "x": 240,
+     "y": 66,
+     "s": "B",
+     "renk": "ink",
+     "fs": 17,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "Ct",
+     "t": "yazi",
+     "x": 364,
+     "y": 222,
+     "s": "C",
+     "renk": "ink",
+     "fs": 17,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "tf",
+     "t": "yazi",
+     "x": 210,
+     "y": 34,
+     "s": "AC ≤ AB + BC",
+     "renk": "navy",
+     "fs": 19,
+     "kalin": true,
+     "o": 0
+    }
+   ],
+   "katla": [
+    "Üçgen eşitsizliği: yürüyüşle sezgi.",
+    "Adı neden \"üçgen\"?"
+   ],
+   "adim": [
+    {
+     "yazi": "0'dan başla: önce <b>a = 3</b>, sonra <b>b = 5</b> yürü (pozitifse sağa). İki adım <b>aynı yönde</b>: yol |a| + |b| = 8, vardığın 8'in başlangıca uzaklığı |a + b| = 8."
+    },
+    {
+     "yazi": "Şimdi <b>b = −5</b>: ikinci adım sola, geri döner. Yol yine |3| + |−5| = 8, ama vardığın −2 başlangıca yalnız <b>2</b> birim uzakta.",
+     "ms": 1400,
+     "d": {
+      "w2": {
+       "x2": 82
+      },
+      "w2t": {
+       "x": 152.0,
+       "s": "b = −5"
+      },
+      "E": {
+       "cx": 82
+      },
+      "dist": {
+       "x2": 82
+      },
+      "h1": {
+       "s": "yol: |3| + |−5| = 8"
+      },
+      "h2": {
+       "s": "uzaklık: |3 + (−5)| = 2"
+      }
+     }
+    },
+    {
+     "yazi": "Fark, <b>geri yürünen</b> 0 ile 3 arası: iki kez sayıldı, 8 − 2 = 6 = 2 · 3. Her durumda <b>|a + b| ≤ |a| + |b|</b>; eşitlik aynı yönde.",
+     "ms": 1000,
+     "d": {
+      "bk": {
+       "o": 0.75
+      }
+     }
+    },
+    {
+     "yazi": "Adı neden \"üçgen\"? Düzlemde A'dan C'ye doğrudan gitmek, B'ye uğrayarak gitmekten <b>uzun olamaz</b>: bir kenar öbür ikisinin toplamını aşamaz.",
+     "ms": 1200,
+     "d": {
+      "ax": {
+       "o": 0
+      },
+      "tk": {
+       "o": 0
+      },
+      "nm3": {
+       "o": 0
+      },
+      "nm2": {
+       "o": 0
+      },
+      "nm1": {
+       "o": 0
+      },
+      "n0": {
+       "o": 0
+      },
+      "n1": {
+       "o": 0
+      },
+      "n2": {
+       "o": 0
+      },
+      "n3": {
+       "o": 0
+      },
+      "n4": {
+       "o": 0
+      },
+      "n5": {
+       "o": 0
+      },
+      "n6": {
+       "o": 0
+      },
+      "n7": {
+       "o": 0
+      },
+      "n8": {
+       "o": 0
+      },
+      "n9": {
+       "o": 0
+      },
+      "h1": {
+       "o": 0
+      },
+      "h2": {
+       "o": 0
+      },
+      "w1": {
+       "o": 0
+      },
+      "w2": {
+       "o": 0
+      },
+      "w1t": {
+       "o": 0
+      },
+      "w2t": {
+       "o": 0
+      },
+      "bk": {
+       "o": 0
+      },
+      "dist": {
+       "o": 0
+      },
+      "s0": {
+       "o": 0
+      },
+      "E": {
+       "o": 0
+      },
+      "AB": {
+       "o": 1
+      },
+      "BC": {
+       "o": 1
+      },
+      "AC": {
+       "o": 1
+      },
+      "A": {
+       "o": 1
+      },
+      "B": {
+       "o": 1
+      },
+      "Cc": {
+       "o": 1
+      },
+      "At": {
+       "o": 1
+      },
+      "Bt": {
+       "o": 1
+      },
+      "Ct": {
+       "o": 1
+      },
+      "tf": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "B, AC doğru parçasının üzerine inerse eşitlik olur: üçgen <b>yassılaşır</b>. Sayı doğrusundaki her yürüyüş böyle yassı bir üçgendir.",
+     "ms": 1500,
+     "d": {
+      "B": {
+       "cx": 170,
+       "cy": 200
+      },
+      "Bt": {
+       "x": 170,
+       "y": 186
+      },
+      "AB": {
+       "x2": 170,
+       "y2": 200
+      },
+      "BC": {
+       "x1": 170,
+       "y1": 200
+      },
+      "AC": {
+       "y1": 206,
+       "y2": 206
+      },
+      "tf": {
+       "s": "AC = AB + BC"
+      },
+      "A": {
+       "cy": 200
+      },
+      "Cc": {
+       "cy": 200
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.8",
+   "yer": "|x − 4| + 1'in tepesi (−4, 1) mi?",
+   "baslik": "|x − 4| + 1'in tepesi neden (4, 1)?",
+   "vb": [
+    420,
+    232
+   ],
+   "nesne": [
+    {
+     "id": "ax",
+     "t": "ok",
+     "x1": 27.0,
+     "y1": 196,
+     "x2": 405.0,
+     "y2": 196,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "ay",
+     "t": "ok",
+     "x1": 195,
+     "y1": 214.0,
+     "x2": 195,
+     "y2": 34.0,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "tk",
+     "t": "yol",
+     "d": "M45 192 L45 200 M75 192 L75 200 M105 192 L105 200 M135 192 L135 200 M165 192 L165 200 M225 192 L225 200 M255 192 L255 200 M285 192 L285 200 M315 192 L315 200 M345 192 L345 200 M375 192 L375 200 M191 166 L199 166 M191 136 L199 136 M191 106 L199 106 M191 76 L199 76 M191 46 L199 46",
+     "renk": "ink2",
+     "kal": 1.2
+    },
+    {
+     "id": "xlm4",
+     "t": "yazi",
+     "x": 75,
+     "y": 215,
+     "s": "−4",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "xlm2",
+     "t": "yazi",
+     "x": 135,
+     "y": 215,
+     "s": "−2",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "xl2",
+     "t": "yazi",
+     "x": 255,
+     "y": 215,
+     "s": "2",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "xl4",
+     "t": "yazi",
+     "x": 315,
+     "y": 215,
+     "s": "4",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "xl6",
+     "t": "yazi",
+     "x": 375,
+     "y": 215,
+     "s": "6",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "yl1",
+     "t": "yazi",
+     "x": 187,
+     "y": 171,
+     "s": "1",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag"
+    },
+    {
+     "id": "yl3",
+     "t": "yazi",
+     "x": 187,
+     "y": 111,
+     "s": "3",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag"
+    },
+    {
+     "id": "yl5",
+     "t": "yazi",
+     "x": 187,
+     "y": 51,
+     "s": "5",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag"
+    },
+    {
+     "id": "lx",
+     "t": "yazi",
+     "x": 401.0,
+     "y": 187,
+     "s": "x",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "ly",
+     "t": "yazi",
+     "x": 207,
+     "y": 44.0,
+     "s": "y",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sol"
+    },
+    {
+     "id": "fb",
+     "t": "kutu",
+     "x": 10,
+     "y": 10,
+     "w": 186,
+     "h": 34,
+     "rx": 8,
+     "renk": "line",
+     "dolgu": "paper",
+     "kal": 1.2
+    },
+    {
+     "id": "f",
+     "t": "yazi",
+     "x": 103,
+     "y": 33,
+     "s": "f(x) = |x − 4| + 1",
+     "renk": "navy",
+     "fs": 17,
+     "kalin": true
+    },
+    {
+     "id": "w",
+     "t": "daire",
+     "cx": 75,
+     "cy": 166,
+     "r": 8,
+     "renk": "bad",
+     "dolgu": "paper",
+     "kal": 3
+    },
+    {
+     "id": "wt",
+     "t": "yazi",
+     "x": 75,
+     "y": 150,
+     "s": "(−4, 1)?",
+     "renk": "bad",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "wu",
+     "t": "ok",
+     "x1": 75,
+     "y1": 138,
+     "x2": 75,
+     "y2": 40.0,
+     "renk": "bad",
+     "kal": 2.5,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "ck",
+     "t": "yazi",
+     "x": 231.0,
+     "y": 79.0,
+     "s": "f(−4) = |−8| + 1 = 9",
+     "renk": "bad",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "L",
+     "t": "cizgi",
+     "x1": 315,
+     "y1": 166,
+     "x2": 195,
+     "y2": 46,
+     "renk": "gold",
+     "kal": 3.5,
+     "o": 0
+    },
+    {
+     "id": "Rr",
+     "t": "cizgi",
+     "x1": 315,
+     "y1": 166,
+     "x2": 384.0,
+     "y2": 97.0,
+     "renk": "navy",
+     "kal": 3.5,
+     "o": 0
+    },
+    {
+     "id": "T",
+     "t": "daire",
+     "cx": 315,
+     "cy": 166,
+     "r": 8,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "Tt",
+     "t": "yazi",
+     "x": 315,
+     "y": 196,
+     "s": "tepe (4, 1)",
+     "renk": "ok",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "\"Eksi görünce sola\" diyen, tepeyi <b>(−4, 1)</b> sanır. Şüphen varsa yerine koyup dene."
+    },
+    {
+     "yazi": "f(−4) = |−4 − 4| + 1 = 9, 1 değil. (−4, 1) grafiğin <b>üzerinde bile değil</b>.",
+     "ms": 1100,
+     "d": {
+      "wu": {
+       "o": 1
+      },
+      "ck": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Tepe, <b>içerinin sıfır olduğu yerde</b>: x − 4 = 0 → x = 4. f(4) = 0 + 1 = 1, en küçük değer. Tepe <b>(4, 1)</b>.",
+     "ms": 1400,
+     "d": {
+      "wu": {
+       "o": 0
+      },
+      "ck": {
+       "o": 0
+      },
+      "w": {
+       "o": 0.25
+      },
+      "wt": {
+       "o": 0.25
+      },
+      "L": {
+       "o": 1
+      },
+      "Rr": {
+       "o": 1
+      },
+      "T": {
+       "o": 1
+      },
+      "Tt": {
+       "o": 1
+      }
+     }
+    }
+   ]
+  }
  ]
 }
