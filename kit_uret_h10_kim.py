@@ -337,7 +337,7 @@ SEC=r'''
   <div class="box def"><div class="t">Bu simülasyon neyi gösteriyor?</div>Ardışık iyonlaşma enerjilerinin hep arttığını ama bir yerde çok büyük bir sıçrama yaptığını: sıçramadan önceki elektronlar değerlik elektronlarıdır, sonrası iç katmandandır. Değerlik elektronu sayısı A grubunun numarasını ve kararlı iyonun yükünü verir (Na⁺, Mg²⁺, Al³⁺, K⁺, Ca²⁺). 4A elementleri (C, Si) dört elektronunu vererek kararlı iyon oluşturmaz; bağ yaparak elektron paylaşırlar (Tema 2).</div>
   <div class="sim">
     <h3>Veriye dayalı mı? Önerme ayıklayıcı</h3>
-    <div class="hint">Üç veri setinden birini seç: çok elektronlu bir atomun bağıl orbital enerji diyagramı, hidrojen atomunun diyagramı ya da 2. periyodun İE₁ verisi. Her veri setinin altında altı önerme var. Her önerme için bir karar ver. <b>Geçerli:</b> veri bu önermeyi destekliyor. <b>Geçersiz:</b> önerme veriyle çelişiyor. <b>Dayanaksız:</b> veri bu konuda bilgi vermiyor; önerme gerçekte doğru da olabilir, yanlış da, ama bu veriden çıkmaz. Diyagramlar ölçeksizdir: yalnız sırayı gösterir.</div>
+    <div class="hint">Üç veri setinden birini seç: çok elektronlu bir atomun bağıl orbital enerji diyagramı, hidrojen atomunun diyagramı ya da 2. periyodun İE₁ verisi. Her veri setinin altında altı önerme var. Her önerme için bir karar ver; kararından hemen sonra doğrusunu görürsün, puan ilk kararına göre sayılır. <b>Geçerli:</b> veri bu önermeyi destekliyor. <b>Geçersiz:</b> önerme veriyle çelişiyor. <b>Dayanaksız:</b> veri bu konuda bilgi vermiyor; önerme gerçekte doğru da olabilir, yanlış da, ama bu veriden çıkmaz. Diyagramlar ölçeksizdir: yalnız sırayı gösterir.</div>
     <div class="ctrl"><button id="vdR0">Veri 1: çok elektronlu atom</button><button class="alt" id="vdR1">Veri 2: hidrojen atomu</button><button class="alt" id="vdR2">Veri 3: İE₁ ölçümleri</button></div>
     <div class="svgwrap"><svg id="vdSvg" viewBox="0 0 640 330" role="img" aria-label="Seçilen veri seti: bağıl orbital enerji diyagramı ya da iyonlaşma enerjisi verisi"></svg></div>
     <div id="vdList"></div>
@@ -441,7 +441,7 @@ QUIZ_L=[
  # --- temel (4) ---
  {"s":"Periyodik özellikleri etkileyen etmenlerle ilgili aşağıdakilerden hangisi doğrudur?","o":["Grupta aşağı inildikçe katman sayısı artar; değerlik elektronları çekirdekten uzaklaşır","Periyotta soldan sağa katman sayısı artar; bu yüzden atom yarıçapı küçülür","Periyotta soldan sağa proton sayısı azalır; elektronlar giderek daha zayıf çekilir","Grupta aşağı inildikçe proton sayısı azaldığı için iyonlaşma enerjisi azalır"],"a":0,
   "e":"Grupta aşağı her adımda bir katman eklenir; değerlik elektronları çekirdekten uzaklaşır, yarıçap büyür, İE ve elektronegatiflik azalır. Periyotta sağa katman sayısı değişmez, proton sayısı artar (azalmaz). Grupta aşağı proton sayısı artar; İE'nin azalmasının nedeni katman sayısının artmasıdır."},
- {"s":"<b>Bilgi:</b> Pauling elektronegatiflikleri: Na «EN:Na» · Mg «EN:Mg» · Cl «EN:Cl» · F «EN:F».<br>Bu bilgilere göre aşağıdakilerden hangisi doğrudur?","o":["Elektronegatiflik sırası F &gt; Cl &gt; Mg &gt; Na'dır","Grupta aşağı arttığı için Cl'nin elektronegatifliği F'ninkinden büyüktür","Elektronegatifliğin birimi kJ/mol'dür","Ar, Cl'nin sağında olduğu için 3. periyodun en elektronegatif elementidir"],"a":0,
+ {"s":"<b>Bilgi:</b> Pauling elektronegatiflikleri: Na «EN:Na» · Mg «EN:Mg» · Cl «EN:Cl» · F «EN:F».<br>Bu bilgilere göre aşağıdakilerden hangisi doğrudur?","o":["Elektronegatiflik sırası F &gt; Cl &gt; Mg &gt; Na'dır","Elektronegatiflik grupta aşağı arttığı için Cl'ninki F'ninkinden büyüktür","Elektronegatifliğin birimi kJ/mol'dür","Ar, Cl'nin sağında olduğu için 3. periyodun en elektronegatif elementidir"],"a":0,
   "e":"Verilen değerlere göre F («EN:F») &gt; Cl («EN:Cl») &gt; Mg («EN:Mg») &gt; Na («EN:Na»). Elektronegatiflik grupta aşağı azalır; birimsizdir; Ar soy gazdır ve bileşik oluşturmadığı için değer verilmez. 3. periyodun en elektronegatif elementi Cl'dir."},
  {"s":"₈O²⁻, ₉F⁻, ₁₁Na⁺ ve ₁₂Mg²⁺ taneciklerinin hepsinde 10 elektron vardır. Bu taneciklerden yarıçapı en büyük olan hangisidir?","o":["O²⁻","Mg²⁺","Na⁺","F⁻"],"a":0,
   "e":"İzoelektronik taneciklerde proton sayısı arttıkça aynı elektron bulutu daha güçlü çekilir, tanecik küçülür. En az protonlu O²⁻ (8) en büyüktür: ≈ «IR:O²⁻» pm. F⁻ ≈ «IR:F⁻», Na⁺ ≈ «IR:Na⁺», Mg²⁺ ≈ «IR:Mg²⁺» pm. Na atomunun büyük olması Na⁺ iyonunu büyük yapmaz."},
@@ -463,8 +463,8 @@ QUIZ_L=[
   "e":"En büyük oranlar: X'te İE₁ → İE₂ (×«RAT:Na:1»), Y'de İE₂ → İE₃ (×«RAT:Mg:2»), Z'de İE₃ → İE₄ (×«RAT:Al:3»): X 1A, Y 2A, Z 3A; iyonlar X⁺, Y²⁺, Z³⁺. Üçü de 10 elektronludur; proton sayısı en küçük olan X⁺ en büyüktür (değerler Na⁺ «IR:Na⁺», Mg²⁺ «IR:Mg²⁺», Al³⁺ «IR:Al³⁺» pm). X en solda olduğu için atomu en büyüktür. Y'nin İE₁'inin büyük olması küresel simetriden (3s²) gelir; Y, Z'nin solundadır."},
  {"tag":"bağlam","s":"<b>Bilgi:</b> Vücudumuzda sinir iletiminde K⁺, kas kasılmasında Ca²⁺ iyonları görev alır; mide özsuyundaki asit ise Cl⁻ iyonu içerir. ₁₆S²⁻, ₁₇Cl⁻, ₁₉K⁺ ve ₂₀Ca²⁺ iyonlarının hepsinde 18 elektron vardır.<br>Bu iyonların yarıçaplarının büyükten küçüğe sıralanışı hangisidir?","o":["S²⁻ &gt; Cl⁻ &gt; K⁺ &gt; Ca²⁺","Ca²⁺ &gt; K⁺ &gt; Cl⁻ &gt; S²⁻","K⁺ &gt; Ca²⁺ &gt; S²⁻ &gt; Cl⁻","Cl⁻ &gt; S²⁻ &gt; Ca²⁺ &gt; K⁺"],"a":0,
   "e":"Dört iyon da argonla izoelektroniktir; proton sayısı 16 → 20 arttıkça aynı 18 elektron daha güçlü çekilir. Yarıçaplar ≈ «IR:S²⁻», «IR:Cl⁻», «IR:K⁺», «IR:Ca²⁺» pm. K ve Ca atomlarının 4 katmanlı olması iyonlarına geçmez: K⁺ ve Ca²⁺ 4s elektronlarını vermiştir, 3 katmanlıdır."},
- {"s":"<b>Bilgi:</b> Çok elektronlu atomlarda orbitallerin bağıl enerji sırası: 1s &lt; 2s &lt; 2p &lt; 3s &lt; 3p &lt; 4s &lt; 3d. Aynı alt kabuktaki orbitallerin enerjileri eşittir. Bu bilgi yalnız sırayı verir; enerji değerlerini vermez.<br>Bu bağıl enerji verisine dayanarak yapılan aşağıdaki çıkarımlardan hangisi <b>geçersizdir</b>?","o":["3s ile 3p arasındaki enerji farkı, 1s ile 2s arasındaki farka eşittir","₂₀Ca atomunun son iki elektronu 3d yerine 4s orbitaline yerleşir","Aynı katmandaki 3s ve 3p orbitallerinin enerjileri birbirinden farklıdır","2s orbitalindeki bir elektronun enerjisi 3s'dekinden düşüktür"],"a":0,
-  "e":"Veri yalnız enerji sırasını verir; iki farkın büyüklüğünü karşılaştırmak için sayısal değer gerekir. Bu çıkarım veriye dayanmaz (gerçekte de 1s-2s farkı çok daha büyüktür). Diğer üçü sıradan doğrudan çıkar: 4s, 3d'den düşüktür (Ca: [Ar] 4s²); 3s &lt; 3p; 2s &lt; 3s."},
+ {"s":"<b>Bilgi:</b> Çok elektronlu atomlarda orbitallerin bağıl enerji sırası: 1s &lt; 2s &lt; 2p &lt; 3s &lt; 3p &lt; 4s &lt; 3d. Aynı alt kabuktaki orbitallerin enerjileri eşittir. Bu bilgi yalnız sırayı verir; enerji değerlerini vermez.<br>Aşağıdaki çıkarımlardan hangisi bu bağıl enerji verisine <b>dayanılarak yapılamaz</b> (veriden çıkmaz)?","o":["3s ile 3p arasındaki enerji farkı, 1s ile 2s arasındaki farka eşittir","₂₀Ca atomunun son iki elektronu 3d yerine 4s orbitaline yerleşir","Aynı katmandaki 3s ve 3p orbitallerinin enerjileri birbirinden farklıdır","2s orbitalindeki bir elektronun enerjisi 3s'dekinden düşüktür"],"a":0,
+  "e":"Veri yalnız enerji sırasını verir; iki farkın büyüklüğünü karşılaştırmak için sayısal değer gerekir. Bu çıkarım <b>dayanaksızdır</b>: veri bu konuda bilgi vermez (gerçekte de 1s-2s farkı çok daha büyüktür). Diğer üçü sıradan doğrudan çıkar: 4s, 3d'den düşüktür (Ca: [Ar] 4s²); 3s &lt; 3p; 2s &lt; 3s."},
  # --- açık uçlu (2) ---
  {"open":True,"s":"<b>Veri:</b> İE₁ (kJ/mol) · 2. periyot: Li «IE:Li», Be «IE:Be», B «IE:B», C «IE:C», N «IE:N», O «IE:O», F «IE:F», Ne «IE:Ne» · 3. periyot: Na «IE:Na», Mg «IE:Mg», Al «IE:Al», Si «IE:Si», P «IE:P», S «IE:S», Cl «IE:Cl», Ar «IE:Ar».<br>(a) İki periyotta da genel artışı bozan düşüşleri yaz. (b) Bu düşüşleri küresel simetri kavramıyla açıkla. (c) Bu veriler orbitallerin bağıl enerjileri hakkında hangi önermeyi destekler? Bu verilerden <b>çıkmayan</b> (dayanaksız) bir önerme örneği de yaz.",
   "ans":"(a) Be → B («IE:Be» → «IE:B»), N → O («IE:N» → «IE:O»), Mg → Al («IE:Mg» → «IE:Al»), P → S («IE:P» → «IE:S»). (b) Be ve Mg'nin son alt kabuğu ns² (tam dolu), N ve P'nin np³ (yarı dolu): küresel simetrik ve görece kararlı. B ve Al'de koparılan elektron tek başına np'dedir; O ve S'de np⁴'teki eşleşmiş iki elektron birbirini iter; bu elektronlar daha kolay kopar. (c) Destekler: aynı katmanda np orbitalleri ns'den yüksek enerjilidir (B'nin İE₁'i Be'ninkinden küçük). Dayanaksız örnek: 'P ile S arasındaki fark Be ile B arasındaki farka eşittir' (veri tersini gösterir: «V:psd» ve «V:bebd» kJ/mol) ya da 'orbitallerin çekirdeğe uzaklıkları şöyledir' gibi uzaklık iddiaları; veri yalnız koparma enerjisini verir."},
@@ -744,7 +744,7 @@ for(let k=1;k<=4;k++)$('#aiA'+k).onclick=()=>{AI.ans=k;aiDraw();};
 /* --- Veriye dayalı mı? Önerme ayıklayıcı --- */
 const VDR=__VDR__;
 const VDK={g:'Geçerli',x:'Geçersiz',d:'Dayanaksız'};
-let VD={r:0,ans:{}};
+let VD={r:0,ans:{},first:{}};
 function vdLevels(svg,lv,ink,ink2,nv,ln){
   svg.appendChild(el('line',{x1:60,y1:315,x2:60,y2:40,stroke:ink2}));
   svg.appendChild(el('polygon',{points:'60,32 54,44 66,44',fill:ink2}));
@@ -767,14 +767,14 @@ function vdDraw(){const R=VDR[VD.r];[0,1,2].forEach(i=>$('#vdR'+i).className=VD.
       svg.appendChild(el('text',{x:X(i),y:316,'text-anchor':'middle','font-size':'9.5',fill:ink2},R.conf[s].replace('1s² ','')));});
     svg.appendChild(el('text',{x:620,y:36,'text-anchor':'end','font-size':'10',fill:ink2},'İE₁, kJ/mol · dizilimlerde 1s² yazılmadı'));}
   const box=$('#vdList');box.innerHTML='';let done=0,good=0;
-  R.st.forEach((q,i)=>{const a=VD.ans[VD.r+'-'+i];if(a){done++;if(a===q.k)good++;}
+  R.st.forEach((q,i)=>{const a=VD.ans[VD.r+'-'+i],f=VD.first[VD.r+'-'+i];if(a){done++;if(f===q.k)good++;}
     const d=document.createElement('div');d.className='card';d.style.margin='8px 0';d.style.padding='10px 12px';
     let h='<div style="font-size:15px"><b>'+(i+1)+')</b> '+q.t+'</div><div class="ctrl" style="margin:6px 0 0">';
     ['g','x','d'].forEach(k=>{h+='<button class="'+(a===k?'':'alt')+'" data-i="'+i+'" data-k="'+k+'">'+VDK[k]+'</button>';});h+='</div>';
-    if(a)h+='<div style="font-size:14px;margin-top:6px">'+(a===q.k?'✔ <b>Doğru.</b> ':'✘ Doğrusu: <b>'+VDK[q.k]+'</b>. ')+q.why+'</div>';
-    d.innerHTML=h;d.querySelectorAll('button').forEach(b=>b.onclick=()=>{VD.ans[VD.r+'-'+b.dataset.i]=b.dataset.k;vdDraw();});box.appendChild(d);});
-  let m='<b>'+['Veri 1','Veri 2','Veri 3'][VD.r]+'</b> · karar verilen: '+done+'/6 · doğru: '+good;
-  if(done===6)m+=good===6?' · 🎉 Hepsi doğru! Başka bir veri setine geç.':' · Yanlışların açıklamasını oku, sonra kararını değiştir.';
+    if(a)h+='<div style="font-size:14px;margin-top:6px">'+(a===q.k?'✔ <b>Doğru.</b> ':'✘ Doğrusu: <b>'+VDK[q.k]+'</b>. ')+q.why+(f!==q.k?' <i>(İlk kararın '+VDK[f]+' idi; puan ilk karara göre sayılır.)</i>':'')+'</div>';
+    d.innerHTML=h;d.querySelectorAll('button').forEach(b=>b.onclick=()=>{const key=VD.r+'-'+b.dataset.i;VD.ans[key]=b.dataset.k;if(!VD.first[key])VD.first[key]=b.dataset.k;vdDraw();});box.appendChild(d);});
+  let m='<b>'+['Veri 1','Veri 2','Veri 3'][VD.r]+'</b> · karar verilen: '+done+'/6 · ilk kararda doğru: '+good;
+  if(done===6)m+=good===6?' · 🎉 Hepsi ilk kararda doğru! Başka bir veri setine geç.':' · Yanlışların açıklamasını oku; kararını değiştirebilirsin ama puan ilk karara göre sayılır.';
   m+='<span id="vdRes" data-r="'+VD.r+'" data-done="'+done+'" data-good="'+good+'"></span>';
   $('#vdOut').innerHTML=m;}
 [0,1,2].forEach(i=>$('#vdR'+i).onclick=()=>{VD.r=i;vdDraw();});
