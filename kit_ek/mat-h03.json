@@ -128,5 +128,1266 @@
   "fen lisesi",
   "açık uçlu",
   "açık uçlu"
+ ],
+ "gorsel": [
+  {
+   "bolum": "3.2",
+   "yer": "Tam sayılarda \"bir sonraki\" vardır",
+   "baslik": "İki kesrin arasında hep bir kesir daha mı var?",
+   "vb": [
+    420,
+    230
+   ],
+   "nesne": [
+    {
+     "id": "bas",
+     "t": "yazi",
+     "x": 20,
+     "y": 34,
+     "s": "Tam sayılar",
+     "renk": "navy",
+     "fs": 17,
+     "kalin": true,
+     "hiza": "sol"
+    },
+    {
+     "id": "zoom",
+     "t": "yazi",
+     "x": 400,
+     "y": 34,
+     "s": "",
+     "renk": "gold",
+     "fs": 15,
+     "kalin": true,
+     "hiza": "sag"
+    },
+    {
+     "id": "ax",
+     "t": "ok",
+     "x1": 20,
+     "y1": 118,
+     "x2": 405,
+     "y2": 118,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "gap",
+     "t": "cizgi",
+     "x1": 68,
+     "y1": 118,
+     "x2": 352,
+     "y2": 118,
+     "renk": "bad",
+     "kal": 4,
+     "kesik": true
+    },
+    {
+     "id": "yok",
+     "t": "yazi",
+     "x": 210,
+     "y": 98,
+     "s": "arada tam sayı yok",
+     "renk": "bad",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "a1",
+     "t": "yol",
+     "d": "M60 108 Q135 68 210 108",
+     "renk": "gold",
+     "kal": 2,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "a2",
+     "t": "yol",
+     "d": "M360 108 Q285 68 210 108",
+     "renk": "gold",
+     "kal": 2,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "pL",
+     "t": "daire",
+     "cx": 60,
+     "cy": 118,
+     "r": 7,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 2
+    },
+    {
+     "id": "lL",
+     "t": "yazi",
+     "x": 60,
+     "y": 152,
+     "s": "3",
+     "renk": "ink",
+     "fs": 17,
+     "kalin": true
+    },
+    {
+     "id": "pR",
+     "t": "daire",
+     "cx": 360,
+     "cy": 118,
+     "r": 7,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 2
+    },
+    {
+     "id": "lR",
+     "t": "yazi",
+     "x": 360,
+     "y": 152,
+     "s": "4",
+     "renk": "ink",
+     "fs": 17,
+     "kalin": true
+    },
+    {
+     "id": "m1",
+     "t": "daire",
+     "cx": 210,
+     "cy": 118,
+     "r": 7,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "l1",
+     "t": "yazi",
+     "x": 210,
+     "y": 152,
+     "s": "5/12",
+     "renk": "gold",
+     "fs": 17,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "m2",
+     "t": "daire",
+     "cx": 210,
+     "cy": 118,
+     "r": 7,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "l2",
+     "t": "yazi",
+     "x": 210,
+     "y": 152,
+     "s": "3/8",
+     "renk": "gold",
+     "fs": 17,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "m3",
+     "t": "daire",
+     "cx": 210,
+     "cy": 118,
+     "r": 7,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "l3",
+     "t": "yazi",
+     "x": 210,
+     "y": 152,
+     "s": "17/48",
+     "renk": "gold",
+     "fs": 17,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "f",
+     "t": "yazi",
+     "x": 210,
+     "y": 205,
+     "s": "",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true
+    }
+   ],
+   "katla": [
+    "Tam sayılarda \"bir sonraki\" vardır"
+   ],
+   "adim": [
+    {
+     "yazi": "Tam sayılarda <b>bir sonraki</b> vardır: 3'ten sonra 4 gelir. Aradaki boşlukta hiç tam sayı yok."
+    },
+    {
+     "yazi": "Kesirlerde öyle değil. 1/3 ile 1/2'nin <b>ortalaması</b> 5/12 tam ortada duruyor ve yine bir kesir.",
+     "ms": 1300,
+     "d": {
+      "bas": {
+       "s": "Rasyonel sayılar"
+      },
+      "lL": {
+       "s": "1/3"
+      },
+      "lR": {
+       "s": "1/2"
+      },
+      "gap": {
+       "o": 0
+      },
+      "yok": {
+       "o": 0
+      },
+      "a1": {
+       "o": 1
+      },
+      "a2": {
+       "o": 1
+      },
+      "m1": {
+       "o": 1
+      },
+      "l1": {
+       "o": 1
+      },
+      "f": {
+       "s": "(1/3 + 1/2) ÷ 2 = 5/12"
+      }
+     }
+    },
+    {
+     "yazi": "1/3 ile 5/12 arasını <b>büyüt</b>. Burada da boşluk yok: ortalamaları <b>3/8</b> tam ortada.",
+     "ms": 1500,
+     "d": {
+      "pR": {
+       "cx": 660,
+       "o": 0
+      },
+      "lR": {
+       "x": 660,
+       "o": 0
+      },
+      "m1": {
+       "cx": 360,
+       "renk": "navy",
+       "dolgu": "navy"
+      },
+      "l1": {
+       "x": 360,
+       "renk": "ink"
+      },
+      "m2": {
+       "o": 1
+      },
+      "l2": {
+       "o": 1
+      },
+      "zoom": {
+       "s": "büyütme ×2"
+      },
+      "f": {
+       "s": "(1/3 + 5/12) ÷ 2 = 3/8"
+      }
+     }
+    },
+    {
+     "yazi": "Bir kez daha büyüt: aynı manzara, ortada <b>17/48</b>. Ne kadar büyütürsen büyüt, iki kesrin arasından yeni bir kesir çıkar.",
+     "ms": 1500,
+     "d": {
+      "m1": {
+       "cx": 660,
+       "o": 0
+      },
+      "l1": {
+       "x": 660,
+       "o": 0
+      },
+      "m2": {
+       "cx": 360,
+       "renk": "navy",
+       "dolgu": "navy"
+      },
+      "l2": {
+       "x": 360,
+       "renk": "ink"
+      },
+      "m3": {
+       "o": 1
+      },
+      "l3": {
+       "o": 1
+      },
+      "zoom": {
+       "s": "büyütme ×4"
+      },
+      "f": {
+       "s": "(1/3 + 3/8) ÷ 2 = 17/48"
+      }
+     }
+    },
+    {
+     "yazi": "Kural: a &lt; b iki rasyonelse ortalamaları da rasyoneldir ve <b>aralarındadır</b>. Bu hiç bitmez: iki rasyonel arasında <b>sonsuz rasyonel</b> var. Adı <b>yoğunluk</b>.",
+     "ms": 1200,
+     "d": {
+      "lL": {
+       "s": "a"
+      },
+      "l2": {
+       "s": "b"
+      },
+      "l3": {
+       "s": "ortalama"
+      },
+      "zoom": {
+       "s": ""
+      },
+      "bas": {
+       "s": "Yoğunluk"
+      },
+      "f": {
+       "s": "a < (a + b) ÷ 2 < b"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.5",
+   "yer": "Şimdiye kadar \"√2 irrasyoneldir\" dedik",
+   "baslik": "√2 = a/b varsayımı nerede çöker?",
+   "vb": [
+    420,
+    346
+   ],
+   "nesne": [
+    {
+     "id": "v",
+     "t": "kutu",
+     "x": 50,
+     "y": 12,
+     "w": 350,
+     "h": 44,
+     "rx": 10,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "vt",
+     "t": "yazi",
+     "x": 225,
+     "y": 40,
+     "s": "Varsayım: √2 = a/b (en sade)",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "vx",
+     "t": "cizgi",
+     "x1": 62,
+     "y1": 34,
+     "x2": 388,
+     "y2": 34,
+     "renk": "bad",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "b1o",
+     "t": "ok",
+     "x1": 180,
+     "y1": 56,
+     "x2": 180,
+     "y2": 73,
+     "renk": "ink2",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "b1",
+     "t": "kutu",
+     "x": 50,
+     "y": 74,
+     "w": 260,
+     "h": 36,
+     "rx": 8,
+     "renk": "line",
+     "dolgu": "paper",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "b1t",
+     "t": "yazi",
+     "x": 180,
+     "y": 98,
+     "s": "kare al: a² = 2b²",
+     "renk": "ink",
+     "fs": 15,
+     "o": 0
+    },
+    {
+     "id": "b2o",
+     "t": "ok",
+     "x1": 180,
+     "y1": 110,
+     "x2": 180,
+     "y2": 127,
+     "renk": "ink2",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "b2",
+     "t": "kutu",
+     "x": 50,
+     "y": 128,
+     "w": 260,
+     "h": 36,
+     "rx": 8,
+     "renk": "line",
+     "dolgu": "paper",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "b2t",
+     "t": "yazi",
+     "x": 180,
+     "y": 152,
+     "s": "a² çift ⇒ a çift: a = 2k",
+     "renk": "ink",
+     "fs": 15,
+     "o": 0
+    },
+    {
+     "id": "b3o",
+     "t": "ok",
+     "x1": 180,
+     "y1": 164,
+     "x2": 180,
+     "y2": 181,
+     "renk": "ink2",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "b3",
+     "t": "kutu",
+     "x": 50,
+     "y": 182,
+     "w": 260,
+     "h": 36,
+     "rx": 8,
+     "renk": "line",
+     "dolgu": "paper",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "b3t",
+     "t": "yazi",
+     "x": 180,
+     "y": 206,
+     "s": "4k² = 2b² ⇒ b² = 2k²",
+     "renk": "ink",
+     "fs": 15,
+     "o": 0
+    },
+    {
+     "id": "b4o",
+     "t": "ok",
+     "x1": 180,
+     "y1": 218,
+     "x2": 180,
+     "y2": 235,
+     "renk": "ink2",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "b4",
+     "t": "kutu",
+     "x": 50,
+     "y": 236,
+     "w": 260,
+     "h": 36,
+     "rx": 8,
+     "renk": "line",
+     "dolgu": "paper",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "b4t",
+     "t": "yazi",
+     "x": 180,
+     "y": 260,
+     "s": "b² çift ⇒ b çift",
+     "renk": "ink",
+     "fs": 15,
+     "o": 0
+    },
+    {
+     "id": "co",
+     "t": "ok",
+     "x1": 180,
+     "y1": 272,
+     "x2": 180,
+     "y2": 289,
+     "renk": "bad",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "c",
+     "t": "kutu",
+     "x": 50,
+     "y": 290,
+     "w": 260,
+     "h": 44,
+     "rx": 10,
+     "renk": "bad",
+     "dolgu": "warn2",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "ct",
+     "t": "yazi",
+     "x": 180,
+     "y": 318,
+     "s": "a, b çift: 2 ile sadeleşir!",
+     "renk": "bad",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "lp",
+     "t": "yol",
+     "d": "M50 312 H24 V34",
+     "renk": "bad",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "lo",
+     "t": "ok",
+     "x1": 24,
+     "y1": 34,
+     "x2": 48,
+     "y2": 34,
+     "renk": "bad",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "lt",
+     "t": "yazi",
+     "x": 14,
+     "y": 186,
+     "s": "çelişki",
+     "renk": "bad",
+     "fs": 15,
+     "kalin": true,
+     "rot": -90,
+     "o": 0
+    },
+    {
+     "id": "ta",
+     "t": "daire",
+     "cx": 362,
+     "cy": 146,
+     "r": 24,
+     "renk": "ink2",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "tal",
+     "t": "yazi",
+     "x": 362,
+     "y": 153,
+     "s": "a",
+     "renk": "ink",
+     "fs": 20,
+     "kalin": true
+    },
+    {
+     "id": "tag",
+     "t": "yazi",
+     "x": 362,
+     "y": 190,
+     "s": "tek mi?",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "tb",
+     "t": "daire",
+     "cx": 362,
+     "cy": 254,
+     "r": 24,
+     "renk": "ink2",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "tbl",
+     "t": "yazi",
+     "x": 362,
+     "y": 261,
+     "s": "b",
+     "renk": "ink",
+     "fs": 20,
+     "kalin": true
+    },
+    {
+     "id": "tbg",
+     "t": "yazi",
+     "x": 362,
+     "y": 298,
+     "s": "tek mi?",
+     "renk": "ink2",
+     "fs": 14
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Tersini varsay: √2 bir kesir olsun ve <b>a/b en sade hâlinde</b> yazılsın. O zaman a ile b'nin ortak böleni yok: <b>ikisi birden çift olamaz</b>."
+    },
+    {
+     "yazi": "İki tarafın karesini al: <b>a² = 2b²</b>. Sağ taraf 2 ile bir tam sayının çarpımı, yani a² çift.",
+     "ms": 1000,
+     "d": {
+      "b1o": {
+       "o": 1
+      },
+      "b1": {
+       "o": 1
+      },
+      "b1t": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Tek sayının karesi tektir. a² çift olduğuna göre <b>a da çift</b>: a = 2k yazılabilir.",
+     "ms": 1100,
+     "d": {
+      "b2o": {
+       "o": 1
+      },
+      "b2": {
+       "o": 1
+      },
+      "b2t": {
+       "o": 1
+      },
+      "ta": {
+       "renk": "gold",
+       "dolgu": "gold2",
+       "kal": 3
+      },
+      "tag": {
+       "s": "çift",
+       "renk": "gold",
+       "fs": 15
+      }
+     }
+    },
+    {
+     "yazi": "a = 2k'yi yerine koy: 4k² = 2b², yani <b>b² = 2k²</b>. Aynı gerekçeyle <b>b de çift</b>.",
+     "ms": 1300,
+     "d": {
+      "b3o": {
+       "o": 1
+      },
+      "b3": {
+       "o": 1
+      },
+      "b3t": {
+       "o": 1
+      },
+      "b4o": {
+       "o": 1
+      },
+      "b4": {
+       "o": 1
+      },
+      "b4t": {
+       "o": 1
+      },
+      "tb": {
+       "renk": "gold",
+       "dolgu": "gold2",
+       "kal": 3
+      },
+      "tbg": {
+       "s": "çift",
+       "renk": "gold",
+       "fs": 15
+      }
+     }
+    },
+    {
+     "yazi": "a da b de çift, oysa kesir en sade hâldeydi. <b>Çelişki</b>: varsayım yanlış. Hiçbir kesir √2'ye eşit olamaz, √2 <b>irrasyoneldir</b>.",
+     "ms": 1400,
+     "d": {
+      "co": {
+       "o": 1
+      },
+      "c": {
+       "o": 1
+      },
+      "ct": {
+       "o": 1
+      },
+      "lp": {
+       "o": 1
+      },
+      "lo": {
+       "o": 1
+      },
+      "lt": {
+       "o": 1
+      },
+      "vx": {
+       "o": 1
+      },
+      "v": {
+       "renk": "bad"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.5",
+   "yer": "Varsayım: √2 rasyonel olsun",
+   "baslik": "Deneyerek √2 kesri bulunur mu?",
+   "vb": [
+    420,
+    266
+   ],
+   "nesne": [
+    {
+     "id": "fr",
+     "t": "yazi",
+     "x": 210,
+     "y": 30,
+     "s": "a/b = 3/2",
+     "renk": "navy",
+     "fs": 18,
+     "kalin": true
+    },
+    {
+     "id": "fu",
+     "t": "yol",
+     "d": "M210 116 L194 148 L226 148 Z",
+     "renk": "ink2",
+     "dolgu": "line",
+     "kal": 2
+    },
+    {
+     "id": "beam",
+     "t": "cizgi",
+     "x1": 90,
+     "y1": 120,
+     "x2": 330,
+     "y2": 104,
+     "renk": "ink",
+     "kal": 4
+    },
+    {
+     "id": "sL",
+     "t": "cizgi",
+     "x1": 90,
+     "y1": 120,
+     "x2": 90,
+     "y2": 154,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "sR",
+     "t": "cizgi",
+     "x1": 330,
+     "y1": 104,
+     "x2": 330,
+     "y2": 138,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "pL",
+     "t": "kutu",
+     "x": 32,
+     "y": 154,
+     "w": 116,
+     "h": 40,
+     "rx": 8,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "pR",
+     "t": "kutu",
+     "x": 272,
+     "y": 138,
+     "w": 116,
+     "h": 40,
+     "rx": 8,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 2
+    },
+    {
+     "id": "vL",
+     "t": "yazi",
+     "x": 90,
+     "y": 181,
+     "s": "a² = 9",
+     "renk": "ink",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "vR",
+     "t": "yazi",
+     "x": 330,
+     "y": 165,
+     "s": "2b² = 8",
+     "renk": "ink",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "tL",
+     "t": "yazi",
+     "x": 90,
+     "y": 220,
+     "s": "a tek ⇒ a² tek",
+     "renk": "bad",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "tR",
+     "t": "yazi",
+     "x": 330,
+     "y": 220,
+     "s": "2b² hep çift",
+     "renk": "bad",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "dc",
+     "t": "yazi",
+     "x": 210,
+     "y": 248,
+     "s": "3/2 = 1,5    √2 = 1,41421…",
+     "renk": "ink2",
+     "fs": 15
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "√2 = a/b olsaydı <b>a² = 2b²</b> olurdu: terazi dengede kalırdı. 3/2'yi dene: 9 ile 8, denge yok."
+    },
+    {
+     "yazi": "7/5 = 1,4 daha yakın: 49 ile 50. Terazi bu kez <b>öbür yana</b> eğildi.",
+     "ms": 1200,
+     "d": {
+      "beam": {
+       "y1": 106,
+       "y2": 118
+      },
+      "sL": {
+       "y1": 106,
+       "y2": 140
+      },
+      "sR": {
+       "y1": 118,
+       "y2": 152
+      },
+      "pL": {
+       "y": 140
+      },
+      "pR": {
+       "y": 152
+      },
+      "vL": {
+       "s": "a² = 49",
+       "y": 167
+      },
+      "vR": {
+       "s": "2b² = 50",
+       "y": 179
+      },
+      "fr": {
+       "s": "a/b = 7/5"
+      },
+      "dc": {
+       "s": "7/5 = 1,4    √2 = 1,41421…"
+      }
+     }
+    },
+    {
+     "yazi": "17/12 iyice yaklaştı: 289 ile 288. Ama fark <b>yine 1</b>.",
+     "ms": 1200,
+     "d": {
+      "beam": {
+       "y1": 116,
+       "y2": 108
+      },
+      "sL": {
+       "y1": 116,
+       "y2": 150
+      },
+      "sR": {
+       "y1": 108,
+       "y2": 142
+      },
+      "pL": {
+       "y": 150
+      },
+      "pR": {
+       "y": 142
+      },
+      "vL": {
+       "s": "a² = 289",
+       "y": 177
+      },
+      "vR": {
+       "s": "2b² = 288",
+       "y": 169
+      },
+      "fr": {
+       "s": "a/b = 17/12"
+      },
+      "dc": {
+       "s": "17/12 = 1,41666…    √2 = 1,41421…"
+      }
+     }
+    },
+    {
+     "yazi": "41/29: 1681 ile 1682. Yaklaşmak eşit olmak değil; terazi <b>hiç dengeye gelmiyor</b>.",
+     "ms": 1200,
+     "d": {
+      "beam": {
+       "y1": 109.5,
+       "y2": 114.5
+      },
+      "sL": {
+       "y1": 109.5,
+       "y2": 143.5
+      },
+      "sR": {
+       "y1": 114.5,
+       "y2": 148.5
+      },
+      "pL": {
+       "y": 143.5
+      },
+      "pR": {
+       "y": 148.5
+      },
+      "vL": {
+       "s": "a² = 1681",
+       "y": 170.5
+      },
+      "vR": {
+       "s": "2b² = 1682",
+       "y": 175.5
+      },
+      "fr": {
+       "s": "a/b = 41/29"
+      },
+      "dc": {
+       "s": "41/29 = 1,41379…    √2 = 1,41421…"
+      }
+     }
+    },
+    {
+     "yazi": "Bu denemelerde a hep tek: a² tek, 2b² çift, <b>asla eşit olamaz</b>. a çiftse ispat b'yi de çift yapıp çelişki bulur. Deneme sonsuz sürer; ispat <b>bütün kesirleri</b> bir anda eler.",
+     "ms": 1000,
+     "d": {
+      "tL": {
+       "o": 1
+      },
+      "tR": {
+       "o": 1
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.6",
+   "yer": "Örüntü ≠ devir",
+   "baslik": "Hangi kutuya: ℚ mü, ℚ′ mü?",
+   "vb": [
+    420,
+    296
+   ],
+   "nesne": [
+    {
+     "id": "bq",
+     "t": "kutu",
+     "x": 15,
+     "y": 150,
+     "w": 190,
+     "h": 135,
+     "rx": 14,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "bqt",
+     "t": "yazi",
+     "x": 110,
+     "y": 178,
+     "s": "ℚ: rasyonel",
+     "renk": "navy",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "bi",
+     "t": "kutu",
+     "x": 215,
+     "y": 150,
+     "w": 190,
+     "h": 135,
+     "rx": 14,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 2
+    },
+    {
+     "id": "bit",
+     "t": "yazi",
+     "x": 310,
+     "y": 178,
+     "s": "ℚ′: irrasyonel",
+     "renk": "gold",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "h",
+     "t": "yazi",
+     "x": 210,
+     "y": 124,
+     "s": "",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "k1",
+     "t": "yazi",
+     "x": 60,
+     "y": 40,
+     "s": "√49",
+     "renk": "ink",
+     "fs": 19,
+     "kalin": true
+    },
+    {
+     "id": "k2",
+     "t": "yazi",
+     "x": 150,
+     "y": 40,
+     "s": "√0,25",
+     "renk": "ink",
+     "fs": 19,
+     "kalin": true
+    },
+    {
+     "id": "k3",
+     "t": "yazi",
+     "x": 250,
+     "y": 40,
+     "s": "∛8",
+     "renk": "ink",
+     "fs": 19,
+     "kalin": true
+    },
+    {
+     "id": "k4",
+     "t": "yazi",
+     "x": 350,
+     "y": 40,
+     "s": "√10",
+     "renk": "ink",
+     "fs": 19,
+     "kalin": true
+    },
+    {
+     "id": "k5",
+     "t": "yazi",
+     "x": 60,
+     "y": 84,
+     "s": "22/7",
+     "renk": "ink",
+     "fs": 19,
+     "kalin": true
+    },
+    {
+     "id": "k6",
+     "t": "yazi",
+     "x": 140,
+     "y": 84,
+     "s": "π",
+     "renk": "ink",
+     "fs": 19,
+     "kalin": true
+    },
+    {
+     "id": "k7",
+     "t": "yazi",
+     "x": 290,
+     "y": 84,
+     "s": "0,1010010001…",
+     "renk": "ink",
+     "fs": 19,
+     "kalin": true
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Her sayıyı <b>değerine</b> bakarak kutusuna koy. Kök işareti, kesir çizgisi ya da uzun bir ondalık seni yanıltmasın."
+    },
+    {
+     "yazi": "√49 kök işaretli ama <b>7</b>'ye eşit: rasyonel.",
+     "ms": 1200,
+     "d": {
+      "k1": {
+       "dx": 5,
+       "dy": 178,
+       "fs": 16,
+       "renk": "navy"
+      },
+      "h": {
+       "s": "7 · 7 = 49 ⇒ √49 = 7"
+      }
+     }
+    },
+    {
+     "yazi": "√0,25 = 0,5 = 1/2: yine <b>ℚ</b>. Kök altındaki 0,25, bir kesrin karesi.",
+     "ms": 1200,
+     "d": {
+      "k2": {
+       "dx": 5,
+       "dy": 178,
+       "fs": 16,
+       "renk": "navy"
+      },
+      "h": {
+       "s": "0,5 · 0,5 = 0,25 ⇒ √0,25 = 0,5"
+      }
+     }
+    },
+    {
+     "yazi": "∛8 = 2. Kök altındaki sayı <b>uygun bir kuvvetse</b> kök rasyonel çıkar.",
+     "ms": 1200,
+     "d": {
+      "k3": {
+       "dx": -185,
+       "dy": 216,
+       "fs": 16,
+       "renk": "navy"
+      },
+      "h": {
+       "s": "2 · 2 · 2 = 8 ⇒ ∛8 = 2"
+      }
+     }
+    },
+    {
+     "yazi": "10 tam kare değil: √10, 3 ile 4 arasında kalır ve 3.5'teki ispat kalıbı onda da işler. √10 <b>irrasyonel</b>.",
+     "ms": 1200,
+     "d": {
+      "k4": {
+       "dx": -85,
+       "dy": 178,
+       "fs": 16,
+       "renk": "gold"
+      },
+      "h": {
+       "s": "3² = 9 < 10 < 16 = 4²"
+      }
+     }
+    },
+    {
+     "yazi": "22/7 bir kesir, açılımı devirli. π'ye <b>yakın</b> ama π değil: yeri ℚ.",
+     "ms": 1200,
+     "d": {
+      "k5": {
+       "dx": 95,
+       "dy": 172,
+       "fs": 16,
+       "renk": "navy"
+      },
+      "h": {
+       "s": "22/7 = 3,(142857)"
+      }
+     }
+    },
+    {
+     "yazi": "π'nin açılımı hiç devretmez: <b>ℚ′</b>. π ≈ 22/7 ve π ≈ 3,14 yakınlık bildirir, eşitlik değil.",
+     "ms": 1200,
+     "d": {
+      "k6": {
+       "dx": 215,
+       "dy": 134,
+       "fs": 16,
+       "renk": "gold"
+      },
+      "h": {
+       "s": "π = 3,14159265…"
+      }
+     }
+    },
+    {
+     "yazi": "0,1010010001… bir <b>kurala</b> göre yazılıyor ama blok her seferinde uzuyor, hiçbiri aynen tekrar etmiyor. Devirsiz, yani <b>ℚ′</b>.",
+     "ms": 1200,
+     "d": {
+      "k7": {
+       "dx": 20,
+       "dy": 178,
+       "fs": 16,
+       "renk": "gold"
+      },
+      "h": {
+       "s": "10, 100, 1000, … blok uzuyor"
+      }
+     }
+    }
+   ]
+  }
  ]
 }

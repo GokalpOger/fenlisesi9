@@ -133,5 +133,2149 @@
   "fen lisesi",
   "açık uçlu",
   "açık uçlu"
+ ],
+ "gorsel": [
+  {
+   "bolum": "3.3",
+   "yer": "Isıya dayanıklı enzimler",
+   "baslik": "PCR neden sıcak kaynak enzimi ister?",
+   "vb": [
+    420,
+    300
+   ],
+   "nesne": [
+    {
+     "id": "tt",
+     "t": "kutu",
+     "x": 30,
+     "y": 40,
+     "w": 24,
+     "h": 196,
+     "rx": 12,
+     "renk": "line",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "tf",
+     "t": "kutu",
+     "x": 36,
+     "y": 215.4,
+     "w": 12,
+     "h": 20.599999999999994,
+     "rx": 6,
+     "renk": "bad",
+     "dolgu": "bad",
+     "kal": 1
+    },
+    {
+     "id": "tb",
+     "t": "daire",
+     "cx": 42,
+     "cy": 244,
+     "r": 17,
+     "renk": "bad",
+     "dolgu": "bad",
+     "kal": 1
+    },
+    {
+     "id": "tT",
+     "t": "yazi",
+     "x": 42,
+     "y": 286,
+     "s": "25 °C",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "cyc",
+     "t": "yazi",
+     "x": 42,
+     "y": 26,
+     "s": "",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "dl",
+     "t": "yazi",
+     "x": 255,
+     "y": 28,
+     "s": "DNA (iki iplik)",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "s1",
+     "t": "cizgi",
+     "x1": 110,
+     "y1": 58,
+     "x2": 400,
+     "y2": 58,
+     "renk": "navy",
+     "kal": 5
+    },
+    {
+     "id": "s2",
+     "t": "cizgi",
+     "x1": 110,
+     "y1": 80,
+     "x2": 400,
+     "y2": 80,
+     "renk": "navy",
+     "kal": 5,
+     "bilgi": "Kalıp DNA: iki iplik bazlarla eşleşmiş durur. Isı bu eşleşmeyi koparır ve iplikler ayrılır."
+    },
+    {
+     "id": "r0",
+     "t": "cizgi",
+     "x1": 128,
+     "y1": 61,
+     "x2": 128,
+     "y2": 77,
+     "renk": "line",
+     "kal": 3
+    },
+    {
+     "id": "r1",
+     "t": "cizgi",
+     "x1": 165,
+     "y1": 61,
+     "x2": 165,
+     "y2": 77,
+     "renk": "line",
+     "kal": 3
+    },
+    {
+     "id": "r2",
+     "t": "cizgi",
+     "x1": 202,
+     "y1": 61,
+     "x2": 202,
+     "y2": 77,
+     "renk": "line",
+     "kal": 3
+    },
+    {
+     "id": "r3",
+     "t": "cizgi",
+     "x1": 239,
+     "y1": 61,
+     "x2": 239,
+     "y2": 77,
+     "renk": "line",
+     "kal": 3
+    },
+    {
+     "id": "r4",
+     "t": "cizgi",
+     "x1": 276,
+     "y1": 61,
+     "x2": 276,
+     "y2": 77,
+     "renk": "line",
+     "kal": 3
+    },
+    {
+     "id": "r5",
+     "t": "cizgi",
+     "x1": 313,
+     "y1": 61,
+     "x2": 313,
+     "y2": 77,
+     "renk": "line",
+     "kal": 3
+    },
+    {
+     "id": "r6",
+     "t": "cizgi",
+     "x1": 350,
+     "y1": 61,
+     "x2": 350,
+     "y2": 77,
+     "renk": "line",
+     "kal": 3
+    },
+    {
+     "id": "r7",
+     "t": "cizgi",
+     "x1": 387,
+     "y1": 61,
+     "x2": 387,
+     "y2": 77,
+     "renk": "line",
+     "kal": 3
+    },
+    {
+     "id": "n1",
+     "t": "cizgi",
+     "x1": 110,
+     "y1": 58,
+     "x2": 110,
+     "y2": 58,
+     "renk": "ok",
+     "kal": 5,
+     "o": 0
+    },
+    {
+     "id": "n2",
+     "t": "cizgi",
+     "x1": 110,
+     "y1": 82,
+     "x2": 110,
+     "y2": 82,
+     "renk": "ok",
+     "kal": 5,
+     "o": 0
+    },
+    {
+     "id": "e1",
+     "t": "yol",
+     "d": "M139 160 C139 130 163 126 175 142 C187 126 211 130 211 160 C211 190 181 194 175 190 C169 194 139 190 139 160",
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 3,
+     "bilgi": "Enzim bir proteindir; işini katlanmış üç boyutlu şekli sayesinde yapar. Şekil bozulursa iş de biter."
+    },
+    {
+     "id": "e2",
+     "t": "yol",
+     "d": "M289 160 C289 130 313 126 325 142 C337 126 361 130 361 160 C361 190 331 194 325 190 C319 194 289 190 289 160",
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 3,
+     "bilgi": "Pfu: deniz tabanındaki sıcak bacalarda yaşayan Pyrococcus furiosus arkesinin DNA polimerazı."
+    },
+    {
+     "id": "e1l",
+     "t": "yazi",
+     "x": 175,
+     "y": 222,
+     "s": "sıradan enzim",
+     "renk": "ink",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "e1s",
+     "t": "yazi",
+     "x": 175,
+     "y": 242,
+     "s": "(ökaryot)",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "e2l",
+     "t": "yazi",
+     "x": 325,
+     "y": 222,
+     "s": "Pfu enzimi",
+     "renk": "ink",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "e2s",
+     "t": "yazi",
+     "x": 325,
+     "y": 242,
+     "s": "(arke, sıcak kaynak)",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "cp",
+     "t": "yazi",
+     "x": 255,
+     "y": 284,
+     "s": "DNA sayısı: 1",
+     "renk": "navy",
+     "fs": 15,
+     "kalin": true
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "PCR karışımında kopyalanacak DNA ve onu kopyalayacak enzim var. İki aday: <b>sıradan bir enzim</b> ve sıcak kaynak arkesinden <b>Pfu</b>. İkisi de katlanmış, çalışır hâlde."
+    },
+    {
+     "yazi": "Karışım <b>95 °C</b>'ye ısıtılır: DNA'nın iki ipliği ayrılır. Sıradan enzimin katlanmış yapısı <b>bozulur</b>; şekli giden enzim çalışmaz. Pfu sağlam kalır.",
+     "ms": 1300,
+     "d": {
+      "tf": {
+       "y": 66.6,
+       "h": 169.4
+      },
+      "tT": {
+       "s": "95 °C",
+       "renk": "bad"
+      },
+      "cyc": {
+       "s": "1. döngü"
+      },
+      "s1": {
+       "y1": 44,
+       "y2": 44
+      },
+      "s2": {
+       "y1": 94,
+       "y2": 94
+      },
+      "e1": {
+       "d": "M113 166 C121 138 135 186 145 160 C155 136 169 186 179 160 C189 136 203 186 213 160 C221 140 231 182 237 162",
+       "renk": "bad",
+       "dolgu": "yok"
+      },
+      "e1s": {
+       "s": "bozuldu ✗",
+       "renk": "bad"
+      },
+      "e2s": {
+       "s": "sağlam ✓",
+       "renk": "ok"
+      },
+      "r0": {
+       "o": 0
+      },
+      "r1": {
+       "o": 0
+      },
+      "r2": {
+       "o": 0
+      },
+      "r3": {
+       "o": 0
+      },
+      "r4": {
+       "o": 0
+      },
+      "r5": {
+       "o": 0
+      },
+      "r6": {
+       "o": 0
+      },
+      "r7": {
+       "o": 0
+      }
+     }
+    },
+    {
+     "yazi": "Karışım soğutulur. Bozulan enzim düzelmez. <b>Pfu</b> her ipliğin karşısına <b>yeni iplik</b> kurar: bir DNA iki oldu.",
+     "ms": 1500,
+     "d": {
+      "tf": {
+       "y": 115.5,
+       "h": 120.5
+      },
+      "tT": {
+       "s": "72 °C",
+       "renk": "warn"
+      },
+      "n1": {
+       "x2": 400,
+       "o": 1
+      },
+      "n2": {
+       "x2": 400,
+       "o": 1
+      },
+      "cp": {
+       "s": "DNA sayısı: 2"
+      }
+     }
+    },
+    {
+     "yazi": "Döngü yaklaşık 30 kez yinelenir; her seferinde yeniden 95 °C ve DNA <b>ikiye katlanır</b>: bir kopyadan yaklaşık bir milyar kopya. Bunu yalnız <b>ısıya dayanıklı</b> enzim (Pfu, Taq) başarır.",
+     "ms": 1300,
+     "d": {
+      "tf": {
+       "y": 115.5,
+       "h": 120.5
+      },
+      "tT": {
+       "s": "72 °C",
+       "renk": "warn"
+      },
+      "cyc": {
+       "s": "30. döngü"
+      },
+      "cp": {
+       "s": "DNA sayısı: ≈ 1 milyar",
+       "renk": "ok"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.3",
+   "yer": "Ökaryotun doğuşu",
+   "baslik": "İlk ökaryot hücre nasıl doğmuş olabilir?",
+   "vb": [
+    420,
+    300
+   ],
+   "nesne": [
+    {
+     "id": "host",
+     "t": "elips",
+     "cx": 175,
+     "cy": 150,
+     "rx": 125,
+     "ry": 95,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 3,
+     "bilgi": "Konağın genleri ve proteinleri (histonlar, RNA polimeraz) arkelerinkine benzer; 3.1 tablosu bu benzerliği gösterir."
+    },
+    {
+     "id": "hl",
+     "t": "yazi",
+     "x": 175,
+     "y": 36,
+     "s": "arke benzeri konak",
+     "renk": "navy",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "hdna",
+     "t": "yol",
+     "d": "M78 150 Q88 132 98 150 Q108 168 118 150 Q128 132 138 150",
+     "renk": "navy",
+     "dolgu": "yok",
+     "kal": 2.5
+    },
+    {
+     "id": "hdl",
+     "t": "yazi",
+     "x": 108,
+     "y": 186,
+     "s": "DNA",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "bac",
+     "t": "elips",
+     "cx": 360,
+     "cy": 150,
+     "rx": 26,
+     "ry": 14,
+     "renk": "ok",
+     "dolgu": "paper",
+     "kal": 3
+    },
+    {
+     "id": "bl",
+     "t": "yazi",
+     "x": 360,
+     "y": 190,
+     "s": "bakteri",
+     "renk": "ok",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "ves",
+     "t": "elips",
+     "cx": 232,
+     "cy": 150,
+     "rx": 36,
+     "ry": 23,
+     "renk": "navy",
+     "dolgu": "yok",
+     "kal": 2,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "m1",
+     "t": "elips",
+     "cx": 232,
+     "cy": 150,
+     "rx": 30,
+     "ry": 15,
+     "renk": "warn",
+     "dolgu": "warn2",
+     "kal": 2.5,
+     "o": 0,
+     "bilgi": "Kanıt: mitokondrinin kendi DNA'sı vardır ve bakteri gibi ikiye bölünerek çoğalır."
+    },
+    {
+     "id": "c1",
+     "t": "yol",
+     "d": "M212 150 Q217 141 222 150 Q227 159 232 150 Q237 141 242 150 Q247 159 252 150",
+     "renk": "warn",
+     "dolgu": "yok",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "m2",
+     "t": "elips",
+     "cx": 175,
+     "cy": 95,
+     "rx": 22,
+     "ry": 11,
+     "renk": "warn",
+     "dolgu": "warn2",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "c2",
+     "t": "yol",
+     "d": "M161 95 Q164 86 168 95 Q171 104 175 95 Q178 86 182 95 Q185 104 189 95",
+     "renk": "warn",
+     "dolgu": "yok",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "m3",
+     "t": "elips",
+     "cx": 160,
+     "cy": 205,
+     "rx": 22,
+     "ry": 11,
+     "renk": "warn",
+     "dolgu": "warn2",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "c3",
+     "t": "yol",
+     "d": "M146 205 Q149 196 153 205 Q156 214 160 205 Q163 196 167 205 Q170 214 174 205",
+     "renk": "warn",
+     "dolgu": "yok",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "su1",
+     "t": "yazi",
+     "x": 100,
+     "y": 280,
+     "s": "hücre: arke soyundan",
+     "renk": "navy",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "su2",
+     "t": "yazi",
+     "x": 318,
+     "y": 280,
+     "s": "mitokondri: bakteriden",
+     "renk": "warn",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Hipotezin başlangıcı: <b>arke benzeri</b> büyük bir konak hücre ve küçük bir <b>bakteri</b>."
+    },
+    {
+     "yazi": "Konak bakteriyi içine alır, ama <b>sindirmez</b>. Bakteri hücrenin içinde yaşamayı ve çoğalmayı sürdürür.",
+     "ms": 1400,
+     "d": {
+      "bac": {
+       "cx": 232
+      },
+      "bl": {
+       "x": 232,
+       "s": "sindirilmedi",
+       "y": 118
+      },
+      "ves": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Kuşaklar boyunca ikisi birbirine bağımlı hâle gelir: bakteri konağa <b>enerji</b> sağlar, konak onu korur. Bakteri <b>mitokondriye</b> dönüşür.",
+     "ms": 1300,
+     "d": {
+      "bac": {
+       "o": 0
+      },
+      "ves": {
+       "o": 0
+      },
+      "m1": {
+       "o": 1
+      },
+      "c1": {
+       "o": 1
+      },
+      "m2": {
+       "o": 1
+      },
+      "c2": {
+       "o": 1
+      },
+      "m3": {
+       "o": 1
+      },
+      "c3": {
+       "o": 1
+      },
+      "bl": {
+       "s": "mitokondri",
+       "renk": "warn",
+       "x": 232,
+       "y": 188
+      },
+      "hl": {
+       "s": "ilk ökaryot hücre"
+      }
+     }
+    },
+    {
+     "yazi": "Bu fikre <b>endosimbiyoz</b> denir. Konak arke benzeri olduğu için arkeler ökaryotların <b>yakın akrabasıdır</b>; mitokondri ise bir bakterinin torunudur.",
+     "ms": 900,
+     "d": {
+      "su1": {
+       "o": 1
+      },
+      "su2": {
+       "o": 1
+      },
+      "bl": {
+       "o": 0
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.7",
+   "yer": "Etken:",
+   "baslik": "Sıtma etkeni hangi yolculuğu yapar?",
+   "vb": [
+    420,
+    320
+   ],
+   "nesne": [
+    {
+     "id": "ph",
+     "t": "kutu",
+     "x": 10,
+     "y": 34,
+     "w": 214,
+     "h": 276,
+     "rx": 10,
+     "renk": "line",
+     "dolgu": "paper",
+     "kal": 1.5
+    },
+    {
+     "id": "pm",
+     "t": "kutu",
+     "x": 236,
+     "y": 34,
+     "w": 174,
+     "h": 276,
+     "rx": 10,
+     "renk": "line",
+     "dolgu": "paper",
+     "kal": 1.5
+    },
+    {
+     "id": "phl",
+     "t": "yazi",
+     "x": 117,
+     "y": 24,
+     "s": "insan",
+     "renk": "navy",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "pml",
+     "t": "yazi",
+     "x": 323,
+     "y": 24,
+     "s": "dişi Anopheles",
+     "renk": "navy",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "liv",
+     "t": "yol",
+     "d": "M52 100 Q60 66 122 68 Q182 70 182 94 Q176 124 124 132 Q70 138 52 100 Z",
+     "renk": "warn",
+     "dolgu": "warn2",
+     "kal": 2.5,
+     "bilgi": "Karaciğer evresi belirtisizdir; kuluçka genellikle 1-4 hafta sürer."
+    },
+    {
+     "id": "livl",
+     "t": "yazi",
+     "x": 117,
+     "y": 56,
+     "s": "karaciğer",
+     "renk": "warn",
+     "fs": 13,
+     "kalin": true
+    },
+    {
+     "id": "rb0",
+     "t": "daire",
+     "cx": 48,
+     "cy": 212,
+     "r": 17,
+     "renk": "bad",
+     "dolgu": "paper",
+     "kal": 3
+    },
+    {
+     "id": "rb1",
+     "t": "daire",
+     "cx": 94,
+     "cy": 212,
+     "r": 17,
+     "renk": "bad",
+     "dolgu": "paper",
+     "kal": 3
+    },
+    {
+     "id": "rb2",
+     "t": "daire",
+     "cx": 140,
+     "cy": 212,
+     "r": 17,
+     "renk": "bad",
+     "dolgu": "paper",
+     "kal": 3
+    },
+    {
+     "id": "rb3",
+     "t": "daire",
+     "cx": 186,
+     "cy": 212,
+     "r": 17,
+     "renk": "bad",
+     "dolgu": "paper",
+     "kal": 3
+    },
+    {
+     "id": "rbl",
+     "t": "yazi",
+     "x": 117,
+     "y": 252,
+     "s": "alyuvarlar",
+     "renk": "bad",
+     "fs": 13,
+     "kalin": true
+    },
+    {
+     "id": "fev",
+     "t": "yazi",
+     "x": 117,
+     "y": 276,
+     "s": "titreme, yüksek ateş",
+     "renk": "bad",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "mw",
+     "t": "elips",
+     "cx": 334,
+     "cy": 106,
+     "rx": 40,
+     "ry": 10,
+     "rot": -22,
+     "renk": "ink2",
+     "dolgu": "sky",
+     "kal": 1.5,
+     "o": 0.85
+    },
+    {
+     "id": "lg1",
+     "t": "cizgi",
+     "x1": 290,
+     "y1": 160,
+     "x2": 262,
+     "y2": 208,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "lg3",
+     "t": "cizgi",
+     "x1": 306,
+     "y1": 160,
+     "x2": 336,
+     "y2": 208,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "mab",
+     "t": "elips",
+     "cx": 352,
+     "cy": 132,
+     "rx": 50,
+     "ry": 18,
+     "rot": -12,
+     "renk": "ink2",
+     "dolgu": "bg",
+     "kal": 2,
+     "bilgi": "Yalnız dişi sivrisinek kan emer; kanı yumurta gelişimi için kullanır. Hastalığın etkeni değil, aracısıdır (vektör)."
+    },
+    {
+     "id": "mth",
+     "t": "daire",
+     "cx": 298,
+     "cy": 146,
+     "r": 17,
+     "renk": "ink2",
+     "dolgu": "bg",
+     "kal": 2
+    },
+    {
+     "id": "mhd",
+     "t": "daire",
+     "cx": 272,
+     "cy": 158,
+     "r": 10,
+     "renk": "ink2",
+     "dolgu": "bg",
+     "kal": 2
+    },
+    {
+     "id": "mpr",
+     "t": "cizgi",
+     "x1": 265,
+     "y1": 165,
+     "x2": 244,
+     "y2": 192,
+     "renk": "ink2",
+     "kal": 2.5
+    },
+    {
+     "id": "gut",
+     "t": "elips",
+     "cx": 358,
+     "cy": 130,
+     "rx": 22,
+     "ry": 10,
+     "rot": -12,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 2
+    },
+    {
+     "id": "sal",
+     "t": "daire",
+     "cx": 299,
+     "cy": 144,
+     "r": 10,
+     "renk": "ok",
+     "dolgu": "paper",
+     "kal": 2.5
+    },
+    {
+     "id": "sld",
+     "t": "cizgi",
+     "x1": 299,
+     "y1": 156,
+     "x2": 299,
+     "y2": 228,
+     "renk": "ok",
+     "kal": 1.5
+    },
+    {
+     "id": "gutl",
+     "t": "yazi",
+     "x": 378,
+     "y": 172,
+     "s": "mide",
+     "renk": "gold",
+     "fs": 13,
+     "kalin": true
+    },
+    {
+     "id": "sall",
+     "t": "yazi",
+     "x": 299,
+     "y": 246,
+     "s": "tükürük bezi",
+     "renk": "ok",
+     "fs": 13,
+     "kalin": true
+    },
+    {
+     "id": "a1",
+     "t": "ok",
+     "x1": 246,
+     "y1": 190,
+     "x2": 186,
+     "y2": 120,
+     "renk": "gold",
+     "kal": 2.5,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "a2",
+     "t": "ok",
+     "x1": 117,
+     "y1": 138,
+     "x2": 117,
+     "y2": 186,
+     "renk": "gold",
+     "kal": 2.5,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "a3",
+     "t": "ok",
+     "x1": 206,
+     "y1": 200,
+     "x2": 330,
+     "y2": 146,
+     "renk": "gold",
+     "kal": 2.5,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "sz0",
+     "t": "elips",
+     "cx": 294,
+     "cy": 141,
+     "rx": 6,
+     "ry": 2.5,
+     "rot": -30,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 1,
+     "bilgi": "Sporozoit: tükürükle kana geçen, karaciğeri hedefleyen ince parazit hücresi."
+    },
+    {
+     "id": "sz1",
+     "t": "elips",
+     "cx": 300,
+     "cy": 148,
+     "rx": 6,
+     "ry": 2.5,
+     "rot": -30,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 1
+    },
+    {
+     "id": "sz2",
+     "t": "elips",
+     "cx": 305,
+     "cy": 140,
+     "rx": 6,
+     "ry": 2.5,
+     "rot": -30,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 1
+    },
+    {
+     "id": "mz0",
+     "t": "daire",
+     "cx": 78,
+     "cy": 92,
+     "r": 4,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "mz1",
+     "t": "daire",
+     "cx": 98,
+     "cy": 84,
+     "r": 4,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "mz2",
+     "t": "daire",
+     "cx": 118,
+     "cy": 90,
+     "r": 4,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "mz3",
+     "t": "daire",
+     "cx": 140,
+     "cy": 84,
+     "r": 4,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "mz4",
+     "t": "daire",
+     "cx": 160,
+     "cy": 92,
+     "r": 4,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "mz5",
+     "t": "daire",
+     "cx": 88,
+     "cy": 110,
+     "r": 4,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "mz6",
+     "t": "daire",
+     "cx": 112,
+     "cy": 112,
+     "r": 4,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "mz7",
+     "t": "daire",
+     "cx": 136,
+     "cy": 108,
+     "r": 4,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "cy",
+     "t": "daire",
+     "cx": 372,
+     "cy": 138,
+     "r": 7,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "sy0",
+     "t": "elips",
+     "cx": 294,
+     "cy": 141,
+     "rx": 6,
+     "ry": 2.5,
+     "rot": -30,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "sy1",
+     "t": "elips",
+     "cx": 300,
+     "cy": 148,
+     "rx": 6,
+     "ry": 2.5,
+     "rot": -30,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "sy2",
+     "t": "elips",
+     "cx": 305,
+     "cy": 140,
+     "rx": 6,
+     "ry": 2.5,
+     "rot": -30,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "hs",
+     "t": "yazi",
+     "x": 117,
+     "y": 290,
+     "s": "eşeysiz çoğalma",
+     "renk": "navy",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "ms",
+     "t": "yazi",
+     "x": 323,
+     "y": 290,
+     "s": "eşeyli üreme",
+     "renk": "navy",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    }
+   ],
+   "katla": [
+    "Etken:"
+   ],
+   "adim": [
+    {
+     "yazi": "Etken: sporlu protist <b>Plasmodium</b> (insanda en sık P. falciparum, P. vivax). Taşıyıcı (vektör): dişi <b>Anopheles</b>; yalnız dişiler yumurta için kan emer. Sivrisinek etken değil, aracıdır. Döngü <b>iki konakta</b> tamamlanır."
+    },
+    {
+     "yazi": "<b>Isırık:</b> enfekte sivrisinek kan emerken tükürüğüyle <b>sporozoitleri</b> kana bırakır. Sporozoitler karaciğere gider.",
+     "ms": 1500,
+     "d": {
+      "sz0": {
+       "cx": 96,
+       "cy": 96
+      },
+      "sz1": {
+       "cx": 122,
+       "cy": 104
+      },
+      "sz2": {
+       "cx": 148,
+       "cy": 92
+      },
+      "a1": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Karaciğerde <b>eşeysiz</b> çok parçalı bölünme: binlerce <b>merozoit</b> oluşur. Bu evrede belirti yoktur.",
+     "ms": 1100,
+     "d": {
+      "sz0": {
+       "o": 0
+      },
+      "sz1": {
+       "o": 0
+      },
+      "sz2": {
+       "o": 0
+      },
+      "mz0": {
+       "o": 1
+      },
+      "mz1": {
+       "o": 1
+      },
+      "mz2": {
+       "o": 1
+      },
+      "mz3": {
+       "o": 1
+      },
+      "mz4": {
+       "o": 1
+      },
+      "mz5": {
+       "o": 1
+      },
+      "mz6": {
+       "o": 1
+      },
+      "mz7": {
+       "o": 1
+      },
+      "a1": {
+       "o": 0.35
+      }
+     }
+    },
+    {
+     "yazi": "Merozoitler <b>alyuvarlara</b> girer ve orada yeniden çoğalır.",
+     "ms": 1300,
+     "d": {
+      "mz0": {
+       "cx": 42,
+       "cy": 208
+      },
+      "mz1": {
+       "cx": 54,
+       "cy": 217
+      },
+      "mz2": {
+       "cx": 88,
+       "cy": 208
+      },
+      "mz3": {
+       "cx": 100,
+       "cy": 217
+      },
+      "mz4": {
+       "cx": 134,
+       "cy": 208
+      },
+      "mz5": {
+       "cx": 146,
+       "cy": 217
+      },
+      "mz6": {
+       "cx": 180,
+       "cy": 208
+      },
+      "mz7": {
+       "cx": 192,
+       "cy": 217
+      },
+      "a2": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Alyuvarlar <b>patlar</b>; serbest kalan merozoitler yeni alyuvarlara girer. Patlamalar eş zamanlı olunca <b>titreme ve yüksek ateş</b> nöbeti başlar.",
+     "ms": 1100,
+     "d": {
+      "mz0": {
+       "cx": 34,
+       "cy": 188
+      },
+      "mz1": {
+       "cx": 62,
+       "cy": 236
+      },
+      "mz2": {
+       "cx": 80,
+       "cy": 188
+      },
+      "mz3": {
+       "cx": 108,
+       "cy": 236
+      },
+      "mz4": {
+       "cx": 126,
+       "cy": 188
+      },
+      "mz5": {
+       "cx": 154,
+       "cy": 236
+      },
+      "mz6": {
+       "cx": 172,
+       "cy": 188
+      },
+      "mz7": {
+       "cx": 200,
+       "cy": 236
+      },
+      "rb0": {
+       "kesik": true,
+       "o": 0.45
+      },
+      "rb1": {
+       "kesik": true,
+       "o": 0.45
+      },
+      "rb2": {
+       "kesik": true,
+       "o": 0.45
+      },
+      "rb3": {
+       "kesik": true,
+       "o": 0.45
+      },
+      "fev": {
+       "o": 1
+      },
+      "a2": {
+       "o": 0.35
+      }
+     }
+    },
+    {
+     "yazi": "Bazı merozoitler eşey ana hücresine (<b>gametosit</b>) dönüşür; insanda döllenme olmaz. Hastayı ısıran sivrisinek gametositleri alır; <b>döllenme</b> sivrisineğin midesinde olur.",
+     "ms": 1500,
+     "d": {
+      "mz1": {
+       "o": 0
+      },
+      "mz2": {
+       "o": 0
+      },
+      "mz3": {
+       "o": 0
+      },
+      "mz4": {
+       "o": 0
+      },
+      "mz5": {
+       "o": 0
+      },
+      "mz6": {
+       "o": 0
+      },
+      "mz0": {
+       "cx": 350,
+       "cy": 133,
+       "r": 5,
+       "renk": "navy",
+       "dolgu": "navy"
+      },
+      "mz7": {
+       "cx": 366,
+       "cy": 129,
+       "r": 5,
+       "renk": "navy",
+       "dolgu": "navy"
+      },
+      "a3": {
+       "o": 1
+      },
+      "fev": {
+       "o": 0
+      }
+     }
+    },
+    {
+     "yazi": "Mide duvarındaki kist binlerce <b>sporozoit</b> üretir; sporozoitler <b>tükürük bezine</b> göç eder. Sivrisinek artık bulaştırıcıdır. Özet: insanda <b>eşeysiz</b>, sivrisinekte <b>eşeyli</b> üreme.",
+     "ms": 1100,
+     "d": {
+      "mz0": {
+       "o": 0
+      },
+      "mz7": {
+       "o": 0
+      },
+      "cy": {
+       "o": 1
+      },
+      "sy0": {
+       "o": 1
+      },
+      "sy1": {
+       "o": 1
+      },
+      "sy2": {
+       "o": 1
+      },
+      "hs": {
+       "o": 1
+      },
+      "ms": {
+       "o": 1
+      },
+      "a3": {
+       "o": 0.35
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.7",
+   "yer": "Isırık:",
+   "baslik": "Ateş nöbeti neden düzenli aralıkla gelir?",
+   "vb": [
+    420,
+    280
+   ],
+   "nesne": [
+    {
+     "id": "ax",
+     "t": "cizgi",
+     "x1": 60,
+     "y1": 222,
+     "x2": 404,
+     "y2": 222,
+     "renk": "line",
+     "kal": 2
+    },
+    {
+     "id": "ay",
+     "t": "cizgi",
+     "x1": 60,
+     "y1": 96,
+     "x2": 60,
+     "y2": 222,
+     "renk": "line",
+     "kal": 2
+    },
+    {
+     "id": "g37",
+     "t": "cizgi",
+     "x1": 60,
+     "y1": 200,
+     "x2": 404,
+     "y2": 200,
+     "renk": "line",
+     "kal": 1,
+     "kesik": true
+    },
+    {
+     "id": "t37",
+     "t": "yazi",
+     "x": 52,
+     "y": 205,
+     "s": "37",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag"
+    },
+    {
+     "id": "t40",
+     "t": "yazi",
+     "x": 52,
+     "y": 130,
+     "s": "40",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag"
+    },
+    {
+     "id": "tc",
+     "t": "yazi",
+     "x": 52,
+     "y": 102,
+     "s": "°C",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag"
+    },
+    {
+     "id": "x0",
+     "t": "yazi",
+     "x": 60,
+     "y": 242,
+     "s": "0",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "x1",
+     "t": "yazi",
+     "x": 164.6,
+     "y": 242,
+     "s": "48",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "x2",
+     "t": "yazi",
+     "x": 269.2,
+     "y": 242,
+     "s": "96",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "x3",
+     "t": "yazi",
+     "x": 373.8,
+     "y": 242,
+     "s": "144",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "xs",
+     "t": "yazi",
+     "x": 404,
+     "y": 266,
+     "s": "zaman (saat) →",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag"
+    },
+    {
+     "id": "cv",
+     "t": "yol",
+     "d": "M60.0 200 L60.0 200 L60.0 200 L60.0 200 L60.0 200 L60.0 200 L60.0 200 L60.0 200 L60.0 200 L60.0 200 L60.0 200 L60.0 200 L60.0 200 L60.0 200",
+     "renk": "bad",
+     "dolgu": "yok",
+     "kal": 3.5,
+     "bilgi": "Vücut sıcaklığı: nöbet dışında normal, alyuvarların patladığı saatlerde 40 °C'nin üstüne çıkar."
+    },
+    {
+     "id": "rc0",
+     "t": "daire",
+     "cx": 164.6,
+     "cy": 46,
+     "r": 19,
+     "renk": "bad",
+     "dolgu": "paper",
+     "kal": 3
+    },
+    {
+     "id": "rc1",
+     "t": "daire",
+     "cx": 269.2,
+     "cy": 46,
+     "r": 19,
+     "renk": "bad",
+     "dolgu": "paper",
+     "kal": 3
+    },
+    {
+     "id": "rc2",
+     "t": "daire",
+     "cx": 373.8,
+     "cy": 46,
+     "r": 19,
+     "renk": "bad",
+     "dolgu": "paper",
+     "kal": 3
+    },
+    {
+     "id": "q0",
+     "t": "daire",
+     "cx": 157.6,
+     "cy": 40,
+     "r": 3.5,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "q1",
+     "t": "daire",
+     "cx": 170.6,
+     "cy": 39,
+     "r": 3.5,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "q2",
+     "t": "daire",
+     "cx": 156.6,
+     "cy": 51,
+     "r": 3.5,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "q3",
+     "t": "daire",
+     "cx": 171.6,
+     "cy": 52,
+     "r": 3.5,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "q4",
+     "t": "daire",
+     "cx": 164.6,
+     "cy": 46,
+     "r": 3.5,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1,
+     "o": 1
+    },
+    {
+     "id": "q5",
+     "t": "daire",
+     "cx": 164.6,
+     "cy": 57,
+     "r": 3.5,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "pr1",
+     "t": "ok",
+     "x1": 168.6,
+     "y1": 90,
+     "x2": 265.2,
+     "y2": 90,
+     "renk": "navy",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "pr2",
+     "t": "ok",
+     "x1": 273.2,
+     "y1": 90,
+     "x2": 369.8,
+     "y2": 90,
+     "renk": "navy",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "pl1",
+     "t": "yazi",
+     "x": 216.89999999999998,
+     "y": 82,
+     "s": "48 saat",
+     "renk": "navy",
+     "fs": 13,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "pl2",
+     "t": "yazi",
+     "x": 321.5,
+     "y": 82,
+     "s": "48 saat",
+     "renk": "navy",
+     "fs": 13,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "nb1",
+     "t": "yazi",
+     "x": 198.6,
+     "y": 116.5,
+     "s": "1. nöbet",
+     "renk": "bad",
+     "fs": 13,
+     "kalin": true,
+     "hiza": "sol",
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Merozoitler alyuvarlara girer. Parazitler bütün alyuvarlarda <b>aynı anda</b> çoğalmaya başlar. Alttaki grafik vücut sıcaklığını gösterir."
+    },
+    {
+     "yazi": "P. vivax'ta bir tur yaklaşık <b>48 saat</b> sürer. Bu sürede parazit alyuvarın içinde çoğalır; sıcaklık normaldir.",
+     "ms": 1500,
+     "d": {
+      "q0": {
+       "o": 1
+      },
+      "q1": {
+       "o": 1
+      },
+      "q2": {
+       "o": 1
+      },
+      "q3": {
+       "o": 1
+      },
+      "q4": {
+       "o": 1
+      },
+      "q5": {
+       "o": 1
+      },
+      "cv": {
+       "d": "M60.0 200 L151.5 200 L151.5 200 L151.5 200 L151.5 200 L151.5 200 L151.5 200 L151.5 200 L151.5 200 L151.5 200 L151.5 200 L151.5 200 L151.5 200 L151.5 200"
+      }
+     }
+    },
+    {
+     "yazi": "Alyuvarlar <b>hep birlikte patlar</b>; açığa çıkan maddeler titreme ve <b>yüksek ateş</b> başlatır. Serbest merozoitler yeni alyuvarlara girer.",
+     "ms": 1300,
+     "d": {
+      "q0": {
+       "cx": 138.6,
+       "cy": 32
+      },
+      "q1": {
+       "cx": 188.6,
+       "cy": 28
+      },
+      "q2": {
+       "cx": 134.6,
+       "cy": 58
+      },
+      "q3": {
+       "cx": 192.6,
+       "cy": 60
+      },
+      "q4": {
+       "cx": 160.6,
+       "cy": 76
+      },
+      "q5": {
+       "cx": 176.6,
+       "cy": 78
+      },
+      "rc0": {
+       "kesik": true,
+       "o": 0.45
+      },
+      "cv": {
+       "d": "M60.0 200 L151.5 200 L162.4 117.5 L166.8 112.5 L182.1 200 L182.1 200 L182.1 200 L182.1 200 L182.1 200 L182.1 200 L182.1 200 L182.1 200 L182.1 200 L182.1 200"
+      },
+      "nb1": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Tur yinelenir: nöbet yaklaşık <b>48 saatte bir</b> gelir. Her turda alyuvarlar yıkıldığı için zamanla <b>kansızlık</b> gelişir.",
+     "ms": 1700,
+     "d": {
+      "cv": {
+       "d": "M60.0 200 L151.5 200 L162.4 117.5 L166.8 112.5 L182.1 200 L256.2 200 L267.1 117.5 L271.4 112.5 L286.7 200 L360.8 200 L371.7 117.5 L376.0 112.5 L391.3 200 L400.0 200"
+      },
+      "rc1": {
+       "kesik": true,
+       "o": 0.45
+      },
+      "rc2": {
+       "kesik": true,
+       "o": 0.45
+      },
+      "q0": {
+       "o": 0
+      },
+      "q1": {
+       "o": 0
+      },
+      "q2": {
+       "o": 0
+      },
+      "q3": {
+       "o": 0
+      },
+      "q4": {
+       "o": 0
+      },
+      "q5": {
+       "o": 0
+      },
+      "nb1": {
+       "o": 0
+      },
+      "pr1": {
+       "o": 1
+      },
+      "pr2": {
+       "o": 1
+      },
+      "pl1": {
+       "o": 1
+      },
+      "pl2": {
+       "o": 1
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.8",
+   "yer": "Etken:",
+   "baslik": "Amipli dizanteri zinciri nereden kırılır?",
+   "vb": [
+    420,
+    300
+   ],
+   "nesne": [
+    {
+     "id": "btop",
+     "t": "kutu",
+     "x": 150,
+     "y": 22,
+     "w": 120,
+     "h": 46,
+     "rx": 8,
+     "renk": "line",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "ltop",
+     "t": "yazi",
+     "x": 210.0,
+     "y": 50.0,
+     "s": "su ve besin",
+     "renk": "ink",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "brgt",
+     "t": "kutu",
+     "x": 296,
+     "y": 132,
+     "w": 112,
+     "h": 46,
+     "rx": 8,
+     "renk": "line",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "lrgt",
+     "t": "yazi",
+     "x": 352.0,
+     "y": 160.0,
+     "s": "mide (asit)",
+     "renk": "ink",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "bbot",
+     "t": "kutu",
+     "x": 150,
+     "y": 244,
+     "w": 120,
+     "h": 46,
+     "rx": 8,
+     "renk": "line",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "lbot",
+     "t": "yazi",
+     "x": 210.0,
+     "y": 272.0,
+     "s": "bağırsak",
+     "renk": "ink",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "blft",
+     "t": "kutu",
+     "x": 12,
+     "y": 132,
+     "w": 112,
+     "h": 46,
+     "rx": 8,
+     "renk": "line",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "llft",
+     "t": "yazi",
+     "x": 68.0,
+     "y": 160.0,
+     "s": "dışkı",
+     "renk": "ink",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "r1",
+     "t": "ok",
+     "x1": 272,
+     "y1": 60,
+     "x2": 336,
+     "y2": 128,
+     "renk": "ink2",
+     "kal": 2,
+     "kesik": true
+    },
+    {
+     "id": "r2",
+     "t": "ok",
+     "x1": 336,
+     "y1": 182,
+     "x2": 274,
+     "y2": 250,
+     "renk": "ink2",
+     "kal": 2,
+     "kesik": true
+    },
+    {
+     "id": "r3",
+     "t": "ok",
+     "x1": 146,
+     "y1": 250,
+     "x2": 84,
+     "y2": 182,
+     "renk": "ink2",
+     "kal": 2,
+     "kesik": true
+    },
+    {
+     "id": "r4",
+     "t": "ok",
+     "x1": 84,
+     "y1": 128,
+     "x2": 146,
+     "y2": 60,
+     "renk": "ink2",
+     "kal": 2,
+     "kesik": true
+    },
+    {
+     "id": "cl",
+     "t": "yazi",
+     "x": 210,
+     "y": 152,
+     "s": "kist",
+     "renk": "gold",
+     "fs": 17,
+     "kalin": true
+    },
+    {
+     "id": "cs",
+     "t": "yazi",
+     "x": 210,
+     "y": 176,
+     "s": "dayanıklı evre",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "k",
+     "t": "daire",
+     "cx": 300,
+     "cy": 45,
+     "r": 10,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 4,
+     "bilgi": "Kist: kalın örtülü dayanma evresi. Mide asidine dayanır, ama kaynatmayla ölür."
+    },
+    {
+     "id": "tr",
+     "t": "yol",
+     "d": "M290 268 Q284 252 298 254 Q306 240 316 252 Q334 248 328 264 Q340 276 322 280 Q310 292 300 280 Q280 284 290 268 Z",
+     "renk": "bad",
+     "dolgu": "warn2",
+     "kal": 2.5,
+     "o": 0,
+     "bilgi": "Trofozoit: yalancı ayaklı aktif evre. Bağırsak duvarını yer, yara açar."
+    },
+    {
+     "id": "k2",
+     "t": "daire",
+     "cx": 50,
+     "cy": 206,
+     "r": 9,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 4,
+     "o": 0
+    },
+    {
+     "id": "k3",
+     "t": "daire",
+     "cx": 80,
+     "cy": 206,
+     "r": 9,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 4,
+     "o": 0
+    },
+    {
+     "id": "x1a",
+     "t": "cizgi",
+     "x1": 106,
+     "y1": 85,
+     "x2": 124,
+     "y2": 103,
+     "renk": "bad",
+     "kal": 4,
+     "o": 0
+    },
+    {
+     "id": "x1b",
+     "t": "cizgi",
+     "x1": 124,
+     "y1": 85,
+     "x2": 106,
+     "y2": 103,
+     "renk": "bad",
+     "kal": 4,
+     "o": 0
+    },
+    {
+     "id": "x3a",
+     "t": "cizgi",
+     "x1": 295,
+     "y1": 85,
+     "x2": 313,
+     "y2": 103,
+     "renk": "bad",
+     "kal": 4,
+     "o": 0
+    },
+    {
+     "id": "x3b",
+     "t": "cizgi",
+     "x1": 313,
+     "y1": 85,
+     "x2": 295,
+     "y2": 103,
+     "renk": "bad",
+     "kal": 4,
+     "o": 0
+    },
+    {
+     "id": "ra",
+     "t": "yazi",
+     "x": 320,
+     "y": 82,
+     "s": "ağızdan",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sol"
+    }
+   ],
+   "katla": [
+    "Etken:"
+   ],
+   "adim": [
+    {
+     "yazi": "Etken: kök ayaklı <b>Entamoeba histolytica</b>. Dayanıklı <b>kisti</b>, dışkıyla kirlenmiş su ya da besinle ağızdan alınır: <b>dışkı-ağız yolu</b>."
+    },
+    {
+     "yazi": "Kistin kalın örtüsü <b>mide asidine</b> dayanır; kist mideden sağlam geçer.",
+     "ms": 1300,
+     "d": {
+      "k": {
+       "cx": 352,
+       "cy": 208
+      },
+      "cs": {
+       "s": "mide asidine dayanır"
+      },
+      "brgt": {
+       "renk": "gold"
+      }
+     }
+    },
+    {
+     "yazi": "Bağırsakta kist açılır. Yalancı ayaklı aktif hücre (<b>trofozoit</b>) bağırsak duvarına girip <b>yara</b> açar: karın ağrısı, kanlı-mukuslu ishal. Ağır olgularda karaciğerde <b>apse</b> gelişebilir.",
+     "ms": 1300,
+     "d": {
+      "k": {
+       "cx": 300,
+       "cy": 267,
+       "o": 0
+      },
+      "tr": {
+       "o": 1
+      },
+      "brgt": {
+       "renk": "line"
+      },
+      "bbot": {
+       "renk": "bad",
+       "dolgu": "warn2",
+       "kal": 3
+      },
+      "cl": {
+       "s": "trofozoit",
+       "renk": "bad"
+      },
+      "cs": {
+       "s": "duvarda yara, ishal"
+      }
+     }
+    },
+    {
+     "yazi": "Bağırsakta yeni kistler oluşur ve <b>dışkıyla</b> atılır. Su ya da besine karışırlarsa döngü <b>yeni bir kişiye</b> geçer.",
+     "ms": 1300,
+     "d": {
+      "tr": {
+       "o": 0.25
+      },
+      "k2": {
+       "o": 1
+      },
+      "k3": {
+       "o": 1
+      },
+      "cl": {
+       "s": "yeni kistler",
+       "renk": "gold"
+      },
+      "cs": {
+       "s": "dışkıyla atılır"
+      },
+      "r4": {
+       "renk": "bad",
+       "kal": 3
+      }
+     }
+    },
+    {
+     "yazi": "Zinciri kır: dışkıyı içme suyundan <b>ayır</b> (sağlam kanalizasyon), elleri <b>sabunla</b> yıka, şüpheli suyu <b>kaynat</b> (kist ölür), çiğ sebzeyi temiz suyla yıka.",
+     "ms": 1000,
+     "d": {
+      "x1a": {
+       "o": 1
+      },
+      "x1b": {
+       "o": 1
+      },
+      "x3a": {
+       "o": 1
+      },
+      "x3b": {
+       "o": 1
+      },
+      "r4": {
+       "renk": "ink2",
+       "kal": 2
+      },
+      "cl": {
+       "s": "zinciri kır",
+       "renk": "ok"
+      },
+      "cs": {
+       "s": "ayır, yıka, kaynat"
+      },
+      "bbot": {
+       "renk": "line",
+       "dolgu": "paper",
+       "kal": 2
+      },
+      "tr": {
+       "o": 0
+      }
+     }
+    }
+   ]
+  }
  ]
 }
