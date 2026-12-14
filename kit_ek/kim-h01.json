@@ -250,7 +250,7 @@
      "x2": 153,
      "y2": 232,
      "renk": "gold",
-     "kal": 3.5,
+     "kal": 5,
      "o": 0
     },
     {
@@ -261,7 +261,7 @@
      "x2": 217,
      "y2": 232,
      "renk": "gold",
-     "kal": 3.5,
+     "kal": 5,
      "o": 0
     },
     {
@@ -272,7 +272,31 @@
      "x2": 281,
      "y2": 232,
      "renk": "gold",
-     "kal": 3.5,
+     "kal": 5,
+     "o": 0
+    },
+    {
+     "id": "e1",
+     "t": "cizgi",
+     "x1": 70,
+     "y1": 232,
+     "x2": 88,
+     "y2": 232,
+     "renk": "navy",
+     "kal": 2.5,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "e2",
+     "t": "cizgi",
+     "x1": 332,
+     "y1": 232,
+     "x2": 350,
+     "y2": 232,
+     "renk": "navy",
+     "kal": 2.5,
+     "kesik": true,
      "o": 0
     },
     {
@@ -359,7 +383,7 @@
      }
     },
     {
-     "yazi": "<b>Polimerleşme:</b> ikili bağların biri açılır, her molekül komşusuna yeni bir bağla (kalın çizgi) eklenir. Küçük moleküller uzun bir zincir olur: <b>polietilen</b>, yani plastik.",
+     "yazi": "<b>Polimerleşme:</b> ikili bağların biri açılır, her molekül komşusuna yeni bir bağla (turuncu çizgi) eklenir. Küçük moleküller uzun bir zincir olur: <b>polietilen</b>, yani plastik.",
      "ms": 1400,
      "d": {
       "u0": {
@@ -385,6 +409,12 @@
        "o": 1
       },
       "k2": {
+       "o": 1
+      },
+      "e1": {
+       "o": 1
+      },
+      "e2": {
        "o": 1
       },
       "bT": {
@@ -589,6 +619,32 @@
      "kal": 2.5
     },
     {
+     "id": "x1h",
+     "t": "yol",
+     "d": "M105,72 L117,79 L117,93 L105,100 L93,93 L93,79 Z",
+     "x": 105,
+     "y": 86,
+     "dx": 180,
+     "dy": 0,
+     "renk": "navy",
+     "dolgu": "def2",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "x2h",
+     "t": "yol",
+     "d": "M105,72 L117,79 L117,93 L105,100 L93,93 L93,79 Z",
+     "x": 105,
+     "y": 86,
+     "dx": 240,
+     "dy": 0,
+     "renk": "navy",
+     "dolgu": "def2",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
      "id": "m",
      "t": "yol",
      "d": "M105,72 L117,79 L117,93 L105,100 L93,93 L93,79 Z",
@@ -609,8 +665,13 @@
      "d": {
       "m": {
        "dx": 210,
-       "dy": 0,
-       "ol": 1.5
+       "dy": 0
+      },
+      "x1h": {
+       "o": 1
+      },
+      "x2h": {
+       "o": 1
       },
       "a01": {
        "renk": "navy"
@@ -636,8 +697,12 @@
      "d": {
       "m": {
        "dx": 210,
-       "dy": 158,
-       "ol": 1
+       "dy": 158
+      },
+      "s2": {
+       "o": 1,
+       "s": "numune: saf ✓",
+       "renk": "ok"
       },
       "a12": {
        "renk": "navy"
@@ -650,9 +715,6 @@
        "renk": "navy"
       },
       "t2": {
-       "o": 1
-      },
-      "s2": {
        "o": 1
       }
      }
@@ -748,7 +810,7 @@
      "w": 116,
      "h": 10,
      "renk": "yok",
-     "dolgu": "sky",
+     "dolgu": "def2",
      "kal": 0,
      "o": 0
     },
@@ -760,7 +822,7 @@
      "w": 116,
      "h": 99,
      "renk": "yok",
-     "dolgu": "sky",
+     "dolgu": "def2",
      "kal": 0,
      "bilgi": "Bol su, seyrelmede açığa çıkan ısıyı büyük bir hacme yayar; sıcaklık az artar."
     },
@@ -787,7 +849,7 @@
      "cy": 66,
      "r": 8,
      "renk": "def",
-     "dolgu": "sky",
+     "dolgu": "def2",
      "kal": 2
     },
     {
@@ -925,9 +987,9 @@
      "ms": 1400,
      "d": {
       "ad": {
-       "cy": 196,
-       "r": 34,
-       "o": 0.25
+       "cy": 200,
+       "r": 18,
+       "o": 0
       },
       "warm": {
        "o": 1
@@ -939,18 +1001,7 @@
      }
     },
     {
-     "yazi": "Kural: <b>asit suya eklenir</b>, azar azar ve karıştırarak. Isıyı bol su emer.",
-     "d": {
-      "sp1": {
-       "o": 0
-      },
-      "sp2": {
-       "o": 0
-      },
-      "sp3": {
-       "o": 0
-      }
-     }
+     "yazi": "Kural: <b>asit suya eklenir</b>, azar azar ve karıştırarak. Isıyı bol su emer."
     }
    ]
   }
