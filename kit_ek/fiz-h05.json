@@ -140,5 +140,1913 @@
   "fen lisesi",
   "açık uçlu",
   "açık uçlu"
+ ],
+ "gorsel": [
+  {
+   "bolum": "3.1",
+   "yer": "Hareket durumunu değiştirir:",
+   "baslik": "Kuvvet bir cisimde neyi değiştirir?",
+   "vb": [
+    420,
+    325
+   ],
+   "nesne": [
+    {
+     "id": "t1",
+     "t": "yazi",
+     "x": 15,
+     "y": 26,
+     "s": "hareket durumu",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sol"
+    },
+    {
+     "id": "tr1",
+     "t": "daire",
+     "cx": 85,
+     "cy": 80,
+     "r": 3,
+     "renk": "line",
+     "dolgu": "line",
+     "o": 0
+    },
+    {
+     "id": "tr2",
+     "t": "daire",
+     "cx": 120,
+     "cy": 80,
+     "r": 3,
+     "renk": "line",
+     "dolgu": "line",
+     "o": 0
+    },
+    {
+     "id": "tr3",
+     "t": "daire",
+     "cx": 155,
+     "cy": 80,
+     "r": 3,
+     "renk": "line",
+     "dolgu": "line",
+     "o": 0
+    },
+    {
+     "id": "tr4",
+     "t": "daire",
+     "cx": 225,
+     "cy": 90,
+     "r": 3,
+     "renk": "line",
+     "dolgu": "line",
+     "o": 0
+    },
+    {
+     "id": "tr5",
+     "t": "daire",
+     "cx": 260,
+     "cy": 100,
+     "r": 3,
+     "renk": "line",
+     "dolgu": "line",
+     "o": 0
+    },
+    {
+     "id": "tr6",
+     "t": "daire",
+     "cx": 295,
+     "cy": 110,
+     "r": 3,
+     "renk": "line",
+     "dolgu": "line",
+     "o": 0
+    },
+    {
+     "id": "F1",
+     "t": "ok",
+     "x1": 4,
+     "y1": 80,
+     "x2": 32,
+     "y2": 80,
+     "renk": "bad",
+     "kal": 3.5,
+     "o": 0
+    },
+    {
+     "id": "F1T",
+     "t": "yazi",
+     "x": 20,
+     "y": 62,
+     "s": "itme",
+     "renk": "bad",
+     "fs": 13,
+     "o": 0
+    },
+    {
+     "id": "F2",
+     "t": "ok",
+     "x1": 190,
+     "y1": 28,
+     "x2": 190,
+     "y2": 60,
+     "renk": "bad",
+     "kal": 3.5,
+     "o": 0
+    },
+    {
+     "id": "F2T",
+     "t": "yazi",
+     "x": 200,
+     "y": 42,
+     "s": "yandan itme",
+     "renk": "bad",
+     "fs": 13,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "top",
+     "t": "daire",
+     "cx": 50,
+     "cy": 80,
+     "r": 14,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2.5,
+     "bilgi": "Sürtünmesiz bir zeminde kayan top, yukarıdan bakış. Gri noktalar topun geçtiği yerler."
+    },
+    {
+     "id": "r1",
+     "t": "yazi",
+     "x": 120,
+     "y": 114,
+     "s": "harekete geçti",
+     "renk": "def",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "r2",
+     "t": "yazi",
+     "x": 405,
+     "y": 70,
+     "s": "yön değişti",
+     "renk": "def",
+     "fs": 14,
+     "kalin": true,
+     "hiza": "sag",
+     "o": 0
+    },
+    {
+     "id": "ayr",
+     "t": "cizgi",
+     "x1": 15,
+     "y1": 150,
+     "x2": 405,
+     "y2": 150,
+     "renk": "line",
+     "kal": 1.5
+    },
+    {
+     "id": "t2",
+     "t": "yazi",
+     "x": 15,
+     "y": 176,
+     "s": "şekil",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sol"
+    },
+    {
+     "id": "duv",
+     "t": "cizgi",
+     "x1": 24,
+     "y1": 212,
+     "x2": 24,
+     "y2": 290,
+     "renk": "ink2",
+     "kal": 5
+    },
+    {
+     "id": "y0",
+     "t": "cizgi",
+     "x1": 24.0,
+     "y1": 251,
+     "x2": 37.6,
+     "y2": 264,
+     "renk": "ink2",
+     "kal": 2.5
+    },
+    {
+     "id": "y1",
+     "t": "cizgi",
+     "x1": 37.6,
+     "y1": 264,
+     "x2": 51.2,
+     "y2": 238,
+     "renk": "ink2",
+     "kal": 2.5
+    },
+    {
+     "id": "y2",
+     "t": "cizgi",
+     "x1": 51.2,
+     "y1": 238,
+     "x2": 64.8,
+     "y2": 264,
+     "renk": "ink2",
+     "kal": 2.5
+    },
+    {
+     "id": "y3",
+     "t": "cizgi",
+     "x1": 64.8,
+     "y1": 264,
+     "x2": 78.4,
+     "y2": 238,
+     "renk": "ink2",
+     "kal": 2.5
+    },
+    {
+     "id": "y4",
+     "t": "cizgi",
+     "x1": 78.4,
+     "y1": 238,
+     "x2": 92.0,
+     "y2": 264,
+     "renk": "ink2",
+     "kal": 2.5
+    },
+    {
+     "id": "y5",
+     "t": "cizgi",
+     "x1": 92.0,
+     "y1": 264,
+     "x2": 105.6,
+     "y2": 238,
+     "renk": "ink2",
+     "kal": 2.5
+    },
+    {
+     "id": "y6",
+     "t": "cizgi",
+     "x1": 105.6,
+     "y1": 238,
+     "x2": 119.2,
+     "y2": 264,
+     "renk": "ink2",
+     "kal": 2.5
+    },
+    {
+     "id": "y7",
+     "t": "cizgi",
+     "x1": 119.2,
+     "y1": 264,
+     "x2": 132.8,
+     "y2": 238,
+     "renk": "ink2",
+     "kal": 2.5
+    },
+    {
+     "id": "y8",
+     "t": "cizgi",
+     "x1": 132.8,
+     "y1": 238,
+     "x2": 146.4,
+     "y2": 264,
+     "renk": "ink2",
+     "kal": 2.5
+    },
+    {
+     "id": "y9",
+     "t": "cizgi",
+     "x1": 146.4,
+     "y1": 264,
+     "x2": 160.0,
+     "y2": 251,
+     "renk": "ink2",
+     "kal": 2.5
+    },
+    {
+     "id": "lev",
+     "t": "kutu",
+     "x": 160,
+     "y": 226,
+     "w": 10,
+     "h": 50,
+     "rx": 3,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "Fy",
+     "t": "ok",
+     "x1": 232,
+     "y1": 251,
+     "x2": 178,
+     "y2": 251,
+     "renk": "bad",
+     "kal": 3.5,
+     "o": 0
+    },
+    {
+     "id": "yT",
+     "t": "yazi",
+     "x": 95,
+     "y": 314,
+     "s": "yay",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "zem",
+     "t": "cizgi",
+     "x1": 255,
+     "y1": 290,
+     "x2": 405,
+     "y2": 290,
+     "renk": "line",
+     "kal": 3
+    },
+    {
+     "id": "ham",
+     "t": "elips",
+     "cx": 330,
+     "cy": 268,
+     "rx": 36,
+     "ry": 22,
+     "renk": "warn",
+     "dolgu": "warn2",
+     "kal": 2.5
+    },
+    {
+     "id": "Fh",
+     "t": "ok",
+     "x1": 330,
+     "y1": 192,
+     "x2": 330,
+     "y2": 238,
+     "renk": "bad",
+     "kal": 3.5,
+     "o": 0
+    },
+    {
+     "id": "hT",
+     "t": "yazi",
+     "x": 330,
+     "y": 314,
+     "s": "hamur",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "rs",
+     "t": "yazi",
+     "x": 100,
+     "y": 205,
+     "s": "eski şekline döndü",
+     "renk": "ok",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "rh",
+     "t": "yazi",
+     "x": 330,
+     "y": 205,
+     "s": "ezik kaldı",
+     "renk": "bad",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Kuvveti göremeyiz, <b>etkisini</b> görürüz. Üstte duran bir top, altta bir yay ve bir hamur topağı var."
+    },
+    {
+     "yazi": "Duran topa bir <b>itme</b>: top harekete geçti. Kuvvet, cismin <b>hareket durumunu</b> değiştirdi.",
+     "ms": 1400,
+     "d": {
+      "F1": {
+       "o": 1
+      },
+      "F1T": {
+       "o": 1
+      },
+      "top": {
+       "dx": 140
+      },
+      "r1": {
+       "o": 1
+      },
+      "tr1": {
+       "o": 1
+      },
+      "tr2": {
+       "o": 1
+      },
+      "tr3": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Giden topa yandan bir itme: top <b>yön değiştirdi</b>. Hızlanmak, yavaşlamak, durmak da hareket durumunun değişmesidir.",
+     "ms": 1400,
+     "d": {
+      "F1": {
+       "o": 0
+      },
+      "F1T": {
+       "o": 0
+      },
+      "F2": {
+       "o": 1
+      },
+      "F2T": {
+       "o": 1
+      },
+      "top": {
+       "dx": 280,
+       "dy": 40
+      },
+      "r2": {
+       "o": 1
+      },
+      "tr4": {
+       "o": 1
+      },
+      "tr5": {
+       "o": 1
+      },
+      "tr6": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Yaya ve hamura bastırdık: ikisinin de <b>şekli değişti</b>.",
+     "ms": 1300,
+     "d": {
+      "y0": {
+       "x1": 24.0,
+       "x2": 32.8
+      },
+      "y1": {
+       "x1": 32.8,
+       "x2": 41.6
+      },
+      "y2": {
+       "x1": 41.6,
+       "x2": 50.4
+      },
+      "y3": {
+       "x1": 50.4,
+       "x2": 59.2
+      },
+      "y4": {
+       "x1": 59.2,
+       "x2": 68.0
+      },
+      "y5": {
+       "x1": 68.0,
+       "x2": 76.8
+      },
+      "y6": {
+       "x1": 76.8,
+       "x2": 85.6
+      },
+      "y7": {
+       "x1": 85.6,
+       "x2": 94.4
+      },
+      "y8": {
+       "x1": 94.4,
+       "x2": 103.2
+      },
+      "y9": {
+       "x1": 103.2,
+       "x2": 112.0
+      },
+      "F2": {
+       "o": 0
+      },
+      "F2T": {
+       "o": 0
+      },
+      "lev": {
+       "x": 112
+      },
+      "Fy": {
+       "o": 1,
+       "x1": 184,
+       "x2": 130
+      },
+      "ham": {
+       "cy": 280,
+       "rx": 58,
+       "ry": 10
+      },
+      "Fh": {
+       "o": 1,
+       "y1": 216,
+       "y2": 262
+      }
+     }
+    },
+    {
+     "yazi": "Kuvvet kalkınca yay <b>eski şekline döndü</b> (esnek), hamur <b>ezik kaldı</b> (esnek değil). Kuvvetin iki etkisi: hareket durumunu ve şekli değiştirmek.",
+     "ms": 1200,
+     "d": {
+      "y0": {
+       "x1": 24.0,
+       "x2": 37.6
+      },
+      "y1": {
+       "x1": 37.6,
+       "x2": 51.2
+      },
+      "y2": {
+       "x1": 51.2,
+       "x2": 64.8
+      },
+      "y3": {
+       "x1": 64.8,
+       "x2": 78.4
+      },
+      "y4": {
+       "x1": 78.4,
+       "x2": 92.0
+      },
+      "y5": {
+       "x1": 92.0,
+       "x2": 105.6
+      },
+      "y6": {
+       "x1": 105.6,
+       "x2": 119.2
+      },
+      "y7": {
+       "x1": 119.2,
+       "x2": 132.8
+      },
+      "y8": {
+       "x1": 132.8,
+       "x2": 146.4
+      },
+      "y9": {
+       "x1": 146.4,
+       "x2": 160.0
+      },
+      "lev": {
+       "x": 160
+      },
+      "Fy": {
+       "o": 0,
+       "x1": 232,
+       "x2": 178
+      },
+      "Fh": {
+       "o": 0
+      },
+      "rs": {
+       "o": 1
+      },
+      "rh": {
+       "o": 1
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.1",
+   "yer": "Tuzak: \"Hareket eden cismin içinde kuvvet vardır\"",
+   "baslik": "Atılan topun içinde kuvvet var mı?",
+   "vb": [
+    420,
+    285
+   ],
+   "nesne": [
+    {
+     "id": "l1",
+     "t": "cizgi",
+     "x1": 15,
+     "y1": 30,
+     "x2": 42,
+     "y2": 30,
+     "renk": "bad",
+     "kal": 4
+    },
+    {
+     "id": "l1T",
+     "t": "yazi",
+     "x": 52,
+     "y": 35,
+     "s": "elin itmesi",
+     "renk": "ink",
+     "fs": 14,
+     "hiza": "sol"
+    },
+    {
+     "id": "l2",
+     "t": "cizgi",
+     "x1": 15,
+     "y1": 56,
+     "x2": 42,
+     "y2": 56,
+     "renk": "navy",
+     "kal": 4
+    },
+    {
+     "id": "l2T",
+     "t": "yazi",
+     "x": 52,
+     "y": 61,
+     "s": "Dünya'nın çekimi",
+     "renk": "ink",
+     "fs": 14,
+     "hiza": "sol"
+    },
+    {
+     "id": "zem",
+     "t": "cizgi",
+     "x1": 15,
+     "y1": 272,
+     "x2": 405,
+     "y2": 272,
+     "renk": "line",
+     "kal": 3
+    },
+    {
+     "id": "iz",
+     "t": "yol",
+     "d": "M78 186",
+     "renk": "ink2",
+     "kal": 2,
+     "kesik": true
+    },
+    {
+     "id": "el",
+     "t": "kutu",
+     "x": 20,
+     "y": 196,
+     "w": 46,
+     "h": 22,
+     "rx": 11,
+     "renk": "warn",
+     "dolgu": "warn2",
+     "kal": 2
+    },
+    {
+     "id": "elT",
+     "t": "yazi",
+     "x": 40,
+     "y": 186,
+     "s": "el",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "Fel",
+     "t": "ok",
+     "x1": 86,
+     "y1": 178,
+     "x2": 124,
+     "y2": 140,
+     "renk": "bad",
+     "kal": 3.5
+    },
+    {
+     "id": "G",
+     "t": "ok",
+     "x1": 78,
+     "y1": 199,
+     "x2": 78,
+     "y2": 246,
+     "renk": "navy",
+     "kal": 3.5
+    },
+    {
+     "id": "top",
+     "t": "daire",
+     "cx": 78,
+     "cy": 186,
+     "r": 12,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2.5,
+     "bilgi": "Havada giden topa iki cisim kuvvet uygular: Dünya (çekim) ve hava (direnç). El artık bunlardan biri değil."
+    },
+    {
+     "id": "tem",
+     "t": "yazi",
+     "x": 60,
+     "y": 244,
+     "s": "temas bitti",
+     "renk": "bad",
+     "fs": 13,
+     "kalin": true,
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Top eldeyken ona <b>iki cisim</b> kuvvet uygular: <b>el</b> iter, <b>Dünya</b> çeker."
+    },
+    {
+     "yazi": "Top elden çıktı. El artık topa <b>dokunmuyor</b>, bu yüzden elin kuvveti de <b>yok</b>. Kalan: Dünya'nın çekimi (ve havanın direnci).",
+     "ms": 1100,
+     "d": {
+      "Fel": {
+       "o": 0
+      },
+      "iz": {
+       "d": "M78 186 Q103.0 152.0 128.0 130.0"
+      },
+      "top": {
+       "dx": 50.0,
+       "dy": -56.0
+      },
+      "G": {
+       "dx": 50.0,
+       "dy": -56.0
+      },
+      "tem": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Top yine de ilerliyor: ilerlemek için itme <b>gerekmez</b>. Dünya'nın çekimi topun hareketini <b>değiştirir</b>: yükselişini yavaşlatır.",
+     "ms": 1300,
+     "d": {
+      "iz": {
+       "d": "M78 186 Q148.9 89.6 219.8 89.7"
+      },
+      "top": {
+       "dx": 141.8,
+       "dy": -96.3
+      },
+      "G": {
+       "dx": 141.8,
+       "dy": -96.3
+      }
+     }
+    },
+    {
+     "yazi": "Çekim yolu aşağı büker. Kuvvet topun <b>içinde taşıdığı</b> bir şey değil, iki cisim arasındaki <b>etkileşimdir</b>: temas bitince elin kuvveti de biter.",
+     "ms": 1300,
+     "d": {
+      "iz": {
+       "d": "M78 186 Q203.0 16.0 328.0 146.0"
+      },
+      "top": {
+       "dx": 250.0,
+       "dy": -40.0
+      },
+      "G": {
+       "dx": 250.0,
+       "dy": -40.0
+      },
+      "tem": {
+       "o": 0
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.4",
+   "yer": "Güçlü çekirdek kuvveti:",
+   "baslik": "En zayıf kuvvet Ay'ı nasıl tutuyor?",
+   "vb": [
+    420,
+    312
+   ],
+   "nesne": [
+    {
+     "id": "dun",
+     "t": "daire",
+     "cx": 95,
+     "cy": 215,
+     "r": 70,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2.5
+    },
+    {
+     "id": "dT",
+     "t": "yazi",
+     "x": 95,
+     "y": 304,
+     "s": "Dünya",
+     "renk": "ink",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "ay",
+     "t": "daire",
+     "cx": 335,
+     "cy": 215,
+     "r": 34,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2.5
+    },
+    {
+     "id": "aT",
+     "t": "yazi",
+     "x": 335,
+     "y": 274,
+     "s": "Ay",
+     "renk": "ink",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "q0",
+     "t": "yazi",
+     "x": 70,
+     "y": 191,
+     "s": "+",
+     "renk": "ink2",
+     "fs": 17,
+     "kalin": true
+    },
+    {
+     "id": "q1",
+     "t": "yazi",
+     "x": 95,
+     "y": 191,
+     "s": "−",
+     "renk": "ink2",
+     "fs": 17,
+     "kalin": true
+    },
+    {
+     "id": "q2",
+     "t": "yazi",
+     "x": 120,
+     "y": 191,
+     "s": "+",
+     "renk": "ink2",
+     "fs": 17,
+     "kalin": true
+    },
+    {
+     "id": "q3",
+     "t": "yazi",
+     "x": 57,
+     "y": 221,
+     "s": "−",
+     "renk": "ink2",
+     "fs": 17,
+     "kalin": true
+    },
+    {
+     "id": "q4",
+     "t": "yazi",
+     "x": 82,
+     "y": 221,
+     "s": "+",
+     "renk": "ink2",
+     "fs": 17,
+     "kalin": true
+    },
+    {
+     "id": "q5",
+     "t": "yazi",
+     "x": 107,
+     "y": 221,
+     "s": "−",
+     "renk": "ink2",
+     "fs": 17,
+     "kalin": true
+    },
+    {
+     "id": "q6",
+     "t": "yazi",
+     "x": 132,
+     "y": 221,
+     "s": "+",
+     "renk": "ink2",
+     "fs": 17,
+     "kalin": true
+    },
+    {
+     "id": "q7",
+     "t": "yazi",
+     "x": 95,
+     "y": 251,
+     "s": "−",
+     "renk": "ink2",
+     "fs": 17,
+     "kalin": true
+    },
+    {
+     "id": "q8",
+     "t": "yazi",
+     "x": 322,
+     "y": 205,
+     "s": "+",
+     "renk": "ink2",
+     "fs": 17,
+     "kalin": true
+    },
+    {
+     "id": "q9",
+     "t": "yazi",
+     "x": 348,
+     "y": 205,
+     "s": "−",
+     "renk": "ink2",
+     "fs": 17,
+     "kalin": true
+    },
+    {
+     "id": "q10",
+     "t": "yazi",
+     "x": 322,
+     "y": 237,
+     "s": "−",
+     "renk": "ink2",
+     "fs": 17,
+     "kalin": true
+    },
+    {
+     "id": "q11",
+     "t": "yazi",
+     "x": 348,
+     "y": 237,
+     "s": "+",
+     "renk": "ink2",
+     "fs": 17,
+     "kalin": true
+    },
+    {
+     "id": "lup",
+     "t": "cizgi",
+     "x1": 312,
+     "y1": 190,
+     "x2": 252,
+     "y2": 117,
+     "renk": "line",
+     "kal": 2,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "ins",
+     "t": "daire",
+     "cx": 215,
+     "cy": 80,
+     "r": 54,
+     "renk": "ink2",
+     "dolgu": "paper",
+     "kal": 2,
+     "o": 0,
+     "bilgi": "Büyütülmüş atom (ölçekli değil: gerçekte atom, çekirdekten yaklaşık 100 000 kat büyüktür)."
+    },
+    {
+     "id": "orb",
+     "t": "daire",
+     "cx": 215,
+     "cy": 80,
+     "r": 42,
+     "renk": "line",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "ele",
+     "t": "daire",
+     "cx": 257,
+     "cy": 80,
+     "r": 4,
+     "renk": "def",
+     "dolgu": "def",
+     "o": 0
+    },
+    {
+     "id": "c1",
+     "t": "daire",
+     "cx": 210,
+     "cy": 77,
+     "r": 6,
+     "renk": "navy",
+     "dolgu": "bad",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "c2",
+     "t": "daire",
+     "cx": 221,
+     "cy": 77,
+     "r": 6,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "c3",
+     "t": "daire",
+     "cx": 215,
+     "cy": 87,
+     "r": 6,
+     "renk": "navy",
+     "dolgu": "bad",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "men",
+     "t": "daire",
+     "cx": 215,
+     "cy": 81,
+     "r": 17,
+     "renk": "warn",
+     "kal": 2.5,
+     "kesik": true,
+     "o": 0,
+     "bilgi": "Güçlü ve zayıf çekirdek kuvvetinin etki alanı: çekirdeğin boyu kadar."
+    },
+    {
+     "id": "m1",
+     "t": "yazi",
+     "x": 280,
+     "y": 58,
+     "s": "güçlü ve zayıf",
+     "renk": "warn",
+     "fs": 15,
+     "kalin": true,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "m2",
+     "t": "yazi",
+     "x": 280,
+     "y": 80,
+     "s": "menzil: çekirdek",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "emC",
+     "t": "ok",
+     "x1": 335,
+     "y1": 221,
+     "x2": 276,
+     "y2": 221,
+     "renk": "bad",
+     "kal": 3.5,
+     "o": 0,
+     "bilgi": "Dünya'daki eksi yüklerin Ay'daki artı yükleri çekmesi."
+    },
+    {
+     "id": "emI",
+     "t": "ok",
+     "x1": 335,
+     "y1": 221,
+     "x2": 394,
+     "y2": 221,
+     "renk": "bad",
+     "kal": 3.5,
+     "o": 0,
+     "bilgi": "Dünya'daki artı yüklerin Ay'daki artı yükleri itmesi: çekmeyle aynı büyüklükte."
+    },
+    {
+     "id": "e1",
+     "t": "yazi",
+     "x": 410,
+     "y": 132,
+     "s": "elektromanyetik",
+     "renk": "bad",
+     "fs": 15,
+     "kalin": true,
+     "hiza": "sag",
+     "o": 0
+    },
+    {
+     "id": "e2",
+     "t": "yazi",
+     "x": 410,
+     "y": 156,
+     "s": "çekme = itme → net ≈ 0",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag",
+     "o": 0
+    },
+    {
+     "id": "gr",
+     "t": "ok",
+     "x1": 335,
+     "y1": 221,
+     "x2": 300,
+     "y2": 221,
+     "renk": "navy",
+     "kal": 4.5,
+     "o": 0
+    },
+    {
+     "id": "g1",
+     "t": "yazi",
+     "x": 410,
+     "y": 132,
+     "s": "kütle çekim",
+     "renk": "navy",
+     "fs": 15,
+     "kalin": true,
+     "hiza": "sag",
+     "o": 0
+    },
+    {
+     "id": "g2",
+     "t": "yazi",
+     "x": 410,
+     "y": 156,
+     "s": "hep çeker, her kg ekler",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag",
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Dört kuvvetin en zayıfı kütle çekim; yine de Ay'ı Dünya'nın çevresinde o tutar. Neden? Dünya'da da Ay'da da hem kütle hem artı ve eksi yük var."
+    },
+    {
+     "yazi": "<b>Güçlü ve zayıf</b> kuvvetin menzili çekirdek boyu kadar: atomun dışına bile ulaşamazlar, Ay'a hiç ulaşamazlar.",
+     "ms": 1100,
+     "d": {
+      "lup": {
+       "o": 1
+      },
+      "ins": {
+       "o": 1
+      },
+      "orb": {
+       "o": 1
+      },
+      "ele": {
+       "o": 1
+      },
+      "c1": {
+       "o": 1
+      },
+      "c2": {
+       "o": 1
+      },
+      "c3": {
+       "o": 1
+      },
+      "men": {
+       "o": 1
+      },
+      "m1": {
+       "o": 1
+      },
+      "m2": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "<b>Elektromanyetik</b> kuvvet çeker de iter de. Artı ve eksi yükler neredeyse eşit: Ay'ı çeken ve iten etkiler <b>birbirini götürür</b>.",
+     "ms": 1100,
+     "d": {
+      "lup": {
+       "o": 0
+      },
+      "ins": {
+       "o": 0
+      },
+      "orb": {
+       "o": 0
+      },
+      "ele": {
+       "o": 0
+      },
+      "c1": {
+       "o": 0
+      },
+      "c2": {
+       "o": 0
+      },
+      "c3": {
+       "o": 0
+      },
+      "men": {
+       "o": 0
+      },
+      "m1": {
+       "o": 0
+      },
+      "m2": {
+       "o": 0
+      },
+      "emC": {
+       "o": 1
+      },
+      "emI": {
+       "o": 1
+      },
+      "e1": {
+       "o": 1
+      },
+      "e2": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "<b>Kütle çekim</b> yalnız çeker ve kütle hep pozitif: her kilogram katkı yapar, hiçbir şey götürmez. Büyük ölçekte kalan tek kuvvet budur.",
+     "ms": 1400,
+     "d": {
+      "emC": {
+       "o": 0
+      },
+      "emI": {
+       "o": 0
+      },
+      "e1": {
+       "o": 0
+      },
+      "e2": {
+       "o": 0
+      },
+      "gr": {
+       "o": 1,
+       "x2": 226
+      },
+      "g1": {
+       "o": 1
+      },
+      "g2": {
+       "o": 1
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.5",
+   "yer": "Aynı doğrultu:",
+   "baslik": "5 N, 2 N ve 4 N neden 11 N etmiyor?",
+   "vb": [
+    420,
+    318
+   ],
+   "nesne": [
+    {
+     "id": "kuz",
+     "t": "yazi",
+     "x": 150,
+     "y": 70,
+     "s": "kuzey",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "dog",
+     "t": "yazi",
+     "x": 288,
+     "y": 190,
+     "s": "doğu",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sol"
+    },
+    {
+     "id": "bat",
+     "t": "yazi",
+     "x": 88,
+     "y": 190,
+     "s": "batı",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag"
+    },
+    {
+     "id": "dik",
+     "t": "yol",
+     "d": "M210 185 L210 173 L222 173",
+     "renk": "ink2",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "E",
+     "t": "ok",
+     "x1": 150,
+     "y1": 185,
+     "x2": 270,
+     "y2": 185,
+     "renk": "def",
+     "kal": 3.5
+    },
+    {
+     "id": "W",
+     "t": "ok",
+     "x1": 150,
+     "y1": 185,
+     "x2": 102,
+     "y2": 185,
+     "renk": "def",
+     "kal": 3.5
+    },
+    {
+     "id": "Nk",
+     "t": "ok",
+     "x1": 150,
+     "y1": 185,
+     "x2": 150,
+     "y2": 89,
+     "renk": "def",
+     "kal": 3.5
+    },
+    {
+     "id": "R3",
+     "t": "ok",
+     "x1": 150,
+     "y1": 185,
+     "x2": 222,
+     "y2": 185,
+     "renk": "gold",
+     "kal": 5,
+     "o": 0
+    },
+    {
+     "id": "net",
+     "t": "ok",
+     "x1": 150,
+     "y1": 185,
+     "x2": 222,
+     "y2": 89,
+     "renk": "bad",
+     "kal": 4.5,
+     "o": 0
+    },
+    {
+     "id": "hal",
+     "t": "daire",
+     "cx": 150,
+     "cy": 185,
+     "r": 9,
+     "renk": "ink",
+     "dolgu": "paper",
+     "kal": 3,
+     "bilgi": "Kuvvetlerin uygulandığı halka. Oklar ölçekli: 1 N, 24 birim uzunluk."
+    },
+    {
+     "id": "ET",
+     "t": "yazi",
+     "x": 214,
+     "y": 207,
+     "s": "5 N",
+     "renk": "def",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "WT",
+     "t": "yazi",
+     "x": 122,
+     "y": 207,
+     "s": "2 N",
+     "renk": "def",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "NT",
+     "t": "yazi",
+     "x": 160,
+     "y": 140,
+     "s": "4 N",
+     "renk": "def",
+     "fs": 15,
+     "kalin": true,
+     "hiza": "sol"
+    },
+    {
+     "id": "R3T",
+     "t": "yazi",
+     "x": 186,
+     "y": 207,
+     "s": "3 N",
+     "renk": "gold",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "netT",
+     "t": "yazi",
+     "x": 174,
+     "y": 128,
+     "s": "5 N",
+     "renk": "bad",
+     "fs": 18,
+     "kalin": true,
+     "hiza": "sag",
+     "o": 0
+    },
+    {
+     "id": "e1",
+     "t": "yazi",
+     "x": 30,
+     "y": 248,
+     "s": "doğu-batı: 5 − 2 = 3 N",
+     "renk": "gold",
+     "fs": 15,
+     "kalin": true,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "e2",
+     "t": "yazi",
+     "x": 30,
+     "y": 276,
+     "s": "kuzey: 4 N",
+     "renk": "def",
+     "fs": 15,
+     "kalin": true,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "e3",
+     "t": "yazi",
+     "x": 30,
+     "y": 304,
+     "s": "net = √(3² + 4²) = 5 N",
+     "renk": "bad",
+     "fs": 15,
+     "kalin": true,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "e4",
+     "t": "yazi",
+     "x": 405,
+     "y": 276,
+     "s": "5 + 2 + 4 = 11 N değil",
+     "renk": "ink2",
+     "fs": 14,
+     "hiza": "sag",
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Halkaya üç kuvvet: <b>5 N doğu</b>, <b>2 N batı</b>, <b>4 N kuzey</b>. Oklar ölçekli: uzunluk büyüklüğü gösterir."
+    },
+    {
+     "yazi": "Önce aynı doğrultudakiler: 2 N'luk oku 5 N'luk okun <b>ucuna</b> ekle. Zıt yönde olduğu için geri döner.",
+     "ms": 1300,
+     "d": {
+      "W": {
+       "x1": 270,
+       "y1": 172,
+       "x2": 222,
+       "y2": 172
+      },
+      "WT": {
+       "x": 246,
+       "y": 160
+      }
+     }
+    },
+    {
+     "yazi": "Doğu-batı doğrultusunda kalan: 5 − 2 = <b>3 N doğu</b>.",
+     "ms": 900,
+     "d": {
+      "E": {
+       "o": 0.25
+      },
+      "W": {
+       "o": 0.25
+      },
+      "ET": {
+       "o": 0
+      },
+      "WT": {
+       "o": 0
+      },
+      "R3": {
+       "o": 1
+      },
+      "R3T": {
+       "o": 1
+      },
+      "e1": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Şimdi 4 N'luk kuzey okunu 3 N'luk okun ucuna taşı. Kalan iki ok birbirine <b>dik</b>.",
+     "ms": 1300,
+     "d": {
+      "Nk": {
+       "x1": 222,
+       "x2": 222
+      },
+      "NT": {
+       "x": 232
+      },
+      "dik": {
+       "o": 1
+      },
+      "e2": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Net kuvvet, ilk okun başından son okun ucuna çizilen ok: √(3² + 4²) = <b>5 N</b>, kuzeydoğu tarafına.",
+     "ms": 1100,
+     "d": {
+      "net": {
+       "o": 1
+      },
+      "netT": {
+       "o": 1
+      },
+      "e3": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Büyüklükleri doğrudan toplamak (11 N) <b>yanlış</b>: vektörler toplanır, yön önemlidir.",
+     "d": {
+      "e4": {
+       "o": 1
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.5",
+   "yer": "Net kuvvetin sınırları",
+   "baslik": "Açı değişince net kuvvet nasıl değişir?",
+   "vb": [
+    420,
+    310
+   ],
+   "nesne": [
+    {
+     "id": "aT",
+     "t": "yazi",
+     "x": 405,
+     "y": 30,
+     "s": "açı: 0°",
+     "renk": "ink",
+     "fs": 16,
+     "hiza": "sag"
+    },
+    {
+     "id": "nT",
+     "t": "yazi",
+     "x": 405,
+     "y": 58,
+     "s": "net = 80 N",
+     "renk": "bad",
+     "fs": 20,
+     "kalin": true,
+     "hiza": "sag"
+    },
+    {
+     "id": "p1",
+     "t": "cizgi",
+     "x1": 190,
+     "y1": 205,
+     "x2": 340,
+     "y2": 205,
+     "renk": "ink2",
+     "kal": 1.5,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "p2",
+     "t": "cizgi",
+     "x1": 250,
+     "y1": 205,
+     "x2": 340,
+     "y2": 205,
+     "renk": "ink2",
+     "kal": 1.5,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "net",
+     "t": "ok",
+     "x1": 100,
+     "y1": 205,
+     "x2": 340,
+     "y2": 205,
+     "renk": "bad",
+     "kal": 4.5,
+     "dy": 12
+    },
+    {
+     "id": "F2",
+     "t": "ok",
+     "x1": 100,
+     "y1": 205,
+     "x2": 250,
+     "y2": 205,
+     "renk": "navy",
+     "kal": 3.5
+    },
+    {
+     "id": "F1",
+     "t": "yol",
+     "d": "M100 205 L190 205 M180 198 L190 205 L180 212",
+     "x": 100,
+     "y": 205,
+     "renk": "def",
+     "kal": 3.5,
+     "rot": 0,
+     "dy": -12
+    },
+    {
+     "id": "O",
+     "t": "daire",
+     "cx": 100,
+     "cy": 205,
+     "r": 5,
+     "renk": "ink",
+     "dolgu": "ink"
+    },
+    {
+     "id": "F1T",
+     "t": "yazi",
+     "x": 145.0,
+     "y": 168.0,
+     "s": "30 N",
+     "renk": "def",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "F2T",
+     "t": "yazi",
+     "x": 200,
+     "y": 244,
+     "s": "50 N",
+     "renk": "navy",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "eks",
+     "t": "cizgi",
+     "x1": 40,
+     "y1": 274,
+     "x2": 380,
+     "y2": 274,
+     "renk": "line",
+     "kal": 2
+    },
+    {
+     "id": "bol",
+     "t": "kutu",
+     "x": 120,
+     "y": 266,
+     "w": 240,
+     "h": 16,
+     "rx": 4,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 1.5,
+     "bilgi": "Net kuvvetin alabileceği değerler: |F₁ − F₂| = 20 N ile F₁ + F₂ = 80 N arası."
+    },
+    {
+     "id": "t0",
+     "t": "yazi",
+     "x": 40,
+     "y": 302,
+     "s": "0",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "t20",
+     "t": "yazi",
+     "x": 120,
+     "y": 302,
+     "s": "20 N",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "t80",
+     "t": "yazi",
+     "x": 360,
+     "y": 302,
+     "s": "80 N",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "mk",
+     "t": "daire",
+     "cx": 360,
+     "cy": 274,
+     "r": 8,
+     "renk": "bad",
+     "dolgu": "bad"
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "30 N ve 50 N'luk iki kuvvet <b>aynı yönde</b>: net kuvvet en büyük, 30 + 50 = <b>80 N</b>."
+    },
+    {
+     "yazi": "Aralarındaki açı 60° oldu: net kuvvet <b>70 N</b>. Kırmızı ok, iki kuvvetin çizdiği paralelkenarın köşegeni.",
+     "ms": 1300,
+     "d": {
+      "F1": {
+       "rot": -60,
+       "dy": 0
+      },
+      "F1T": {
+       "x": 96.5,
+       "y": 156.0
+      },
+      "net": {
+       "x2": 295.0,
+       "y2": 127.1,
+       "dy": 0
+      },
+      "p1": {
+       "x1": 145.0,
+       "y1": 127.1,
+       "x2": 295.0,
+       "y2": 127.1,
+       "o": 1
+      },
+      "p2": {
+       "x2": 295.0,
+       "y2": 127.1,
+       "o": 1
+      },
+      "aT": {
+       "s": "açı: 60°"
+      },
+      "nT": {
+       "s": "net = 70 N"
+      },
+      "mk": {
+       "cx": 320.0
+      }
+     }
+    },
+    {
+     "yazi": "Açı 90°: net √(30² + 50²) ≈ <b>58 N</b>. Açı büyüdükçe net kuvvet küçülüyor.",
+     "ms": 1100,
+     "d": {
+      "F1": {
+       "rot": -90,
+       "dy": 0
+      },
+      "F1T": {
+       "x": 70.0,
+       "y": 165.0
+      },
+      "net": {
+       "x2": 250.0,
+       "y2": 115.0,
+       "dy": 0
+      },
+      "p1": {
+       "x1": 100.0,
+       "y1": 115.0,
+       "x2": 250.0,
+       "y2": 115.0,
+       "o": 1
+      },
+      "p2": {
+       "x2": 250.0,
+       "y2": 115.0,
+       "o": 1
+      },
+      "aT": {
+       "s": "açı: 90°"
+      },
+      "nT": {
+       "s": "net ≈ 58 N"
+      },
+      "mk": {
+       "cx": 273.2
+      }
+     }
+    },
+    {
+     "yazi": "Açı 120°: net ≈ <b>44 N</b>. Kuvvetler artık kısmen birbirine karşı çalışıyor.",
+     "ms": 1100,
+     "d": {
+      "F1": {
+       "rot": -120,
+       "dy": 0
+      },
+      "F1T": {
+       "x": 51.5,
+       "y": 186.0
+      },
+      "net": {
+       "x2": 205.0,
+       "y2": 127.1,
+       "dy": 0
+      },
+      "p1": {
+       "x1": 55.0,
+       "y1": 127.1,
+       "x2": 205.0,
+       "y2": 127.1,
+       "o": 1
+      },
+      "p2": {
+       "x2": 205.0,
+       "y2": 127.1,
+       "o": 1
+      },
+      "aT": {
+       "s": "açı: 120°"
+      },
+      "nT": {
+       "s": "net ≈ 44 N"
+      },
+      "mk": {
+       "cx": 214.4
+      }
+     }
+    },
+    {
+     "yazi": "Kuvvetler <b>zıt yönde</b>: net en küçük, 50 − 30 = <b>20 N</b>.",
+     "ms": 1300,
+     "d": {
+      "F1": {
+       "rot": -180,
+       "dy": 0
+      },
+      "F1T": {
+       "x": 55.0,
+       "y": 240.0
+      },
+      "net": {
+       "x2": 160.0,
+       "y2": 205.0,
+       "dy": 12
+      },
+      "p1": {
+       "x1": 10.0,
+       "y1": 205.0,
+       "x2": 160.0,
+       "y2": 205.0,
+       "o": 0
+      },
+      "p2": {
+       "x2": 160.0,
+       "y2": 205.0,
+       "o": 0
+      },
+      "aT": {
+       "s": "açı: 180°"
+      },
+      "nT": {
+       "s": "net = 20 N"
+      },
+      "mk": {
+       "cx": 120.0
+      }
+     }
+    },
+    {
+     "yazi": "Net kuvvet hep <b>20 N ile 80 N arasında</b> (sarı bölge). Bu iki kuvvetle 90 N da 10 N da elde edilemez."
+    }
+   ]
+  }
  ]
 }
