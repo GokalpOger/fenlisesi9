@@ -28,6 +28,7 @@ Ortak: `renk` (çizgi; yazıda metin rengi), `dolgu`, `kal` (çizgi kalınlığ�
 Sayısal (tweenlenir): x y x1 y1 x2 y2 cx cy r rx ry w h o kal dx dy rot ol fs. Adımda `s` (yazı metni), `renk`, `dolgu`, `d` (yol) de değiştirilebilir.
 Renkler yalnız tema belirteçleri (açık/koyu temada otomatik uyum): navy (ders rengi koyu), koyu, gold, gold2 (açık sarı zemin), ok (yeşil, doğru), bad (kırmızı), ink (ana metin), ink2 (ikincil metin), sky (açık mavi zemin), paper (kart zemini), bg, line (gri çizgi), def/def2 (tanım mavisi / zemini), warn/warn2 (uyarı turuncusu / zemini), yok (dolgu yok).
 Sabit renk kodu (#...) KULLANMA.
+Dikkat: belirteçlerin görünen rengi derse göre değişir (ör. fizikte gold mavi, navy turuncu; kimyada navy yeşil). Adım yazısında renk adı geçecekse ekran görüntüsünde gördüğün rengi yaz ya da renk adı yerine "kalın çizgi", "kesikli ok" gibi biçim söyle.
 
 ## Hedef (paket başına)
 1. Konu'daki her 3.x bölümünde en az bir görsel olsun (simülasyon, SVG, tablo ya da animasyon). Önce mevcut durumu ölç:
