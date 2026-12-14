@@ -104,6 +104,16 @@ svg{max-width:100%;height:auto;display:block}
 .q.right .fb{display:block;background:var(--ok2);border-left:4px solid var(--ok)}
 .q.wrong .fb{display:block;background:var(--bad2);border-left:4px solid var(--bad)}
 .q.shown .fb{display:block;background:var(--sky);border-left:4px solid var(--navy2)}
+.q .qn{display:inline-block;font-size:12px;font-weight:700;color:var(--ink2);border:1px solid var(--line);border-radius:10px;padding:1px 8px;margin-right:6px;vertical-align:1px}
+.q.empty .fb{display:block;background:var(--paper);border:1px dashed var(--line);color:var(--ink2)}
+.opts label.key{border-color:var(--ok);box-shadow:inset 4px 0 0 var(--ok)}
+.res{border:1.5px solid var(--line);border-radius:var(--r);padding:12px 14px;margin:12px 0;background:var(--paper);font-size:16px;font-weight:400}
+.res .big{font-size:21px;font-weight:700;line-height:1.3}
+.res .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.res .chips a{font-size:14px;padding:4px 12px;border-radius:999px;border:1.5px solid var(--bad);color:var(--bad);text-decoration:none;min-height:36px;display:inline-flex;align-items:center}
+.res .chips a.e{border-color:var(--line);color:var(--ink2)}
+.res .note{font-size:14.5px;color:var(--ink2);margin-top:8px}
+#quizRes{scroll-margin-top:72px}
 .score{font-size:20px;font-weight:700;margin:14px 0}
 .nextbtn{margin:24px 0 0;display:flex;gap:10px;flex-wrap:wrap}
 .summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
@@ -441,7 +451,7 @@ function markDone(i){if(!state.done.includes(i))state.done.push(i);save();syncPr
 let syncT=null;
 function syncProgress(){if(!S||!WEBHOOK)return;clearTimeout(syncT);syncT=setTimeout(()=>{const mini=MINI.reduce((a,q,i)=>a+(state.mini['m'+i]!=null&&+state.mini['m'+i]===q.a?1:0),0);
   const d={action:'progress',id:S.id,pin:S.pin,paket:PAKET,hafta:HAFTA,done:state.done,mini,miniOf:MINI.length,activeSec:state.session?state.session.activeSec:0};
-  const cb='cb'+Date.now();const sc=document.createElement('script');window[cb]=r=>{delete window[cb];sc.remove();try{const p=r&&r.progress&&r.progress[PAKET];if(p){if(!p.locked&&state.quiz.submitted){state.quiz.submitted='';save();renderQuiz();$('#scoreBox').textContent='Öğretmenin testi yeniden açtı; cevaplarını düzenleyip tekrar kaydedebilirsin.';}else if(p.locked&&!state.quiz.submitted){state.quiz.submitted=p.quizSubmitted||new Date().toISOString();save();renderQuiz();}}}catch(e){}};sc.onerror=()=>{delete window[cb];sc.remove();};sc.src=WEBHOOK+'?cb='+cb+'&d='+encodeURIComponent(JSON.stringify(d));document.body.appendChild(sc);},800);}
+  const cb='cb'+Date.now();const sc=document.createElement('script');window[cb]=r=>{delete window[cb];sc.remove();try{const p=r&&r.progress&&r.progress[PAKET];if(p){if(p.released&&p.locked&&state.quiz.submitted&&!state.quiz.released){state.quiz.released=1;save();renderQuiz();}if(!p.locked&&state.quiz.submitted){state.quiz.submitted='';state.quiz.released=0;save();renderQuiz();$('#scoreBox').textContent='Öğretmenin testi yeniden açtı; cevaplarını düzenleyip tekrar kaydedebilirsin.';}else if(p.locked&&!state.quiz.submitted){state.quiz.submitted=p.quizSubmitted||new Date().toISOString();save();renderQuiz();}}}catch(e){}};sc.onerror=()=>{delete window[cb];sc.remove();};sc.src=WEBHOOK+'?cb='+cb+'&d='+encodeURIComponent(JSON.stringify(d));document.body.appendChild(sc);},800);}
 function renderProg(){const p=Math.round(state.done.length/8*100);$('#progBar').style.width=p+'%';$('#progText').textContent='İlerleme %'+p;
   $$('#tabbar button').forEach((b,j)=>b.classList.toggle('done',state.done.includes(j+1)));}
 $$('[data-go]').forEach(b=>b.onclick=()=>{markDone(+b.dataset.done);go(+b.dataset.go);});
@@ -455,7 +465,7 @@ const QUIZ=[{"s": "Bir cismin ivmesinin büyüklüğü 4 m/s² ise bu ne anlama 
 function makeQ(q,id,store,instant){
   const d=document.createElement('div');d.className='q';d.dataset.id=id;
   let h='<div class="stem">'+q.s+(q.tag?'<span class="tag">Maarif tarzı · bağlam</span>':'')+'</div>';
-  if(q.open){h+='<input type="text" placeholder="Cevabın" value="'+(store[id]||'')+'" style="width:100%;max-width:320px">';}
+  if(q.open){h+='<input type="text" placeholder="Cevabın" value="'+(store[id]||'')+'" style="width:100%;max-width:320px"><div class="fb"></div>';}
   else{const order=shuf([0,1,2,3],id);h+='<div class="opts">'+order.map(k=>'<label><input type="radio" name="'+id+'" value="'+k+'"'+(store[id]==k?' checked':'')+'> <span>'+q.o[k]+'</span></label>').join('')+'</div><div class="fb"></div>';}
   d.innerHTML=h;
   if(q.open){d.querySelector('input').oninput=e=>{store[id]=e.target.value;save();};}
@@ -467,10 +477,34 @@ function grade(d,q){const v=d.querySelector('input:checked');if(!v){d.classList.
   const ok=+v.value===q.a;d.classList.toggle('right',ok);d.classList.toggle('wrong',!ok);
   d.querySelector('.fb').innerHTML=(ok?'<b>Doğru.</b> ':'<b>Yanlış.</b> Doğru cevap: '+q.o[q.a]+'. ')+q.e;return ok;}
 function lockQuiz(){const on=!!state.quiz.submitted;$$('#quiz input').forEach(i=>i.disabled=on);$('#quizCheck').disabled=on;$('#quizCheck').textContent=on?'Kaydedildi · kilitli 🔒':'Cevapları kaydet';$('#quizReset').style.display=on?'none':'';}
-function renderQuiz(){const box=$('#quiz');box.innerHTML='';QUIZ.forEach((q,i)=>box.appendChild(makeQ(q,'q'+i,state.quiz,false)));lockQuiz();$('#scoreBox').textContent=state.quiz.submitted?'Cevapların '+new Date(state.quiz.submitted).toLocaleString('tr-TR')+' tarihinde kaydedildi.':'';}
+function renderQuiz(){const box=$('#quiz');box.innerHTML='';QUIZ.forEach((q,i)=>{const d=makeQ(q,'q'+i,state.quiz,false);d.querySelector('.stem').insertAdjacentHTML('afterbegin','<span class="qn">Soru '+(i+1)+'/'+QUIZ.length+'</span>');box.appendChild(d);});lockQuiz();showResults();}
+/* test sonucu: kayıttan hemen sonra puan ve ✔/✘; doğru cevap ve açıklamalar RELEASE_DAYS gün sonra ya da öğretmen açınca */
+const RELEASE_DAYS=3;
+function qStage(){const s=state.quiz.submitted;if(!s)return 0;return (state.quiz.released||Date.now()-new Date(s).getTime()>=RELEASE_DAYS*864e5)?2:1;}
+function relDate(){return new Date(new Date(state.quiz.submitted).getTime()+RELEASE_DAYS*864e5).toLocaleDateString('tr-TR',{weekday:'long',day:'numeric',month:'long'});}
+function markKey(d,q){d.querySelectorAll('.opts label').forEach(l=>{if(+l.querySelector('input').value===q.a)l.classList.add('key');});}
+function showResults(){let res=$('#quizRes');if(!res){$('#quiz').insertAdjacentHTML('beforebegin','<div id="quizRes"></div>');res=$('#quizRes');}
+  const st=qStage(),sb=$('#scoreBox');if(!st){res.innerHTML='';sb.textContent='';return;}
+  const when='Cevapların '+new Date(state.quiz.submitted).toLocaleString('tr-TR')+' tarihinde kaydedildi ve kilitlendi.';
+  if(!QUIZ.some((q,i)=>state.quiz['q'+i]!=null&&state.quiz['q'+i]!=='')){res.innerHTML='<div class="res">'+when+'<div class="note">Cevapların bu cihazda yok (başka bir cihazda çözülmüş olabilir). Puanını ana sayfada görebilirsin.</div></div>';sb.textContent='';return;}
+  let ok=0,n=0,bo=0,bn=0;const wrong=[],empty=[];
+  QUIZ.forEach((q,i)=>{const d=$('#quiz .q[data-id="q'+i+'"]');if(!d)return;const v=state.quiz['q'+i],fb=d.querySelector('.fb');
+    if(q.open){d.classList.add('shown');if(fb)fb.innerHTML=st===2?'<b>Örnek cevap:</b> '+q.ans+(q.e?'<br><b>Neye bakılır:</b> '+q.e:''):'Açık uçlu soru: öğretmenin değerlendirecek. Örnek cevap '+relDate()+' açılacak.';return;}
+    n++;if(q.tag)bn++;
+    if(v==null||v===''){empty.push(i+1);d.classList.add('empty');fb.innerHTML=st===2?'<b>Boş bıraktın.</b> Doğru cevap: '+q.o[q.a]+'. '+q.e:'Boş bıraktın.';if(st===2)markKey(d,q);return;}
+    const r=+v===q.a;if(r){ok++;if(q.tag)bo++;}else wrong.push(i+1);
+    d.classList.add(r?'right':'wrong');
+    fb.innerHTML=st===2?(r?'<b>Doğru.</b> ':'<b>Yanlış.</b> Doğru cevap: '+q.o[q.a]+'. ')+q.e:(r?'<b>✔ Doğru.</b>':'<b>✘ Yanlış.</b> Doğru cevap ve açıklama '+relDate()+' açılacak; o zamana kadar konuyu yeniden çalışıp kendin bulmayı dene.');
+    if(st===2&&!r)markKey(d,q);});
+  let h='<div class="res"><div class="big">'+n+' sorudan '+ok+' doğru · %'+(n?Math.round(ok/n*100):0)+(n&&ok===n?' · tam isabet! 🎯':'')+'</div>';
+  if(bn)h+='<div>Bağlam soruları: '+bo+'/'+bn+'</div>';
+  if(wrong.length||empty.length)h+='<div class="chips">'+wrong.map(k=>'<a href="#" data-q="'+(k-1)+'">Soru '+k+' ✘</a>').join('')+empty.map(k=>'<a class="e" href="#" data-q="'+(k-1)+'">Soru '+k+' · boş</a>').join('')+'</div>';
+  h+='<div class="note">'+when+' '+(st===2?'Açıklamalar açık: her sorunun altında doğru cevabı ve nedenini görebilirsin.':'Doğru cevaplar ve açıklamalar <b>'+relDate()+'</b> açılacak; öğretmenin daha önce de açabilir.'+(wrong.length?' ✘ işaretli soruları konudan yeniden çalış.':''))+'</div></div>';
+  res.innerHTML=h;res.querySelectorAll('a[data-q]').forEach(a=>a.onclick=e=>{e.preventDefault();$('#quiz .q[data-id="q'+a.dataset.q+'"]').scrollIntoView({behavior:motionOn()?'smooth':'auto',block:'center'});});
+  sb.innerHTML='<span style="font-size:16px;font-weight:600">Sonuç: '+ok+'/'+n+' · <a href="#quizRes">özete dön ↑</a></span>';}
 $('#quizCheck').onclick=()=>{const empty=QUIZ.filter((q,i)=>state.quiz['q'+i]==null||state.quiz['q'+i]==='').length;
   if(empty&&!confirm(empty+' soru boş. Yine de kaydedilsin mi?'))return;
-  state.quiz.submitted=new Date().toISOString();save();report('quiz');lockQuiz();$('#scoreBox').textContent='Cevapların kaydedildi ve kilitlendi. Konuyu yeniden çalışabilir, cevaplarını görebilirsin; değiştirmek için öğretmenin testi yeniden açması gerekir.';};
+  state.quiz.submitted=new Date().toISOString();save();report('quiz');lockQuiz();showResults();$('#quizRes').scrollIntoView({behavior:motionOn()?'smooth':'auto',block:'start'});};
 $('#quizReset').onclick=()=>{if(state.quiz.submitted)return;state.quiz={};save();renderQuiz();};
 
 /* SVG yardımcıları */
