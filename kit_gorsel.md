@@ -24,6 +24,7 @@ başlık "🎬 …", bir SVG, altta adım açıklaması (büyük, okunur), ▶ O
 ```
 Nesne türleri (t) ve zorunlu alanlar: `daire` cx,cy,r · `elips` cx,cy,rx,ry · `kutu` x,y,w,h (rx köşe) · `cizgi` x1,y1,x2,y2 · `ok` x1,y1,x2,y2 (uçta ok başı) · `yol` d (SVG path) · `yazi` x,y,s (s kısa metin; HTML yok, ≤ 34 karakter; `fs` ≥ 12, varsayılan 14; `hiza`: "sol"/"sag", varsayılan orta; `kalin`: true).
 Ortak: `renk` (çizgi; yazıda metin rengi), `dolgu`, `kal` (çizgi kalınlığı), `kesik` (true: kesikli), `o` (opaklık 0-1; gizli başlatıp sonra göstermek için o:0), `dx`,`dy` (öteleme), `rot` (derece), `ol` (ölçek), `bilgi` (dokunulabilir sıcak nokta: dokununca açıklama adım yazısının yerinde "🔎 …" olarak çıkar; 1-2 cümle).
+`yol` nesnesinde `rot`/`ol` (x, y) noktası çevresinde döner/ölçeklenir: yolu döndürecek ya da büyütecekseniz şeklin merkezini `x`,`y` olarak verin.
 Sayısal (tweenlenir): x y x1 y1 x2 y2 cx cy r rx ry w h o kal dx dy rot ol fs. Adımda `s` (yazı metni), `renk`, `dolgu`, `d` (yol) de değiştirilebilir.
 Renkler yalnız tema belirteçleri (açık/koyu temada otomatik uyum): navy (ders rengi koyu), koyu, gold, gold2 (açık sarı zemin), ok (yeşil, doğru), bad (kırmızı), ink (ana metin), ink2 (ikincil metin), sky (açık mavi zemin), paper (kart zemini), bg, line (gri çizgi), def/def2 (tanım mavisi / zemini), warn/warn2 (uyarı turuncusu / zemini), yok (dolgu yok).
 Sabit renk kodu (#...) KULLANMA.
