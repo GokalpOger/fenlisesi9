@@ -1,38 +1,108 @@
 {
  "paket": "biy-h06",
  "kontrol": [
-  {"bolum": "3.1", "s": "Hayvanları mantarlardan ayıran özellik hangisidir?",
-   "o": ["Hücre duvarı olmaması ve çoğunun besini içeride sindirmesi", "Hazır besin alan heterotrof canlılar olmaları; mantarlar ise kendi besinini üretir", "Karbonhidratı glikojen olarak depolamaları", "Zarla çevrili çekirdekli ökaryot hücreleri olması"], "a": 0,
+  {
+   "bolum": "3.1",
+   "s": "Hayvanları mantarlardan ayıran özellik hangisidir?",
+   "o": [
+    "Hücre duvarı olmaması ve çoğunun besini içeride sindirmesi",
+    "Hazır besin alan heterotrof canlılar olmaları; mantarlar ise kendi besinini üretir",
+    "Karbonhidratı glikojen olarak depolamaları",
+    "Zarla çevrili çekirdekli ökaryot hücreleri olması"
+   ],
+   "a": 0,
    "ipucu": "Hayvanlar, Mantarlar, Bitkiler tablosunda iki sütunu karşılaştır: hangi satırlarda hayvan ile mantar aynı, hangilerinde farklı?",
-   "e": "Mantarların kitin duvarı vardır ve besini dışarıda sindirip emerler; hayvanlarda duvar yoktur, çoğu besini yutup içeride sindirir. Heterotrofluk, glikojen depolama ve ökaryot hücre ikisinde de ortaktır, bu yüzden ayırt edici değildir."},
-  {"bolum": "3.3", "s": "Bir solucanın vücudu birbirine benzeyen halkalara bölünmüş; ağzı ve anüsü var, kanı damarlar içinde dolaşıyor. Bu canlı hangi gruptadır?",
-   "o": ["Halkalı solucanlar", "Yuvarlak solucanlar", "Yassı solucanlar", "Eklem bacaklılar"], "a": 0,
+   "e": "Mantarların kitin duvarı vardır ve besini dışarıda sindirip emerler; hayvanlarda duvar yoktur, çoğu besini yutup içeride sindirir. Heterotrofluk, glikojen depolama ve ökaryot hücre ikisinde de ortaktır, bu yüzden ayırt edici değildir."
+  },
+  {
+   "bolum": "3.3",
+   "s": "Bir solucanın vücudu birbirine benzeyen halkalara bölünmüş; ağzı ve anüsü var, kanı damarlar içinde dolaşıyor. Bu canlı hangi gruptadır?",
+   "o": [
+    "Halkalı solucanlar",
+    "Yuvarlak solucanlar",
+    "Yassı solucanlar",
+    "Eklem bacaklılar"
+   ],
+   "a": 0,
    "ipucu": "Solucan tablosunda vücut, sindirim kanalı ve dolaşım satırlarını birlikte kullan; sonra eklem bacaklıların dolaşım tipini hatırla.",
-   "e": "Halkalı vücut, tam sindirim kanalı ve kapalı dolaşım birlikte halkalı solucanları gösterir. Yuvarlak solucanlarda halka ve dolaşım yoktur; yassı solucanlarda tek açıklık vardır; eklem bacaklılar halkalıdır ama dolaşımları açıktır."},
-  {"bolum": "3.4", "s": "Çekirgenin yumurtadan çıkan yavrusu kanatsız, küçük bir ergine benzer ve pupa evresi görülmez. Bu gelişme biçimi hangisidir?",
-   "o": ["Eksik başkalaşım: yumurta → nimf → ergin", "Tam başkalaşım: yumurta → larva → pupa → ergin", "Doğrudan gelişme; böceklerde başkalaşım olmaz", "Tam başkalaşım; nimf, pupanın başka bir adıdır"], "a": 0,
+   "e": "Halkalı vücut, tam sindirim kanalı ve kapalı dolaşım birlikte halkalı solucanları gösterir. Yuvarlak solucanlarda halka ve dolaşım yoktur; yassı solucanlarda tek açıklık vardır; eklem bacaklılar halkalıdır ama dolaşımları açıktır."
+  },
+  {
+   "bolum": "3.4",
+   "s": "Çekirgenin yumurtadan çıkan yavrusu kanatsız, küçük bir ergine benzer ve pupa evresi görülmez. Bu gelişme biçimi hangisidir?",
+   "o": [
+    "Eksik başkalaşım: yumurta → nimf → ergin",
+    "Tam başkalaşım: yumurta → larva → pupa → ergin",
+    "Doğrudan gelişme; böceklerde başkalaşım olmaz",
+    "Tam başkalaşım; nimf, pupanın başka bir adıdır"
+   ],
+   "a": 0,
    "ipucu": "Bölümün son paragrafında iki başkalaşım türünü karşılaştır: hangisinde pupa vardır, hangisinde yavru ergine benzer?",
-   "e": "Pupa evresi olmadan, ergine benzeyen nimf üzerinden ergin olmak eksik başkalaşımdır (çekirge, hamamböceği). Tam başkalaşımda larva ergine benzemez ve pupa evresi vardır (kelebek, arı); nimf ile pupa farklı evrelerdir."},
-  {"bolum": "3.5", "s": "Deniz yıldızının hareket etmesini, beslenmesini ve gaz alışverişini sağlayan yapı hangisidir?",
-   "o": ["Su damarları sistemine bağlı tüp ayaklar", "Kitinden yapılmış eklemli bacaklar", "Yumuşakçalardaki gibi kaslı tek bir ayak", "Dokunaçlardaki yakıcı hücreler"], "a": 0,
+   "e": "Pupa evresi olmadan, ergine benzeyen nimf üzerinden ergin olmak eksik başkalaşımdır (çekirge, hamamböceği). Tam başkalaşımda larva ergine benzemez ve pupa evresi vardır (kelebek, arı); nimf ile pupa farklı evrelerdir."
+  },
+  {
+   "bolum": "3.5",
+   "s": "Deniz yıldızının hareket etmesini, beslenmesini ve gaz alışverişini sağlayan yapı hangisidir?",
+   "o": [
+    "Su damarları sistemine bağlı tüp ayaklar",
+    "Kitinden yapılmış eklemli bacaklar",
+    "Yumuşakçalardaki gibi kaslı tek bir ayak",
+    "Dokunaçlardaki yakıcı hücreler"
+   ],
+   "a": 0,
    "ipucu": "Bölümde deniz suyunun vücutta dolaştığı sistemi ve bu sisteme bağlı yapıları bul.",
-   "e": "Deniz yıldızında deniz suyunun dolaştığı su damarları sistemine bağlı yüzlerce tüp ayak vantuz gibi tutunur; hareket, beslenme ve gaz alışverişi bunlarla olur. Eklemli bacak eklem bacaklılara, kaslı ayak yumuşakçalara, yakıcı hücreler sölenterlere özgüdür."},
-  {"bolum": "3.6", "s": "Eklem bacaklılar büyürken deri değiştirmek zorundadır, omurgalılar ise değildir. Bu farkın nedeni hangisidir?",
-   "o": ["Omurgalıların iç iskeleti hayvanla birlikte büyür", "Omurgalıların dış iskeleti esnek kitinden yapılmıştır", "Omurgalıların iskeleti yalnız kıkırdaktan oluşur", "Omurgalıların büyümesi yumurtadayken tamamlanır"], "a": 0,
+   "e": "Deniz yıldızında deniz suyunun dolaştığı su damarları sistemine bağlı yüzlerce tüp ayak vantuz gibi tutunur; hareket, beslenme ve gaz alışverişi bunlarla olur. Eklemli bacak eklem bacaklılara, kaslı ayak yumuşakçalara, yakıcı hücreler sölenterlere özgüdür."
+  },
+  {
+   "bolum": "3.6",
+   "s": "Eklem bacaklılar büyürken deri değiştirmek zorundadır, omurgalılar ise değildir. Bu farkın nedeni hangisidir?",
+   "o": [
+    "Omurgalıların iç iskeleti hayvanla birlikte büyür",
+    "Omurgalıların dış iskeleti esnek kitinden yapılmıştır",
+    "Omurgalıların iskeleti yalnız kıkırdaktan oluşur",
+    "Omurgalıların büyümesi yumurtadayken tamamlanır"
+   ],
+   "a": 0,
    "ipucu": "İki grubun iskeletinin vücudun neresinde olduğunu ve büyüyüp büyüyemediğini karşılaştır.",
-   "e": "Omurgalıların kemik ya da kıkırdaktan iç iskeleti canlı dokudur ve hayvanla birlikte büyür. Eklem bacaklıların kitin dış iskeleti büyümez, bu yüzden atılıp yenilenir; omurgalılarda dış iskelet yoktur ve çoğunun iskeleti kemiktir."},
-  {"bolum": "3.7", "s": "Kirpi kışı kış uykusunda geçirir. Kirpi için hangisi doğrudur?",
-   "o": ["Endotermdir; kış uykusunda vücut sıcaklığını düşürür", "Ektotermdir; çünkü kış uykusuna yalnız ektoterm hayvanlar yatar", "Kışın ektoterme, yazın yeniden endoterme dönüşür", "Kış uykusunda da vücut sıcaklığını 37 °C'de tutar"], "a": 0,
+   "e": "Omurgalıların kemik ya da kıkırdaktan iç iskeleti canlı dokudur ve hayvanla birlikte büyür. Eklem bacaklıların kitin dış iskeleti büyümez, bu yüzden atılıp yenilenir; omurgalılarda dış iskelet yoktur ve çoğunun iskeleti kemiktir."
+  },
+  {
+   "bolum": "3.7",
+   "s": "Kirpi kışı kış uykusunda geçirir. Kirpi için hangisi doğrudur?",
+   "o": [
+    "Endotermdir; kış uykusunda vücut sıcaklığını düşürür",
+    "Ektotermdir; çünkü kış uykusuna yalnız ektoterm hayvanlar yatar",
+    "Kışın ektoterme, yazın yeniden endoterme dönüşür",
+    "Kış uykusunda da vücut sıcaklığını 37 °C'de tutar"
+   ],
+   "a": 0,
    "ipucu": "Kirpinin hangi sınıfta olduğunu ve o sınıfın vücut sıcaklığı tipini düşün; sonra \"Endoterm: üret ve koru\" kutusunun son cümlesini oku.",
-   "e": "Kirpi bir memelidir, yani endotermdir; kış uykusunda vücut sıcaklığını düşürerek enerji tasarrufu yapar. Kış uykusu ektotermlere özgü değildir; kirpi bu sırada ektoterme dönüşmez, sıcaklık düzenlemesini daha düşük bir değere ayarlar."}
+   "e": "Kirpi bir memelidir, yani endotermdir; kış uykusunda vücut sıcaklığını düşürerek enerji tasarrufu yapar. Kış uykusu ektotermlere özgü değildir; kirpi bu sırada ektoterme dönüşmez, sıcaklık düzenlemesini daha düşük bir değere ayarlar."
+  }
  ],
  "tahmin": [
-  {"sim": "Vücut sıcaklığı düzenleme", "s": "Simülasyonu çalıştırmadan önce tahmin et: \"Güneşli ortam\" kapalı olsun; ortam sıcaklığını 10 °C'den 30 °C'ye çıkar. Kertenkele ile farenin vücut sıcaklıkları nasıl değişir?",
-   "o": ["İkisinin vücut sıcaklığı da yaklaşık 20 °C artar", "Kertenkeleninki yaklaşık 20 °C artar, fareninki yaklaşık 37 °C'de kalır", "Kertenkeleninki sabit kalır, fareninki ortamla birlikte artar"], "a": 1,
-   "e": "Kertenkele 10 °C'den 30 °C'ye ısınır, çünkü ektotermin vücut sıcaklığı ortamı izler (grafikte eğik çizgi). Fare ise iki ortamda da yaklaşık 37 °C'dedir: endoterm ısıyı kendi metabolizmasıyla üretip sabit tutar (yatay çizgi)."},
-  {"sim": "Vücut sıcaklığı düzenleme", "s": "Simülasyonu çalıştırmadan önce tahmin et: yine güneş kapalıyken ortamı 10 °C'den 30 °C'ye çıkar. Sağdaki enerji (besin) ihtiyacı çubukları nasıl değişir?",
-   "o": ["İkisinin de enerji ihtiyacı artar", "Farenin artar, kertenkelenin azalır", "Farenin azalır, kertenkelenin artar"], "a": 2,
-   "e": "Farenin enerji ihtiyacı 19,5'ten 8'e düşer: 30 °C ona en az enerjiyle rahat ettiği aralıktadır, ısı kaybını karşılamak zorunda kalmaz. Kertenkeleninki 0,25'ten 1'e çıkar: ısınan vücudunda metabolizma hızlanır. Yine de fare 30 °C'de bile yaklaşık 8 kat fazla enerji harcar."}
+  {
+   "sim": "Vücut sıcaklığı düzenleme",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: \"Güneşli ortam\" kapalı olsun; ortam sıcaklığını 10 °C'den 30 °C'ye çıkar. Kertenkele ile farenin vücut sıcaklıkları nasıl değişir?",
+   "o": [
+    "İkisinin vücut sıcaklığı da yaklaşık 20 °C artar",
+    "Kertenkeleninki yaklaşık 20 °C artar, fareninki yaklaşık 37 °C'de kalır",
+    "Kertenkeleninki sabit kalır, fareninki ortamla birlikte artar"
+   ],
+   "a": 1,
+   "e": "Kertenkele 10 °C'den 30 °C'ye ısınır, çünkü ektotermin vücut sıcaklığı ortamı izler (grafikte eğik çizgi). Fare ise iki ortamda da yaklaşık 37 °C'dedir: endoterm ısıyı kendi metabolizmasıyla üretip sabit tutar (yatay çizgi)."
+  },
+  {
+   "sim": "Vücut sıcaklığı düzenleme",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: yine güneş kapalıyken ortamı 10 °C'den 30 °C'ye çıkar. Sağdaki enerji (besin) ihtiyacı çubukları nasıl değişir?",
+   "o": [
+    "İkisinin de enerji ihtiyacı artar",
+    "Farenin artar, kertenkelenin azalır",
+    "Farenin azalır, kertenkelenin artar"
+   ],
+   "a": 2,
+   "e": "Farenin enerji ihtiyacı 19,5'ten 8'e düşer: 30 °C ona en az enerjiyle rahat ettiği aralıktadır, ısı kaybını karşılamak zorunda kalmaz. Kertenkeleninki 0,25'ten 1'e çıkar: ısınan vücudunda metabolizma hızlanır. Yine de fare 30 °C'de bile yaklaşık 8 kat fazla enerji harcar."
+  }
  ],
  "gozlem": [
   "Sölenterlerde (denizanası) ve yassı solucanlarda (planarya) tek açıklık vardır: ağız aynı zamanda anüs görevi görür. Süngerlerde ise sindirim boşluğu hiç yoktur; besin hücre içinde sindirilir. Yuvarlak solucandan başlayarak öbür şubelerde ağız ve anüslü, tek yönlü tam sindirim kanalı bulunur.",
@@ -40,8 +110,1773 @@
   "4 odacıklı kalbi olan iki sınıf (kuşlar, memeliler) aynı zamanda sabit vücut sıcaklıklı; 2-3 odacıklılar değişken sıcaklıklıdır. Kanın karışmaması dokulara daha çok oksijen taşıyarak yüksek metabolizmayı destekler. Timsahın kalbi 4 odacıklı olduğu hâlde vücut sıcaklığı değişkendir: 4 odacıklı kalp sabit sıcaklığı destekler ama tek başına sağlamaz."
  ],
  "hesap": [
-  {"kart": 1, "s": "Denizanası vücudunun yaklaşık %95'i sudur. 200 g'lık bir denizanasında kaç gram su vardır?", "cevap": 190, "tol": 0.5, "birim": "g"},
-  {"kart": 4, "s": "Bir köpeğin burnunda yaklaşık 3 × 10<sup>8</sup>, bir insanın burnunda yaklaşık 6 × 10<sup>6</sup> koku algılayıcı hücre bulunur. Köpeğin koku algılayıcı hücresi insanınkinin kaç katıdır?", "cevap": 50, "tol": 0.5, "birim": "kat"}
+  {
+   "kart": 1,
+   "s": "Denizanası vücudunun yaklaşık %95'i sudur. 200 g'lık bir denizanasında kaç gram su vardır?",
+   "cevap": 190,
+   "tol": 0.5,
+   "birim": "g"
+  },
+  {
+   "kart": 4,
+   "s": "Bir köpeğin burnunda yaklaşık 3 × 10<sup>8</sup>, bir insanın burnunda yaklaşık 6 × 10<sup>6</sup> koku algılayıcı hücre bulunur. Köpeğin koku algılayıcı hücresi insanınkinin kaç katıdır?",
+   "cevap": 50,
+   "tol": 0.5,
+   "birim": "kat"
+  }
  ],
- "duzey": ["temel","temel","temel","temel","orta","orta","orta","orta","orta","fen lisesi","fen lisesi","fen lisesi","açık uçlu","açık uçlu"]
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "fen lisesi",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ],
+ "gorsel": [
+  {
+   "bolum": "3.2",
+   "yer": "Süngerler",
+   "baslik": "Sünger yerinden kıpırdamadan nasıl beslenir?",
+   "vb": [
+    420,
+    310
+   ],
+   "nesne": [
+    {
+     "id": "kaya",
+     "t": "kutu",
+     "x": 40,
+     "y": 288,
+     "w": 240,
+     "h": 16,
+     "rx": 6,
+     "renk": "ink2",
+     "dolgu": "line",
+     "kal": 1.5
+    },
+    {
+     "id": "dis",
+     "t": "yol",
+     "d": "M95 290 C60 220 72 120 112 58 L208 58 C248 120 260 220 225 290 Z",
+     "renk": "warn",
+     "dolgu": "warn2",
+     "kal": 2.5,
+     "bilgi": "Vücut duvarı: gözeneklerle delik deşik iki hücre tabakası. Gerçek doku, organ, sinir ve kas yoktur."
+    },
+    {
+     "id": "ic",
+     "t": "yol",
+     "d": "M127 272 C104 215 112 125 136 58 L184 58 C208 125 216 215 193 272 Z",
+     "renk": "warn",
+     "dolgu": "sky",
+     "kal": 1.5
+    },
+    {
+     "id": "pl0",
+     "t": "kutu",
+     "x": 80.1,
+     "y": 125,
+     "w": 39.900000000000006,
+     "h": 10,
+     "renk": "sky",
+     "dolgu": "sky",
+     "kal": 0
+    },
+    {
+     "id": "pr0",
+     "t": "kutu",
+     "x": 200.0,
+     "y": 125,
+     "w": 39.900000000000006,
+     "h": 10,
+     "renk": "sky",
+     "dolgu": "sky",
+     "kal": 0
+    },
+    {
+     "id": "pl1",
+     "t": "kutu",
+     "x": 72.8,
+     "y": 175,
+     "w": 42.60000000000001,
+     "h": 10,
+     "renk": "sky",
+     "dolgu": "sky",
+     "kal": 0
+    },
+    {
+     "id": "pr1",
+     "t": "kutu",
+     "x": 204.6,
+     "y": 175,
+     "w": 42.599999999999994,
+     "h": 10,
+     "renk": "sky",
+     "dolgu": "sky",
+     "kal": 0
+    },
+    {
+     "id": "pl2",
+     "t": "kutu",
+     "x": 75.1,
+     "y": 227,
+     "w": 43.400000000000006,
+     "h": 10,
+     "renk": "sky",
+     "dolgu": "sky",
+     "kal": 0
+    },
+    {
+     "id": "pr2",
+     "t": "kutu",
+     "x": 201.5,
+     "y": 227,
+     "w": 43.400000000000006,
+     "h": 10,
+     "renk": "sky",
+     "dolgu": "sky",
+     "kal": 0,
+     "bilgi": "Gözenek: vücut duvarındaki küçük delik. Su ve içindeki besin parçaları buradan girer."
+    },
+    {
+     "id": "cl0",
+     "t": "daire",
+     "cx": 128.9,
+     "cy": 104,
+     "r": 5,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1
+    },
+    {
+     "id": "cr0",
+     "t": "daire",
+     "cx": 191.1,
+     "cy": 104,
+     "r": 5,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1
+    },
+    {
+     "id": "cl1",
+     "t": "daire",
+     "cx": 121.4,
+     "cy": 150,
+     "r": 5,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1,
+     "bilgi": "Yakalık hücresi: kamçısıyla su akımı oluşturur, yakasıyla sudaki besin parçalarını yakalar ve hücre içinde sindirir."
+    },
+    {
+     "id": "cr1",
+     "t": "daire",
+     "cx": 198.6,
+     "cy": 150,
+     "r": 5,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1
+    },
+    {
+     "id": "cl2",
+     "t": "daire",
+     "cx": 119.5,
+     "cy": 200,
+     "r": 5,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1
+    },
+    {
+     "id": "cr2",
+     "t": "daire",
+     "cx": 200.5,
+     "cy": 200,
+     "r": 5,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1
+    },
+    {
+     "id": "cl3",
+     "t": "daire",
+     "cx": 125.0,
+     "cy": 246,
+     "r": 5,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1
+    },
+    {
+     "id": "cr3",
+     "t": "daire",
+     "cx": 195.0,
+     "cy": 246,
+     "r": 5,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1
+    },
+    {
+     "id": "w0",
+     "t": "daire",
+     "cx": 56.1,
+     "cy": 130,
+     "r": 4.5,
+     "renk": "def",
+     "dolgu": "def",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "f0",
+     "t": "daire",
+     "cx": 50.1,
+     "cy": 139,
+     "r": 3.5,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "w1",
+     "t": "daire",
+     "cx": 263.9,
+     "cy": 130,
+     "r": 4.5,
+     "renk": "def",
+     "dolgu": "def",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "w2",
+     "t": "daire",
+     "cx": 48.8,
+     "cy": 180,
+     "r": 4.5,
+     "renk": "def",
+     "dolgu": "def",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "w3",
+     "t": "daire",
+     "cx": 271.2,
+     "cy": 180,
+     "r": 4.5,
+     "renk": "def",
+     "dolgu": "def",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "f3",
+     "t": "daire",
+     "cx": 277.2,
+     "cy": 189,
+     "r": 3.5,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "w4",
+     "t": "daire",
+     "cx": 51.1,
+     "cy": 232,
+     "r": 4.5,
+     "renk": "def",
+     "dolgu": "def",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "f4",
+     "t": "daire",
+     "cx": 45.1,
+     "cy": 241,
+     "r": 3.5,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "w5",
+     "t": "daire",
+     "cx": 268.9,
+     "cy": 232,
+     "r": 4.5,
+     "renk": "def",
+     "dolgu": "def",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "inL",
+     "t": "ok",
+     "x1": 14,
+     "y1": 150,
+     "x2": 44,
+     "y2": 150,
+     "renk": "def",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "inR",
+     "t": "ok",
+     "x1": 300,
+     "y1": 150,
+     "x2": 270,
+     "y2": 150,
+     "renk": "def",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "suT",
+     "t": "yazi",
+     "x": 32,
+     "y": 136,
+     "s": "su",
+     "renk": "def",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "out",
+     "t": "ok",
+     "x1": 160,
+     "y1": 120,
+     "x2": 160,
+     "y2": 18,
+     "renk": "def",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "gT",
+     "t": "yazi",
+     "x": 300,
+     "y": 268,
+     "s": "gözenek",
+     "renk": "warn",
+     "fs": 15,
+     "kalin": true,
+     "hiza": "sol"
+    },
+    {
+     "id": "gP",
+     "t": "cizgi",
+     "x1": 296,
+     "y1": 262,
+     "x2": 246,
+     "y2": 236,
+     "renk": "warn",
+     "kal": 1.5
+    },
+    {
+     "id": "yT",
+     "t": "yazi",
+     "x": 300,
+     "y": 106,
+     "s": "yakalık",
+     "renk": "navy",
+     "fs": 15,
+     "kalin": true,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "yS",
+     "t": "yazi",
+     "x": 300,
+     "y": 126,
+     "s": "hücreleri",
+     "renk": "navy",
+     "fs": 15,
+     "kalin": true,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "yP",
+     "t": "cizgi",
+     "x1": 296,
+     "y1": 112,
+     "x2": 204.6,
+     "y2": 148,
+     "renk": "navy",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "uT",
+     "t": "yazi",
+     "x": 300,
+     "y": 44,
+     "s": "üst delik",
+     "renk": "def",
+     "fs": 15,
+     "kalin": true,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "uP",
+     "t": "cizgi",
+     "x1": 296,
+     "y1": 40,
+     "x2": 192,
+     "y2": 58,
+     "renk": "def",
+     "kal": 1.5,
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Sünger kayaya yapışık yaşar, yer değiştirmez. Vücut duvarı <b>gözeneklerle</b> delik deşiktir; ortası boştur."
+    },
+    {
+     "yazi": "Yakalık hücrelerinin kamçıları su akımı oluşturur: su, içindeki küçük <b>besin parçalarıyla</b> birlikte <b>gözeneklerden</b> girer.",
+     "ms": 1300,
+     "d": {
+      "w0": {
+       "o": 1,
+       "dx": 75.9,
+       "dy": 0
+      },
+      "w1": {
+       "o": 1,
+       "dx": -75.9,
+       "dy": 0
+      },
+      "w2": {
+       "o": 1,
+       "dx": 78.6,
+       "dy": 0
+      },
+      "w3": {
+       "o": 1,
+       "dx": -78.6,
+       "dy": 0
+      },
+      "w4": {
+       "o": 1,
+       "dx": 79.4,
+       "dy": 0
+      },
+      "w5": {
+       "o": 1,
+       "dx": -79.4,
+       "dy": 0
+      },
+      "f0": {
+       "o": 1,
+       "dx": 87.9,
+       "dy": 0
+      },
+      "f3": {
+       "o": 1,
+       "dx": -90.6,
+       "dy": 0
+      },
+      "f4": {
+       "o": 1,
+       "dx": 91.4,
+       "dy": 0
+      },
+      "inL": {
+       "o": 1
+      },
+      "inR": {
+       "o": 1
+      },
+      "suT": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Boşluğu döşeyen <b>yakalık hücreleri</b> besin parçalarını yakalar ve <b>hücre içinde</b> sindirir. Sindirim sistemi yoktur.",
+     "ms": 1200,
+     "d": {
+      "f0": {
+       "dx": 71.3,
+       "dy": 11,
+       "o": 0
+      },
+      "f3": {
+       "dx": -76.7,
+       "dy": 11,
+       "o": 0
+      },
+      "f4": {
+       "dx": 79.9,
+       "dy": 5,
+       "o": 0
+      },
+      "cl0": {
+       "dolgu": "gold"
+      },
+      "cr0": {
+       "dolgu": "gold"
+      },
+      "cl1": {
+       "dolgu": "gold"
+      },
+      "cr1": {
+       "dolgu": "gold"
+      },
+      "cl2": {
+       "dolgu": "gold"
+      },
+      "cr2": {
+       "dolgu": "gold"
+      },
+      "cl3": {
+       "dolgu": "gold"
+      },
+      "cr3": {
+       "dolgu": "gold"
+      },
+      "yT": {
+       "o": 1
+      },
+      "yS": {
+       "o": 1
+      },
+      "yP": {
+       "o": 1
+      },
+      "inL": {
+       "o": 0.3
+      },
+      "inR": {
+       "o": 0.3
+      }
+     }
+    },
+    {
+     "yazi": "Süzülen su <b>üstteki büyük delikten</b> çıkar. Akış hiç durmaz: sünger suyu <b>süzerek</b> beslenir.",
+     "ms": 1400,
+     "d": {
+      "w0": {
+       "dx": 93.9,
+       "dy": -100
+      },
+      "w1": {
+       "dx": -93.9,
+       "dy": -90
+      },
+      "w2": {
+       "dx": 97.2,
+       "dy": -128
+      },
+      "w3": {
+       "dx": -97.2,
+       "dy": -118
+      },
+      "w4": {
+       "dx": 104.9,
+       "dy": -158
+      },
+      "w5": {
+       "dx": -104.9,
+       "dy": -148
+      },
+      "cl0": {
+       "dolgu": "navy"
+      },
+      "cr0": {
+       "dolgu": "navy"
+      },
+      "cl1": {
+       "dolgu": "navy"
+      },
+      "cr1": {
+       "dolgu": "navy"
+      },
+      "cl2": {
+       "dolgu": "navy"
+      },
+      "cr2": {
+       "dolgu": "navy"
+      },
+      "cl3": {
+       "dolgu": "navy"
+      },
+      "cr3": {
+       "dolgu": "navy"
+      },
+      "out": {
+       "o": 1
+      },
+      "uT": {
+       "o": 1
+      },
+      "uP": {
+       "o": 1
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.2",
+   "yer": "Sölenterler",
+   "baslik": "Polip ile medüz aynı vücut planı mı?",
+   "vb": [
+    420,
+    310
+   ],
+   "nesne": [
+    {
+     "id": "kaya",
+     "t": "kutu",
+     "x": 70,
+     "y": 262,
+     "w": 160,
+     "h": 18,
+     "rx": 6,
+     "renk": "ink2",
+     "dolgu": "line",
+     "kal": 1.5
+    },
+    {
+     "id": "gov",
+     "t": "elips",
+     "cx": 150,
+     "cy": 194,
+     "rx": 28,
+     "ry": 68,
+     "renk": "navy",
+     "dolgu": "def2",
+     "kal": 2.5,
+     "bilgi": "Vücut duvarı: yalnız iki hücre tabakası (dış ve iç). Aradaki jöle kıvamlı katman medüzde kalındır."
+    },
+    {
+     "id": "bos",
+     "t": "elips",
+     "cx": 150,
+     "cy": 200,
+     "rx": 13,
+     "ry": 50,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 1.5,
+     "bilgi": "Sindirim boşluğu: tek açıklıklıdır. Besin de artık da aynı delikten, ağızdan geçer."
+    },
+    {
+     "id": "t0",
+     "t": "cizgi",
+     "x1": 140,
+     "y1": 126,
+     "x2": 108,
+     "y2": 72,
+     "renk": "navy",
+     "kal": 4,
+     "bilgi": "Dokunaç: üzerinde yakıcı hücreler (knidosit) bulunur. Avı felç edip ağza götürür."
+    },
+    {
+     "id": "t1",
+     "t": "cizgi",
+     "x1": 146,
+     "y1": 128,
+     "x2": 134,
+     "y2": 64,
+     "renk": "navy",
+     "kal": 4
+    },
+    {
+     "id": "t2",
+     "t": "cizgi",
+     "x1": 154,
+     "y1": 128,
+     "x2": 166,
+     "y2": 64,
+     "renk": "navy",
+     "kal": 4
+    },
+    {
+     "id": "t3",
+     "t": "cizgi",
+     "x1": 160,
+     "y1": 126,
+     "x2": 192,
+     "y2": 72,
+     "renk": "navy",
+     "kal": 4
+    },
+    {
+     "id": "kn",
+     "t": "daire",
+     "cx": 110,
+     "cy": 76,
+     "r": 3.5,
+     "renk": "bad",
+     "dolgu": "bad",
+     "kal": 1,
+     "bilgi": "Yakıcı hücre (knidosit): dokunulunca zehirli bir iplikçik fırlatır ve avı felç eder."
+    },
+    {
+     "id": "agiz",
+     "t": "daire",
+     "cx": 150,
+     "cy": 132,
+     "r": 6,
+     "renk": "navy",
+     "dolgu": "bg",
+     "kal": 2
+    },
+    {
+     "id": "av",
+     "t": "daire",
+     "cx": 70,
+     "cy": 52,
+     "r": 8,
+     "renk": "warn",
+     "dolgu": "warn2",
+     "kal": 2.5
+    },
+    {
+     "id": "ip",
+     "t": "cizgi",
+     "x1": 108,
+     "y1": 72,
+     "x2": 78,
+     "y2": 56,
+     "renk": "bad",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "a1",
+     "t": "daire",
+     "cx": 146,
+     "cy": 214,
+     "r": 3,
+     "renk": "ink2",
+     "dolgu": "ink2",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "a2",
+     "t": "daire",
+     "cx": 154,
+     "cy": 226,
+     "r": 3,
+     "renk": "ink2",
+     "dolgu": "ink2",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "a3",
+     "t": "daire",
+     "cx": 148,
+     "cy": 238,
+     "r": 3,
+     "renk": "ink2",
+     "dolgu": "ink2",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "pT",
+     "t": "yazi",
+     "x": 30,
+     "y": 296,
+     "s": "polip: tutunur",
+     "renk": "navy",
+     "fs": 16,
+     "kalin": true,
+     "hiza": "sol"
+    },
+    {
+     "id": "dT",
+     "t": "yazi",
+     "x": 290,
+     "y": 64,
+     "s": "dokunaç",
+     "renk": "navy",
+     "fs": 15,
+     "kalin": true,
+     "hiza": "sol"
+    },
+    {
+     "id": "dP",
+     "t": "cizgi",
+     "x1": 286,
+     "y1": 60,
+     "x2": 196,
+     "y2": 76,
+     "renk": "navy",
+     "kal": 1.5
+    },
+    {
+     "id": "kT",
+     "t": "yazi",
+     "x": 30,
+     "y": 30,
+     "s": "yakıcı hücre",
+     "renk": "bad",
+     "fs": 15,
+     "kalin": true,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "mT",
+     "t": "yazi",
+     "x": 290,
+     "y": 132,
+     "s": "ağız",
+     "renk": "ink",
+     "fs": 15,
+     "kalin": true,
+     "hiza": "sol"
+    },
+    {
+     "id": "mS",
+     "t": "yazi",
+     "x": 290,
+     "y": 152,
+     "s": "aynı zamanda anüs",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "mP",
+     "t": "cizgi",
+     "x1": 286,
+     "y1": 128,
+     "x2": 159,
+     "y2": 132,
+     "renk": "ink",
+     "kal": 1.5
+    },
+    {
+     "id": "bT",
+     "t": "yazi",
+     "x": 290,
+     "y": 210,
+     "s": "sindirim",
+     "renk": "navy",
+     "fs": 15,
+     "kalin": true,
+     "hiza": "sol"
+    },
+    {
+     "id": "bS",
+     "t": "yazi",
+     "x": 290,
+     "y": 230,
+     "s": "boşluğu",
+     "renk": "navy",
+     "fs": 15,
+     "kalin": true,
+     "hiza": "sol"
+    },
+    {
+     "id": "bP",
+     "t": "cizgi",
+     "x1": 286,
+     "y1": 214,
+     "x2": 164,
+     "y2": 214,
+     "renk": "navy",
+     "kal": 1.5
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "<b>Polip</b> (hidra, mercan) bir yere tutunur; ağzı ve onu çevreleyen <b>dokunaçlar</b> yukarı bakar."
+    },
+    {
+     "yazi": "Küçük bir av dokunaca değer: <b>yakıcı hücre</b> zehirli iplikçiğini fırlatır, av felç olur.",
+     "ms": 900,
+     "d": {
+      "ip": {
+       "o": 1
+      },
+      "kT": {
+       "o": 1
+      },
+      "av": {
+       "renk": "bad",
+       "dolgu": "warn2"
+      },
+      "kn": {
+       "r": 5
+      }
+     }
+    },
+    {
+     "yazi": "Dokunaç avı ağza götürür; av <b>sindirim boşluğunda</b> sindirilir.",
+     "ms": 1300,
+     "d": {
+      "ip": {
+       "o": 0
+      },
+      "kT": {
+       "o": 0
+      },
+      "kn": {
+       "r": 3.5
+      },
+      "t0": {
+       "x2": 136,
+       "y2": 98
+      },
+      "av": {
+       "dx": 80,
+       "dy": 148,
+       "r": 7
+      }
+     }
+    },
+    {
+     "yazi": "Boşluğun tek açıklığı vardır: artık da girdiği delikten, <b>ağızdan</b> çıkar. Ağız aynı zamanda <b>anüs</b> görevi yapar.",
+     "ms": 1300,
+     "d": {
+      "av": {
+       "o": 0,
+       "r": 3
+      },
+      "t0": {
+       "x2": 108,
+       "y2": 72
+      },
+      "a1": {
+       "o": 1,
+       "dy": -126
+      },
+      "a2": {
+       "o": 1,
+       "dy": -136,
+       "dx": 10
+      },
+      "a3": {
+       "o": 1,
+       "dy": -146,
+       "dx": -12
+      },
+      "mS": {
+       "o": 1,
+       "renk": "bad"
+      },
+      "mT": {
+       "renk": "bad"
+      }
+     }
+    },
+    {
+     "yazi": "<b>Medüz</b> (denizanası) aynı planın ters dönmüş, yassılaşmış hâli gibidir: şemsiye biçimli gövde, aşağı bakan ağız ve dokunaçlar. Serbest yüzer.",
+     "ms": 1500,
+     "d": {
+      "kaya": {
+       "o": 0
+      },
+      "gov": {
+       "cy": 120,
+       "rx": 78,
+       "ry": 36,
+       "dolgu": "def2"
+      },
+      "bos": {
+       "cy": 126,
+       "rx": 46,
+       "ry": 14
+      },
+      "agiz": {
+       "cy": 156
+      },
+      "kn": {
+       "o": 0
+      },
+      "a1": {
+       "o": 0
+      },
+      "a2": {
+       "o": 0
+      },
+      "a3": {
+       "o": 0
+      },
+      "mT": {
+       "renk": "ink",
+       "y": 176
+      },
+      "mS": {
+       "renk": "ink2",
+       "y": 196
+      },
+      "mP": {
+       "y1": 172,
+       "x2": 159,
+       "y2": 156
+      },
+      "bT": {
+       "y": 52
+      },
+      "bS": {
+       "y": 72
+      },
+      "bP": {
+       "y1": 56,
+       "x2": 180,
+       "y2": 120
+      },
+      "dT": {
+       "y": 250
+      },
+      "dP": {
+       "y1": 246,
+       "x2": 190,
+       "y2": 238
+      },
+      "pT": {
+       "s": "medüz: serbest yüzer"
+      },
+      "t0": {
+       "x1": 106,
+       "y1": 150,
+       "x2": 92,
+       "y2": 236
+      },
+      "t1": {
+       "x1": 134,
+       "y1": 154,
+       "x2": 130,
+       "y2": 250
+      },
+      "t2": {
+       "x1": 166,
+       "y1": 154,
+       "x2": 170,
+       "y2": 250
+      },
+      "t3": {
+       "x1": 194,
+       "y1": 150,
+       "x2": 208,
+       "y2": 236
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.6",
+   "yer": "İki yaşamlılar",
+   "baslik": "İribaş nasıl kurbağaya dönüşür?",
+   "vb": [
+    420,
+    300
+   ],
+   "nesne": [
+    {
+     "id": "su",
+     "t": "kutu",
+     "x": 0,
+     "y": 104,
+     "w": 420,
+     "h": 196,
+     "renk": "sky",
+     "dolgu": "sky",
+     "kal": 0
+    },
+    {
+     "id": "dalga",
+     "t": "yol",
+     "d": "M0 104 Q15 98 30 104 Q45 98 60 104 Q75 98 90 104 Q105 98 120 104 Q135 98 150 104 Q165 98 180 104 Q195 98 210 104 Q225 98 240 104 Q255 98 270 104 Q285 98 300 104 Q315 98 330 104 Q345 98 360 104 Q375 98 390 104 Q405 98 420 104",
+     "renk": "def",
+     "dolgu": "yok",
+     "kal": 2
+    },
+    {
+     "id": "kuy",
+     "t": "elips",
+     "cx": 262,
+     "cy": 192,
+     "rx": 78,
+     "ry": 15,
+     "renk": "ok",
+     "dolgu": "paper",
+     "kal": 2.5,
+     "bilgi": "Kuyruk: iribaş onunla yüzer. Başkalaşımda kuyruk hücreleri yıkılır, yapıtaşları vücutta yeniden kullanılır."
+    },
+    {
+     "id": "ab",
+     "t": "yol",
+     "d": "M206 220 L236 244 L210 258 L236 264",
+     "renk": "ok",
+     "dolgu": "yok",
+     "kal": 6,
+     "o": 0
+    },
+    {
+     "id": "ob",
+     "t": "yol",
+     "d": "M144 222 L134 254 L118 260",
+     "renk": "ok",
+     "dolgu": "yok",
+     "kal": 5,
+     "o": 0
+    },
+    {
+     "id": "gov",
+     "t": "elips",
+     "cx": 170,
+     "cy": 192,
+     "rx": 58,
+     "ry": 42,
+     "renk": "ok",
+     "dolgu": "paper",
+     "kal": 3
+    },
+    {
+     "id": "goz",
+     "t": "daire",
+     "cx": 138,
+     "cy": 174,
+     "r": 6,
+     "renk": "ink",
+     "dolgu": "ink",
+     "kal": 1
+    },
+    {
+     "id": "s1",
+     "t": "yol",
+     "d": "M164 154 q -6 -14 4 -24",
+     "renk": "bad",
+     "dolgu": "yok",
+     "kal": 3,
+     "bilgi": "Solungaç: sudaki oksijeni alan ince, kanlı yapı. İribaş suda solungaçla solur."
+    },
+    {
+     "id": "s2",
+     "t": "yol",
+     "d": "M174 152 q 0 -14 10 -22",
+     "renk": "bad",
+     "dolgu": "yok",
+     "kal": 3
+    },
+    {
+     "id": "s3",
+     "t": "yol",
+     "d": "M184 153 q 6 -12 16 -16",
+     "renk": "bad",
+     "dolgu": "yok",
+     "kal": 3
+    },
+    {
+     "id": "ak1",
+     "t": "elips",
+     "cx": 168,
+     "cy": 194,
+     "rx": 14,
+     "ry": 9,
+     "renk": "bad",
+     "dolgu": "warn2",
+     "kal": 2,
+     "o": 0,
+     "bilgi": "Akciğer: havadaki oksijeni alır. Ergin kurbağa ayrıca nemli derisinden de solur."
+    },
+    {
+     "id": "ak2",
+     "t": "elips",
+     "cx": 196,
+     "cy": 194,
+     "rx": 14,
+     "ry": 9,
+     "renk": "bad",
+     "dolgu": "warn2",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "L1",
+     "t": "yazi",
+     "x": 20,
+     "y": 34,
+     "s": "solunum:",
+     "renk": "ink2",
+     "fs": 15,
+     "hiza": "sol"
+    },
+    {
+     "id": "V1",
+     "t": "yazi",
+     "x": 98,
+     "y": 34,
+     "s": "solungaç",
+     "renk": "bad",
+     "fs": 15,
+     "kalin": true,
+     "hiza": "sol"
+    },
+    {
+     "id": "L2",
+     "t": "yazi",
+     "x": 20,
+     "y": 60,
+     "s": "hareket:",
+     "renk": "ink2",
+     "fs": 15,
+     "hiza": "sol"
+    },
+    {
+     "id": "V2",
+     "t": "yazi",
+     "x": 98,
+     "y": 60,
+     "s": "kuyrukla yüzer",
+     "renk": "ok",
+     "fs": 15,
+     "kalin": true,
+     "hiza": "sol"
+    },
+    {
+     "id": "L3",
+     "t": "yazi",
+     "x": 20,
+     "y": 86,
+     "s": "yaşam:",
+     "renk": "ink2",
+     "fs": 15,
+     "hiza": "sol"
+    },
+    {
+     "id": "V3",
+     "t": "yazi",
+     "x": 98,
+     "y": 86,
+     "s": "yalnız suda",
+     "renk": "def",
+     "fs": 15,
+     "kalin": true,
+     "hiza": "sol"
+    },
+    {
+     "id": "nm",
+     "t": "yazi",
+     "x": 400,
+     "y": 286,
+     "s": "iribaş",
+     "renk": "ok",
+     "fs": 18,
+     "kalin": true,
+     "hiza": "sag"
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Kabuksuz yumurtadan çıkan <b>iribaş</b> küçük bir balık gibi yaşar: <b>solungaçla</b> solur, <b>kuyruğuyla</b> yüzer."
+    },
+    {
+     "yazi": "Önce <b>arka bacaklar</b> çıkar. Yüzmenin asıl aracı hâlâ kuyruktur.",
+     "ms": 1100,
+     "d": {
+      "ab": {
+       "o": 1
+      },
+      "V2": {
+       "s": "kuyruk + arka bacak"
+      }
+     }
+    },
+    {
+     "yazi": "Ön bacaklar çıkar; <b>akciğerler</b> gelişir, solungaçlar kaybolur. Artık yüzeye çıkıp hava solur.",
+     "ms": 1300,
+     "d": {
+      "ob": {
+       "o": 1
+      },
+      "ak1": {
+       "o": 1
+      },
+      "ak2": {
+       "o": 1
+      },
+      "s1": {
+       "o": 0
+      },
+      "s2": {
+       "o": 0
+      },
+      "s3": {
+       "o": 0
+      },
+      "V1": {
+       "s": "akciğer ve deri"
+      },
+      "kuy": {
+       "rx": 44,
+       "cx": 240
+      }
+     }
+    },
+    {
+     "yazi": "Kuyruk küçülüp kaybolur: akciğerli, dört ayaklı <b>ergin</b> karaya çıkabilir. Bu köklü değişim <b>başkalaşımdır</b>.",
+     "ms": 1400,
+     "d": {
+      "kuy": {
+       "rx": 0,
+       "ry": 0,
+       "cx": 220,
+       "o": 0
+      },
+      "V2": {
+       "s": "dört ayakla"
+      },
+      "V3": {
+       "s": "su ve kara"
+      },
+      "nm": {
+       "s": "ergin kurbağa"
+      },
+      "gov": {
+       "ry": 38,
+       "rx": 60
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.9",
+   "yer": "Uçan ve yüzen memeliler",
+   "baslik": "Yunus neden balık, yarasa neden kuş değil?",
+   "vb": [
+    420,
+    300
+   ],
+   "nesne": [
+    {
+     "id": "b0",
+     "t": "kutu",
+     "x": 6,
+     "y": 214,
+     "w": 132,
+     "h": 74,
+     "rx": 10,
+     "renk": "line",
+     "dolgu": "bg",
+     "kal": 2
+    },
+    {
+     "id": "bh0",
+     "t": "yazi",
+     "x": 72,
+     "y": 242,
+     "s": "BALIK",
+     "renk": "navy",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "bs0",
+     "t": "yazi",
+     "x": 72,
+     "y": 266,
+     "s": "solungaç, yüzgeç",
+     "renk": "ink2",
+     "fs": 13,
+     "bilgi": "Balıkta solungaç ve yüzgeç bulunur. Yunus ve balina akciğerle solur: balık değildir."
+    },
+    {
+     "id": "b1",
+     "t": "kutu",
+     "x": 144,
+     "y": 214,
+     "w": 132,
+     "h": 74,
+     "rx": 10,
+     "renk": "line",
+     "dolgu": "bg",
+     "kal": 2
+    },
+    {
+     "id": "bh1",
+     "t": "yazi",
+     "x": 210,
+     "y": 242,
+     "s": "KUŞ",
+     "renk": "navy",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "bs1",
+     "t": "yazi",
+     "x": 210,
+     "y": 266,
+     "s": "tüy",
+     "renk": "ink2",
+     "fs": 13,
+     "bilgi": "Kuşu kuş yapan tüydür. Uçamayan penguen ve devekuşu da tüylüdür."
+    },
+    {
+     "id": "b2",
+     "t": "kutu",
+     "x": 282,
+     "y": 214,
+     "w": 132,
+     "h": 74,
+     "rx": 10,
+     "renk": "line",
+     "dolgu": "bg",
+     "kal": 2
+    },
+    {
+     "id": "bh2",
+     "t": "yazi",
+     "x": 348,
+     "y": 242,
+     "s": "MEMELİ",
+     "renk": "navy",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "bs2",
+     "t": "yazi",
+     "x": 348,
+     "y": 266,
+     "s": "kıl, süt bezi",
+     "renk": "ink2",
+     "fs": 13,
+     "bilgi": "Memeliyi memeli yapan kıl ve süt bezidir. Yumurtlayan ornitorenkte ikisi de vardır."
+    },
+    {
+     "id": "c0",
+     "t": "kutu",
+     "x": 11,
+     "y": 24,
+     "w": 94,
+     "h": 30,
+     "rx": 8,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "cn0",
+     "t": "yazi",
+     "x": 58,
+     "y": 45,
+     "s": "yunus",
+     "renk": "ink",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "cq0",
+     "t": "yazi",
+     "x": 58,
+     "y": 78,
+     "s": "suda yaşar",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "ar0",
+     "t": "ok",
+     "x1": 58,
+     "y1": 88,
+     "x2": 58,
+     "y2": 92,
+     "renk": "bad",
+     "kal": 2.5,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "c1",
+     "t": "kutu",
+     "x": 113,
+     "y": 24,
+     "w": 94,
+     "h": 30,
+     "rx": 8,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "cn1",
+     "t": "yazi",
+     "x": 160,
+     "y": 45,
+     "s": "yarasa",
+     "renk": "ink",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "cq1",
+     "t": "yazi",
+     "x": 160,
+     "y": 78,
+     "s": "uçar",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "ar1",
+     "t": "ok",
+     "x1": 160,
+     "y1": 88,
+     "x2": 160,
+     "y2": 92,
+     "renk": "bad",
+     "kal": 2.5,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "c2",
+     "t": "kutu",
+     "x": 215,
+     "y": 24,
+     "w": 94,
+     "h": 30,
+     "rx": 8,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "cn2",
+     "t": "yazi",
+     "x": 262,
+     "y": 45,
+     "s": "ornitorenk",
+     "renk": "ink",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "cq2",
+     "t": "yazi",
+     "x": 262,
+     "y": 78,
+     "s": "yumurtlar",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "ar2",
+     "t": "ok",
+     "x1": 262,
+     "y1": 88,
+     "x2": 262,
+     "y2": 92,
+     "renk": "bad",
+     "kal": 2.5,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "c3",
+     "t": "kutu",
+     "x": 317,
+     "y": 24,
+     "w": 94,
+     "h": 30,
+     "rx": 8,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "cn3",
+     "t": "yazi",
+     "x": 364,
+     "y": 45,
+     "s": "penguen",
+     "renk": "ink",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "cq3",
+     "t": "yazi",
+     "x": 364,
+     "y": 78,
+     "s": "uçamaz",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "ar3",
+     "t": "ok",
+     "x1": 364,
+     "y1": 88,
+     "x2": 364,
+     "y2": 92,
+     "renk": "bad",
+     "kal": 2.5,
+     "kesik": true,
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Dört hayvan, üç sınıf. Altta her sınıfı belirleyen, <b>bütün üyelerinde</b> bulunan özellik yazıyor."
+    },
+    {
+     "yazi": "Görünüşe göre sıralarsan yanılırsın: suda yaşayan yunus <b>balık</b>, uçan yarasa <b>kuş</b>, yumurtlayan ornitorenk de memeli değil gibi görünür.",
+     "ms": 1300,
+     "d": {
+      "ar0": {
+       "o": 1,
+       "x2": 60,
+       "y2": 208
+      },
+      "cq0": {
+       "renk": "bad"
+      },
+      "ar1": {
+       "o": 1,
+       "x2": 196,
+       "y2": 208
+      },
+      "cq1": {
+       "renk": "bad"
+      },
+      "ar2": {
+       "o": 1,
+       "x2": 226,
+       "y2": 208
+      },
+      "cq2": {
+       "renk": "bad"
+      },
+      "ar3": {
+       "o": 1,
+       "x2": 92,
+       "y2": 208
+      },
+      "cq3": {
+       "renk": "bad"
+      },
+      "b0": {
+       "renk": "bad"
+      },
+      "b1": {
+       "renk": "bad"
+      }
+     }
+    },
+    {
+     "yazi": "Belirleyici özelliğe bak: yunus akciğerle solur ve <b>emzirir</b>, yarasanın tüyü değil <b>kılı</b> vardır. İkisi de <b>memelidir</b>.",
+     "ms": 1300,
+     "d": {
+      "ar0": {
+       "x2": 316,
+       "renk": "ok",
+       "kal": 3
+      },
+      "cq0": {
+       "s": "emzirir",
+       "renk": "ok"
+      },
+      "c0": {
+       "renk": "ok"
+      },
+      "ar1": {
+       "x2": 338,
+       "renk": "ok",
+       "kal": 3
+      },
+      "cq1": {
+       "s": "kıllı",
+       "renk": "ok"
+      },
+      "c1": {
+       "renk": "ok"
+      },
+      "b2": {
+       "renk": "ok"
+      },
+      "b0": {
+       "renk": "bad"
+      }
+     }
+    },
+    {
+     "yazi": "Ornitorenk yumurtlar ama <b>kıllıdır</b> ve sütle besler: memeli. Penguen uçamaz ama <b>tüylüdür</b>: kuş. Sınıfı tek bir özellik ya da görünüş değil, ortak özellik belirler.",
+     "ms": 1300,
+     "d": {
+      "ar2": {
+       "x2": 360,
+       "renk": "ok",
+       "kal": 3
+      },
+      "cq2": {
+       "s": "kıllı, süt",
+       "renk": "ok"
+      },
+      "c2": {
+       "renk": "ok"
+      },
+      "ar3": {
+       "x2": 220,
+       "renk": "ok",
+       "kal": 3
+      },
+      "cq3": {
+       "s": "tüylü",
+       "renk": "ok"
+      },
+      "c3": {
+       "renk": "ok"
+      },
+      "b0": {
+       "renk": "line"
+      },
+      "b1": {
+       "renk": "ok"
+      },
+      "bs1": {
+       "renk": "ok"
+      },
+      "bs2": {
+       "renk": "ok"
+      },
+      "bh1": {
+       "renk": "ok"
+      },
+      "bh2": {
+       "renk": "ok"
+      }
+     }
+    }
+   ]
+  }
+ ]
 }

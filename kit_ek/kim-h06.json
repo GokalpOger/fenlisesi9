@@ -1645,7 +1645,7 @@
      "h": 18,
      "rx": 3,
      "renk": "ok",
-     "dolgu": "gold2",
+     "dolgu": "paper",
      "kal": 2,
      "o": 0
     },
@@ -1669,7 +1669,7 @@
      "h": 18,
      "rx": 3,
      "renk": "warn",
-     "dolgu": "warn2",
+     "dolgu": "gold2",
      "kal": 2,
      "o": 0
     },
@@ -1692,8 +1692,8 @@
      "w": 18,
      "h": 18,
      "rx": 3,
-     "renk": "navy",
-     "dolgu": "sky",
+     "renk": "ink2",
+     "dolgu": "bg",
      "kal": 2,
      "o": 0
     },
@@ -1729,17 +1729,12 @@
      "yazi": "Çizginin solu <b>metal</b>. Aradaki geçiş metalleriyle birlikte elementlerin yaklaşık <b>beşte dördü</b> metaldir.",
      "ms": 1100,
      "d": {
-      "cBe": {
+      "cK": {
        "renk": "def",
        "dolgu": "def2",
        "kal": 2
       },
-      "cIn": {
-       "renk": "def",
-       "dolgu": "def2",
-       "kal": 2
-      },
-      "cRb": {
+      "cSr": {
        "renk": "def",
        "dolgu": "def2",
        "kal": 2
@@ -1754,22 +1749,7 @@
        "dolgu": "def2",
        "kal": 2
       },
-      "cMg": {
-       "renk": "def",
-       "dolgu": "def2",
-       "kal": 2
-      },
-      "cK": {
-       "renk": "def",
-       "dolgu": "def2",
-       "kal": 2
-      },
-      "cSn": {
-       "renk": "def",
-       "dolgu": "def2",
-       "kal": 2
-      },
-      "cAl": {
+      "cBe": {
        "renk": "def",
        "dolgu": "def2",
        "kal": 2
@@ -1784,7 +1764,27 @@
        "dolgu": "def2",
        "kal": 2
       },
-      "cSr": {
+      "cRb": {
+       "renk": "def",
+       "dolgu": "def2",
+       "kal": 2
+      },
+      "cMg": {
+       "renk": "def",
+       "dolgu": "def2",
+       "kal": 2
+      },
+      "cAl": {
+       "renk": "def",
+       "dolgu": "def2",
+       "kal": 2
+      },
+      "cSn": {
+       "renk": "def",
+       "dolgu": "def2",
+       "kal": 2
+      },
+      "cIn": {
        "renk": "def",
        "dolgu": "def2",
        "kal": 2
@@ -1801,60 +1801,60 @@
      "yazi": "Sağ üstte <b>ametaller</b>. Dikkat: <b>hidrojen</b> 1. sütunda durur ama ametaldir.",
      "ms": 1100,
      "d": {
-      "cH": {
-       "renk": "bad",
-       "dolgu": "gold2",
-       "kal": 3
-      },
-      "cC": {
-       "renk": "ok",
-       "dolgu": "gold2",
-       "kal": 2
-      },
-      "cO": {
-       "renk": "ok",
-       "dolgu": "gold2",
-       "kal": 2
-      },
-      "cS": {
-       "renk": "ok",
-       "dolgu": "gold2",
-       "kal": 2
-      },
       "cI": {
        "renk": "ok",
-       "dolgu": "gold2",
-       "kal": 2
-      },
-      "cN": {
-       "renk": "ok",
-       "dolgu": "gold2",
-       "kal": 2
-      },
-      "cP": {
-       "renk": "ok",
-       "dolgu": "gold2",
-       "kal": 2
-      },
-      "cSe": {
-       "renk": "ok",
-       "dolgu": "gold2",
-       "kal": 2
-      },
-      "cCl": {
-       "renk": "ok",
-       "dolgu": "gold2",
-       "kal": 2
-      },
-      "cF": {
-       "renk": "ok",
-       "dolgu": "gold2",
-       "kal": 2
+       "dolgu": "paper",
+       "kal": 2.5
       },
       "cBr": {
        "renk": "ok",
-       "dolgu": "gold2",
-       "kal": 2
+       "dolgu": "paper",
+       "kal": 2.5
+      },
+      "cP": {
+       "renk": "ok",
+       "dolgu": "paper",
+       "kal": 2.5
+      },
+      "cH": {
+       "renk": "bad",
+       "dolgu": "paper",
+       "kal": 3
+      },
+      "cO": {
+       "renk": "ok",
+       "dolgu": "paper",
+       "kal": 2.5
+      },
+      "cC": {
+       "renk": "ok",
+       "dolgu": "paper",
+       "kal": 2.5
+      },
+      "cSe": {
+       "renk": "ok",
+       "dolgu": "paper",
+       "kal": 2.5
+      },
+      "cN": {
+       "renk": "ok",
+       "dolgu": "paper",
+       "kal": 2.5
+      },
+      "cS": {
+       "renk": "ok",
+       "dolgu": "paper",
+       "kal": 2.5
+      },
+      "cCl": {
+       "renk": "ok",
+       "dolgu": "paper",
+       "kal": 2.5
+      },
+      "cF": {
+       "renk": "ok",
+       "dolgu": "paper",
+       "kal": 2.5
       },
       "L1": {
        "o": 1
@@ -1870,33 +1870,33 @@
      "d": {
       "cSi": {
        "renk": "warn",
-       "dolgu": "warn2",
-       "kal": 2
-      },
-      "cGe": {
-       "renk": "warn",
-       "dolgu": "warn2",
-       "kal": 2
-      },
-      "cAs": {
-       "renk": "warn",
-       "dolgu": "warn2",
-       "kal": 2
-      },
-      "cTe": {
-       "renk": "warn",
-       "dolgu": "warn2",
-       "kal": 2
+       "dolgu": "gold2",
+       "kal": 2.5
       },
       "cB": {
        "renk": "warn",
-       "dolgu": "warn2",
-       "kal": 2
+       "dolgu": "gold2",
+       "kal": 2.5
+      },
+      "cAs": {
+       "renk": "warn",
+       "dolgu": "gold2",
+       "kal": 2.5
       },
       "cSb": {
        "renk": "warn",
-       "dolgu": "warn2",
-       "kal": 2
+       "dolgu": "gold2",
+       "kal": 2.5
+      },
+      "cTe": {
+       "renk": "warn",
+       "dolgu": "gold2",
+       "kal": 2.5
+      },
+      "cGe": {
+       "renk": "warn",
+       "dolgu": "gold2",
+       "kal": 2.5
       },
       "L2": {
        "o": 1
@@ -1911,7 +1911,7 @@
       },
       "cH": {
        "renk": "ok",
-       "kal": 2
+       "kal": 2.5
       }
      }
     },
@@ -1919,29 +1919,29 @@
      "yazi": "18. grup <b>soy gazlar</b>: tek atomlu, tepkime eğilimi çok düşük. Bazı kaynaklar onları ametallerin içinde sayar.",
      "ms": 1100,
      "d": {
-      "cAr": {
-       "renk": "navy",
-       "dolgu": "sky",
-       "kal": 2
-      },
       "cNe": {
-       "renk": "navy",
-       "dolgu": "sky",
-       "kal": 2
-      },
-      "cKr": {
-       "renk": "navy",
-       "dolgu": "sky",
-       "kal": 2
-      },
-      "cHe": {
-       "renk": "navy",
-       "dolgu": "sky",
+       "renk": "ink2",
+       "dolgu": "bg",
        "kal": 2
       },
       "cXe": {
-       "renk": "navy",
-       "dolgu": "sky",
+       "renk": "ink2",
+       "dolgu": "bg",
+       "kal": 2
+      },
+      "cAr": {
+       "renk": "ink2",
+       "dolgu": "bg",
+       "kal": 2
+      },
+      "cHe": {
+       "renk": "ink2",
+       "dolgu": "bg",
+       "kal": 2
+      },
+      "cKr": {
+       "renk": "ink2",
+       "dolgu": "bg",
        "kal": 2
       },
       "L3": {
@@ -2054,20 +2054,20 @@
      "t": "daire",
      "cx": 278,
      "cy": 48,
-     "r": 6,
-     "renk": "navy",
-     "dolgu": "navy",
-     "kal": 1
+     "r": 7,
+     "renk": "paper",
+     "dolgu": "def",
+     "kal": 2
     },
     {
      "id": "e2",
      "t": "daire",
      "cx": 278,
      "cy": 118,
-     "r": 6,
-     "renk": "navy",
-     "dolgu": "navy",
-     "kal": 1
+     "r": 7,
+     "renk": "paper",
+     "dolgu": "def",
+     "kal": 2
     },
     {
      "id": "a1",
@@ -2076,7 +2076,7 @@
      "y1": 52,
      "x2": 170,
      "y2": 76,
-     "renk": "navy",
+     "renk": "def",
      "kal": 2,
      "kesik": true,
      "o": 0
@@ -2088,7 +2088,7 @@
      "y1": 124,
      "x2": 170,
      "y2": 104,
-     "renk": "navy",
+     "renk": "def",
      "kal": 2,
      "kesik": true,
      "o": 0
@@ -2218,7 +2218,7 @@
    ],
    "adim": [
     {
-     "yazi": "Solda bir <b>Cl₂</b> molekülü, sağda çözeltideki iki <b>bromür iyonu</b> (Br⁻). Lacivert noktalar, iyonları eksi yapan fazla elektronları gösteriyor."
+     "yazi": "Solda bir <b>Cl₂</b> molekülü, sağda çözeltideki iki <b>bromür iyonu</b> (Br⁻). Mavi noktalar, iyonları eksi yapan fazla elektronları gösteriyor."
     },
     {
      "yazi": "Klor elektronu bromdan daha güçlü çeker: her Cl atomu bir Br⁻ iyonundan <b>bir elektron alır</b>.",

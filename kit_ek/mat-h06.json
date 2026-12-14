@@ -131,7 +131,7 @@
  "gorsel": [
   {
    "bolum": "3.2",
-   "yer": "f(x) = −2x + 6",
+   "yer": "Sıfırın iki yanı.",
    "baslik": "Doğru eksenleri nerede keser?",
    "vb": [
     400,
@@ -356,11 +356,36 @@
      "renk": "bad",
      "fs": 16,
      "kalin": true
+    },
+    {
+     "id": "gn",
+     "t": "cizgi",
+     "x1": 97.0,
+     "y1": 284,
+     "x2": 136,
+     "y2": 206,
+     "renk": "bad",
+     "kal": 5,
+     "o": 0
+    },
+    {
+     "id": "gp",
+     "t": "cizgi",
+     "x1": 136,
+     "y1": 206,
+     "x2": 201.0,
+     "y2": 76,
+     "renk": "ok",
+     "kal": 5,
+     "o": 0
     }
+   ],
+   "katla": [
+    "Sıfırın iki yanı."
    ],
    "adim": [
     {
-     "yazi": "Doğruyu çizmek için iki nokta yeter. En kolay iki nokta, doğrunun <b>eksenleri kestiği</b> yerlerdir."
+     "yazi": "Doğruyu çizmeye iki nokta yeter: <b>eksenleri kestiği</b> yerler."
     },
     {
      "yazi": "y-ekseninde her noktanın <b>apsisi 0</b>. x&nbsp;= 0 koy: f(0)&nbsp;= 6. Doğru y-eksenini <b>(0, 6)</b>'da keser; bu sayı b'dir.",
@@ -456,6 +481,50 @@
       },
       "p4": {
        "s": "x > 3: f(x) < 0"
+      }
+     }
+    },
+    {
+     "yazi": "<b>Artan</b> bir fonksiyonda tersi olur: sıfırın solunda negatif, sağında pozitif. Bunu şimdilik grafikten okuyoruz; cebirsel çözüm (eşitsizlikler) 8. haftada.",
+     "ms": 1200,
+     "d": {
+      "ln": {
+       "o": 0
+      },
+      "pos": {
+       "o": 0
+      },
+      "neg": {
+       "o": 0
+      },
+      "py": {
+       "o": 0
+      },
+      "ly6": {
+       "o": 0
+      },
+      "gn": {
+       "o": 1
+      },
+      "gp": {
+       "o": 1
+      },
+      "sp": {
+       "renk": "bad"
+      },
+      "sn": {
+       "renk": "ok"
+      },
+      "h0": {
+       "s": "artan: y = 2x − 6"
+      },
+      "p3": {
+       "s": "x < 3: y < 0",
+       "renk": "bad"
+      },
+      "p4": {
+       "s": "x > 3: y > 0",
+       "renk": "ok"
       }
      }
     }
@@ -682,7 +751,7 @@
    ],
    "adim": [
     {
-     "yazi": "v(t)&nbsp;= 20&nbsp;− 5t. Fren başladığında (t&nbsp;= 0) hız <b>20 m/s</b>: grafik v-eksenini <b>(0, 20)</b>'de keser."
+     "yazi": "v(t)&nbsp;= 20&nbsp;− 5t. Fren başında (t&nbsp;= 0) hız <b>20 m/s</b>: v-kesişimi <b>(0, 20)</b>."
     },
     {
      "yazi": "Her saniye hız <b>5 m/s azalır</b> (eğim −5). t&nbsp;= 2'de v&nbsp;= 10 m/s: araç hâlâ ilerliyor ama her saniye daha az yol alıyor.",
@@ -977,7 +1046,7 @@
    ],
    "adim": [
     {
-     "yazi": "Kesişimde iki doğru <b>aynı x için aynı y</b>'yi verir. Dikey çizgiyle aynı x'teki iki yüksekliği karşılaştır: x&nbsp;= 0'da 1 ve 7, fark 6."
+     "yazi": "Kesişimde <b>aynı x için aynı y</b>. x&nbsp;= 0'da yükseklikler 1 ve 7: fark 6."
     },
     {
      "yazi": "x&nbsp;= 1'de f(1)&nbsp;= 3, g(1)&nbsp;= 6: fark 3. x 1 artınca fark <b>3 azalır</b>; 3, eğimlerin farkıdır: 2&nbsp;− (−1).",
@@ -1332,7 +1401,7 @@
    ],
    "adim": [
     {
-     "yazi": "y&nbsp;= 2x doğrusunun eğim basamağı: <b>1 birim sağa, 2 birim yukarı</b>. Yeşil üçgen bu basamaktır."
+     "yazi": "y&nbsp;= 2x'in eğim basamağı (yeşil): <b>1 sağa, 2 yukarı</b>."
     },
     {
      "yazi": "Basamağı doğruyla birlikte <b>90° döndür</b>: yatay kenar dikey, dikey kenar yatay olur. Dönen basamak doğruyu da 90° döndürür.",
@@ -1585,7 +1654,7 @@
    ],
    "adim": [
     {
-     "yazi": "f(x)&nbsp;= (2k&nbsp;− 6)x&nbsp;+ k&nbsp;− 1. k&nbsp;= 1 için eğim −4, b&nbsp;= 0: f(x)&nbsp;= −4x. Doğru <b>orijinden geçer</b> ve <b>azalandır</b>."
+     "yazi": "k&nbsp;= 1: f(x)&nbsp;= −4x. Eğim −4, b&nbsp;= 0: <b>orijinden geçer</b>, azalan."
     },
     {
      "yazi": "k&nbsp;= 2: f(x)&nbsp;= −2x&nbsp;+ 1. k büyüdükçe eğim 2k&nbsp;− 6 büyür: doğru hâlâ azalan ama <b>daha yatık</b>.",
@@ -1903,7 +1972,7 @@
    ],
    "adim": [
     {
-     "yazi": "f(x)&nbsp;= 2x&nbsp;+ 1 ve g(x)&nbsp;= −x&nbsp;+ 7. Grafikte iki tür özel nokta var; ikisi <b>farklı soruların</b> cevabıdır."
+     "yazi": "Grafikte iki tür özel nokta var; ikisi <b>farklı soruların</b> cevabı."
     },
     {
      "yazi": "<b>x-kesişimi</b>: bir doğrunun x-eksenini kestiği yer, <b>f(x)&nbsp;= 0</b>'dan bulunur. f için x&nbsp;= −1/2, g için x&nbsp;= 7.",
