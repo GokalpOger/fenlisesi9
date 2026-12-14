@@ -1466,10 +1466,10 @@
    ],
    "adim": [
     {
-     "yazi": "Lacivert nokta 2, sarı nokta 5: lacivert solda, yani 2&nbsp;< 5. İki sayıya hep <b>aynı işlemi</b> uygulayacağız."
+     "yazi": "Lacivert nokta 2, sarı nokta 5: lacivert solda, yani 2&nbsp;<&nbsp;5. İki sayıya hep <b>aynı işlemi</b> uygulayacağız."
     },
     {
-     "yazi": "<b>3 ekle:</b> ikisi birlikte 3 birim sağa kayar. Aradaki uzaklık da sıra da aynı: 5&nbsp;< 8.",
+     "yazi": "<b>3 ekle:</b> ikisi birlikte 3 birim sağa kayar. Aradaki uzaklık da sıra da aynı: 5&nbsp;<&nbsp;8.",
      "ms": 1100,
      "d": {
       "a": {
@@ -1507,7 +1507,7 @@
      }
     },
     {
-     "yazi": "Baştan, <b>7 çıkar:</b> ikisi birlikte sola kayar, −5&nbsp;< −2. Negatif bir sayıya ulaşmak sırayı bozmaz.",
+     "yazi": "Baştan, <b>7 çıkar:</b> ikisi birlikte sola kayar, −5&nbsp;<&nbsp;−2. Negatif bir sayıya ulaşmak sırayı bozmaz.",
      "ms": 1300,
      "d": {
       "a": {
@@ -1539,7 +1539,7 @@
      }
     },
     {
-     "yazi": "Baştan, <b>4 ile çarp:</b> noktalar 0'dan uzaklaşır, aradaki uzaklık 4 katına çıkar ama <b>sıra korunur</b>: 8&nbsp;< 20.",
+     "yazi": "Baştan, <b>4 ile çarp:</b> noktalar 0'dan uzaklaşır, aradaki uzaklık 4 katına çıkar ama <b>sıra korunur</b>: 8&nbsp;<&nbsp;20.",
      "ms": 1400,
      "d": {
       "a": {
@@ -1571,7 +1571,7 @@
      }
     },
     {
-     "yazi": "Baştan, <b>−1 ile çarp:</b> her sayı 0'a göre aynada yansır. Yollar çaprazlanır: −2, −5'in <b>sağında</b> kalır. Sıra döndü: <b>−2&nbsp;> −5</b>.",
+     "yazi": "Baştan, <b>−1 ile çarp:</b> her sayı 0'a göre aynada yansır. Yollar çaprazlanır: −2, −5'in <b>sağında</b> kalır. Sıra döndü: <b>−2&nbsp;>&nbsp;−5</b>.",
      "ms": 1700,
      "d": {
       "a": {
@@ -1824,7 +1824,7 @@
      "yazi": "Kalın parça, <b>2x&nbsp;+ 1</b>'in alabileceği değerler: −3 dahil (dolu daire), 7 hariç (boş daire)."
     },
     {
-     "yazi": "<b>Üç taraftan 1 çıkar:</b> parça olduğu gibi 1 birim sola kayar. Uçlar sembollerini korur: −4&nbsp;≤ 2x&nbsp;< 6.",
+     "yazi": "<b>Üç taraftan 1 çıkar:</b> parça olduğu gibi 1 birim sola kayar. Uçlar sembollerini korur: −4&nbsp;≤&nbsp;2x&nbsp;<&nbsp;6.",
      "ms": 1100,
      "d": {
       "seg": {
@@ -1860,7 +1860,7 @@
      }
     },
     {
-     "yazi": "<b>Üç tarafı 2'ye böl:</b> parça 0'a doğru yarıya küçülür. Pozitife bölmek sırayı korur: <b>−2&nbsp;≤ x&nbsp;< 3</b>, yani [−2, 3).",
+     "yazi": "<b>Üç tarafı 2'ye böl:</b> parça 0'a doğru yarıya küçülür. Pozitife bölmek sırayı korur: <b>−2&nbsp;≤&nbsp;x&nbsp;<&nbsp;3</b>, yani [−2, 3).",
      "ms": 1200,
      "d": {
       "seg": {
@@ -1897,7 +1897,7 @@
      }
     },
     {
-     "yazi": "Şimdi katsayı negatif: <b>−1&nbsp;< 5&nbsp;− 2x&nbsp;≤ 9</b>. Bu kez sol uç boş (−1 hariç), sağ uç dolu (9 dahil).",
+     "yazi": "Şimdi katsayı negatif: <b>−1&nbsp;<&nbsp;5&nbsp;− 2x&nbsp;≤&nbsp;9</b>. Bu kez sol uç boş (−1 hariç), sağ uç dolu (9 dahil).",
      "ms": 1200,
      "d": {
       "seg": {
@@ -1934,7 +1934,7 @@
      }
     },
     {
-     "yazi": "<b>Üç taraftan 5 çıkar:</b> parça 5 birim sola kayar: −6&nbsp;< −2x&nbsp;≤ 4.",
+     "yazi": "<b>Üç taraftan 5 çıkar:</b> parça 5 birim sola kayar: −6&nbsp;<&nbsp;−2x&nbsp;≤&nbsp;4.",
      "ms": 1200,
      "d": {
       "seg": {
@@ -1970,7 +1970,7 @@
      }
     },
     {
-     "yazi": "<b>Üç tarafı −2'ye böl:</b> parça 0'a göre yansır, iki uç <b>yer değiştirir</b>. İki sembol birden döner: 3&nbsp;> x&nbsp;≥ −2.",
+     "yazi": "<b>Üç tarafı −2'ye böl:</b> parça 0'a göre yansır, iki uç <b>yer değiştirir</b>. İki sembol birden döner: 3&nbsp;>&nbsp;x&nbsp;≥ −2.",
      "ms": 1800,
      "d": {
       "seg": {
@@ -2269,10 +2269,10 @@
    ],
    "adim": [
     {
-     "yazi": "−2x&nbsp;> 6 eşitsizliğinde iki tarafı −2'ye bölüyoruz. Sınır noktası −3; ama çözüm kümesi hangi yanda?"
+     "yazi": "−2x&nbsp;>&nbsp;6 eşitsizliğinde iki tarafı −2'ye bölüyoruz. Sınır noktası −3; ama çözüm kümesi hangi yanda?"
     },
     {
-     "yazi": "Yönü çevirmeden yazarsan: x&nbsp;> −3 (kırmızı). <b>Bir sayı dene:</b> x&nbsp;= 0 için −2 · 0&nbsp;= 0 ve 0&nbsp;> 6 yanlış. Bu küme hatalı.",
+     "yazi": "Yönü çevirmeden yazarsan: x&nbsp;>&nbsp;−3 (kırmızı). <b>Bir sayı dene:</b> x&nbsp;= 0 için −2 · 0&nbsp;= 0 ve 0&nbsp;>&nbsp;6 yanlış. Bu küme hatalı.",
      "ms": 1200,
      "d": {
       "wr": {
@@ -2297,7 +2297,7 @@
      }
     },
     {
-     "yazi": "<b>Negatif −2'ye bölündü, yön döner:</b> x&nbsp;< −3 (yeşil). Dene: x&nbsp;= −4 için −2 · (−4)&nbsp;= 8 ve 8&nbsp;> 6 doğru.",
+     "yazi": "<b>Negatif −2'ye bölündü, yön döner:</b> x&nbsp;<&nbsp;−3 (yeşil). Dene: x&nbsp;= −4 için −2 · (−4)&nbsp;= 8 ve 8&nbsp;>&nbsp;6 doğru.",
      "ms": 1300,
      "d": {
       "wr": {
@@ -2327,7 +2327,7 @@
      }
     },
     {
-     "yazi": "Şimdi <b>2x&nbsp;< −6</b>: bu kez <b>pozitif</b> 2'ye bölüyoruz, yön aynı kalır: x&nbsp;< −3. Sağdaki −6'nın negatif olması yönü etkilemez.",
+     "yazi": "Şimdi <b>2x&nbsp;<&nbsp;−6</b>: bu kez <b>pozitif</b> 2'ye bölüyoruz, yön aynı kalır: x&nbsp;<&nbsp;−3. Sağdaki −6'nın negatif olması yönü etkilemez.",
      "ms": 1000,
      "d": {
       "iq": {
