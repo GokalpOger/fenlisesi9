@@ -329,7 +329,7 @@
      "yazi": "Üstte iki kütle, altta aynı cisme etki eden iki kuvvet. Sayılar aynı: <b>5 ve 3</b>. Toplamlar da aynı mı çıkar?"
     },
     {
-     "yazi": "Kütleleri yan yana koy: <b>5 kg + 3 kg = 8 kg</b>. Skalerler sıradan sayılar gibi toplanır.",
+     "yazi": "Kütleleri yan yana koy: <b>5 kg + 3 kg = 8 kg</b>. Skalerler sıradan sayılar gibi toplanır.",
      "ms": 1100,
      "d": {
       "m3": {
@@ -345,7 +345,7 @@
      }
     },
     {
-     "yazi": "Kuvvetler <b>aynı yönde</b>: okları uç uca ekle. Bileşke (yeşil ok) <b>8 N</b>, büyüklükler toplandı.",
+     "yazi": "Kuvvetler <b>aynı yönde</b>: okları uç uca ekle. Bileşke (yeşil ok) <b>8 N</b>, büyüklükler toplandı.",
      "ms": 1300,
      "d": {
       "F2": {
@@ -365,7 +365,7 @@
      }
     },
     {
-     "yazi": "3 N'lik kuvveti <b>ters yöne</b> çevir: bileşke <b>2 N</b> oldu. 3 kg'lık kutuyu ters çevirmek ise toplamı değiştirmez: hâlâ <b>8 kg</b>.",
+     "yazi": "3 N'lik kuvveti <b>ters yöne</b> çevir: bileşke <b>2 N</b> oldu. 3 kg'lık kutuyu ters çevirmek ise toplamı değiştirmez: hâlâ <b>8 kg</b>.",
      "ms": 1600,
      "d": {
       "F2": {
@@ -390,7 +390,7 @@
      }
     },
     {
-     "yazi": "Kural: skalerde yön <b>anlamsız</b>, toplam hep aynı. Vektörde yön <b>sonucu değiştirir</b>: 5 N + 3 N, yönlere göre 8 N de 2 N de olabilir."
+     "yazi": "Kural: skalerde yön <b>anlamsız</b>, toplam hep aynı. Vektörde yön <b>sonucu değiştirir</b>: 5 N + 3 N, yönlere göre 8 N de 2 N de olabilir."
     }
    ]
   },
@@ -408,7 +408,7 @@
      "t": "daire",
      "cx": 150,
      "cy": 130,
-     "r": 95,
+     "r": 90,
      "renk": "line",
      "kal": 1.5
     },
@@ -416,7 +416,7 @@
      "id": "kT",
      "t": "yazi",
      "x": 150,
-     "y": 26,
+     "y": 20,
      "s": "kuzey",
      "renk": "ink2",
      "fs": 13
@@ -425,7 +425,7 @@
      "id": "gT",
      "t": "yazi",
      "x": 150,
-     "y": 246,
+     "y": 252,
      "s": "güney",
      "renk": "ink2",
      "fs": 13
@@ -433,7 +433,7 @@
     {
      "id": "dT",
      "t": "yazi",
-     "x": 252,
+     "x": 258,
      "y": 135,
      "s": "doğu",
      "renk": "ink2",
@@ -443,7 +443,7 @@
     {
      "id": "bT",
      "t": "yazi",
-     "x": 48,
+     "x": 42,
      "y": 135,
      "s": "batı",
      "renk": "ink2",
@@ -453,9 +453,9 @@
     {
      "id": "dog",
      "t": "cizgi",
-     "x1": 40,
+     "x1": 48,
      "y1": 130,
-     "x2": 260,
+     "x2": 252,
      "y2": 130,
      "renk": "gold",
      "kal": 2.5,
@@ -592,16 +592,16 @@
    "baslik": "Gidip dönen bisikletli ne kadar yer değiştirir?",
    "vb": [
     420,
-    250
+    220
    ],
    "nesne": [
     {
      "id": "yolC",
      "t": "cizgi",
      "x1": 40,
-     "y1": 96,
+     "y1": 66,
      "x2": 380,
-     "y2": 96,
+     "y2": 66,
      "renk": "line",
      "kal": 18
     },
@@ -609,9 +609,9 @@
      "id": "aM",
      "t": "cizgi",
      "x1": 40,
-     "y1": 80,
+     "y1": 50,
      "x2": 40,
-     "y2": 112,
+     "y2": 82,
      "renk": "ink",
      "kal": 3
     },
@@ -619,9 +619,9 @@
      "id": "bM",
      "t": "cizgi",
      "x1": 380,
-     "y1": 80,
+     "y1": 50,
      "x2": 380,
-     "y2": 112,
+     "y2": 82,
      "renk": "ink",
      "kal": 3
     },
@@ -629,7 +629,7 @@
      "id": "aT",
      "t": "yazi",
      "x": 40,
-     "y": 68,
+     "y": 38,
      "s": "A",
      "fs": 16,
      "kalin": true
@@ -638,7 +638,7 @@
      "id": "bT",
      "t": "yazi",
      "x": 380,
-     "y": 68,
+     "y": 38,
      "s": "B",
      "fs": 16,
      "kalin": true
@@ -647,7 +647,7 @@
      "id": "kmT",
      "t": "yazi",
      "x": 210,
-     "y": 68,
+     "y": 38,
      "s": "45 km",
      "renk": "ink2",
      "fs": 13
@@ -655,7 +655,7 @@
     {
      "id": "iz",
      "t": "yol",
-     "d": "M40 91",
+     "d": "M40 61",
      "renk": "warn",
      "kal": 4,
      "bilgi": "Alınan yol: izlenen yolun toplam uzunluğu. Bisikletli ilerledikçe hep artar, asla azalmaz."
@@ -664,9 +664,9 @@
      "id": "yd",
      "t": "ok",
      "x1": 40,
-     "y1": 134,
+     "y1": 104,
      "x2": 40,
-     "y2": 134,
+     "y2": 104,
      "renk": "def",
      "kal": 3,
      "kesik": true,
@@ -677,7 +677,7 @@
      "id": "bis",
      "t": "daire",
      "cx": 40,
-     "cy": 96,
+     "cy": 66,
      "r": 8,
      "renk": "ink",
      "dolgu": "ink",
@@ -687,7 +687,7 @@
      "id": "l1",
      "t": "yazi",
      "x": 110,
-     "y": 172,
+     "y": 142,
      "s": "alınan yol",
      "renk": "ink2",
      "fs": 14
@@ -696,7 +696,7 @@
      "id": "v1",
      "t": "yazi",
      "x": 110,
-     "y": 204,
+     "y": 174,
      "s": "0 km",
      "renk": "warn",
      "fs": 22,
@@ -706,7 +706,7 @@
      "id": "l2",
      "t": "yazi",
      "x": 310,
-     "y": 172,
+     "y": 142,
      "s": "yer değiştirme",
      "renk": "ink2",
      "fs": 14
@@ -715,7 +715,7 @@
      "id": "v2",
      "t": "yazi",
      "x": 310,
-     "y": 204,
+     "y": 174,
      "s": "0 km",
      "renk": "def",
      "fs": 22,
@@ -725,7 +725,7 @@
      "id": "h1",
      "t": "yazi",
      "x": 110,
-     "y": 234,
+     "y": 204,
      "s": "90 km ÷ 5 sa",
      "renk": "ink2",
      "fs": 13,
@@ -735,7 +735,7 @@
      "id": "h2",
      "t": "yazi",
      "x": 310,
-     "y": 234,
+     "y": 204,
      "s": "0 km ÷ 5 sa",
      "renk": "ink2",
      "fs": 13,
@@ -744,17 +744,17 @@
    ],
    "adim": [
     {
-     "yazi": "Bisikletli <b>A</b>'dan 45 km doğudaki <b>B</b>'ye gidip geri dönecek. Turuncu çizgi <b>alınan yol</b>, mavi kesikli ok A'dan bisikletliye uzanan <b>yer değiştirme</b>."
+     "yazi": "Bisikletli <b>A</b>'dan 45 km doğudaki <b>B</b>'ye gidip geri dönecek. Yol boyunca uzayan kalın çizgi <b>alınan yol</b>, A'dan bisikletliye uzanan kesikli ok <b>yer değiştirme</b>."
     },
     {
-     "yazi": "B'ye vardı: alınan yol <b>45 km</b>, yer değiştirme <b>45 km doğuya</b>. Düz yolda tek yönde gidince ikisinin büyüklüğü eşit.",
+     "yazi": "B'ye vardı: alınan yol <b>45 km</b>, yer değiştirme <b>45 km doğuya</b>. Düz yolda tek yönde gidince ikisinin büyüklüğü eşit.",
      "ms": 1600,
      "d": {
       "bis": {
        "cx": 380
       },
       "iz": {
-       "d": "M40 91 L380 91"
+       "d": "M40 61 L380 61"
       },
       "yd": {
        "o": 1,
@@ -769,14 +769,14 @@
      }
     },
     {
-     "yazi": "Dönüşte 15 km geldi: alınan yol <b>artmaya devam etti</b> (60 km), yer değiştirme ise <b>kısaldı</b> (30 km doğuya).",
+     "yazi": "Dönüşte 15 km geldi: alınan yol <b>artmaya devam etti</b> (60 km), yer değiştirme ise <b>kısaldı</b> (30 km doğuya).",
      "ms": 1100,
      "d": {
       "bis": {
        "cx": 266.7
       },
       "iz": {
-       "d": "M40 91 L380 91 A5 5 0 0 1 380 101 L266.7 101"
+       "d": "M40 61 L380 61 A5 5 0 0 1 380 71 L266.7 71"
       },
       "yd": {
        "x2": 266.7
@@ -790,14 +790,14 @@
      }
     },
     {
-     "yazi": "A'ya döndü: alınan yol <b>90 km</b>, yer değiştirme <b>sıfır</b>; çünkü son konum ilk konumla aynı.",
+     "yazi": "A'ya döndü: alınan yol <b>90 km</b>, yer değiştirme <b>sıfır</b>; çünkü son konum ilk konumla aynı.",
      "ms": 1500,
      "d": {
       "bis": {
        "cx": 40
       },
       "iz": {
-       "d": "M40 91 L380 91 A5 5 0 0 1 380 101 L40 101"
+       "d": "M40 61 L380 61 A5 5 0 0 1 380 71 L40 71"
       },
       "yd": {
        "x2": 40,
@@ -813,7 +813,7 @@
      }
     },
     {
-     "yazi": "Gidiş dönüş 5 saat sürdü. Ortalama sürat <b>18 km/sa</b>, ortalama hız <b>0</b>. Yol ile yer değiştirme farklıysa ortalamalar da farklıdır.",
+     "yazi": "Gidiş dönüş 5 saat sürdü. Ortalama sürat <b>18 km/sa</b>, ortalama hız <b>0</b>. Yol ile yer değiştirme farklıysa ortalamalar da farklıdır.",
      "ms": 900,
      "d": {
       "l1": {

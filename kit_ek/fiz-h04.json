@@ -197,7 +197,8 @@
      "x2": 200,
      "y2": 230,
      "renk": "warn",
-     "kal": 7
+     "kal": 7,
+     "o": 0
     },
     {
      "id": "dik",
@@ -356,7 +357,8 @@
      "ms": 1700,
      "d": {
       "iz2": {
-       "y2": 70
+       "y2": 70,
+       "o": 1
       },
       "kis": {
        "cy": 70
@@ -848,7 +850,7 @@
      }
     },
     {
-     "yazi": "Kısayol: aynı ok, <b>b⃗'nin ucundan a⃗'nın ucuna</b> da tam oturur: ikisini aynı noktadan çiz, b⃗'nin ucundan a⃗'nın ucuna git. Ok ters çevrilirse b⃗ − a⃗ olur.",
+     "yazi": "Kısayol: aynı ok, <b>b⃗'nin ucundan a⃗'nın ucuna</b> da tam oturur. Aynı noktadan çizince a⃗ − b⃗ hemen görünür. Ok ters çevrilirse b⃗ − a⃗ olur.",
      "ms": 1500,
      "d": {
       "R2": {
@@ -1454,7 +1456,7 @@
      }
     },
     {
-     "yazi": "Rx ve Ry birbirine dik: bileşke, kenarları 6 ve 8 olan dik üçgenin hipotenüsü. <b>R = 10 N</b>, kuzeydoğu tarafına.",
+     "yazi": "Rx ve Ry birbirine dik: bileşke, kenarları 6 ve 8 olan dik üçgenin hipotenüsü. <b>R = 10 N</b>, kuzeydoğu tarafına.",
      "ms": 1300,
      "d": {
       "R": {
