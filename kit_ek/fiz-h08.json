@@ -129,5 +129,2800 @@
   "fen lisesi",
   "açık uçlu",
   "açık uçlu"
+ ],
+ "gorsel": [
+  {
+   "bolum": "3.1",
+   "yer": "Sağdaki grafik",
+   "katla": [
+    "Sağdaki grafik"
+   ],
+   "baslik": "Hız-zaman grafiğinde alan neyi verir?",
+   "vb": [
+    420,
+    305
+   ],
+   "nesne": [
+    {
+     "id": "vT",
+     "t": "yazi",
+     "x": 20,
+     "y": 24,
+     "s": "v = −6 m/s (batıya)",
+     "renk": "warn",
+     "fs": 15,
+     "hiza": "sol",
+     "kalin": true
+    },
+    {
+     "id": "dxT",
+     "t": "yazi",
+     "x": 405,
+     "y": 24,
+     "s": "Δx = 0 m",
+     "renk": "def",
+     "fs": 15,
+     "hiza": "sag",
+     "kalin": true
+    },
+    {
+     "id": "yol",
+     "t": "cizgi",
+     "x1": 30,
+     "y1": 78,
+     "x2": 405,
+     "y2": 78,
+     "renk": "line",
+     "kal": 3
+    },
+    {
+     "id": "gec",
+     "t": "kutu",
+     "x": 153,
+     "y": 64,
+     "w": 14,
+     "h": 26,
+     "renk": "ink2",
+     "dolgu": "paper",
+     "kal": 1.5,
+     "kesik": true,
+     "bilgi": "Referans noktası: yaya geçidi (x = 0). Doğu yönü + seçildi."
+    },
+    {
+     "id": "p120",
+     "t": "yazi",
+     "x": 340.0,
+     "y": 107,
+     "s": "+120",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "p0",
+     "t": "yazi",
+     "x": 160.0,
+     "y": 107,
+     "s": "0 (geçit)",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "pm60",
+     "t": "yazi",
+     "x": 70.0,
+     "y": 107,
+     "s": "−60",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "tram",
+     "t": "kutu",
+     "x": 318.0,
+     "y": 59,
+     "w": 44,
+     "h": 17,
+     "rx": 4,
+     "renk": "ink",
+     "dolgu": "sky",
+     "kal": 2
+    },
+    {
+     "id": "vok",
+     "t": "ok",
+     "x1": 348.0,
+     "y1": 48,
+     "x2": 312.0,
+     "y2": 48,
+     "renk": "warn",
+     "kal": 3
+    },
+    {
+     "id": "ekt",
+     "t": "cizgi",
+     "x1": 60,
+     "y1": 150,
+     "x2": 398,
+     "y2": 150,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "ekv",
+     "t": "ok",
+     "x1": 60,
+     "y1": 268,
+     "x2": 60,
+     "y2": 122,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "evT",
+     "t": "yazi",
+     "x": 68,
+     "y": 128,
+     "s": "v (m/s)",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sol"
+    },
+    {
+     "id": "t10",
+     "t": "yazi",
+     "x": 160,
+     "y": 142,
+     "s": "10",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "t20",
+     "t": "yazi",
+     "x": 260,
+     "y": 142,
+     "s": "20",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "t30",
+     "t": "yazi",
+     "x": 360,
+     "y": 142,
+     "s": "30",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "etT",
+     "t": "yazi",
+     "x": 405,
+     "y": 170,
+     "s": "t (s)",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag"
+    },
+    {
+     "id": "vm6",
+     "t": "yazi",
+     "x": 52,
+     "y": 245,
+     "s": "−6",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag"
+    },
+    {
+     "id": "alan",
+     "t": "kutu",
+     "x": 60,
+     "y": 150,
+     "w": 0,
+     "h": 90,
+     "renk": "def",
+     "dolgu": "def2",
+     "kal": 1.5
+    },
+    {
+     "id": "hiz",
+     "t": "cizgi",
+     "x1": 60,
+     "y1": 240,
+     "x2": 360,
+     "y2": 240,
+     "renk": "warn",
+     "kal": 3.5
+    },
+    {
+     "id": "esit",
+     "t": "yazi",
+     "x": 210,
+     "y": 292,
+     "s": "alan = yükseklik × genişlik",
+     "renk": "ink",
+     "fs": 15
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Aynı tramvay, altta <b>hız-zaman grafiği</b>. Hız sabit ve negatif: doğru yatay, <b>t ekseninin altında</b>."
+    },
+    {
+     "yazi": "10 s: tramvay 60 m batıya gitti. Doğru ile t ekseni arasındaki dikdörtgen: yükseklik × genişlik = (−6) · 10 = <b>−60 m</b>.",
+     "ms": 1400,
+     "d": {
+      "tram": {
+       "dx": -90
+      },
+      "vok": {
+       "dx": -90
+      },
+      "alan": {
+       "w": 100
+      },
+      "dxT": {
+       "s": "Δx = −60 m"
+      },
+      "esit": {
+       "s": "alan = (−6) · 10 = −60 m"
+      }
+     }
+    },
+    {
+     "yazi": "20 s: tramvay yaya geçidinde, Δx = −120 m. Dikdörtgen de büyüdü: alan = <b>−120 m</b>. Alan, yer değiştirmeyle birlikte büyüyor.",
+     "ms": 1400,
+     "d": {
+      "tram": {
+       "dx": -180
+      },
+      "vok": {
+       "dx": -180
+      },
+      "alan": {
+       "w": 200
+      },
+      "dxT": {
+       "s": "Δx = −120 m"
+      },
+      "esit": {
+       "s": "alan = (−6) · 20 = −120 m"
+      }
+     }
+    },
+    {
+     "yazi": "30 s: alan = (−6) · 30 = <b>−180 m</b>, tam olarak yer değiştirme. Eksenin <b>altındaki</b> alan eksi: hareket −x yönünde.",
+     "ms": 1400,
+     "d": {
+      "tram": {
+       "dx": -270
+      },
+      "vok": {
+       "dx": -270
+      },
+      "alan": {
+       "w": 300
+      },
+      "dxT": {
+       "s": "Δx = −180 m"
+      },
+      "esit": {
+       "s": "alan = (−6) · 30 = −180 m"
+      }
+     }
+    },
+    {
+     "yazi": "Hız-zaman grafiğinde <b>alan = yer değiştirme</b>. Rastlantı değil: 3.4'te hız değişirken de geçerli olduğunu göreceksin.",
+     "d": {
+      "esit": {
+       "s": "alan = Δx = −180 m",
+       "renk": "def",
+       "kalin": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.2",
+   "yer": "v = v₀ + a·t",
+   "baslik": "İvme sabitse hız nasıl değişir?",
+   "vb": [
+    420,
+    265
+   ],
+   "nesne": [
+    {
+     "id": "ekt",
+     "t": "cizgi",
+     "x1": 40,
+     "y1": 232,
+     "x2": 400,
+     "y2": 232,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "ekv",
+     "t": "ok",
+     "x1": 40,
+     "y1": 232,
+     "x2": 40,
+     "y2": 30,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "evT",
+     "t": "yazi",
+     "x": 48,
+     "y": 34,
+     "s": "v (m/s)",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sol"
+    },
+    {
+     "id": "etT",
+     "t": "yazi",
+     "x": 405,
+     "y": 252,
+     "s": "t (s)",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag"
+    },
+    {
+     "id": "tt0",
+     "t": "yazi",
+     "x": 70,
+     "y": 252,
+     "s": "0",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "tt1",
+     "t": "yazi",
+     "x": 115,
+     "y": 252,
+     "s": "1",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "tt2",
+     "t": "yazi",
+     "x": 160,
+     "y": 252,
+     "s": "2",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "tt3",
+     "t": "yazi",
+     "x": 205,
+     "y": 252,
+     "s": "3",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "tt4",
+     "t": "yazi",
+     "x": 250,
+     "y": 252,
+     "s": "4",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "tt5",
+     "t": "yazi",
+     "x": 295,
+     "y": 252,
+     "s": "5",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "tt6",
+     "t": "yazi",
+     "x": 340,
+     "y": 252,
+     "s": "6",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "b0",
+     "t": "kutu",
+     "x": 57,
+     "y": 188.0,
+     "w": 26,
+     "h": 44.0,
+     "renk": "def",
+     "dolgu": "def2",
+     "kal": 1.5,
+     "o": 1
+    },
+    {
+     "id": "b1",
+     "t": "kutu",
+     "x": 102,
+     "y": 171.5,
+     "w": 26,
+     "h": 60.5,
+     "renk": "def",
+     "dolgu": "def2",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "b2",
+     "t": "kutu",
+     "x": 147,
+     "y": 155.0,
+     "w": 26,
+     "h": 77.0,
+     "renk": "def",
+     "dolgu": "def2",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "b3",
+     "t": "kutu",
+     "x": 192,
+     "y": 138.5,
+     "w": 26,
+     "h": 93.5,
+     "renk": "def",
+     "dolgu": "def2",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "b4",
+     "t": "kutu",
+     "x": 237,
+     "y": 122.0,
+     "w": 26,
+     "h": 110.0,
+     "renk": "def",
+     "dolgu": "def2",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "b5",
+     "t": "kutu",
+     "x": 282,
+     "y": 105.5,
+     "w": 26,
+     "h": 126.5,
+     "renk": "def",
+     "dolgu": "def2",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "b6",
+     "t": "kutu",
+     "x": 327,
+     "y": 89.0,
+     "w": 26,
+     "h": 143.0,
+     "renk": "def",
+     "dolgu": "def2",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "g1",
+     "t": "kutu",
+     "x": 102,
+     "y": 171.5,
+     "w": 26,
+     "h": 16.5,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "g2",
+     "t": "kutu",
+     "x": 147,
+     "y": 155.0,
+     "w": 26,
+     "h": 16.5,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "g3",
+     "t": "kutu",
+     "x": 192,
+     "y": 138.5,
+     "w": 26,
+     "h": 16.5,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "g4",
+     "t": "kutu",
+     "x": 237,
+     "y": 122.0,
+     "w": 26,
+     "h": 16.5,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "g5",
+     "t": "kutu",
+     "x": 282,
+     "y": 105.5,
+     "w": 26,
+     "h": 16.5,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "g6",
+     "t": "kutu",
+     "x": 327,
+     "y": 89.0,
+     "w": 26,
+     "h": 16.5,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "l0",
+     "t": "yazi",
+     "x": 70,
+     "y": 181.0,
+     "s": "4",
+     "renk": "ink",
+     "fs": 13,
+     "o": 1
+    },
+    {
+     "id": "l1",
+     "t": "yazi",
+     "x": 115,
+     "y": 164.5,
+     "s": "5,5",
+     "renk": "ink",
+     "fs": 13,
+     "o": 0
+    },
+    {
+     "id": "l2",
+     "t": "yazi",
+     "x": 160,
+     "y": 148.0,
+     "s": "7",
+     "renk": "ink",
+     "fs": 13,
+     "o": 0
+    },
+    {
+     "id": "l3",
+     "t": "yazi",
+     "x": 205,
+     "y": 131.5,
+     "s": "8,5",
+     "renk": "ink",
+     "fs": 13,
+     "o": 0
+    },
+    {
+     "id": "l4",
+     "t": "yazi",
+     "x": 250,
+     "y": 115.0,
+     "s": "10",
+     "renk": "ink",
+     "fs": 13,
+     "o": 0
+    },
+    {
+     "id": "l5",
+     "t": "yazi",
+     "x": 295,
+     "y": 98.5,
+     "s": "11,5",
+     "renk": "ink",
+     "fs": 13,
+     "o": 0
+    },
+    {
+     "id": "l6",
+     "t": "yazi",
+     "x": 340,
+     "y": 82.0,
+     "s": "13",
+     "renk": "ink",
+     "fs": 13,
+     "o": 0
+    },
+    {
+     "id": "dog",
+     "t": "cizgi",
+     "x1": 70,
+     "y1": 188,
+     "x2": 340,
+     "y2": 89,
+     "renk": "warn",
+     "kal": 3,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "ust",
+     "t": "yazi",
+     "x": 405,
+     "y": 34,
+     "s": "a = +1,5 m/s²",
+     "renk": "def",
+     "fs": 16,
+     "hiza": "sag",
+     "kalin": true
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Bisikletli <b>4 m/s</b> ile gidiyor, ivmesi <b>1,5 m/s²</b>. Her sütun bir saniyedeki hız."
+    },
+    {
+     "yazi": "Her saniye hıza <b>aynı parça</b> eklenir (yeşil): 4 → 5,5 → 7 m/s. İvme 1,5 m/s² demek, hız her saniye 1,5 m/s artar demek.",
+     "ms": 1300,
+     "d": {
+      "b0": {
+       "o": 1,
+       "y": 188.0,
+       "h": 44.0
+      },
+      "l0": {
+       "o": 1,
+       "y": 181.0,
+       "s": "4"
+      },
+      "b1": {
+       "o": 1,
+       "y": 171.5,
+       "h": 60.5
+      },
+      "l1": {
+       "o": 1,
+       "y": 164.5,
+       "s": "5,5"
+      },
+      "b2": {
+       "o": 1,
+       "y": 155.0,
+       "h": 77.0
+      },
+      "l2": {
+       "o": 1,
+       "y": 148.0,
+       "s": "7"
+      },
+      "b3": {
+       "o": 0
+      },
+      "l3": {
+       "o": 0
+      },
+      "b4": {
+       "o": 0
+      },
+      "l4": {
+       "o": 0
+      },
+      "b5": {
+       "o": 0
+      },
+      "l5": {
+       "o": 0
+      },
+      "b6": {
+       "o": 0
+      },
+      "l6": {
+       "o": 0
+      },
+      "g1": {
+       "o": 1
+      },
+      "g2": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "6 saniyede 6 tane 1,5 eklenir: v = 4 + 1,5 · 6 = <b>13 m/s</b>. Kısaca <b>v = v₀ + a·t</b>.",
+     "ms": 1500,
+     "d": {
+      "b0": {
+       "o": 1,
+       "y": 188.0,
+       "h": 44.0
+      },
+      "l0": {
+       "o": 1,
+       "y": 181.0,
+       "s": "4"
+      },
+      "b1": {
+       "o": 1,
+       "y": 171.5,
+       "h": 60.5
+      },
+      "l1": {
+       "o": 1,
+       "y": 164.5,
+       "s": "5,5"
+      },
+      "b2": {
+       "o": 1,
+       "y": 155.0,
+       "h": 77.0
+      },
+      "l2": {
+       "o": 1,
+       "y": 148.0,
+       "s": "7"
+      },
+      "b3": {
+       "o": 1,
+       "y": 138.5,
+       "h": 93.5
+      },
+      "l3": {
+       "o": 1,
+       "y": 131.5,
+       "s": "8,5"
+      },
+      "b4": {
+       "o": 1,
+       "y": 122.0,
+       "h": 110.0
+      },
+      "l4": {
+       "o": 1,
+       "y": 115.0,
+       "s": "10"
+      },
+      "b5": {
+       "o": 1,
+       "y": 105.5,
+       "h": 126.5
+      },
+      "l5": {
+       "o": 1,
+       "y": 98.5,
+       "s": "11,5"
+      },
+      "b6": {
+       "o": 1,
+       "y": 89.0,
+       "h": 143.0
+      },
+      "l6": {
+       "o": 1,
+       "y": 82.0,
+       "s": "13"
+      },
+      "g1": {
+       "o": 1
+      },
+      "g2": {
+       "o": 1
+      },
+      "g3": {
+       "o": 1
+      },
+      "g4": {
+       "o": 1
+      },
+      "g5": {
+       "o": 1
+      },
+      "g6": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Sütunların tepeleri bir <b>doğru</b> üstünde: hız-zaman grafiği doğrusaldır, eğimi ivmedir (a = 1,5 m/s²).",
+     "ms": 900,
+     "d": {
+      "dog": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Fren: 15 m/s ile giden araç, a = −3 m/s². Hız her saniye <b>3 m/s azalır</b> (kırmızı kesikli parça): v = 15 − 3t, <b>t = 5 s</b>'de durur.",
+     "ms": 1600,
+     "d": {
+      "b0": {
+       "o": 1,
+       "y": 67,
+       "h": 165
+      },
+      "l0": {
+       "o": 1,
+       "y": 84,
+       "s": "15"
+      },
+      "b1": {
+       "o": 1,
+       "y": 100,
+       "h": 132
+      },
+      "l1": {
+       "o": 1,
+       "y": 117,
+       "s": "12"
+      },
+      "b2": {
+       "o": 1,
+       "y": 133,
+       "h": 99
+      },
+      "l2": {
+       "o": 1,
+       "y": 150,
+       "s": "9"
+      },
+      "b3": {
+       "o": 1,
+       "y": 166,
+       "h": 66
+      },
+      "l3": {
+       "o": 1,
+       "y": 183,
+       "s": "6"
+      },
+      "b4": {
+       "o": 1,
+       "y": 199,
+       "h": 33
+      },
+      "l4": {
+       "o": 1,
+       "y": 216,
+       "s": "3"
+      },
+      "b5": {
+       "o": 1,
+       "y": 232,
+       "h": 0
+      },
+      "l5": {
+       "o": 1,
+       "y": 225,
+       "s": "0"
+      },
+      "b6": {
+       "o": 0
+      },
+      "l6": {
+       "o": 0
+      },
+      "g1": {
+       "o": 1,
+       "y": 67,
+       "h": 33,
+       "dolgu": "yok",
+       "renk": "bad",
+       "kesik": true
+      },
+      "g2": {
+       "o": 1,
+       "y": 100,
+       "h": 33,
+       "dolgu": "yok",
+       "renk": "bad",
+       "kesik": true
+      },
+      "g3": {
+       "o": 1,
+       "y": 133,
+       "h": 33,
+       "dolgu": "yok",
+       "renk": "bad",
+       "kesik": true
+      },
+      "g4": {
+       "o": 1,
+       "y": 166,
+       "h": 33,
+       "dolgu": "yok",
+       "renk": "bad",
+       "kesik": true
+      },
+      "g5": {
+       "o": 1,
+       "y": 199,
+       "h": 33,
+       "dolgu": "yok",
+       "renk": "bad",
+       "kesik": true
+      },
+      "g6": {
+       "o": 0
+      },
+      "dog": {
+       "o": 0
+      },
+      "ust": {
+       "s": "a = −3 m/s²",
+       "renk": "bad"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.3",
+   "yer": "0–4 s: hız 0'dan",
+   "baslik": "Grafiğin eğimi ivmeyi nasıl gösterir?",
+   "vb": [
+    420,
+    265
+   ],
+   "nesne": [
+    {
+     "id": "ekt",
+     "t": "cizgi",
+     "x1": 50,
+     "y1": 230,
+     "x2": 405,
+     "y2": 230,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "ekv",
+     "t": "ok",
+     "x1": 50,
+     "y1": 230,
+     "x2": 50,
+     "y2": 58,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "evT",
+     "t": "yazi",
+     "x": 58,
+     "y": 62,
+     "s": "v (m/s)",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sol"
+    },
+    {
+     "id": "etT",
+     "t": "yazi",
+     "x": 410,
+     "y": 250,
+     "s": "t (s)",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag"
+    },
+    {
+     "id": "k12",
+     "t": "cizgi",
+     "x1": 50,
+     "y1": 86,
+     "x2": 360,
+     "y2": 86,
+     "renk": "line",
+     "kal": 1,
+     "kesik": true
+    },
+    {
+     "id": "v12",
+     "t": "yazi",
+     "x": 42,
+     "y": 91,
+     "s": "12",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag"
+    },
+    {
+     "id": "v0",
+     "t": "yazi",
+     "x": 42,
+     "y": 235,
+     "s": "0",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag"
+    },
+    {
+     "id": "tt0",
+     "t": "yazi",
+     "x": 50,
+     "y": 250,
+     "s": "0",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "tt2",
+     "t": "yazi",
+     "x": 112,
+     "y": 250,
+     "s": "2",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "tt4",
+     "t": "yazi",
+     "x": 174,
+     "y": 250,
+     "s": "4",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "tt6",
+     "t": "yazi",
+     "x": 236,
+     "y": 250,
+     "s": "6",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "tt8",
+     "t": "yazi",
+     "x": 298,
+     "y": 250,
+     "s": "8",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "tt10",
+     "t": "yazi",
+     "x": 360,
+     "y": 250,
+     "s": "10",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "h1",
+     "t": "cizgi",
+     "x1": 50,
+     "y1": 230,
+     "x2": 174,
+     "y2": 230,
+     "renk": "gold",
+     "kal": 4,
+     "o": 0
+    },
+    {
+     "id": "u1",
+     "t": "cizgi",
+     "x1": 174,
+     "y1": 230,
+     "x2": 174,
+     "y2": 86,
+     "renk": "gold",
+     "kal": 4,
+     "o": 0
+    },
+    {
+     "id": "h1T",
+     "t": "yazi",
+     "x": 122,
+     "y": 220,
+     "s": "Δt = 4 s",
+     "renk": "ink",
+     "fs": 13,
+     "o": 0
+    },
+    {
+     "id": "u1T",
+     "t": "yazi",
+     "x": 182,
+     "y": 163,
+     "s": "Δv = +12 m/s",
+     "renk": "ink",
+     "fs": 13,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "h2",
+     "t": "cizgi",
+     "x1": 174,
+     "y1": 74,
+     "x2": 267,
+     "y2": 74,
+     "renk": "gold",
+     "kal": 4,
+     "o": 0
+    },
+    {
+     "id": "h2T",
+     "t": "yazi",
+     "x": 220.5,
+     "y": 64,
+     "s": "Δv = 0",
+     "renk": "ink",
+     "fs": 13,
+     "o": 0
+    },
+    {
+     "id": "u3",
+     "t": "cizgi",
+     "x1": 267,
+     "y1": 86,
+     "x2": 267,
+     "y2": 230,
+     "renk": "gold",
+     "kal": 4,
+     "o": 0
+    },
+    {
+     "id": "h3",
+     "t": "cizgi",
+     "x1": 267,
+     "y1": 230,
+     "x2": 360,
+     "y2": 230,
+     "renk": "gold",
+     "kal": 4,
+     "o": 0
+    },
+    {
+     "id": "u3T",
+     "t": "yazi",
+     "x": 259,
+     "y": 163,
+     "s": "Δv = −12 m/s",
+     "renk": "ink",
+     "fs": 13,
+     "hiza": "sag",
+     "o": 0
+    },
+    {
+     "id": "h3T",
+     "t": "yazi",
+     "x": 305.5,
+     "y": 220,
+     "s": "Δt = 3 s",
+     "renk": "ink",
+     "fs": 13,
+     "o": 0
+    },
+    {
+     "id": "s1",
+     "t": "cizgi",
+     "x1": 50,
+     "y1": 230,
+     "x2": 50,
+     "y2": 230,
+     "renk": "warn",
+     "kal": 4
+    },
+    {
+     "id": "s2",
+     "t": "cizgi",
+     "x1": 174,
+     "y1": 86,
+     "x2": 174,
+     "y2": 86,
+     "renk": "warn",
+     "kal": 4,
+     "o": 0
+    },
+    {
+     "id": "s3",
+     "t": "cizgi",
+     "x1": 267,
+     "y1": 86,
+     "x2": 267,
+     "y2": 86,
+     "renk": "warn",
+     "kal": 4,
+     "o": 0
+    },
+    {
+     "id": "ust",
+     "t": "yazi",
+     "x": 410,
+     "y": 30,
+     "s": "",
+     "renk": "ink",
+     "fs": 16,
+     "hiza": "sag",
+     "kalin": true
+    },
+    {
+     "id": "dur",
+     "t": "yazi",
+     "x": 410,
+     "y": 54,
+     "s": "",
+     "renk": "ok",
+     "fs": 15,
+     "hiza": "sag",
+     "kalin": true
+    },
+    {
+     "id": "a1",
+     "t": "yazi",
+     "x": 96,
+     "y": 150,
+     "s": "a = 3",
+     "renk": "def",
+     "fs": 14,
+     "kalin": true,
+     "hiza": "sag",
+     "o": 0
+    },
+    {
+     "id": "a2",
+     "t": "yazi",
+     "x": 220.5,
+     "y": 72,
+     "s": "a = 0",
+     "renk": "def",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "a3",
+     "t": "yazi",
+     "x": 333,
+     "y": 150,
+     "s": "a = −4",
+     "renk": "def",
+     "fs": 14,
+     "kalin": true,
+     "hiza": "sol",
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Otomobil ışıktan kalkıyor, sabit hızla gidiyor, sonra duruyor. Grafiği parça parça çizelim."
+    },
+    {
+     "yazi": "0–4 s: hız 4 s'de 12 m/s arttı. Eğim = Δv/Δt = 12/4 = <b>3 m/s²</b> = ivme. Hız ve ivme aynı işaretli: <b>hızlanıyor</b>.",
+     "ms": 1400,
+     "d": {
+      "s1": {
+       "x2": 174,
+       "y2": 86
+      },
+      "h1": {
+       "o": 1
+      },
+      "u1": {
+       "o": 1
+      },
+      "h1T": {
+       "o": 1
+      },
+      "u1T": {
+       "o": 1
+      },
+      "ust": {
+       "s": "eğim = 12 / 4 = 3 m/s²"
+      },
+      "dur": {
+       "s": "hızlanıyor",
+       "renk": "ok"
+      }
+     }
+    },
+    {
+     "yazi": "4–7 s: grafik yatay, Δv = 0. Eğim = <b>0</b>, ivme sıfır. Yatay doğru <b>sabit hız</b> demek, durma değil: araç 12 m/s ile gidiyor.",
+     "ms": 1100,
+     "d": {
+      "h1": {
+       "o": 0
+      },
+      "u1": {
+       "o": 0
+      },
+      "h1T": {
+       "o": 0
+      },
+      "u1T": {
+       "o": 0
+      },
+      "s2": {
+       "o": 1,
+       "x2": 267
+      },
+      "h2": {
+       "o": 1
+      },
+      "h2T": {
+       "o": 1
+      },
+      "ust": {
+       "s": "eğim = 0 / 3 = 0"
+      },
+      "dur": {
+       "s": "sabit hız (durmuyor)",
+       "renk": "def"
+      }
+     }
+    },
+    {
+     "yazi": "7–10 s: Eğim = (0 − 12)/(10 − 7) = <b>−4 m/s²</b>. Hız pozitif, ivme negatif: <b>yavaşlıyor</b>, t = 10 s'de duruyor.",
+     "ms": 1100,
+     "d": {
+      "h2": {
+       "o": 0
+      },
+      "h2T": {
+       "o": 0
+      },
+      "s3": {
+       "o": 1,
+       "x2": 360,
+       "y2": 230
+      },
+      "u3": {
+       "o": 1
+      },
+      "h3": {
+       "o": 1
+      },
+      "u3T": {
+       "o": 1
+      },
+      "h3T": {
+       "o": 1
+      },
+      "ust": {
+       "s": "eğim = −12 / 3 = −4 m/s²"
+      },
+      "dur": {
+       "s": "yavaşlıyor",
+       "renk": "bad"
+      }
+     }
+    },
+    {
+     "yazi": "Hız-zaman grafiğinde <b>eğim = ivme</b>: yükselen doğru a > 0, yatay doğru a = 0, alçalan doğru a < 0.",
+     "d": {
+      "u3": {
+       "o": 0
+      },
+      "h3": {
+       "o": 0
+      },
+      "u3T": {
+       "o": 0
+      },
+      "h3T": {
+       "o": 0
+      },
+      "a1": {
+       "o": 1
+      },
+      "a2": {
+       "o": 1
+      },
+      "a3": {
+       "o": 1
+      },
+      "ust": {
+       "s": "eğim = ivme"
+      },
+      "dur": {
+       "s": ""
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.4",
+   "yer": "Hız sabitken",
+   "katla": [
+    "Hız sabitken"
+   ],
+   "baslik": "Hız değişirken alanı nasıl buluruz?",
+   "vb": [
+    420,
+    270
+   ],
+   "nesne": [
+    {
+     "id": "ekt",
+     "t": "cizgi",
+     "x1": 60,
+     "y1": 240,
+     "x2": 400,
+     "y2": 240,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "ekv",
+     "t": "ok",
+     "x1": 60,
+     "y1": 240,
+     "x2": 60,
+     "y2": 56,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "evT",
+     "t": "yazi",
+     "x": 68,
+     "y": 62,
+     "s": "v (m/s)",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sol"
+    },
+    {
+     "id": "etT",
+     "t": "yazi",
+     "x": 410,
+     "y": 260,
+     "s": "t (s)",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag"
+    },
+    {
+     "id": "v4",
+     "t": "yazi",
+     "x": 52,
+     "y": 197,
+     "s": "4",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag"
+    },
+    {
+     "id": "v13",
+     "t": "yazi",
+     "x": 52,
+     "y": 89,
+     "s": "13",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag"
+    },
+    {
+     "id": "tt0",
+     "t": "yazi",
+     "x": 60,
+     "y": 260,
+     "s": "0",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "tt1",
+     "t": "yazi",
+     "x": 110,
+     "y": 260,
+     "s": "1",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "tt2",
+     "t": "yazi",
+     "x": 160,
+     "y": 260,
+     "s": "2",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "tt3",
+     "t": "yazi",
+     "x": 210,
+     "y": 260,
+     "s": "3",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "tt4",
+     "t": "yazi",
+     "x": 260,
+     "y": 260,
+     "s": "4",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "tt5",
+     "t": "yazi",
+     "x": 310,
+     "y": 260,
+     "s": "5",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "tt6",
+     "t": "yazi",
+     "x": 360,
+     "y": 260,
+     "s": "6",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "alan",
+     "t": "yol",
+     "d": "M60 240 L60 192 L360 84 L360 240 Z",
+     "renk": "warn",
+     "dolgu": "warn2",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "r0",
+     "t": "kutu",
+     "x": 60,
+     "y": 192.0,
+     "w": 100,
+     "h": 48.0,
+     "renk": "def",
+     "dolgu": "def2",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "r1",
+     "t": "kutu",
+     "x": 160,
+     "y": 156.0,
+     "w": 100,
+     "h": 84.0,
+     "renk": "def",
+     "dolgu": "def2",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "r2",
+     "t": "kutu",
+     "x": 260,
+     "y": 120.0,
+     "w": 100,
+     "h": 120.0,
+     "renk": "def",
+     "dolgu": "def2",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "r3",
+     "t": "kutu",
+     "x": 360,
+     "y": 84,
+     "w": 0,
+     "h": 156,
+     "renk": "def",
+     "dolgu": "def2",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "r4",
+     "t": "kutu",
+     "x": 360,
+     "y": 84,
+     "w": 0,
+     "h": 156,
+     "renk": "def",
+     "dolgu": "def2",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "r5",
+     "t": "kutu",
+     "x": 360,
+     "y": 84,
+     "w": 0,
+     "h": 156,
+     "renk": "def",
+     "dolgu": "def2",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "r6",
+     "t": "kutu",
+     "x": 360,
+     "y": 84,
+     "w": 0,
+     "h": 156,
+     "renk": "def",
+     "dolgu": "def2",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "r7",
+     "t": "kutu",
+     "x": 360,
+     "y": 84,
+     "w": 0,
+     "h": 156,
+     "renk": "def",
+     "dolgu": "def2",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "r8",
+     "t": "kutu",
+     "x": 360,
+     "y": 84,
+     "w": 0,
+     "h": 156,
+     "renk": "def",
+     "dolgu": "def2",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "r9",
+     "t": "kutu",
+     "x": 360,
+     "y": 84,
+     "w": 0,
+     "h": 156,
+     "renk": "def",
+     "dolgu": "def2",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "r10",
+     "t": "kutu",
+     "x": 360,
+     "y": 84,
+     "w": 0,
+     "h": 156,
+     "renk": "def",
+     "dolgu": "def2",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "r11",
+     "t": "kutu",
+     "x": 360,
+     "y": 84,
+     "w": 0,
+     "h": 156,
+     "renk": "def",
+     "dolgu": "def2",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "gr",
+     "t": "cizgi",
+     "x1": 60,
+     "y1": 192,
+     "x2": 360,
+     "y2": 84,
+     "renk": "warn",
+     "kal": 3.5
+    },
+    {
+     "id": "ust",
+     "t": "yazi",
+     "x": 410,
+     "y": 30,
+     "s": "",
+     "renk": "def",
+     "fs": 16,
+     "hiza": "sag",
+     "kalin": true
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Hız sabitken Δx = v·Δt, bir dikdörtgenin alanıydı. Bu bisikletlinin hızı ise <b>değişiyor</b>."
+    },
+    {
+     "yazi": "Zamanı <b>şeritlere</b> böl. Her şeritte hızı sabit say: şeridin alanı ≈ v·Δt, o şeritteki yer değiştirme. Δt = 2 s ile toplam <b>42 m</b>.",
+     "ms": 1200,
+     "d": {
+      "r0": {
+       "o": 1,
+       "x": 60,
+       "w": 100,
+       "y": 192.0,
+       "h": 48.0
+      },
+      "r1": {
+       "o": 1,
+       "x": 160,
+       "w": 100,
+       "y": 156.0,
+       "h": 84.0
+      },
+      "r2": {
+       "o": 1,
+       "x": 260,
+       "w": 100,
+       "y": 120.0,
+       "h": 120.0
+      },
+      "r3": {
+       "o": 0,
+       "x": 360,
+       "w": 0,
+       "y": 84,
+       "h": 156
+      },
+      "r4": {
+       "o": 0,
+       "x": 360,
+       "w": 0,
+       "y": 84,
+       "h": 156
+      },
+      "r5": {
+       "o": 0,
+       "x": 360,
+       "w": 0,
+       "y": 84,
+       "h": 156
+      },
+      "r6": {
+       "o": 0,
+       "x": 360,
+       "w": 0,
+       "y": 84,
+       "h": 156
+      },
+      "r7": {
+       "o": 0,
+       "x": 360,
+       "w": 0,
+       "y": 84,
+       "h": 156
+      },
+      "r8": {
+       "o": 0,
+       "x": 360,
+       "w": 0,
+       "y": 84,
+       "h": 156
+      },
+      "r9": {
+       "o": 0,
+       "x": 360,
+       "w": 0,
+       "y": 84,
+       "h": 156
+      },
+      "r10": {
+       "o": 0,
+       "x": 360,
+       "w": 0,
+       "y": 84,
+       "h": 156
+      },
+      "r11": {
+       "o": 0,
+       "x": 360,
+       "w": 0,
+       "y": 84,
+       "h": 156
+      },
+      "ust": {
+       "s": "Δt = 2 s → toplam 42 m"
+      }
+     }
+    },
+    {
+     "yazi": "Δt = 1 s: şeritler inceldi, her şeritte hız daha az değişiyor. Toplam <b>46,5 m</b>.",
+     "ms": 1200,
+     "d": {
+      "r0": {
+       "o": 1,
+       "x": 60,
+       "w": 50,
+       "y": 192.0,
+       "h": 48.0
+      },
+      "r1": {
+       "o": 1,
+       "x": 110,
+       "w": 50,
+       "y": 174.0,
+       "h": 66.0
+      },
+      "r2": {
+       "o": 1,
+       "x": 160,
+       "w": 50,
+       "y": 156.0,
+       "h": 84.0
+      },
+      "r3": {
+       "o": 1,
+       "x": 210,
+       "w": 50,
+       "y": 138.0,
+       "h": 102.0
+      },
+      "r4": {
+       "o": 1,
+       "x": 260,
+       "w": 50,
+       "y": 120.0,
+       "h": 120.0
+      },
+      "r5": {
+       "o": 1,
+       "x": 310,
+       "w": 50,
+       "y": 102.0,
+       "h": 138.0
+      },
+      "r6": {
+       "o": 0,
+       "x": 360,
+       "w": 0,
+       "y": 84,
+       "h": 156
+      },
+      "r7": {
+       "o": 0,
+       "x": 360,
+       "w": 0,
+       "y": 84,
+       "h": 156
+      },
+      "r8": {
+       "o": 0,
+       "x": 360,
+       "w": 0,
+       "y": 84,
+       "h": 156
+      },
+      "r9": {
+       "o": 0,
+       "x": 360,
+       "w": 0,
+       "y": 84,
+       "h": 156
+      },
+      "r10": {
+       "o": 0,
+       "x": 360,
+       "w": 0,
+       "y": 84,
+       "h": 156
+      },
+      "r11": {
+       "o": 0,
+       "x": 360,
+       "w": 0,
+       "y": 84,
+       "h": 156
+      },
+      "ust": {
+       "s": "Δt = 1 s → toplam 46,5 m"
+      }
+     }
+    },
+    {
+     "yazi": "Δt = 0,5 s: toplam <b>48,75 m</b>. Şeritlerin üstünde kalan boşluklar giderek küçülüyor.",
+     "ms": 1200,
+     "d": {
+      "r0": {
+       "o": 1,
+       "x": 60.0,
+       "w": 25.0,
+       "y": 192.0,
+       "h": 48.0
+      },
+      "r1": {
+       "o": 1,
+       "x": 85.0,
+       "w": 25.0,
+       "y": 183.0,
+       "h": 57.0
+      },
+      "r2": {
+       "o": 1,
+       "x": 110.0,
+       "w": 25.0,
+       "y": 174.0,
+       "h": 66.0
+      },
+      "r3": {
+       "o": 1,
+       "x": 135.0,
+       "w": 25.0,
+       "y": 165.0,
+       "h": 75.0
+      },
+      "r4": {
+       "o": 1,
+       "x": 160.0,
+       "w": 25.0,
+       "y": 156.0,
+       "h": 84.0
+      },
+      "r5": {
+       "o": 1,
+       "x": 185.0,
+       "w": 25.0,
+       "y": 147.0,
+       "h": 93.0
+      },
+      "r6": {
+       "o": 1,
+       "x": 210.0,
+       "w": 25.0,
+       "y": 138.0,
+       "h": 102.0
+      },
+      "r7": {
+       "o": 1,
+       "x": 235.0,
+       "w": 25.0,
+       "y": 129.0,
+       "h": 111.0
+      },
+      "r8": {
+       "o": 1,
+       "x": 260.0,
+       "w": 25.0,
+       "y": 120.0,
+       "h": 120.0
+      },
+      "r9": {
+       "o": 1,
+       "x": 285.0,
+       "w": 25.0,
+       "y": 111.0,
+       "h": 129.0
+      },
+      "r10": {
+       "o": 1,
+       "x": 310.0,
+       "w": 25.0,
+       "y": 102.0,
+       "h": 138.0
+      },
+      "r11": {
+       "o": 1,
+       "x": 335.0,
+       "w": 25.0,
+       "y": 93.0,
+       "h": 147.0
+      },
+      "ust": {
+       "s": "Δt = 0,5 s → toplam 48,75 m"
+      }
+     }
+    },
+    {
+     "yazi": "Şeritler çok incelince toplam, <b>grafiğin altındaki alana</b> eşit olur: 51 m. Hız değişse de yer değiştirme, alandır.",
+     "ms": 1000,
+     "d": {
+      "r0": {
+       "o": 0
+      },
+      "r1": {
+       "o": 0
+      },
+      "r2": {
+       "o": 0
+      },
+      "r3": {
+       "o": 0
+      },
+      "r4": {
+       "o": 0
+      },
+      "r5": {
+       "o": 0
+      },
+      "r6": {
+       "o": 0
+      },
+      "r7": {
+       "o": 0
+      },
+      "r8": {
+       "o": 0
+      },
+      "r9": {
+       "o": 0
+      },
+      "r10": {
+       "o": 0
+      },
+      "r11": {
+       "o": 0
+      },
+      "alan": {
+       "o": 1
+      },
+      "ust": {
+       "s": "alan = 51 m = Δx",
+       "renk": "warn"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.4",
+   "yer": "Yukarıdaki otomobil",
+   "baslik": "Yamuğun alanı iki yoldan nasıl bulunur?",
+   "vb": [
+    420,
+    270
+   ],
+   "nesne": [
+    {
+     "id": "ekt",
+     "t": "cizgi",
+     "x1": 70,
+     "y1": 240,
+     "x2": 400,
+     "y2": 240,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "ekv",
+     "t": "ok",
+     "x1": 70,
+     "y1": 240,
+     "x2": 70,
+     "y2": 56,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "evT",
+     "t": "yazi",
+     "x": 78,
+     "y": 62,
+     "s": "v (m/s)",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sol"
+    },
+    {
+     "id": "etT",
+     "t": "yazi",
+     "x": 410,
+     "y": 258,
+     "s": "t (s)",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag"
+    },
+    {
+     "id": "v4",
+     "t": "yazi",
+     "x": 62,
+     "y": 197,
+     "s": "4",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag"
+    },
+    {
+     "id": "v13",
+     "t": "yazi",
+     "x": 62,
+     "y": 89,
+     "s": "13",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag"
+    },
+    {
+     "id": "v85",
+     "t": "yazi",
+     "x": 62,
+     "y": 143.0,
+     "s": "8,5",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag",
+     "o": 0
+    },
+    {
+     "id": "tt0",
+     "t": "yazi",
+     "x": 70,
+     "y": 258,
+     "s": "0",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "tt3",
+     "t": "yazi",
+     "x": 205,
+     "y": 258,
+     "s": "3",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "tt6",
+     "t": "yazi",
+     "x": 340,
+     "y": 258,
+     "s": "6",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "dik",
+     "t": "kutu",
+     "x": 70,
+     "y": 192,
+     "w": 270,
+     "h": 48,
+     "renk": "def",
+     "dolgu": "def2",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "ucg",
+     "t": "yol",
+     "d": "M70 192 L340 84 L340 192 Z",
+     "renk": "warn",
+     "dolgu": "warn2",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "taban",
+     "t": "yol",
+     "d": "M70 240 L70 192 L205 138 L340 138 L340 240 Z",
+     "renk": "def",
+     "dolgu": "def2",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "kes",
+     "t": "yol",
+     "d": "M205 138 L340 84 L340 138 Z",
+     "x": 205,
+     "y": 138.0,
+     "renk": "warn",
+     "dolgu": "warn2",
+     "kal": 2,
+     "o": 0,
+     "rot": 0
+    },
+    {
+     "id": "orta",
+     "t": "cizgi",
+     "x1": 70,
+     "y1": 138.0,
+     "x2": 340,
+     "y2": 138.0,
+     "renk": "bad",
+     "kal": 2,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "gr",
+     "t": "cizgi",
+     "x1": 70,
+     "y1": 192,
+     "x2": 340,
+     "y2": 84,
+     "renk": "warn",
+     "kal": 3.5
+    },
+    {
+     "id": "sag",
+     "t": "cizgi",
+     "x1": 340,
+     "y1": 84,
+     "x2": 340,
+     "y2": 240,
+     "renk": "ink2",
+     "kal": 1.5,
+     "kesik": true
+    },
+    {
+     "id": "dT",
+     "t": "yazi",
+     "x": 205,
+     "y": 221,
+     "s": "4 · 6 = 24 m",
+     "renk": "def",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "uT",
+     "t": "yazi",
+     "x": 263.5,
+     "y": 165.8,
+     "s": "½ · 6 · 9 = 27 m",
+     "renk": "warn",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "ust",
+     "t": "yazi",
+     "x": 410,
+     "y": 30,
+     "s": "",
+     "renk": "ink",
+     "fs": 16,
+     "hiza": "sag",
+     "kalin": true
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "v₀ = 4 m/s, a = 1,5 m/s², 6 s sonra v = 13 m/s. Grafiğin altı bir <b>yamuk</b>."
+    },
+    {
+     "yazi": "Alttaki dikdörtgen: yükseklik v₀, genişlik t. Alanı v₀·t = 4 · 6 = <b>24 m</b>: ivme olmasaydı alınacak yol.",
+     "ms": 900,
+     "d": {
+      "dik": {
+       "o": 1
+      },
+      "dT": {
+       "o": 1
+      },
+      "ust": {
+       "s": "v₀·t = 24 m",
+       "renk": "def"
+      }
+     }
+    },
+    {
+     "yazi": "Üstteki üçgen: taban t = 6 s, yükseklik a·t = 9 m/s. Alanı ½·t·a·t = <b>27 m</b>: hızlanmanın getirdiği fazladan yol.",
+     "ms": 900,
+     "d": {
+      "ucg": {
+       "o": 1
+      },
+      "uT": {
+       "o": 1
+      },
+      "ust": {
+       "s": "24 + 27 = 51 m",
+       "renk": "ink"
+      }
+     }
+    },
+    {
+     "yazi": "İkinci yol: yamuğu, ortadaki hız <b>(4 + 13)/2 = 8,5 m/s</b> çizgisinden kes. Sağ üstteki parça, sol alttaki boşluğa tam uyar.",
+     "ms": 900,
+     "d": {
+      "dik": {
+       "o": 0
+      },
+      "ucg": {
+       "o": 0
+      },
+      "dT": {
+       "o": 0
+      },
+      "uT": {
+       "o": 0
+      },
+      "taban": {
+       "o": 1
+      },
+      "kes": {
+       "o": 1
+      },
+      "orta": {
+       "o": 1
+      },
+      "v85": {
+       "o": 1
+      },
+      "ust": {
+       "s": "(v₀ + v)/2 = 8,5 m/s",
+       "renk": "bad"
+      }
+     }
+    },
+    {
+     "yazi": "Parçayı çevir: yamuk, yüksekliği 8,5 m/s olan bir dikdörtgen olur. Alan = 8,5 · 6 = <b>51 m</b>, aynı sonuç.",
+     "ms": 1600,
+     "d": {
+      "kes": {
+       "rot": 180
+      },
+      "gr": {
+       "o": 0.3
+      },
+      "ust": {
+       "s": "8,5 · 6 = 51 m",
+       "renk": "ok"
+      }
+     }
+    },
+    {
+     "yazi": "Bu kesip çevirme yalnız grafik <b>düz bir doğruysa</b> (sabit ivme) çalışır. Ancak o zaman ortalama hız = (v₀ + v)/2 olur.",
+     "d": {
+      "ust": {
+       "s": "Δx = v₀·t + ½·a·t² = 51 m",
+       "renk": "ink"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.5",
+   "yer": "0–2 s: v 0'dan",
+   "baslik": "Negatif ivme hep yavaşlama mı?",
+   "vb": [
+    420,
+    272
+   ],
+   "nesne": [
+    {
+     "id": "vT",
+     "t": "yazi",
+     "x": 20,
+     "y": 28,
+     "s": "v = 0",
+     "renk": "warn",
+     "fs": 16,
+     "hiza": "sol",
+     "kalin": true
+    },
+    {
+     "id": "aT",
+     "t": "yazi",
+     "x": 20,
+     "y": 54,
+     "s": "a = 0",
+     "renk": "def",
+     "fs": 16,
+     "hiza": "sol",
+     "kalin": true
+    },
+    {
+     "id": "dur",
+     "t": "yazi",
+     "x": 405,
+     "y": 28,
+     "s": "",
+     "renk": "ok",
+     "fs": 16,
+     "hiza": "sag",
+     "kalin": true
+    },
+    {
+     "id": "tT",
+     "t": "yazi",
+     "x": 405,
+     "y": 54,
+     "s": "t = 0 s",
+     "renk": "ink2",
+     "fs": 14,
+     "hiza": "sag"
+    },
+    {
+     "id": "yol",
+     "t": "cizgi",
+     "x1": 20,
+     "y1": 160,
+     "x2": 400,
+     "y2": 160,
+     "renk": "line",
+     "kal": 3
+    },
+    {
+     "id": "m0",
+     "t": "cizgi",
+     "x1": 340,
+     "y1": 154,
+     "x2": 340,
+     "y2": 168,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "m0T",
+     "t": "yazi",
+     "x": 340,
+     "y": 184,
+     "s": "0",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "m15",
+     "t": "cizgi",
+     "x1": 70,
+     "y1": 154,
+     "x2": 70,
+     "y2": 168,
+     "renk": "ink2",
+     "kal": 2
+    },
+    {
+     "id": "m15T",
+     "t": "yazi",
+     "x": 70,
+     "y": 184,
+     "s": "−15 m",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "gov",
+     "t": "kutu",
+     "x": 316,
+     "y": 132,
+     "w": 48,
+     "h": 18,
+     "rx": 5,
+     "renk": "ink",
+     "dolgu": "ink",
+     "kal": 1.5
+    },
+    {
+     "id": "kab",
+     "t": "kutu",
+     "x": 334,
+     "y": 121,
+     "w": 20,
+     "h": 13,
+     "rx": 4,
+     "renk": "ink",
+     "dolgu": "paper",
+     "kal": 1.5
+    },
+    {
+     "id": "te1",
+     "t": "daire",
+     "cx": 327,
+     "cy": 152,
+     "r": 5,
+     "renk": "ink",
+     "dolgu": "ink",
+     "kal": 1
+    },
+    {
+     "id": "te2",
+     "t": "daire",
+     "cx": 353,
+     "cy": 152,
+     "r": 5,
+     "renk": "ink",
+     "dolgu": "ink",
+     "kal": 1
+    },
+    {
+     "id": "vok",
+     "t": "ok",
+     "x1": 340,
+     "y1": 104,
+     "x2": 340,
+     "y2": 104,
+     "renk": "warn",
+     "kal": 4,
+     "o": 0
+    },
+    {
+     "id": "aok",
+     "t": "ok",
+     "x1": 340,
+     "y1": 88,
+     "x2": 340,
+     "y2": 88,
+     "renk": "def",
+     "kal": 4,
+     "o": 0
+    },
+    {
+     "id": "dx",
+     "t": "ok",
+     "x1": 340,
+     "y1": 206,
+     "x2": 340,
+     "y2": 206,
+     "renk": "def",
+     "kal": 2.5,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "dxT",
+     "t": "yazi",
+     "x": 205,
+     "y": 232,
+     "s": "Δx = −15 m",
+     "renk": "def",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "pT",
+     "t": "yazi",
+     "x": 20,
+     "y": 262,
+     "s": "+ yön: ileri (sağ) →",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sol"
+    },
+    {
+     "id": "k1",
+     "t": "yazi",
+     "x": 20,
+     "y": 206,
+     "s": "aynı yön → hızlanma",
+     "renk": "ok",
+     "fs": 15,
+     "hiza": "sol",
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "k2",
+     "t": "yazi",
+     "x": 20,
+     "y": 232,
+     "s": "zıt yön → yavaşlama",
+     "renk": "bad",
+     "fs": 15,
+     "hiza": "sol",
+     "kalin": true,
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Otomobil park yerinden <b>geri</b> çıkıyor, ileri yön +. Turuncu ok hız, mavi ok ivme."
+    },
+    {
+     "yazi": "0–2 s: v 0'dan <b>−3 m/s</b>'ye, a = <b>−1,5 m/s²</b>. İki ok <b>aynı yönde</b>: ivme negatif ama otomobil <b>hızlanıyor</b>.",
+     "ms": 1400,
+     "d": {
+      "gov": {
+       "dx": -54
+      },
+      "kab": {
+       "dx": -54
+      },
+      "te1": {
+       "dx": -54
+      },
+      "te2": {
+       "dx": -54
+      },
+      "vok": {
+       "dx": -54,
+       "x2": 280,
+       "o": 1
+      },
+      "aok": {
+       "dx": -54,
+       "x2": 299.5,
+       "o": 1
+      },
+      "vT": {
+       "s": "v = −3 m/s"
+      },
+      "aT": {
+       "s": "a = −1,5 m/s²"
+      },
+      "dur": {
+       "s": "hızlanıyor",
+       "renk": "ok"
+      },
+      "tT": {
+       "s": "t = 2 s"
+      }
+     }
+    },
+    {
+     "yazi": "2–5 s: v = −3 m/s sabit, <b>a = 0</b>. İvme oku yok, sürat değişmiyor.",
+     "ms": 1500,
+     "d": {
+      "gov": {
+       "dx": -216
+      },
+      "kab": {
+       "dx": -216
+      },
+      "te1": {
+       "dx": -216
+      },
+      "te2": {
+       "dx": -216
+      },
+      "vok": {
+       "dx": -216,
+       "x2": 280,
+       "o": 1
+      },
+      "aok": {
+       "dx": -216,
+       "x2": 340,
+       "o": 0
+      },
+      "aT": {
+       "s": "a = 0"
+      },
+      "dur": {
+       "s": "sabit hız",
+       "renk": "def"
+      },
+      "tT": {
+       "s": "t = 5 s"
+      }
+     }
+    },
+    {
+     "yazi": "5–7 s: a = (0 − (−3))/2 = <b>+1,5 m/s²</b>. Oklar <b>zıt yönde</b>: ivme pozitif ama otomobil <b>yavaşlıyor</b>.",
+     "ms": 1000,
+     "d": {
+      "gov": {
+       "dx": -256.5
+      },
+      "kab": {
+       "dx": -256.5
+      },
+      "te1": {
+       "dx": -256.5
+      },
+      "te2": {
+       "dx": -256.5
+      },
+      "vok": {
+       "dx": -256.5,
+       "x2": 310.0,
+       "o": 1
+      },
+      "aok": {
+       "dx": -256.5,
+       "x2": 380.5,
+       "o": 1
+      },
+      "vT": {
+       "s": "v = −1,5 m/s"
+      },
+      "aT": {
+       "s": "a = +1,5 m/s²"
+      },
+      "dur": {
+       "s": "yavaşlıyor",
+       "renk": "bad"
+      },
+      "tT": {
+       "s": "t = 6 s"
+      }
+     }
+    },
+    {
+     "yazi": "t = 7 s: otomobil durdu. Yer değiştirme = alan = −(3 + 9 + 3) = <b>−15 m</b>, yani 15 m geri.",
+     "ms": 1000,
+     "d": {
+      "gov": {
+       "dx": -270
+      },
+      "kab": {
+       "dx": -270
+      },
+      "te1": {
+       "dx": -270
+      },
+      "te2": {
+       "dx": -270
+      },
+      "vok": {
+       "dx": -270,
+       "x2": 340,
+       "o": 0
+      },
+      "aok": {
+       "dx": -270,
+       "x2": 340,
+       "o": 0
+      },
+      "vT": {
+       "s": "v = 0"
+      },
+      "aT": {
+       "s": "a = 0"
+      },
+      "dur": {
+       "s": "durdu",
+       "renk": "ink"
+      },
+      "tT": {
+       "s": "t = 7 s"
+      },
+      "dx": {
+       "o": 1,
+       "x2": 70
+      },
+      "dxT": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "İvmenin işareti yalnız <b>yönünü</b> söyler. Hızlanıp yavaşlamayı hız ile ivmenin <b>aynı ya da zıt yönlü</b> olması belirler.",
+     "d": {
+      "dx": {
+       "o": 0
+      },
+      "dxT": {
+       "o": 0
+      },
+      "k1": {
+       "o": 1
+      },
+      "k2": {
+       "o": 1
+      }
+     }
+    }
+   ]
+  }
  ]
 }

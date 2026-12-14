@@ -142,5 +142,2467 @@
   "fen lisesi",
   "açık uçlu",
   "açık uçlu"
+ ],
+ "gorsel": [
+  {
+   "bolum": "3.2",
+   "yer": "{2, 4} ⊂ {1, 2, 3, 4}; ama",
+   "baslik": "A, B'nin alt kümesi mi? Nasıl karar verilir?",
+   "vb": [
+    420,
+    282
+   ],
+   "nesne": [
+    {
+     "id": "B",
+     "t": "elips",
+     "cx": 285,
+     "cy": 150,
+     "rx": 115,
+     "ry": 95,
+     "renk": "navy",
+     "dolgu": "sky",
+     "kal": 2.5
+    },
+    {
+     "id": "Bt",
+     "t": "yazi",
+     "x": 285,
+     "y": 34,
+     "s": "B = {1, 2, 3, 4}",
+     "renk": "navy",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "Ak",
+     "t": "kutu",
+     "x": 20,
+     "y": 60,
+     "w": 90,
+     "h": 180,
+     "rx": 14,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 2
+    },
+    {
+     "id": "At",
+     "t": "yazi",
+     "x": 20,
+     "y": 34,
+     "s": "A = {2, 4}",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true,
+     "hiza": "sol"
+    },
+    {
+     "id": "b1",
+     "t": "daire",
+     "cx": 235,
+     "cy": 110,
+     "r": 18,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "bl1",
+     "t": "yazi",
+     "x": 235,
+     "y": 116,
+     "s": "1",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "b2",
+     "t": "daire",
+     "cx": 330,
+     "cy": 110,
+     "r": 18,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "bl2",
+     "t": "yazi",
+     "x": 330,
+     "y": 116,
+     "s": "2",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "b3",
+     "t": "daire",
+     "cx": 235,
+     "cy": 190,
+     "r": 18,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "bl3",
+     "t": "yazi",
+     "x": 235,
+     "y": 196,
+     "s": "3",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "b4",
+     "t": "daire",
+     "cx": 330,
+     "cy": 190,
+     "r": 18,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "bl4",
+     "t": "yazi",
+     "x": 330,
+     "y": 196,
+     "s": "4",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "Ae",
+     "t": "elips",
+     "cx": 330,
+     "cy": 150,
+     "rx": 38,
+     "ry": 74,
+     "renk": "gold",
+     "dolgu": "yok",
+     "kal": 3,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "Ael",
+     "t": "yazi",
+     "x": 374,
+     "y": 156,
+     "s": "A",
+     "renk": "gold",
+     "fs": 18,
+     "kalin": true,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "a2",
+     "t": "daire",
+     "cx": 65,
+     "cy": 100,
+     "r": 18,
+     "renk": "ink",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "al2",
+     "t": "yazi",
+     "x": 65,
+     "y": 106,
+     "s": "2",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "a4",
+     "t": "daire",
+     "cx": 65,
+     "cy": 160,
+     "r": 18,
+     "renk": "ink",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "al4",
+     "t": "yazi",
+     "x": 65,
+     "y": 166,
+     "s": "4",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "a5",
+     "t": "daire",
+     "cx": 65,
+     "cy": 160,
+     "r": 18,
+     "renk": "bad",
+     "dolgu": "paper",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "al5",
+     "t": "yazi",
+     "x": 65,
+     "y": 166,
+     "s": "5",
+     "renk": "bad",
+     "fs": 16,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "n5",
+     "t": "yazi",
+     "x": 65,
+     "y": 212,
+     "s": "5 ∉ B",
+     "renk": "bad",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "bos",
+     "t": "yazi",
+     "x": 65,
+     "y": 162,
+     "s": "∅",
+     "renk": "ink2",
+     "fs": 30,
+     "o": 0
+    },
+    {
+     "id": "v",
+     "t": "yazi",
+     "x": 210,
+     "y": 268,
+     "s": "",
+     "renk": "ok",
+     "fs": 17,
+     "kalin": true
+    }
+   ],
+   "katla": [
+    "Boş kümenin her kümenin alt kümesi olması"
+   ],
+   "adim": [
+    {
+     "yazi": "A ⊂ B mi? Tanımın sorduğu tek şey: <b>A'nın her elemanı B'de var mı?</b> A'nın elemanlarını tek tek B'de arayalım."
+    },
+    {
+     "yazi": "2 de 4 de B'de eşini buldu. A'nın her elemanı B'de: <b>A ⊂ B</b>. Venn şemasında A, B'nin içinde kalır.",
+     "ms": 1500,
+     "d": {
+      "a2": {
+       "dx": 265,
+       "dy": 10,
+       "renk": "ok",
+       "kal": 4
+      },
+      "al2": {
+       "dx": 265,
+       "dy": 10,
+       "renk": "ok"
+      },
+      "a4": {
+       "dx": 265,
+       "dy": 30,
+       "renk": "ok",
+       "kal": 4
+      },
+      "al4": {
+       "dx": 265,
+       "dy": 30,
+       "renk": "ok"
+      },
+      "Ae": {
+       "o": 1
+      },
+      "Ael": {
+       "o": 1
+      },
+      "v": {
+       "s": "A ⊂ B",
+       "renk": "ok"
+      }
+     }
+    },
+    {
+     "yazi": "A&nbsp;= {2, 5} olsun. 2 B'de var, ama <b>5'in B'de eşi yok</b>. Dışarıda kalan tek bir eleman yeter: <b>A ⊄ B</b>.",
+     "ms": 1200,
+     "d": {
+      "a4": {
+       "o": 0
+      },
+      "al4": {
+       "o": 0
+      },
+      "Ae": {
+       "o": 0
+      },
+      "Ael": {
+       "o": 0
+      },
+      "a5": {
+       "o": 1
+      },
+      "al5": {
+       "o": 1
+      },
+      "n5": {
+       "o": 1
+      },
+      "At": {
+       "s": "A = {2, 5}"
+      },
+      "v": {
+       "s": "A ⊄ B",
+       "renk": "bad"
+      }
+     }
+    },
+    {
+     "yazi": "A&nbsp;= ∅ ise aranacak eleman yok, yani <b>dışarıda kalan bir eleman da bulunamaz</b>. A ⊄ B dedirtecek aksine örnek olmadığı için <b>∅ ⊂ B</b>.",
+     "ms": 1100,
+     "d": {
+      "a2": {
+       "o": 0
+      },
+      "al2": {
+       "o": 0
+      },
+      "a5": {
+       "o": 0
+      },
+      "al5": {
+       "o": 0
+      },
+      "n5": {
+       "o": 0
+      },
+      "bos": {
+       "o": 1
+      },
+      "At": {
+       "s": "A = ∅"
+      },
+      "v": {
+       "s": "aksine örnek yok: ∅ ⊂ B",
+       "renk": "ok"
+      }
+     }
+    },
+    {
+     "yazi": "A&nbsp;= {1, 2, 3, 4} olsun: A'nın her elemanı B'de, B'nin her elemanı A'da. <b>A ⊂ B ve B ⊂ A</b> ise iki küme eşittir: <b>A&nbsp;= B</b>.",
+     "ms": 1300,
+     "d": {
+      "bos": {
+       "o": 0
+      },
+      "At": {
+       "s": "A = {1, 2, 3, 4}"
+      },
+      "Ae": {
+       "o": 1,
+       "cx": 285,
+       "cy": 150,
+       "rx": 102,
+       "ry": 83
+      },
+      "Ael": {
+       "o": 0
+      },
+      "b1": {
+       "renk": "ok",
+       "kal": 4
+      },
+      "b2": {
+       "renk": "ok",
+       "kal": 4
+      },
+      "b3": {
+       "renk": "ok",
+       "kal": 4
+      },
+      "b4": {
+       "renk": "ok",
+       "kal": 4
+      },
+      "bl1": {
+       "renk": "ok"
+      },
+      "bl2": {
+       "renk": "ok"
+      },
+      "bl3": {
+       "renk": "ok"
+      },
+      "bl4": {
+       "renk": "ok"
+      },
+      "v": {
+       "s": "A ⊂ B ve B ⊂ A → A = B",
+       "renk": "ok"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.7",
+   "yer": "p: \"5 > 3\" (D)",
+   "baslik": "\"x > 5\"in değili neden \"x ≤ 5\"?",
+   "vb": [
+    420,
+    240
+   ],
+   "nesne": [
+    {
+     "id": "ax",
+     "t": "ok",
+     "x1": 98,
+     "y1": 205,
+     "x2": 402,
+     "y2": 205,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "tk",
+     "t": "yol",
+     "d": "M110 200 L110 210 M138 200 L138 210 M166 200 L166 210 M194 200 L194 210 M222 200 L222 210 M250 200 L250 210 M278 200 L278 210 M306 200 L306 210 M334 200 L334 210 M362 200 L362 210 M390 200 L390 210",
+     "renk": "ink2",
+     "kal": 1.2
+    },
+    {
+     "id": "n0",
+     "t": "yazi",
+     "x": 110,
+     "y": 227,
+     "s": "0",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n1",
+     "t": "yazi",
+     "x": 138,
+     "y": 227,
+     "s": "1",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n2",
+     "t": "yazi",
+     "x": 166,
+     "y": 227,
+     "s": "2",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n3",
+     "t": "yazi",
+     "x": 194,
+     "y": 227,
+     "s": "3",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n4",
+     "t": "yazi",
+     "x": 222,
+     "y": 227,
+     "s": "4",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n5",
+     "t": "yazi",
+     "x": 250,
+     "y": 227,
+     "s": "5",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n6",
+     "t": "yazi",
+     "x": 278,
+     "y": 227,
+     "s": "6",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n7",
+     "t": "yazi",
+     "x": 306,
+     "y": 227,
+     "s": "7",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n8",
+     "t": "yazi",
+     "x": 334,
+     "y": 227,
+     "s": "8",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n9",
+     "t": "yazi",
+     "x": 362,
+     "y": 227,
+     "s": "9",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n10",
+     "t": "yazi",
+     "x": 390,
+     "y": 227,
+     "s": "10",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "pl",
+     "t": "yazi",
+     "x": 10,
+     "y": 77,
+     "s": "p: x > 5",
+     "renk": "navy",
+     "fs": 16,
+     "kalin": true,
+     "hiza": "sol"
+    },
+    {
+     "id": "pb",
+     "t": "cizgi",
+     "x1": 105,
+     "y1": 72,
+     "x2": 395,
+     "y2": 72,
+     "renk": "line",
+     "kal": 1.5
+    },
+    {
+     "id": "ps",
+     "t": "ok",
+     "x1": 250,
+     "y1": 72,
+     "x2": 400,
+     "y2": 72,
+     "renk": "navy",
+     "kal": 6
+    },
+    {
+     "id": "pc",
+     "t": "daire",
+     "cx": 250,
+     "cy": 72,
+     "r": 7,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2.5
+    },
+    {
+     "id": "ql",
+     "t": "yazi",
+     "x": 10,
+     "y": 147,
+     "s": "p′: x ≤ 5",
+     "renk": "gold",
+     "fs": 16,
+     "kalin": true,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "qb",
+     "t": "cizgi",
+     "x1": 105,
+     "y1": 142,
+     "x2": 395,
+     "y2": 142,
+     "renk": "line",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "qs",
+     "t": "ok",
+     "x1": 250,
+     "y1": 142,
+     "x2": 100,
+     "y2": 142,
+     "renk": "gold",
+     "kal": 6,
+     "o": 0
+    },
+    {
+     "id": "qc",
+     "t": "daire",
+     "cx": 250,
+     "cy": 142,
+     "r": 7,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "pr",
+     "t": "cizgi",
+     "x1": 306,
+     "y1": 40,
+     "x2": 306,
+     "y2": 205,
+     "renk": "ink2",
+     "kal": 1.5,
+     "kesik": true
+    },
+    {
+     "id": "pd",
+     "t": "daire",
+     "cx": 306,
+     "cy": 205,
+     "r": 6,
+     "renk": "ink",
+     "dolgu": "ink",
+     "kal": 1
+    },
+    {
+     "id": "px",
+     "t": "yazi",
+     "x": 306,
+     "y": 30,
+     "s": "x = 7",
+     "renk": "ink",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "pv",
+     "t": "yazi",
+     "x": 318,
+     "y": 60,
+     "s": "D",
+     "renk": "ok",
+     "fs": 16,
+     "kalin": true,
+     "hiza": "sol"
+    },
+    {
+     "id": "qv",
+     "t": "yazi",
+     "x": 318,
+     "y": 130,
+     "s": "Y",
+     "renk": "bad",
+     "fs": 16,
+     "kalin": true,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "hr",
+     "t": "daire",
+     "cx": 250,
+     "cy": 142,
+     "r": 13,
+     "renk": "bad",
+     "dolgu": "yok",
+     "kal": 2.5,
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "p: <b>x > 5</b>. Doğru olduğu sayılar (5, ∞): 5'te boş yuvarlak, 5 dahil değil. x&nbsp;= 7 için p doğru (D)."
+    },
+    {
+     "yazi": "p′, p'nin doğru olduğu her yerde yanlış, yanlış olduğu her yerde doğru olmalı. Kalan sayılar <b>x ≤ 5</b>: (−∞, 5]. x&nbsp;= 7 için p′ yanlış (Y).",
+     "ms": 1200,
+     "d": {
+      "ql": {
+       "o": 1
+      },
+      "qb": {
+       "o": 1
+      },
+      "qs": {
+       "o": 1
+      },
+      "qc": {
+       "o": 1
+      },
+      "qv": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Sınır x&nbsp;= 5: p yanlış, p′ doğru. Her x için <b>ikisinden tam biri</b> doğru. Değil, sayı doğrusunda <b>tümlemedir</b>.",
+     "ms": 1200,
+     "d": {
+      "pr": {
+       "x1": 250,
+       "x2": 250
+      },
+      "pd": {
+       "cx": 250
+      },
+      "px": {
+       "x": 250,
+       "s": "x = 5"
+      },
+      "pv": {
+       "x": 262,
+       "s": "Y",
+       "renk": "bad"
+      },
+      "qv": {
+       "x": 262,
+       "s": "D",
+       "renk": "ok"
+      }
+     }
+    },
+    {
+     "yazi": "<b>x < 5</b> yazsaydık 5'te boş yuvarlak olurdu: x&nbsp;= 5 için p de p′ de yanlış (Y, Y). Önerme ile değili <b>aynı anda yanlış olamaz</b>.",
+     "ms": 1200,
+     "d": {
+      "ql": {
+       "s": "p′: x < 5",
+       "renk": "bad"
+      },
+      "qs": {
+       "renk": "bad"
+      },
+      "qc": {
+       "dolgu": "paper",
+       "renk": "bad"
+      },
+      "qv": {
+       "s": "Y",
+       "renk": "bad"
+      },
+      "hr": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Doğrusu <b>x ≤ 5</b>. Kural: >'nin değili ≤, ≥'nin değili &lt;. Sınır noktası her zaman <b>tam bir tarafa</b> aittir.",
+     "ms": 1100,
+     "d": {
+      "ql": {
+       "s": "p′: x ≤ 5",
+       "renk": "gold"
+      },
+      "qs": {
+       "renk": "gold"
+      },
+      "qc": {
+       "dolgu": "gold",
+       "renk": "gold"
+      },
+      "qv": {
+       "s": "D",
+       "renk": "ok"
+      },
+      "hr": {
+       "o": 0
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.8",
+   "yer": "\"ise\" bir sözdür.",
+   "baslik": "\"x > 3 ise x > 1\" neden hep doğru?",
+   "vb": [
+    420,
+    266
+   ],
+   "nesne": [
+    {
+     "id": "ax",
+     "t": "ok",
+     "x1": 100,
+     "y1": 200,
+     "x2": 402,
+     "y2": 200,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "tk",
+     "t": "yol",
+     "d": "M110 195 L110 205 M141 195 L141 205 M172 195 L172 205 M203 195 L203 205 M234 195 L234 205 M265 195 L265 205 M296 195 L296 205 M327 195 L327 205 M358 195 L358 205 M389 195 L389 205",
+     "renk": "ink2",
+     "kal": 1.2
+    },
+    {
+     "id": "nm1",
+     "t": "yazi",
+     "x": 110,
+     "y": 222,
+     "s": "−1",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n0",
+     "t": "yazi",
+     "x": 141,
+     "y": 222,
+     "s": "0",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n1",
+     "t": "yazi",
+     "x": 172,
+     "y": 222,
+     "s": "1",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n2",
+     "t": "yazi",
+     "x": 203,
+     "y": 222,
+     "s": "2",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n3",
+     "t": "yazi",
+     "x": 234,
+     "y": 222,
+     "s": "3",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n4",
+     "t": "yazi",
+     "x": 265,
+     "y": 222,
+     "s": "4",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n5",
+     "t": "yazi",
+     "x": 296,
+     "y": 222,
+     "s": "5",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n6",
+     "t": "yazi",
+     "x": 327,
+     "y": 222,
+     "s": "6",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n7",
+     "t": "yazi",
+     "x": 358,
+     "y": 222,
+     "s": "7",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n8",
+     "t": "yazi",
+     "x": 389,
+     "y": 222,
+     "s": "8",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "pl",
+     "t": "yazi",
+     "x": 10,
+     "y": 83,
+     "s": "p: x > 3",
+     "renk": "navy",
+     "fs": 16,
+     "kalin": true,
+     "hiza": "sol"
+    },
+    {
+     "id": "pb",
+     "t": "cizgi",
+     "x1": 105,
+     "y1": 78,
+     "x2": 395,
+     "y2": 78,
+     "renk": "line",
+     "kal": 1.5
+    },
+    {
+     "id": "ps",
+     "t": "ok",
+     "x1": 234,
+     "y1": 78,
+     "x2": 400,
+     "y2": 78,
+     "renk": "navy",
+     "kal": 6
+    },
+    {
+     "id": "pc",
+     "t": "daire",
+     "cx": 234,
+     "cy": 78,
+     "r": 7,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2.5
+    },
+    {
+     "id": "ql",
+     "t": "yazi",
+     "x": 10,
+     "y": 145,
+     "s": "q: x > 1",
+     "renk": "gold",
+     "fs": 16,
+     "kalin": true,
+     "hiza": "sol"
+    },
+    {
+     "id": "qb",
+     "t": "cizgi",
+     "x1": 105,
+     "y1": 140,
+     "x2": 395,
+     "y2": 140,
+     "renk": "line",
+     "kal": 1.5
+    },
+    {
+     "id": "qs",
+     "t": "ok",
+     "x1": 172,
+     "y1": 140,
+     "x2": 400,
+     "y2": 140,
+     "renk": "gold",
+     "kal": 6
+    },
+    {
+     "id": "qc",
+     "t": "daire",
+     "cx": 172,
+     "cy": 140,
+     "r": 7,
+     "renk": "gold",
+     "dolgu": "paper",
+     "kal": 2.5
+    },
+    {
+     "id": "pr",
+     "t": "cizgi",
+     "x1": 296,
+     "y1": 45,
+     "x2": 296,
+     "y2": 200,
+     "renk": "ink2",
+     "kal": 1.5,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "pd",
+     "t": "daire",
+     "cx": 296,
+     "cy": 200,
+     "r": 6,
+     "renk": "ink",
+     "dolgu": "ink",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "px",
+     "t": "yazi",
+     "x": 296,
+     "y": 36,
+     "s": "x = 5",
+     "renk": "ink",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "pv",
+     "t": "yazi",
+     "x": 308,
+     "y": 66,
+     "s": "D",
+     "renk": "ok",
+     "fs": 16,
+     "kalin": true,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "qv",
+     "t": "yazi",
+     "x": 308,
+     "y": 128,
+     "s": "D",
+     "renk": "ok",
+     "fs": 16,
+     "kalin": true,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "r",
+     "t": "yazi",
+     "x": 210,
+     "y": 252,
+     "s": "P = (3, ∞) ⊂ Q = (1, ∞)",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "p: x > 3, q: x > 1. Doğruluk kümeleri P&nbsp;= (3, ∞) ve Q&nbsp;= (1, ∞). Mavi şerit sarının <b>içinde</b> kalıyor: P ⊂ Q."
+    },
+    {
+     "yazi": "x&nbsp;= 5: p doğru, q doğru. <b>D ⇒ D</b>: söz tutuldu, p ⇒ q doğru.",
+     "ms": 1000,
+     "d": {
+      "pr": {
+       "o": 1
+      },
+      "pd": {
+       "o": 1
+      },
+      "px": {
+       "o": 1
+      },
+      "pv": {
+       "o": 1
+      },
+      "qv": {
+       "o": 1
+      },
+      "r": {
+       "s": "D ⇒ D: doğru",
+       "renk": "ok"
+      }
+     }
+    },
+    {
+     "yazi": "x&nbsp;= 2: p yanlış, q doğru. <b>Y ⇒ D</b>: p gerçekleşmedi, söz bozulmadı. p ⇒ q yine doğru.",
+     "ms": 1200,
+     "d": {
+      "pr": {
+       "x1": 203,
+       "x2": 203
+      },
+      "pd": {
+       "cx": 203
+      },
+      "px": {
+       "x": 203,
+       "s": "x = 2"
+      },
+      "pv": {
+       "x": 215,
+       "s": "Y",
+       "renk": "bad"
+      },
+      "qv": {
+       "x": 215
+      },
+      "r": {
+       "s": "Y ⇒ D: doğru"
+      }
+     }
+    },
+    {
+     "yazi": "x&nbsp;= 0: <b>Y ⇒ Y</b>, yine doğru. D ⇒ Y hiç oluşmaz: p doğruysa x mavi şeritte, mavi şerit sarının içinde, yani q da doğru.",
+     "ms": 1200,
+     "d": {
+      "pr": {
+       "x1": 141,
+       "x2": 141
+      },
+      "pd": {
+       "cx": 141
+      },
+      "px": {
+       "x": 141,
+       "s": "x = 0"
+      },
+      "pv": {
+       "x": 153
+      },
+      "qv": {
+       "x": 153,
+       "s": "Y",
+       "renk": "bad"
+      },
+      "r": {
+       "s": "Y ⇒ Y: doğru"
+      }
+     }
+    },
+    {
+     "yazi": "Yönü çevir: <b>x > 1 ise x > 3</b>. Şimdi mavi şerit dışarı taşıyor. x&nbsp;= 2'de p doğru, q yanlış: <b>D ⇒ Y</b>. Tek aksine örnek yeter, önerme yanlış.",
+     "ms": 1500,
+     "d": {
+      "pl": {
+       "s": "p: x > 1"
+      },
+      "ql": {
+       "s": "q: x > 3"
+      },
+      "ps": {
+       "x1": 172
+      },
+      "pc": {
+       "cx": 172
+      },
+      "qs": {
+       "x1": 234
+      },
+      "qc": {
+       "cx": 234
+      },
+      "pr": {
+       "x1": 203,
+       "x2": 203
+      },
+      "pd": {
+       "cx": 203
+      },
+      "px": {
+       "x": 203,
+       "s": "x = 2"
+      },
+      "pv": {
+       "x": 215,
+       "s": "D",
+       "renk": "ok"
+      },
+      "qv": {
+       "x": 215,
+       "s": "Y",
+       "renk": "bad"
+      },
+      "r": {
+       "s": "D ⇒ Y: yanlış",
+       "renk": "bad"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.8",
+   "yer": "\"veya\" ile \"ya da\".",
+   "baslik": "\"veya\" ile \"ya da\" nerede ayrılır?",
+   "vb": [
+    420,
+    266
+   ],
+   "nesne": [
+    {
+     "id": "ax",
+     "t": "ok",
+     "x1": 98,
+     "y1": 236,
+     "x2": 402,
+     "y2": 236,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "tk",
+     "t": "yol",
+     "d": "M110 231 L110 241 M145 231 L145 241 M180 231 L180 241 M215 231 L215 241 M250 231 L250 241 M285 231 L285 241 M320 231 L320 241 M355 231 L355 241 M390 231 L390 241",
+     "renk": "ink2",
+     "kal": 1.2
+    },
+    {
+     "id": "nm2",
+     "t": "yazi",
+     "x": 110,
+     "y": 258,
+     "s": "−2",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "nm1",
+     "t": "yazi",
+     "x": 145,
+     "y": 258,
+     "s": "−1",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n0",
+     "t": "yazi",
+     "x": 180,
+     "y": 258,
+     "s": "0",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n1",
+     "t": "yazi",
+     "x": 215,
+     "y": 258,
+     "s": "1",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n2",
+     "t": "yazi",
+     "x": 250,
+     "y": 258,
+     "s": "2",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n3",
+     "t": "yazi",
+     "x": 285,
+     "y": 258,
+     "s": "3",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n4",
+     "t": "yazi",
+     "x": 320,
+     "y": 258,
+     "s": "4",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n5",
+     "t": "yazi",
+     "x": 355,
+     "y": 258,
+     "s": "5",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n6",
+     "t": "yazi",
+     "x": 390,
+     "y": 258,
+     "s": "6",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "pl",
+     "t": "yazi",
+     "x": 10,
+     "y": 63,
+     "s": "p: x ≤ 2",
+     "renk": "navy",
+     "fs": 16,
+     "kalin": true,
+     "hiza": "sol"
+    },
+    {
+     "id": "pb",
+     "t": "cizgi",
+     "x1": 105,
+     "y1": 58,
+     "x2": 395,
+     "y2": 58,
+     "renk": "line",
+     "kal": 1.5
+    },
+    {
+     "id": "ps",
+     "t": "ok",
+     "x1": 250,
+     "y1": 58,
+     "x2": 100,
+     "y2": 58,
+     "renk": "navy",
+     "kal": 6
+    },
+    {
+     "id": "pc",
+     "t": "daire",
+     "cx": 250,
+     "cy": 58,
+     "r": 7,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 2.5
+    },
+    {
+     "id": "ql",
+     "t": "yazi",
+     "x": 10,
+     "y": 108,
+     "s": "q: x ≥ 2",
+     "renk": "gold",
+     "fs": 16,
+     "kalin": true,
+     "hiza": "sol"
+    },
+    {
+     "id": "qb",
+     "t": "cizgi",
+     "x1": 105,
+     "y1": 103,
+     "x2": 395,
+     "y2": 103,
+     "renk": "line",
+     "kal": 1.5
+    },
+    {
+     "id": "qs",
+     "t": "ok",
+     "x1": 250,
+     "y1": 103,
+     "x2": 400,
+     "y2": 103,
+     "renk": "gold",
+     "kal": 6
+    },
+    {
+     "id": "qc",
+     "t": "daire",
+     "cx": 250,
+     "cy": 103,
+     "r": 7,
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 2.5
+    },
+    {
+     "id": "vl",
+     "t": "yazi",
+     "x": 10,
+     "y": 153,
+     "s": "p veya q",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "vb",
+     "t": "cizgi",
+     "x1": 105,
+     "y1": 148,
+     "x2": 395,
+     "y2": 148,
+     "renk": "line",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "vs1",
+     "t": "ok",
+     "x1": 250,
+     "y1": 148,
+     "x2": 100,
+     "y2": 148,
+     "renk": "ok",
+     "kal": 6,
+     "o": 0
+    },
+    {
+     "id": "vs2",
+     "t": "ok",
+     "x1": 250,
+     "y1": 148,
+     "x2": 400,
+     "y2": 148,
+     "renk": "ok",
+     "kal": 6,
+     "o": 0
+    },
+    {
+     "id": "vc",
+     "t": "daire",
+     "cx": 250,
+     "cy": 148,
+     "r": 7,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "yl",
+     "t": "yazi",
+     "x": 10,
+     "y": 198,
+     "s": "p ya da q",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "yb",
+     "t": "cizgi",
+     "x1": 105,
+     "y1": 193,
+     "x2": 395,
+     "y2": 193,
+     "renk": "line",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "ys1",
+     "t": "ok",
+     "x1": 250,
+     "y1": 193,
+     "x2": 100,
+     "y2": 193,
+     "renk": "ok",
+     "kal": 6,
+     "o": 0
+    },
+    {
+     "id": "ys2",
+     "t": "ok",
+     "x1": 250,
+     "y1": 193,
+     "x2": 400,
+     "y2": 193,
+     "renk": "ok",
+     "kal": 6,
+     "o": 0
+    },
+    {
+     "id": "yc",
+     "t": "daire",
+     "cx": 250,
+     "cy": 193,
+     "r": 8,
+     "renk": "bad",
+     "dolgu": "paper",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "pr",
+     "t": "cizgi",
+     "x1": 320,
+     "y1": 26,
+     "x2": 320,
+     "y2": 236,
+     "renk": "ink2",
+     "kal": 1.5,
+     "kesik": true
+    },
+    {
+     "id": "pd",
+     "t": "daire",
+     "cx": 320,
+     "cy": 236,
+     "r": 6,
+     "renk": "ink",
+     "dolgu": "ink",
+     "kal": 1
+    },
+    {
+     "id": "px",
+     "t": "yazi",
+     "x": 320,
+     "y": 18,
+     "s": "x = 4",
+     "renk": "ink",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "pv",
+     "t": "yazi",
+     "x": 332,
+     "y": 46,
+     "s": "Y",
+     "renk": "bad",
+     "fs": 16,
+     "kalin": true,
+     "hiza": "sol"
+    },
+    {
+     "id": "qv",
+     "t": "yazi",
+     "x": 332,
+     "y": 91,
+     "s": "D",
+     "renk": "ok",
+     "fs": 16,
+     "kalin": true,
+     "hiza": "sol"
+    },
+    {
+     "id": "vv",
+     "t": "yazi",
+     "x": 332,
+     "y": 136,
+     "s": "D",
+     "renk": "ok",
+     "fs": 16,
+     "kalin": true,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "yv",
+     "t": "yazi",
+     "x": 332,
+     "y": 181,
+     "s": "D",
+     "renk": "ok",
+     "fs": 16,
+     "kalin": true,
+     "hiza": "sol",
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "p: x ≤ 2, q: x ≥ 2. x&nbsp;= 4 için p yanlış, q doğru. İki önermeyi <b>veya</b> ile, sonra <b>ya da</b> ile bağlayalım."
+    },
+    {
+     "yazi": "<b>p veya q</b>: en az biri doğruysa doğru. Her sayı bu iki parçadan en az birinde: p veya q <b>bütün sayı doğrusunda</b> doğru.",
+     "ms": 1200,
+     "d": {
+      "vl": {
+       "o": 1
+      },
+      "vb": {
+       "o": 1
+      },
+      "vs1": {
+       "o": 1
+      },
+      "vs2": {
+       "o": 1
+      },
+      "vc": {
+       "o": 1
+      },
+      "vv": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "<b>p ya da q</b>: biri ve <b>yalnız biri</b> doğruysa doğru. x&nbsp;= 4'te yalnız q doğru, ya da da doğru.",
+     "ms": 1200,
+     "d": {
+      "yl": {
+       "o": 1
+      },
+      "yb": {
+       "o": 1
+      },
+      "ys1": {
+       "o": 1
+      },
+      "ys2": {
+       "o": 1
+      },
+      "yc": {
+       "o": 1
+      },
+      "yv": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "x&nbsp;= 2'de <b>iki parça birden</b> doğru. Kapsayıcı <b>veya</b> burada D verir, <b>ya da</b> ise Y: 2, ya da kümesinden çıkar.",
+     "ms": 1300,
+     "d": {
+      "pr": {
+       "x1": 250,
+       "x2": 250
+      },
+      "pd": {
+       "cx": 250
+      },
+      "px": {
+       "x": 250,
+       "s": "x = 2"
+      },
+      "pv": {
+       "x": 262,
+       "s": "D",
+       "renk": "ok"
+      },
+      "qv": {
+       "x": 262
+      },
+      "vv": {
+       "x": 262
+      },
+      "yv": {
+       "x": 264,
+       "s": "Y",
+       "renk": "bad"
+      }
+     }
+    },
+    {
+     "yazi": "Kümelerle: veya birleşimdir (P ∪ Q); ya da, ortak kısmı dışarıda bırakır: <b>(P \\ Q) ∪ (Q \\ P)</b>. Ortak kısım boşsa ikisi aynı kümeyi verir.",
+     "ms": 900,
+     "d": {
+      "yc": {
+       "r": 11
+      },
+      "vc": {
+       "r": 9
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.5",
+   "yer": "Örnek 2.",
+   "baslik": "|x + 2| ≤ 3: merkez nerede, uçlar neler?",
+   "vb": [
+    420,
+    246
+   ],
+   "nesne": [
+    {
+     "id": "ax",
+     "t": "ok",
+     "x1": 18,
+     "y1": 160,
+     "x2": 404,
+     "y2": 160,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "tk",
+     "t": "yol",
+     "d": "M30 155 L30 165 M56 155 L56 165 M82 155 L82 165 M108 155 L108 165 M134 155 L134 165 M160 155 L160 165 M186 155 L186 165 M212 155 L212 165 M238 155 L238 165 M264 155 L264 165 M290 155 L290 165 M316 155 L316 165 M342 155 L342 165 M368 155 L368 165 M394 155 L394 165",
+     "renk": "ink2",
+     "kal": 1.2
+    },
+    {
+     "id": "nm8",
+     "t": "yazi",
+     "x": 30,
+     "y": 184,
+     "s": "−8",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "nm6",
+     "t": "yazi",
+     "x": 82,
+     "y": 184,
+     "s": "−6",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "nm5",
+     "t": "yazi",
+     "x": 108,
+     "y": 184,
+     "s": "−5",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "nm4",
+     "t": "yazi",
+     "x": 134,
+     "y": 184,
+     "s": "−4",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "nm1",
+     "t": "yazi",
+     "x": 212,
+     "y": 184,
+     "s": "−1",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n0",
+     "t": "yazi",
+     "x": 238,
+     "y": 184,
+     "s": "0",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n1",
+     "t": "yazi",
+     "x": 264,
+     "y": 184,
+     "s": "1",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n2",
+     "t": "yazi",
+     "x": 290,
+     "y": 184,
+     "s": "2",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n4",
+     "t": "yazi",
+     "x": 342,
+     "y": 184,
+     "s": "4",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "n6",
+     "t": "yazi",
+     "x": 394,
+     "y": 184,
+     "s": "6",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "f1",
+     "t": "yazi",
+     "x": 210,
+     "y": 30,
+     "s": "|x + 2| ≤ 3",
+     "renk": "navy",
+     "fs": 20,
+     "kalin": true
+    },
+    {
+     "id": "f2",
+     "t": "yazi",
+     "x": 210,
+     "y": 58,
+     "s": "x + 2 = x − (−2)",
+     "renk": "ink2",
+     "fs": 15
+    },
+    {
+     "id": "tri",
+     "t": "yol",
+     "d": "M186 168 L178 182 L194 182 Z",
+     "renk": "gold",
+     "dolgu": "gold",
+     "kal": 1
+    },
+    {
+     "id": "mt",
+     "t": "yazi",
+     "x": 186,
+     "y": 202,
+     "s": "merkez −2",
+     "renk": "ink",
+     "fs": 14,
+     "kalin": true
+    },
+    {
+     "id": "rl",
+     "t": "ok",
+     "x1": 186,
+     "y1": 126,
+     "x2": 108,
+     "y2": 126,
+     "renk": "gold",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "rr",
+     "t": "ok",
+     "x1": 186,
+     "y1": 126,
+     "x2": 264,
+     "y2": 126,
+     "renk": "gold",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "rlt",
+     "t": "yazi",
+     "x": 147.0,
+     "y": 118,
+     "s": "3",
+     "renk": "ink",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "rrt",
+     "t": "yazi",
+     "x": 225.0,
+     "y": 118,
+     "s": "3",
+     "renk": "ink",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "sh",
+     "t": "cizgi",
+     "x1": 108,
+     "y1": 160,
+     "x2": 264,
+     "y2": 160,
+     "renk": "navy",
+     "kal": 7,
+     "o": 0
+    },
+    {
+     "id": "e1",
+     "t": "daire",
+     "cx": 108,
+     "cy": 160,
+     "r": 7,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "e2",
+     "t": "daire",
+     "cx": 264,
+     "cy": 160,
+     "r": 7,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "cl",
+     "t": "ok",
+     "x1": 108,
+     "y1": 160,
+     "x2": 22,
+     "y2": 160,
+     "renk": "navy",
+     "kal": 6,
+     "o": 0
+    },
+    {
+     "id": "cr",
+     "t": "ok",
+     "x1": 264,
+     "y1": 160,
+     "x2": 400,
+     "y2": 160,
+     "renk": "navy",
+     "kal": 6,
+     "o": 0
+    },
+    {
+     "id": "w",
+     "t": "cizgi",
+     "x1": 212,
+     "y1": 92,
+     "x2": 368,
+     "y2": 92,
+     "renk": "bad",
+     "kal": 4,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "wt",
+     "t": "yazi",
+     "x": 290,
+     "y": 82,
+     "s": "merkez 2 alınırsa: [−1, 5]",
+     "renk": "bad",
+     "fs": 14,
+     "o": 0
+    },
+    {
+     "id": "t4",
+     "t": "daire",
+     "cx": 134,
+     "cy": 160,
+     "r": 6,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "res",
+     "t": "yazi",
+     "x": 210,
+     "y": 232,
+     "s": "",
+     "renk": "navy",
+     "fs": 17,
+     "kalin": true
+    }
+   ],
+   "katla": [
+    "Örnek 2."
+   ],
+   "adim": [
+    {
+     "yazi": "Önce uzaklık biçimine getir: x&nbsp;+ 2&nbsp;= x&nbsp;− (−2). Yani |x&nbsp;+ 2| ≤ 3, <b>x'in −2'ye uzaklığı en çok 3</b> demektir. Merkez −2."
+    },
+    {
+     "yazi": "Merkezden <b>3 birim sola</b> −5'e, <b>3 birim sağa</b> 1'e git. Bu iki sayının −2'ye uzaklığı tam 3.",
+     "ms": 1200,
+     "d": {
+      "rl": {
+       "o": 1
+      },
+      "rr": {
+       "o": 1
+      },
+      "rlt": {
+       "o": 1
+      },
+      "rrt": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "≤ olduğu için uzaklığı tam 3 olan uçlar da kümede: <b>[−5, 1]</b>. Kapalı uçlar dolu yuvarlak.",
+     "ms": 1100,
+     "d": {
+      "sh": {
+       "o": 1
+      },
+      "e1": {
+       "o": 1
+      },
+      "e2": {
+       "o": 1
+      },
+      "res": {
+       "s": "|x + 2| ≤ 3  →  [−5, 1]"
+      }
+     }
+    },
+    {
+     "yazi": "Sık hata: merkezi <b>+2</b> almak; [−1, 5] çıkar. Oysa |−4&nbsp;+ 2|&nbsp;= 2 ≤ 3, yani −4 kümede ve [−1, 5]'te yok. Merkez <b>−2</b>.",
+     "ms": 1200,
+     "d": {
+      "w": {
+       "o": 1
+      },
+      "wt": {
+       "o": 1
+      },
+      "t4": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "<b>|x + 2| > 3</b> ise −2'den uzak sayılar: iki parça, uçlar açık. Bu küme [−5, 1]'in tümleyenidir: (−∞, −5) ∪ (1, ∞).",
+     "ms": 1300,
+     "d": {
+      "w": {
+       "o": 0
+      },
+      "wt": {
+       "o": 0
+      },
+      "t4": {
+       "o": 0
+      },
+      "rl": {
+       "o": 0
+      },
+      "rr": {
+       "o": 0
+      },
+      "rlt": {
+       "o": 0
+      },
+      "rrt": {
+       "o": 0
+      },
+      "f1": {
+       "s": "|x + 2| > 3"
+      },
+      "sh": {
+       "o": 0
+      },
+      "cl": {
+       "o": 1
+      },
+      "cr": {
+       "o": 1
+      },
+      "e1": {
+       "dolgu": "paper"
+      },
+      "e2": {
+       "dolgu": "paper"
+      },
+      "res": {
+       "s": "(−∞, −5) ∪ (1, ∞)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.12",
+   "yer": "|x + 2| < 3'te merkez 2 mi?",
+   "baslik": "\"Her\"in değili neden \"hiçbir\" değil?",
+   "vb": [
+    420,
+    214
+   ],
+   "nesne": [
+    {
+     "id": "cl",
+     "t": "yazi",
+     "x": 210,
+     "y": 34,
+     "s": "Her asal sayı tektir.",
+     "renk": "navy",
+     "fs": 17,
+     "kalin": true
+    },
+    {
+     "id": "c2",
+     "t": "daire",
+     "cx": 55,
+     "cy": 105,
+     "r": 22,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "cv2",
+     "t": "yazi",
+     "x": 55,
+     "y": 111,
+     "s": "2",
+     "renk": "ink",
+     "fs": 17,
+     "kalin": true
+    },
+    {
+     "id": "ct2",
+     "t": "yazi",
+     "x": 55,
+     "y": 152,
+     "s": "çift",
+     "renk": "bad",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "c3",
+     "t": "daire",
+     "cx": 115,
+     "cy": 105,
+     "r": 22,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "cv3",
+     "t": "yazi",
+     "x": 115,
+     "y": 111,
+     "s": "3",
+     "renk": "ink",
+     "fs": 17,
+     "kalin": true
+    },
+    {
+     "id": "ct3",
+     "t": "yazi",
+     "x": 115,
+     "y": 152,
+     "s": "tek",
+     "renk": "ok",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "c5",
+     "t": "daire",
+     "cx": 175,
+     "cy": 105,
+     "r": 22,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "cv5",
+     "t": "yazi",
+     "x": 175,
+     "y": 111,
+     "s": "5",
+     "renk": "ink",
+     "fs": 17,
+     "kalin": true
+    },
+    {
+     "id": "ct5",
+     "t": "yazi",
+     "x": 175,
+     "y": 152,
+     "s": "tek",
+     "renk": "ok",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "c7",
+     "t": "daire",
+     "cx": 235,
+     "cy": 105,
+     "r": 22,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "cv7",
+     "t": "yazi",
+     "x": 235,
+     "y": 111,
+     "s": "7",
+     "renk": "ink",
+     "fs": 17,
+     "kalin": true
+    },
+    {
+     "id": "ct7",
+     "t": "yazi",
+     "x": 235,
+     "y": 152,
+     "s": "tek",
+     "renk": "ok",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "c11",
+     "t": "daire",
+     "cx": 295,
+     "cy": 105,
+     "r": 22,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "cv11",
+     "t": "yazi",
+     "x": 295,
+     "y": 111,
+     "s": "11",
+     "renk": "ink",
+     "fs": 17,
+     "kalin": true
+    },
+    {
+     "id": "ct11",
+     "t": "yazi",
+     "x": 295,
+     "y": 152,
+     "s": "tek",
+     "renk": "ok",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "c13",
+     "t": "daire",
+     "cx": 355,
+     "cy": 105,
+     "r": 22,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "cv13",
+     "t": "yazi",
+     "x": 355,
+     "y": 111,
+     "s": "13",
+     "renk": "ink",
+     "fs": 17,
+     "kalin": true
+    },
+    {
+     "id": "ct13",
+     "t": "yazi",
+     "x": 355,
+     "y": 152,
+     "s": "tek",
+     "renk": "ok",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "dots",
+     "t": "yazi",
+     "x": 395,
+     "y": 111,
+     "s": "…",
+     "renk": "ink2",
+     "fs": 18
+    },
+    {
+     "id": "ring",
+     "t": "daire",
+     "cx": 55,
+     "cy": 105,
+     "r": 31,
+     "renk": "gold",
+     "dolgu": "yok",
+     "kal": 3.5,
+     "o": 0
+    },
+    {
+     "id": "v1",
+     "t": "yazi",
+     "x": 210,
+     "y": 198,
+     "s": "",
+     "renk": "bad",
+     "fs": 16,
+     "kalin": true
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "İddia: <b>her asal sayı tektir</b>. \"Her\" iddiası, kümedeki her eleman için doğru olmalı. Asalları tek tek sınayalım."
+    },
+    {
+     "yazi": "3, 5, 7, 11, 13 tek; ama <b>2 çift</b>. Tek bir aksine örnek \"her\" iddiasını çürütür: önerme <b>yanlış (Y)</b>.",
+     "ms": 1200,
+     "d": {
+      "ct2": {
+       "o": 1
+      },
+      "ct3": {
+       "o": 1
+      },
+      "ct5": {
+       "o": 1
+      },
+      "ct7": {
+       "o": 1
+      },
+      "ct11": {
+       "o": 1
+      },
+      "ct13": {
+       "o": 1
+      },
+      "c2": {
+       "dolgu": "warn2",
+       "renk": "bad"
+      },
+      "v1": {
+       "s": "Y: aksine örnek 2"
+      }
+     }
+    },
+    {
+     "yazi": "Değili \"hiçbir asal tek değildir\" mi? Bu da <b>yanlış</b>: 3, 5, 7 tek. Önerme ile değili ikisi birden yanlış olamaz; bu değil yanlış kurulmuş.",
+     "ms": 1200,
+     "d": {
+      "cl": {
+       "s": "Hiçbir asal sayı tek değildir.",
+       "renk": "bad"
+      },
+      "c3": {
+       "renk": "ok",
+       "kal": 3.5
+      },
+      "c5": {
+       "renk": "ok",
+       "kal": 3.5
+      },
+      "c7": {
+       "renk": "ok",
+       "kal": 3.5
+      },
+      "c11": {
+       "renk": "ok",
+       "kal": 3.5
+      },
+      "c13": {
+       "renk": "ok",
+       "kal": 3.5
+      },
+      "v1": {
+       "s": "Y: 3, 5, 7 tek"
+      }
+     }
+    },
+    {
+     "yazi": "Doğru değil: <b>tek olmayan en az bir asal vardır</b>. Bir örnek yeter: 2. İddia Y, değili D: <b>zıt değerler</b>.",
+     "ms": 1300,
+     "d": {
+      "cl": {
+       "s": "Tek olmayan bir asal sayı vardır.",
+       "renk": "navy"
+      },
+      "c3": {
+       "renk": "navy",
+       "kal": 2,
+       "o": 0.4
+      },
+      "c5": {
+       "renk": "navy",
+       "kal": 2,
+       "o": 0.4
+      },
+      "c7": {
+       "renk": "navy",
+       "kal": 2,
+       "o": 0.4
+      },
+      "c11": {
+       "renk": "navy",
+       "kal": 2,
+       "o": 0.4
+      },
+      "c13": {
+       "renk": "navy",
+       "kal": 2,
+       "o": 0.4
+      },
+      "cv3": {
+       "o": 0.4
+      },
+      "cv5": {
+       "o": 0.4
+      },
+      "cv7": {
+       "o": 0.4
+      },
+      "cv11": {
+       "o": 0.4
+      },
+      "cv13": {
+       "o": 0.4
+      },
+      "ct3": {
+       "o": 0.4
+      },
+      "ct5": {
+       "o": 0.4
+      },
+      "ct7": {
+       "o": 0.4
+      },
+      "ct11": {
+       "o": 0.4
+      },
+      "ct13": {
+       "o": 0.4
+      },
+      "ring": {
+       "o": 1
+      },
+      "v1": {
+       "s": "D: örnek 2",
+       "renk": "ok"
+      }
+     }
+    }
+   ]
+  }
  ]
 }

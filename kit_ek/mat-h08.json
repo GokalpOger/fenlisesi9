@@ -141,5 +141,2229 @@
   "fen lisesi",
   "açık uçlu",
   "açık uçlu"
+ ],
+ "gorsel": [
+  {
+   "bolum": "3.1",
+   "yer": "Eşitliğin korunumu (terazi ilkesi)",
+   "baslik": "Denk denklemler neden aynı çözümü taşır?",
+   "vb": [
+    420,
+    252
+   ],
+   "nesne": [
+    {
+     "id": "eq",
+     "t": "yazi",
+     "x": 210,
+     "y": 36,
+     "s": "3x + 2 = x + 8",
+     "renk": "navy",
+     "fs": 20,
+     "kalin": true
+    },
+    {
+     "id": "op",
+     "t": "yazi",
+     "x": 210,
+     "y": 64,
+     "s": "her x değerini dene",
+     "renk": "ink2",
+     "fs": 15
+    },
+    {
+     "id": "hl",
+     "t": "kutu",
+     "x": 228,
+     "y": 84,
+     "w": 44,
+     "h": 122,
+     "rx": 8,
+     "renk": "ok",
+     "kal": 2.5,
+     "dolgu": "yok",
+     "o": 0
+    },
+    {
+     "id": "sep",
+     "t": "cizgi",
+     "x1": 20,
+     "y1": 124,
+     "x2": 410,
+     "y2": 124,
+     "renk": "line",
+     "kal": 1.2
+    },
+    {
+     "id": "hx",
+     "t": "yazi",
+     "x": 22,
+     "y": 110,
+     "s": "x",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true,
+     "hiza": "sol"
+    },
+    {
+     "id": "hs",
+     "t": "yazi",
+     "x": 22,
+     "y": 155,
+     "s": "sol",
+     "renk": "ink2",
+     "fs": 15,
+     "hiza": "sol"
+    },
+    {
+     "id": "hr",
+     "t": "yazi",
+     "x": 22,
+     "y": 192,
+     "s": "sağ",
+     "renk": "ink2",
+     "fs": 15,
+     "hiza": "sol"
+    },
+    {
+     "id": "X0",
+     "t": "yazi",
+     "x": 112,
+     "y": 110,
+     "s": "0",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "X1",
+     "t": "yazi",
+     "x": 158,
+     "y": 110,
+     "s": "1",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "X2",
+     "t": "yazi",
+     "x": 204,
+     "y": 110,
+     "s": "2",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "X3",
+     "t": "yazi",
+     "x": 250,
+     "y": 110,
+     "s": "3",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "X4",
+     "t": "yazi",
+     "x": 296,
+     "y": 110,
+     "s": "4",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "X5",
+     "t": "yazi",
+     "x": 342,
+     "y": 110,
+     "s": "5",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "X6",
+     "t": "yazi",
+     "x": 388,
+     "y": 110,
+     "s": "6",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "L0",
+     "t": "yazi",
+     "x": 112,
+     "y": 155,
+     "s": "2",
+     "renk": "navy",
+     "fs": 16
+    },
+    {
+     "id": "L1",
+     "t": "yazi",
+     "x": 158,
+     "y": 155,
+     "s": "5",
+     "renk": "navy",
+     "fs": 16
+    },
+    {
+     "id": "L2",
+     "t": "yazi",
+     "x": 204,
+     "y": 155,
+     "s": "8",
+     "renk": "navy",
+     "fs": 16
+    },
+    {
+     "id": "L3",
+     "t": "yazi",
+     "x": 250,
+     "y": 155,
+     "s": "11",
+     "renk": "navy",
+     "fs": 16
+    },
+    {
+     "id": "L4",
+     "t": "yazi",
+     "x": 296,
+     "y": 155,
+     "s": "14",
+     "renk": "navy",
+     "fs": 16
+    },
+    {
+     "id": "L5",
+     "t": "yazi",
+     "x": 342,
+     "y": 155,
+     "s": "17",
+     "renk": "navy",
+     "fs": 16
+    },
+    {
+     "id": "L6",
+     "t": "yazi",
+     "x": 388,
+     "y": 155,
+     "s": "20",
+     "renk": "navy",
+     "fs": 16
+    },
+    {
+     "id": "R0",
+     "t": "yazi",
+     "x": 112,
+     "y": 192,
+     "s": "8",
+     "renk": "navy",
+     "fs": 16
+    },
+    {
+     "id": "R1",
+     "t": "yazi",
+     "x": 158,
+     "y": 192,
+     "s": "9",
+     "renk": "navy",
+     "fs": 16
+    },
+    {
+     "id": "R2",
+     "t": "yazi",
+     "x": 204,
+     "y": 192,
+     "s": "10",
+     "renk": "navy",
+     "fs": 16
+    },
+    {
+     "id": "R3",
+     "t": "yazi",
+     "x": 250,
+     "y": 192,
+     "s": "11",
+     "renk": "navy",
+     "fs": 16
+    },
+    {
+     "id": "R4",
+     "t": "yazi",
+     "x": 296,
+     "y": 192,
+     "s": "12",
+     "renk": "navy",
+     "fs": 16
+    },
+    {
+     "id": "R5",
+     "t": "yazi",
+     "x": 342,
+     "y": 192,
+     "s": "13",
+     "renk": "navy",
+     "fs": 16
+    },
+    {
+     "id": "R6",
+     "t": "yazi",
+     "x": 388,
+     "y": 192,
+     "s": "14",
+     "renk": "navy",
+     "fs": 16
+    },
+    {
+     "id": "res",
+     "t": "yazi",
+     "x": 210,
+     "y": 236,
+     "s": "",
+     "renk": "ok",
+     "fs": 16,
+     "kalin": true
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "x yerine 0, 1, …, 6 koy: her sütunda <b>sol</b> ve <b>sağ</b> tarafın değeri yazılı."
+    },
+    {
+     "yazi": "Yalnız <b>x&nbsp;= 3</b> sütununda sol&nbsp;= sağ&nbsp;= 11. Denklem yalnız bu değer için doğru: çözüm kümesi {3}.",
+     "ms": 900,
+     "d": {
+      "hl": {
+       "o": 1
+      },
+      "res": {
+       "s": "çözüm kümesi: {3}"
+      }
+     }
+    },
+    {
+     "yazi": "İki taraftan <b>x çıkar</b>: sayılar değişti ama eşitlik yine yalnız x&nbsp;= 3 sütununda. Yeni denklem öncekine <b>denktir</b>.",
+     "ms": 1100,
+     "d": {
+      "L0": {
+       "s": "2"
+      },
+      "R0": {
+       "s": "8"
+      },
+      "L1": {
+       "s": "4"
+      },
+      "R1": {
+       "s": "8"
+      },
+      "L2": {
+       "s": "6"
+      },
+      "R2": {
+       "s": "8"
+      },
+      "L3": {
+       "s": "8"
+      },
+      "R3": {
+       "s": "8"
+      },
+      "L4": {
+       "s": "10"
+      },
+      "R4": {
+       "s": "8"
+      },
+      "L5": {
+       "s": "12"
+      },
+      "R5": {
+       "s": "8"
+      },
+      "L6": {
+       "s": "14"
+      },
+      "R6": {
+       "s": "8"
+      },
+      "eq": {
+       "s": "2x + 2 = 8"
+      },
+      "op": {
+       "s": "iki taraftan x çıkar"
+      }
+     }
+    },
+    {
+     "yazi": "İki taraftan <b>2 çıkar</b>: 2x&nbsp;= 6. Eşitliğin sağlandığı sütun değişmedi.",
+     "ms": 1100,
+     "d": {
+      "L0": {
+       "s": "0"
+      },
+      "R0": {
+       "s": "6"
+      },
+      "L1": {
+       "s": "2"
+      },
+      "R1": {
+       "s": "6"
+      },
+      "L2": {
+       "s": "4"
+      },
+      "R2": {
+       "s": "6"
+      },
+      "L3": {
+       "s": "6"
+      },
+      "R3": {
+       "s": "6"
+      },
+      "L4": {
+       "s": "8"
+      },
+      "R4": {
+       "s": "6"
+      },
+      "L5": {
+       "s": "10"
+      },
+      "R5": {
+       "s": "6"
+      },
+      "L6": {
+       "s": "12"
+      },
+      "R6": {
+       "s": "6"
+      },
+      "eq": {
+       "s": "2x = 6"
+      },
+      "op": {
+       "s": "iki taraftan 2 çıkar"
+      }
+     }
+    },
+    {
+     "yazi": "İki tarafı <b>2'ye böl</b>: x&nbsp;= 3. Dört denklemin çözüm kümesi de {3}: terazi ilkesi <b>çözümü korur</b>.",
+     "ms": 1100,
+     "d": {
+      "L0": {
+       "s": "0"
+      },
+      "R0": {
+       "s": "3"
+      },
+      "L1": {
+       "s": "1"
+      },
+      "R1": {
+       "s": "3"
+      },
+      "L2": {
+       "s": "2"
+      },
+      "R2": {
+       "s": "3"
+      },
+      "L3": {
+       "s": "3"
+      },
+      "R3": {
+       "s": "3"
+      },
+      "L4": {
+       "s": "4"
+      },
+      "R4": {
+       "s": "3"
+      },
+      "L5": {
+       "s": "5"
+      },
+      "R5": {
+       "s": "3"
+      },
+      "L6": {
+       "s": "6"
+      },
+      "R6": {
+       "s": "3"
+      },
+      "eq": {
+       "s": "x = 3"
+      },
+      "op": {
+       "s": "iki tarafı 2'ye böl"
+      }
+     }
+    },
+    {
+     "yazi": "Ya iki tarafı <b>0'la çarparsan</b>? Her sütunda 0&nbsp;= 0 olur, her x çözümmüş gibi görünür; x&nbsp;= 3 bilgisi kaybolur. Bu yüzden <b>c ≠ 0</b>.",
+     "ms": 1300,
+     "d": {
+      "L0": {
+       "s": "0"
+      },
+      "R0": {
+       "s": "0"
+      },
+      "L1": {
+       "s": "0"
+      },
+      "R1": {
+       "s": "0"
+      },
+      "L2": {
+       "s": "0"
+      },
+      "R2": {
+       "s": "0"
+      },
+      "L3": {
+       "s": "0"
+      },
+      "R3": {
+       "s": "0"
+      },
+      "L4": {
+       "s": "0"
+      },
+      "R4": {
+       "s": "0"
+      },
+      "L5": {
+       "s": "0"
+      },
+      "R5": {
+       "s": "0"
+      },
+      "L6": {
+       "s": "0"
+      },
+      "R6": {
+       "s": "0"
+      },
+      "eq": {
+       "s": "0 · x = 0 · 3",
+       "renk": "bad"
+      },
+      "op": {
+       "s": "iki tarafı 0'la çarp"
+      },
+      "hl": {
+       "x": 90,
+       "w": 320,
+       "renk": "bad"
+      },
+      "res": {
+       "s": "her x çözüm gibi: bilgi kayboldu",
+       "renk": "bad"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.2",
+   "yer": "Paydaları kaldır:",
+   "baslik": "Beş adım bir denklemi nasıl sadeleştirir?",
+   "vb": [
+    420,
+    250
+   ],
+   "nesne": [
+    {
+     "id": "pl",
+     "t": "cizgi",
+     "x1": 58,
+     "y1": 34,
+     "x2": 362,
+     "y2": 34,
+     "renk": "line",
+     "kal": 2
+    },
+    {
+     "id": "c0",
+     "t": "daire",
+     "cx": 58,
+     "cy": 34,
+     "r": 15,
+     "renk": "line",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "cn0",
+     "t": "yazi",
+     "x": 58,
+     "y": 39.5,
+     "s": "1",
+     "renk": "ink2",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "cl0",
+     "t": "yazi",
+     "x": 58,
+     "y": 72,
+     "s": "payda",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "c1",
+     "t": "daire",
+     "cx": 134,
+     "cy": 34,
+     "r": 15,
+     "renk": "line",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "cn1",
+     "t": "yazi",
+     "x": 134,
+     "y": 39.5,
+     "s": "2",
+     "renk": "ink2",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "cl1",
+     "t": "yazi",
+     "x": 134,
+     "y": 72,
+     "s": "parantez",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "c2",
+     "t": "daire",
+     "cx": 210,
+     "cy": 34,
+     "r": 15,
+     "renk": "line",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "cn2",
+     "t": "yazi",
+     "x": 210,
+     "y": 39.5,
+     "s": "3",
+     "renk": "ink2",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "cl2",
+     "t": "yazi",
+     "x": 210,
+     "y": 72,
+     "s": "topla",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "c3",
+     "t": "daire",
+     "cx": 286,
+     "cy": 34,
+     "r": 15,
+     "renk": "line",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "cn3",
+     "t": "yazi",
+     "x": 286,
+     "y": 39.5,
+     "s": "4",
+     "renk": "ink2",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "cl3",
+     "t": "yazi",
+     "x": 286,
+     "y": 72,
+     "s": "böl",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "c4",
+     "t": "daire",
+     "cx": 362,
+     "cy": 34,
+     "r": 15,
+     "renk": "line",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "cn4",
+     "t": "yazi",
+     "x": 362,
+     "y": 39.5,
+     "s": "5",
+     "renk": "ink2",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "cl4",
+     "t": "yazi",
+     "x": 362,
+     "y": 72,
+     "s": "kontrol",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "t1",
+     "t": "yazi",
+     "x": 100,
+     "y": 158,
+     "s": "(x + 1)/2",
+     "renk": "navy",
+     "fs": 20
+    },
+    {
+     "id": "t2",
+     "t": "yazi",
+     "x": 222,
+     "y": 158,
+     "s": "− (x − 2)/3",
+     "renk": "navy",
+     "fs": 20
+    },
+    {
+     "id": "a1",
+     "t": "yazi",
+     "x": 70,
+     "y": 158,
+     "s": "3x",
+     "renk": "navy",
+     "fs": 20,
+     "o": 0
+    },
+    {
+     "id": "a2",
+     "t": "yazi",
+     "x": 120,
+     "y": 158,
+     "s": "+ 3",
+     "renk": "navy",
+     "fs": 20,
+     "o": 0
+    },
+    {
+     "id": "b1",
+     "t": "yazi",
+     "x": 186,
+     "y": 158,
+     "s": "− 2x",
+     "renk": "navy",
+     "fs": 20,
+     "o": 0
+    },
+    {
+     "id": "b2",
+     "t": "yazi",
+     "x": 244,
+     "y": 158,
+     "s": "+ 4",
+     "renk": "navy",
+     "fs": 20,
+     "o": 0
+    },
+    {
+     "id": "eqs",
+     "t": "yazi",
+     "x": 316,
+     "y": 158,
+     "s": "=",
+     "renk": "ink",
+     "fs": 20
+    },
+    {
+     "id": "t3",
+     "t": "yazi",
+     "x": 362,
+     "y": 158,
+     "s": "2",
+     "renk": "navy",
+     "fs": 20
+    },
+    {
+     "id": "m1",
+     "t": "yazi",
+     "x": 100,
+     "y": 124,
+     "s": "× 6",
+     "renk": "gold",
+     "fs": 16,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "m2",
+     "t": "yazi",
+     "x": 222,
+     "y": 124,
+     "s": "× 6",
+     "renk": "gold",
+     "fs": 16,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "m3",
+     "t": "yazi",
+     "x": 362,
+     "y": 124,
+     "s": "× 6",
+     "renk": "gold",
+     "fs": 16,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "nt",
+     "t": "yazi",
+     "x": 244,
+     "y": 196,
+     "s": "",
+     "renk": "bad",
+     "fs": 15
+    },
+    {
+     "id": "chk",
+     "t": "yazi",
+     "x": 210,
+     "y": 224,
+     "s": "",
+     "renk": "ok",
+     "fs": 16,
+     "kalin": true
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Kesirli bir denklemi beş adımda çözeceğiz. Üstteki noktalar hangi adımda olduğunu gösterir."
+    },
+    {
+     "yazi": "<b>1. Payda:</b> EKOK(2, 3)&nbsp;= 6. <b>Her terimi</b> 6'yla çarp, sağdaki 2'yi de: 2 değil, 12 olur.",
+     "ms": 1200,
+     "d": {
+      "c0": {
+       "renk": "gold",
+       "dolgu": "gold2"
+      },
+      "cn0": {
+       "renk": "ink"
+      },
+      "cl0": {
+       "renk": "ink",
+       "kalin": true
+      },
+      "m1": {
+       "o": 1
+      },
+      "m2": {
+       "o": 1
+      },
+      "m3": {
+       "o": 1
+      },
+      "t1": {
+       "s": "3(x + 1)"
+      },
+      "t2": {
+       "s": "− 2(x − 2)"
+      },
+      "t3": {
+       "s": "12",
+       "renk": "gold"
+      }
+     }
+    },
+    {
+     "yazi": "<b>2. Parantez:</b> dağılma özelliği. Eksi, parantezin içindeki her terimin işaretini değiştirir: −2(x&nbsp;− 2)&nbsp;= <b>−2x&nbsp;+ 4</b>.",
+     "ms": 1200,
+     "d": {
+      "c0": {
+       "renk": "ok",
+       "dolgu": "ok"
+      },
+      "cn0": {
+       "renk": "paper"
+      },
+      "cl0": {
+       "renk": "ink2",
+       "kalin": false
+      },
+      "c1": {
+       "renk": "gold",
+       "dolgu": "gold2"
+      },
+      "cn1": {
+       "renk": "ink"
+      },
+      "cl1": {
+       "renk": "ink",
+       "kalin": true
+      },
+      "m1": {
+       "o": 0
+      },
+      "m2": {
+       "o": 0
+      },
+      "m3": {
+       "o": 0
+      },
+      "t1": {
+       "o": 0
+      },
+      "t2": {
+       "o": 0
+      },
+      "a1": {
+       "o": 1
+      },
+      "a2": {
+       "o": 1
+      },
+      "b1": {
+       "o": 1
+      },
+      "b2": {
+       "o": 1,
+       "renk": "ok"
+      },
+      "t3": {
+       "renk": "navy"
+      },
+      "nt": {
+       "s": "−2x − 4 değil!"
+      }
+     }
+    },
+    {
+     "yazi": "<b>3. Topla:</b> x'li terimler solda, sayılar sağda. +3 ve +4 iki taraftan çıkarılır, bu yüzden karşıya <b>eksi</b> olarak geçer.",
+     "ms": 1500,
+     "d": {
+      "c0": {
+       "renk": "ok",
+       "dolgu": "ok"
+      },
+      "cn0": {
+       "renk": "paper"
+      },
+      "cl0": {
+       "renk": "ink2",
+       "kalin": false
+      },
+      "c1": {
+       "renk": "ok",
+       "dolgu": "ok"
+      },
+      "cn1": {
+       "renk": "paper"
+      },
+      "cl1": {
+       "renk": "ink2",
+       "kalin": false
+      },
+      "c2": {
+       "renk": "gold",
+       "dolgu": "gold2"
+      },
+      "cn2": {
+       "renk": "ink"
+      },
+      "cl2": {
+       "renk": "ink",
+       "kalin": true
+      },
+      "a1": {
+       "x": 92
+      },
+      "b1": {
+       "x": 150
+      },
+      "eqs": {
+       "x": 208
+      },
+      "t3": {
+       "x": 246
+      },
+      "a2": {
+       "x": 298,
+       "s": "− 3",
+       "renk": "gold"
+      },
+      "b2": {
+       "x": 352,
+       "s": "− 4",
+       "renk": "gold"
+      },
+      "nt": {
+       "s": ""
+      }
+     }
+    },
+    {
+     "yazi": "<b>4. Böl:</b> sadeleşince x&nbsp;= 5. x'in katsayısı 1 olduğu için bölmeye gerek kalmadı.",
+     "ms": 1200,
+     "d": {
+      "c0": {
+       "renk": "ok",
+       "dolgu": "ok"
+      },
+      "cn0": {
+       "renk": "paper"
+      },
+      "cl0": {
+       "renk": "ink2",
+       "kalin": false
+      },
+      "c1": {
+       "renk": "ok",
+       "dolgu": "ok"
+      },
+      "cn1": {
+       "renk": "paper"
+      },
+      "cl1": {
+       "renk": "ink2",
+       "kalin": false
+      },
+      "c2": {
+       "renk": "ok",
+       "dolgu": "ok"
+      },
+      "cn2": {
+       "renk": "paper"
+      },
+      "cl2": {
+       "renk": "ink2",
+       "kalin": false
+      },
+      "c3": {
+       "renk": "gold",
+       "dolgu": "gold2"
+      },
+      "cn3": {
+       "renk": "ink"
+      },
+      "cl3": {
+       "renk": "ink",
+       "kalin": true
+      },
+      "a1": {
+       "s": "x",
+       "x": 180
+      },
+      "b1": {
+       "o": 0,
+       "x": 180
+      },
+      "eqs": {
+       "x": 210
+      },
+      "t3": {
+       "s": "5",
+       "x": 240,
+       "renk": "ok"
+      },
+      "a2": {
+       "o": 0,
+       "x": 240
+      },
+      "b2": {
+       "o": 0,
+       "x": 240
+      }
+     }
+    },
+    {
+     "yazi": "<b>5. Kontrol:</b> x&nbsp;= 5'i ilk denklemde yerine koy: 6/2&nbsp;− 3/3&nbsp;= 3&nbsp;− 1&nbsp;= 2 ✓. İşaret hatası olsaydı burada yakalanırdı.",
+     "ms": 1000,
+     "d": {
+      "c0": {
+       "renk": "ok",
+       "dolgu": "ok"
+      },
+      "cn0": {
+       "renk": "paper"
+      },
+      "cl0": {
+       "renk": "ink2",
+       "kalin": false
+      },
+      "c1": {
+       "renk": "ok",
+       "dolgu": "ok"
+      },
+      "cn1": {
+       "renk": "paper"
+      },
+      "cl1": {
+       "renk": "ink2",
+       "kalin": false
+      },
+      "c2": {
+       "renk": "ok",
+       "dolgu": "ok"
+      },
+      "cn2": {
+       "renk": "paper"
+      },
+      "cl2": {
+       "renk": "ink2",
+       "kalin": false
+      },
+      "c3": {
+       "renk": "ok",
+       "dolgu": "ok"
+      },
+      "cn3": {
+       "renk": "paper"
+      },
+      "cl3": {
+       "renk": "ink2",
+       "kalin": false
+      },
+      "c4": {
+       "renk": "gold",
+       "dolgu": "gold2"
+      },
+      "cn4": {
+       "renk": "ink"
+      },
+      "cl4": {
+       "renk": "ink",
+       "kalin": true
+      },
+      "chk": {
+       "s": "6/2 − 3/3 = 3 − 1 = 2 ✓"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.4",
+   "yer": "a &lt; b ve c &gt; 0",
+   "baslik": "Negatifle çarpınca sıra neden döner?",
+   "vb": [
+    420,
+    200
+   ],
+   "nesne": [
+    {
+     "id": "ax",
+     "t": "ok",
+     "x1": 33,
+     "y1": 150,
+     "x2": 419,
+     "y2": 150,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "tk",
+     "t": "yol",
+     "d": "M43 145 L43 155 M56 145 L56 155 M69 145 L69 155 M82 145 L82 155 M95 145 L95 155 M108 145 L108 155 M121 145 L121 155 M134 145 L134 155 M147 145 L147 155 M160 145 L160 155 M173 145 L173 155 M186 145 L186 155 M199 145 L199 155 M212 145 L212 155 M225 145 L225 155 M238 145 L238 155 M251 145 L251 155 M264 145 L264 155 M277 145 L277 155 M290 145 L290 155 M303 145 L303 155 M316 145 L316 155 M329 145 L329 155 M342 145 L342 155 M355 145 L355 155 M368 145 L368 155 M381 145 L381 155 M394 145 L394 155 M407 145 L407 155",
+     "renk": "ink2",
+     "kal": 1.2
+    },
+    {
+     "id": "n−5",
+     "t": "yazi",
+     "x": 69,
+     "y": 176,
+     "s": "−5",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "n0",
+     "t": "yazi",
+     "x": 134,
+     "y": 176,
+     "s": "0",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "n5",
+     "t": "yazi",
+     "x": 199,
+     "y": 176,
+     "s": "5",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "n10",
+     "t": "yazi",
+     "x": 264,
+     "y": 176,
+     "s": "10",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "n15",
+     "t": "yazi",
+     "x": 329,
+     "y": 176,
+     "s": "15",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "n20",
+     "t": "yazi",
+     "x": 394,
+     "y": 176,
+     "s": "20",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "g1",
+     "t": "daire",
+     "cx": 160,
+     "cy": 150,
+     "r": 9,
+     "renk": "ink2",
+     "dolgu": "yok",
+     "kal": 1.5,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "g2",
+     "t": "daire",
+     "cx": 199,
+     "cy": 150,
+     "r": 9,
+     "renk": "ink2",
+     "dolgu": "yok",
+     "kal": 1.5,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "mir",
+     "t": "cizgi",
+     "x1": 134,
+     "y1": 86,
+     "x2": 134,
+     "y2": 158,
+     "renk": "bad",
+     "kal": 1.5,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "ar",
+     "t": "ok",
+     "x1": 169,
+     "y1": 104,
+     "x2": 190,
+     "y2": 104,
+     "renk": "ok",
+     "kal": 2.5
+    },
+    {
+     "id": "a",
+     "t": "daire",
+     "cx": 160,
+     "cy": 150,
+     "r": 8,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1
+    },
+    {
+     "id": "b",
+     "t": "daire",
+     "cx": 199,
+     "cy": 150,
+     "r": 8,
+     "renk": "ink",
+     "dolgu": "gold",
+     "kal": 1.5
+    },
+    {
+     "id": "la",
+     "t": "yazi",
+     "x": 160,
+     "y": 128,
+     "s": "2",
+     "renk": "navy",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "lb",
+     "t": "yazi",
+     "x": 199,
+     "y": 128,
+     "s": "5",
+     "renk": "ink",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "iq",
+     "t": "yazi",
+     "x": 210,
+     "y": 36,
+     "s": "2 < 5",
+     "renk": "ink",
+     "fs": 20,
+     "kalin": true
+    },
+    {
+     "id": "op",
+     "t": "yazi",
+     "x": 210,
+     "y": 66,
+     "s": "başlangıç",
+     "renk": "ink2",
+     "fs": 15
+    }
+   ],
+   "katla": [
+    "Hangi işlemler yönü korur?"
+   ],
+   "adim": [
+    {
+     "yazi": "Lacivert nokta 2, sarı nokta 5: lacivert solda, yani 2&nbsp;< 5. İki sayıya hep <b>aynı işlemi</b> uygulayacağız."
+    },
+    {
+     "yazi": "<b>3 ekle:</b> ikisi birlikte 3 birim sağa kayar. Aradaki uzaklık da sıra da aynı: 5&nbsp;< 8.",
+     "ms": 1100,
+     "d": {
+      "a": {
+       "cx": 199
+      },
+      "b": {
+       "cx": 238
+      },
+      "la": {
+       "x": 199,
+       "s": "5"
+      },
+      "lb": {
+       "x": 238,
+       "s": "8"
+      },
+      "ar": {
+       "x1": 208,
+       "x2": 229,
+       "renk": "ok"
+      },
+      "iq": {
+       "s": "2 + 3 < 5 + 3",
+       "renk": "ink"
+      },
+      "op": {
+       "s": "iki tarafa 3 ekle"
+      },
+      "g1": {
+       "o": 1
+      },
+      "g2": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Baştan, <b>7 çıkar:</b> ikisi birlikte sola kayar, −5&nbsp;< −2. Negatif bir sayıya ulaşmak sırayı bozmaz.",
+     "ms": 1300,
+     "d": {
+      "a": {
+       "cx": 69
+      },
+      "b": {
+       "cx": 108
+      },
+      "la": {
+       "x": 69,
+       "s": "−5"
+      },
+      "lb": {
+       "x": 108,
+       "s": "−2"
+      },
+      "ar": {
+       "x1": 78,
+       "x2": 99,
+       "renk": "ok"
+      },
+      "iq": {
+       "s": "2 − 7 < 5 − 7",
+       "renk": "ink"
+      },
+      "op": {
+       "s": "iki taraftan 7 çıkar"
+      }
+     }
+    },
+    {
+     "yazi": "Baştan, <b>4 ile çarp:</b> noktalar 0'dan uzaklaşır, aradaki uzaklık 4 katına çıkar ama <b>sıra korunur</b>: 8&nbsp;< 20.",
+     "ms": 1400,
+     "d": {
+      "a": {
+       "cx": 238
+      },
+      "b": {
+       "cx": 394
+      },
+      "la": {
+       "x": 238,
+       "s": "8"
+      },
+      "lb": {
+       "x": 394,
+       "s": "20"
+      },
+      "ar": {
+       "x1": 247,
+       "x2": 385,
+       "renk": "ok"
+      },
+      "iq": {
+       "s": "2 · 4 < 5 · 4",
+       "renk": "ink"
+      },
+      "op": {
+       "s": "iki tarafı 4 ile çarp"
+      }
+     }
+    },
+    {
+     "yazi": "Baştan, <b>−1 ile çarp:</b> her sayı 0'a göre aynada yansır. Yollar çaprazlanır: −2, −5'in <b>sağında</b> kalır. Sıra döndü: <b>−2&nbsp;> −5</b>.",
+     "ms": 1700,
+     "d": {
+      "a": {
+       "cx": 108
+      },
+      "b": {
+       "cx": 69
+      },
+      "la": {
+       "x": 108,
+       "s": "−2"
+      },
+      "lb": {
+       "x": 69,
+       "s": "−5"
+      },
+      "ar": {
+       "x1": 99,
+       "x2": 78,
+       "renk": "bad"
+      },
+      "iq": {
+       "s": "2 · (−1) > 5 · (−1)",
+       "renk": "bad"
+      },
+      "op": {
+       "s": "iki tarafı −1 ile çarp"
+      },
+      "mir": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Kural: ekleme, çıkarma ve pozitifle çarpma sırayı korur. <b>Negatif bir sayıyla çarpma ya da bölme</b> sırayı, dolayısıyla sembolü çevirir.",
+     "d": {
+      "iq": {
+       "s": "−2 > −5"
+      },
+      "op": {
+       "s": "negatifle çarp ya da böl: sembol döner"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.5",
+   "yer": "−3 ≤ 2x + 1 &lt; 7 → −4",
+   "baslik": "Çift taraflı eşitsizlikte uçlara ne olur?",
+   "vb": [
+    420,
+    240
+   ],
+   "nesne": [
+    {
+     "id": "ax",
+     "t": "ok",
+     "x1": 26,
+     "y1": 158,
+     "x2": 405,
+     "y2": 158,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "tk",
+     "t": "yol",
+     "d": "M36 153 L36 163 M57 153 L57 163 M78 153 L78 163 M99 153 L99 163 M120 153 L120 163 M141 153 L141 163 M162 153 L162 163 M183 153 L183 163 M204 153 L204 163 M225 153 L225 163 M246 153 L246 163 M267 153 L267 163 M288 153 L288 163 M309 153 L309 163 M330 153 L330 163 M351 153 L351 163 M372 153 L372 163 M393 153 L393 163",
+     "renk": "ink2",
+     "kal": 1.2
+    },
+    {
+     "id": "n−5",
+     "t": "yazi",
+     "x": 78,
+     "y": 184,
+     "s": "−5",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "n0",
+     "t": "yazi",
+     "x": 183,
+     "y": 184,
+     "s": "0",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "n5",
+     "t": "yazi",
+     "x": 288,
+     "y": 184,
+     "s": "5",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "seg",
+     "t": "cizgi",
+     "x1": 120,
+     "y1": 158,
+     "x2": 330,
+     "y2": 158,
+     "renk": "navy",
+     "kal": 7
+    },
+    {
+     "id": "z−2",
+     "t": "daire",
+     "cx": 141,
+     "cy": 158,
+     "r": 4.5,
+     "renk": "paper",
+     "dolgu": "ok",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "z−1",
+     "t": "daire",
+     "cx": 162,
+     "cy": 158,
+     "r": 4.5,
+     "renk": "paper",
+     "dolgu": "ok",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "z0",
+     "t": "daire",
+     "cx": 183,
+     "cy": 158,
+     "r": 4.5,
+     "renk": "paper",
+     "dolgu": "ok",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "z1",
+     "t": "daire",
+     "cx": 204,
+     "cy": 158,
+     "r": 4.5,
+     "renk": "paper",
+     "dolgu": "ok",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "z2",
+     "t": "daire",
+     "cx": 225,
+     "cy": 158,
+     "r": 4.5,
+     "renk": "paper",
+     "dolgu": "ok",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "p",
+     "t": "daire",
+     "cx": 120,
+     "cy": 158,
+     "r": 8,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 2.5
+    },
+    {
+     "id": "q",
+     "t": "daire",
+     "cx": 330,
+     "cy": 158,
+     "r": 8,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2.5
+    },
+    {
+     "id": "lp",
+     "t": "yazi",
+     "x": 120,
+     "y": 138,
+     "s": "−3",
+     "renk": "navy",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "lq",
+     "t": "yazi",
+     "x": 330,
+     "y": 138,
+     "s": "7",
+     "renk": "navy",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "ex",
+     "t": "yazi",
+     "x": 225,
+     "y": 110,
+     "s": "2x + 1",
+     "renk": "navy",
+     "fs": 15,
+     "kalin": true
+    },
+    {
+     "id": "iq",
+     "t": "yazi",
+     "x": 210,
+     "y": 38,
+     "s": "−3 ≤ 2x + 1 < 7",
+     "renk": "ink",
+     "fs": 20,
+     "kalin": true
+    },
+    {
+     "id": "op",
+     "t": "yazi",
+     "x": 210,
+     "y": 70,
+     "s": "dolu uç dahil, boş uç hariç",
+     "renk": "ink2",
+     "fs": 15
+    },
+    {
+     "id": "zt",
+     "t": "yazi",
+     "x": 210,
+     "y": 222,
+     "s": "",
+     "renk": "ok",
+     "fs": 15,
+     "kalin": true
+    }
+   ],
+   "katla": [
+    "Katsayı negatifse iki sembol birden döner"
+   ],
+   "adim": [
+    {
+     "yazi": "Kalın parça, <b>2x&nbsp;+ 1</b>'in alabileceği değerler: −3 dahil (dolu daire), 7 hariç (boş daire)."
+    },
+    {
+     "yazi": "<b>Üç taraftan 1 çıkar:</b> parça olduğu gibi 1 birim sola kayar. Uçlar sembollerini korur: −4&nbsp;≤ 2x&nbsp;< 6.",
+     "ms": 1100,
+     "d": {
+      "seg": {
+       "x1": 99,
+       "x2": 309
+      },
+      "p": {
+       "cx": 99,
+       "dolgu": "navy"
+      },
+      "q": {
+       "cx": 309,
+       "dolgu": "paper"
+      },
+      "ex": {
+       "x": 204.0,
+       "s": "2x"
+      },
+      "lp": {
+       "x": 99,
+       "s": "−4"
+      },
+      "lq": {
+       "x": 309,
+       "s": "6"
+      },
+      "iq": {
+       "s": "−4 ≤ 2x < 6"
+      },
+      "op": {
+       "s": "üç taraftan 1 çıkar"
+      }
+     }
+    },
+    {
+     "yazi": "<b>Üç tarafı 2'ye böl:</b> parça 0'a doğru yarıya küçülür. Pozitife bölmek sırayı korur: <b>−2&nbsp;≤ x&nbsp;< 3</b>, yani [−2, 3).",
+     "ms": 1200,
+     "d": {
+      "seg": {
+       "x1": 141,
+       "x2": 246
+      },
+      "p": {
+       "cx": 141,
+       "dolgu": "navy"
+      },
+      "q": {
+       "cx": 246,
+       "dolgu": "paper"
+      },
+      "ex": {
+       "x": 193.5,
+       "s": "x"
+      },
+      "lp": {
+       "x": 141,
+       "s": "−2"
+      },
+      "lq": {
+       "x": 246,
+       "s": "3"
+      },
+      "iq": {
+       "s": "−2 ≤ x < 3  →  [−2, 3)",
+       "renk": "ok"
+      },
+      "op": {
+       "s": "üç tarafı 2'ye böl"
+      }
+     }
+    },
+    {
+     "yazi": "Şimdi katsayı negatif: <b>−1&nbsp;< 5&nbsp;− 2x&nbsp;≤ 9</b>. Bu kez sol uç boş (−1 hariç), sağ uç dolu (9 dahil).",
+     "ms": 1200,
+     "d": {
+      "seg": {
+       "x1": 162,
+       "x2": 372
+      },
+      "p": {
+       "cx": 162,
+       "dolgu": "paper"
+      },
+      "q": {
+       "cx": 372,
+       "dolgu": "navy"
+      },
+      "ex": {
+       "x": 267.0,
+       "s": "5 − 2x"
+      },
+      "lp": {
+       "x": 162,
+       "s": "−1"
+      },
+      "lq": {
+       "x": 372,
+       "s": "9"
+      },
+      "iq": {
+       "s": "−1 < 5 − 2x ≤ 9",
+       "renk": "ink"
+      },
+      "op": {
+       "s": "yeni örnek"
+      }
+     }
+    },
+    {
+     "yazi": "<b>Üç taraftan 5 çıkar:</b> parça 5 birim sola kayar: −6&nbsp;< −2x&nbsp;≤ 4.",
+     "ms": 1200,
+     "d": {
+      "seg": {
+       "x1": 57,
+       "x2": 267
+      },
+      "p": {
+       "cx": 57,
+       "dolgu": "paper"
+      },
+      "q": {
+       "cx": 267,
+       "dolgu": "navy"
+      },
+      "ex": {
+       "x": 162.0,
+       "s": "−2x"
+      },
+      "lp": {
+       "x": 57,
+       "s": "−6"
+      },
+      "lq": {
+       "x": 267,
+       "s": "4"
+      },
+      "iq": {
+       "s": "−6 < −2x ≤ 4"
+      },
+      "op": {
+       "s": "üç taraftan 5 çıkar"
+      }
+     }
+    },
+    {
+     "yazi": "<b>Üç tarafı −2'ye böl:</b> parça 0'a göre yansır, iki uç <b>yer değiştirir</b>. İki sembol birden döner: 3&nbsp;> x&nbsp;≥ −2.",
+     "ms": 1800,
+     "d": {
+      "seg": {
+       "x1": 246,
+       "x2": 141
+      },
+      "p": {
+       "cx": 246,
+       "dolgu": "paper"
+      },
+      "q": {
+       "cx": 141,
+       "dolgu": "navy"
+      },
+      "ex": {
+       "x": 193.5,
+       "s": "x"
+      },
+      "lp": {
+       "x": 246,
+       "s": "3"
+      },
+      "lq": {
+       "x": 141,
+       "s": "−2"
+      },
+      "iq": {
+       "s": "3 > x ≥ −2",
+       "renk": "bad"
+      },
+      "op": {
+       "s": "üç tarafı −2'ye böl: semboller döner"
+      }
+     }
+    },
+    {
+     "yazi": "Küçükten büyüğe yaz: <b>[−2, 3)</b>. İlk örnekle aynı küme: iki eşitsizlik denktir. İçindeki tam sayılar −2, −1, 0, 1, 2: <b>beş tane</b>.",
+     "ms": 900,
+     "d": {
+      "z−2": {
+       "o": 1
+      },
+      "z−1": {
+       "o": 1
+      },
+      "z0": {
+       "o": 1
+      },
+      "z1": {
+       "o": 1
+      },
+      "z2": {
+       "o": 1
+      },
+      "iq": {
+       "s": "−2 ≤ x < 3  →  [−2, 3)",
+       "renk": "ok"
+      },
+      "op": {
+       "s": "küçükten büyüğe yaz"
+      },
+      "zt": {
+       "s": "tam sayılar: −2, −1, 0, 1, 2"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.9",
+   "yer": "2x &lt; −6 → x &gt; −3 mü?",
+   "baslik": "Bölünce yön ne zaman döner?",
+   "vb": [
+    420,
+    232
+   ],
+   "nesne": [
+    {
+     "id": "ax",
+     "t": "ok",
+     "x1": 34,
+     "y1": 146,
+     "x2": 392,
+     "y2": 146,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "tk",
+     "t": "yol",
+     "d": "M44 141 L44 151 M72 141 L72 151 M100 141 L100 151 M128 141 L128 151 M156 141 L156 151 M184 141 L184 151 M212 141 L212 151 M240 141 L240 151 M268 141 L268 151 M296 141 L296 151 M324 141 L324 151 M352 141 L352 151 M380 141 L380 151",
+     "renk": "ink2",
+     "kal": 1.2
+    },
+    {
+     "id": "n−8",
+     "t": "yazi",
+     "x": 44,
+     "y": 172,
+     "s": "−8",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "n−7",
+     "t": "yazi",
+     "x": 72,
+     "y": 172,
+     "s": "−7",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "n−6",
+     "t": "yazi",
+     "x": 100,
+     "y": 172,
+     "s": "−6",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "n−5",
+     "t": "yazi",
+     "x": 128,
+     "y": 172,
+     "s": "−5",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "n−4",
+     "t": "yazi",
+     "x": 156,
+     "y": 172,
+     "s": "−4",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "n−3",
+     "t": "yazi",
+     "x": 184,
+     "y": 172,
+     "s": "−3",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "n−2",
+     "t": "yazi",
+     "x": 212,
+     "y": 172,
+     "s": "−2",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "n−1",
+     "t": "yazi",
+     "x": 240,
+     "y": 172,
+     "s": "−1",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "n0",
+     "t": "yazi",
+     "x": 268,
+     "y": 172,
+     "s": "0",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "n1",
+     "t": "yazi",
+     "x": 296,
+     "y": 172,
+     "s": "1",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "n2",
+     "t": "yazi",
+     "x": 324,
+     "y": 172,
+     "s": "2",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "n3",
+     "t": "yazi",
+     "x": 352,
+     "y": 172,
+     "s": "3",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "n4",
+     "t": "yazi",
+     "x": 380,
+     "y": 172,
+     "s": "4",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "wr",
+     "t": "ok",
+     "x1": 184,
+     "y1": 146,
+     "x2": 386,
+     "y2": 146,
+     "renk": "bad",
+     "kal": 4,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "rr",
+     "t": "ok",
+     "x1": 184,
+     "y1": 146,
+     "x2": 38,
+     "y2": 146,
+     "renk": "ok",
+     "kal": 4,
+     "o": 0
+    },
+    {
+     "id": "e",
+     "t": "daire",
+     "cx": 184,
+     "cy": 146,
+     "r": 8,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2.5
+    },
+    {
+     "id": "tp",
+     "t": "daire",
+     "cx": 268,
+     "cy": 146,
+     "r": 7,
+     "renk": "ink",
+     "dolgu": "gold",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "tl",
+     "t": "yazi",
+     "x": 268,
+     "y": 126,
+     "s": "x = 0",
+     "renk": "ink",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "iq",
+     "t": "yazi",
+     "x": 210,
+     "y": 36,
+     "s": "−2x > 6",
+     "renk": "ink",
+     "fs": 20,
+     "kalin": true
+    },
+    {
+     "id": "op",
+     "t": "yazi",
+     "x": 210,
+     "y": 68,
+     "s": "iki tarafı −2'ye böl",
+     "renk": "ink2",
+     "fs": 15
+    },
+    {
+     "id": "ck",
+     "t": "yazi",
+     "x": 210,
+     "y": 214,
+     "s": "",
+     "renk": "bad",
+     "fs": 16,
+     "kalin": true
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "−2x&nbsp;> 6 eşitsizliğinde iki tarafı −2'ye bölüyoruz. Sınır noktası −3; ama çözüm kümesi hangi yanda?"
+    },
+    {
+     "yazi": "Yönü çevirmeden yazarsan: x&nbsp;> −3 (kırmızı). <b>Bir sayı dene:</b> x&nbsp;= 0 için −2 · 0&nbsp;= 0 ve 0&nbsp;> 6 yanlış. Bu küme hatalı.",
+     "ms": 1200,
+     "d": {
+      "wr": {
+       "o": 1
+      },
+      "tp": {
+       "o": 1
+      },
+      "tl": {
+       "o": 1
+      },
+      "iq": {
+       "s": "x > −3 ?",
+       "renk": "bad"
+      },
+      "ck": {
+       "s": "x = 0:  0 > 6 yanlış"
+      },
+      "op": {
+       "s": "yön çevrilmezse"
+      }
+     }
+    },
+    {
+     "yazi": "<b>Negatif −2'ye bölündü, yön döner:</b> x&nbsp;< −3 (yeşil). Dene: x&nbsp;= −4 için −2 · (−4)&nbsp;= 8 ve 8&nbsp;> 6 doğru.",
+     "ms": 1300,
+     "d": {
+      "wr": {
+       "o": 0
+      },
+      "rr": {
+       "o": 1
+      },
+      "tp": {
+       "cx": 156
+      },
+      "tl": {
+       "x": 156,
+       "s": "x = −4"
+      },
+      "iq": {
+       "s": "−2x > 6  →  x < −3",
+       "renk": "ok"
+      },
+      "op": {
+       "s": "−2'ye böl: yön döner"
+      },
+      "ck": {
+       "s": "x = −4:  8 > 6  ✓",
+       "renk": "ok"
+      }
+     }
+    },
+    {
+     "yazi": "Şimdi <b>2x&nbsp;< −6</b>: bu kez <b>pozitif</b> 2'ye bölüyoruz, yön aynı kalır: x&nbsp;< −3. Sağdaki −6'nın negatif olması yönü etkilemez.",
+     "ms": 1000,
+     "d": {
+      "iq": {
+       "s": "2x < −6  →  x < −3",
+       "renk": "ok"
+      },
+      "op": {
+       "s": "iki tarafı 2'ye böl: yön aynı"
+      },
+      "ck": {
+       "s": "x = −4:  −8 < −6  ✓"
+      }
+     }
+    },
+    {
+     "yazi": "Yönü çeviren tek şey <b>bölenin (ya da çarpanın) negatif olmasıdır</b>. Emin değilsen kümeden bir sayı seçip dene.",
+     "d": {
+      "tp": {
+       "o": 0
+      },
+      "tl": {
+       "o": 0
+      },
+      "iq": {
+       "s": "yön: bölenin işaretine bak",
+       "renk": "ink"
+      },
+      "op": {
+       "s": "sağ tarafın işareti önemsiz"
+      },
+      "ck": {
+       "s": ""
+      }
+     }
+    }
+   ]
+  }
  ]
 }
