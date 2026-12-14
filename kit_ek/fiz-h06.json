@@ -218,7 +218,7 @@
      "y1": 193,
      "x2": 410,
      "y2": 193,
-     "renk": "gold",
+     "renk": "ink2",
      "kal": 4
     },
     {
@@ -394,13 +394,13 @@
    "baslik": "Kart fırlayınca para neden bardağa düşer?",
    "vb": [
     420,
-    290
+    250
    ],
    "nesne": [
     {
      "id": "bar",
      "t": "yol",
-     "d": "M165 150 L177 262 L243 262 L255 150",
+     "d": "M165 110 L177 222 L243 222 L255 110",
      "renk": "ink2",
      "kal": 3
     },
@@ -408,7 +408,7 @@
      "id": "barT",
      "t": "yazi",
      "x": 268,
-     "y": 230,
+     "y": 190,
      "s": "bardak",
      "fs": 14,
      "renk": "ink2",
@@ -418,12 +418,12 @@
      "id": "kart",
      "t": "kutu",
      "x": 140,
-     "y": 142,
+     "y": 102,
      "w": 140,
      "h": 8,
      "rx": 2,
-     "dolgu": "gold2",
-     "renk": "warn",
+     "dolgu": "sky",
+     "renk": "navy",
      "kal": 2,
      "bilgi": "Kart, bardağın ağzına konmuş ince bir karton. Para onun üstünde duruyor."
     },
@@ -431,20 +431,20 @@
      "id": "kartT",
      "t": "yazi",
      "x": 300,
-     "y": 128,
+     "y": 88,
      "s": "kart",
      "fs": 14,
-     "renk": "warn",
+     "renk": "navy",
      "kalin": true
     },
     {
      "id": "para",
      "t": "elips",
      "cx": 210,
-     "cy": 135,
+     "cy": 95,
      "rx": 18,
      "ry": 6,
-     "dolgu": "gold",
+     "dolgu": "warn2",
      "renk": "warn",
      "kal": 2
     },
@@ -452,7 +452,7 @@
      "id": "paraT",
      "t": "yazi",
      "x": 210,
-     "y": 112,
+     "y": 72,
      "s": "para",
      "fs": 14,
      "renk": "ink",
@@ -462,9 +462,9 @@
      "id": "fis",
      "t": "ok",
      "x1": 60,
-     "y1": 146,
+     "y1": 106,
      "x2": 130,
-     "y2": 146,
+     "y2": 106,
      "renk": "bad",
      "kal": 4
     },
@@ -472,7 +472,7 @@
      "id": "fisT",
      "t": "yazi",
      "x": 95,
-     "y": 130,
+     "y": 90,
      "s": "fiske",
      "fs": 14,
      "renk": "bad",
@@ -482,7 +482,7 @@
      "id": "dur",
      "t": "yazi",
      "x": 210,
-     "y": 60,
+     "y": 36,
      "s": "para: yerinde kalır",
      "fs": 15,
      "renk": "ok",
@@ -523,7 +523,7 @@
      "ms": 700,
      "d": {
       "para": {
-       "cy": 255
+       "cy": 215
       },
       "dur": {
        "s": "para: bardağın içine düşer"
@@ -617,7 +617,7 @@
     {
      "id": "gk1",
      "t": "yazi",
-     "x": 122,
+     "x": 116,
      "y": 240,
      "s": "G = 20 N",
      "fs": 15,
@@ -629,7 +629,7 @@
     {
      "id": "gk2",
      "t": "yazi",
-     "x": 122,
+     "x": 116,
      "y": 258,
      "s": "Dünya → kitap",
      "fs": 13,
@@ -651,7 +651,7 @@
     {
      "id": "nk1",
      "t": "yazi",
-     "x": 122,
+     "x": 116,
      "y": 124,
      "s": "N = 20 N",
      "fs": 15,
@@ -663,7 +663,7 @@
     {
      "id": "nk2",
      "t": "yazi",
-     "x": 122,
+     "x": 116,
      "y": 142,
      "s": "masa → kitap",
      "fs": 13,
@@ -872,6 +872,278 @@
    ]
   },
   {
+   "bolum": "3.5",
+   "yer": "Neden birbirini götürmezler?",
+   "baslik": "Eşit ve zıt kuvvetler neden birbirini götürmez?",
+   "vb": [
+    420,
+    250
+   ],
+   "katla": [
+    "Neden birbirini götürmezler?"
+   ],
+   "nesne": [
+    {
+     "id": "buz",
+     "t": "cizgi",
+     "x1": 10,
+     "y1": 197,
+     "x2": 410,
+     "y2": 197,
+     "renk": "line",
+     "kal": 4
+    },
+    {
+     "id": "frA",
+     "t": "kutu",
+     "x": 40,
+     "y": 84,
+     "w": 168,
+     "h": 122,
+     "rx": 8,
+     "renk": "def",
+     "kal": 2,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "frB",
+     "t": "kutu",
+     "x": 216,
+     "y": 84,
+     "w": 168,
+     "h": 122,
+     "rx": 8,
+     "renk": "warn",
+     "kal": 2,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "hA",
+     "t": "daire",
+     "cx": 170,
+     "cy": 106,
+     "r": 14,
+     "dolgu": "def2",
+     "renk": "def",
+     "kal": 2
+    },
+    {
+     "id": "bA",
+     "t": "kutu",
+     "x": 154,
+     "y": 124,
+     "w": 32,
+     "h": 70,
+     "rx": 10,
+     "dolgu": "def2",
+     "renk": "def",
+     "kal": 2
+    },
+    {
+     "id": "lA",
+     "t": "yazi",
+     "x": 170,
+     "y": 226,
+     "s": "A: 60 kg",
+     "fs": 15,
+     "renk": "def",
+     "kalin": true
+    },
+    {
+     "id": "aA",
+     "t": "yazi",
+     "x": 170,
+     "y": 60,
+     "s": "a = 1 m/s²",
+     "fs": 15,
+     "renk": "def",
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "hB",
+     "t": "daire",
+     "cx": 250,
+     "cy": 121,
+     "r": 11,
+     "dolgu": "warn2",
+     "renk": "warn",
+     "kal": 2
+    },
+    {
+     "id": "bB",
+     "t": "kutu",
+     "x": 238,
+     "y": 136,
+     "w": 24,
+     "h": 58,
+     "rx": 8,
+     "dolgu": "warn2",
+     "renk": "warn",
+     "kal": 2
+    },
+    {
+     "id": "lB",
+     "t": "yazi",
+     "x": 250,
+     "y": 226,
+     "s": "B: 30 kg",
+     "fs": 15,
+     "renk": "warn",
+     "kalin": true
+    },
+    {
+     "id": "aB",
+     "t": "yazi",
+     "x": 250,
+     "y": 60,
+     "s": "a = 2 m/s²",
+     "fs": 15,
+     "renk": "warn",
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "fA",
+     "t": "ok",
+     "x1": 150,
+     "y1": 165,
+     "x2": 150,
+     "y2": 165,
+     "renk": "def",
+     "kal": 4,
+     "o": 0
+    },
+    {
+     "id": "fAT",
+     "t": "yazi",
+     "x": 146,
+     "y": 150,
+     "s": "B → A: 60 N",
+     "fs": 14,
+     "renk": "def",
+     "kalin": true,
+     "hiza": "sag",
+     "o": 0
+    },
+    {
+     "id": "fB",
+     "t": "ok",
+     "x1": 266,
+     "y1": 165,
+     "x2": 266,
+     "y2": 165,
+     "renk": "warn",
+     "kal": 4,
+     "o": 0
+    },
+    {
+     "id": "fBT",
+     "t": "yazi",
+     "x": 270,
+     "y": 150,
+     "s": "A → B: 60 N",
+     "fs": 14,
+     "renk": "warn",
+     "kalin": true,
+     "hiza": "sol",
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Buz üstünde iki patenci avuç avuca itişiyor. A'nın kütlesi <b>60 kg</b>, B'ninki <b>30 kg</b> (sürtünme ihmal)."
+    },
+    {
+     "yazi": "A, B'yi 60 N ile iter; B de A'yı <b>aynı anda 60 N</b> ile iter. Eşit büyüklük, zıt yön: bir <b>etki-tepki çifti</b>.",
+     "ms": 900,
+     "d": {
+      "fA": {
+       "o": 1,
+       "x2": 84
+      },
+      "fAT": {
+       "o": 1
+      },
+      "fB": {
+       "o": 1,
+       "x2": 332
+      },
+      "fBT": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Yine de birbirini <b>götürmezler</b>: biri yalnız B'ye, öteki yalnız A'ya etki eder. Net kuvvet, <b>tek bir cisme</b> etki eden kuvvetlerle hesaplanır; bu ikisi aynı toplama girmez.",
+     "ms": 700,
+     "d": {
+      "frA": {
+       "o": 1
+      },
+      "frB": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "İkisi de harekete geçer. Kuvvetler eşit, ivmeler değil: a = F/m. A'nın ivmesi <b>1 m/s²</b>, B'ninki <b>2 m/s²</b>: hafif olan iki kat hızlanır.",
+     "ms": 1600,
+     "d": {
+      "hA": {
+       "dx": -60
+      },
+      "bA": {
+       "dx": -60
+      },
+      "lA": {
+       "dx": -60
+      },
+      "aA": {
+       "dx": -60,
+       "o": 1
+      },
+      "hB": {
+       "dx": 120
+      },
+      "bB": {
+       "dx": 120
+      },
+      "lB": {
+       "dx": 120
+      },
+      "aB": {
+       "dx": 120,
+       "o": 1
+      },
+      "fA": {
+       "o": 0
+      },
+      "fAT": {
+       "o": 0
+      },
+      "fB": {
+       "o": 0
+      },
+      "fBT": {
+       "o": 0
+      },
+      "frA": {
+       "o": 0
+      },
+      "frB": {
+       "o": 0
+      }
+     }
+    },
+    {
+     "yazi": "Elma ile Dünya da böyle: çekim kuvvetleri eşit, ama Dünya'nın kütlesi çok büyük olduğu için ivmesi <b>fark edilmez</b>."
+    }
+   ]
+  },
+  {
    "bolum": "3.6",
    "yer": "Öğrencinin kütlesi her satırda",
    "baslik": "Baskül Ay'da neden yanılır, terazi neden yanılmaz?",
@@ -942,9 +1214,9 @@
      "id": "ga",
      "t": "ok",
      "x1": 74,
-     "y1": 104,
+     "y1": 96,
      "x2": 74,
-     "y2": 148,
+     "y2": 150,
      "renk": "warn",
      "kal": 4
     },
@@ -1032,9 +1304,9 @@
     {
      "id": "k1",
      "t": "cizgi",
-     "x1": 222,
+     "x1": 214,
      "y1": 170,
-     "x2": 278,
+     "x2": 286,
      "y2": 170,
      "renk": "ink",
      "kal": 4
@@ -1042,9 +1314,9 @@
     {
      "id": "k2",
      "t": "cizgi",
-     "x1": 342,
+     "x1": 334,
      "y1": 170,
-     "x2": 398,
+     "x2": 406,
      "y2": 170,
      "renk": "ink",
      "kal": 4
@@ -1052,31 +1324,31 @@
     {
      "id": "y1",
      "t": "kutu",
-     "x": 228,
+     "x": 219,
      "y": 136,
-     "w": 44,
+     "w": 62,
      "h": 34,
      "rx": 4,
      "dolgu": "warn2",
      "renk": "warn",
      "kal": 2,
-     "bilgi": "Sol kefede ölçülen cisim, sağ kefede bilinen 50 kg'lık kütle takımı var."
+     "bilgi": "Sol kefede öğrenci, sağ kefede bilinen 50 kg'lık kütle takımı var."
     },
     {
      "id": "y1T",
      "t": "yazi",
      "x": 250,
      "y": 158,
-     "s": "yük",
+     "s": "öğrenci",
      "fs": 13,
      "renk": "ink"
     },
     {
      "id": "y2",
      "t": "kutu",
-     "x": 348,
+     "x": 339,
      "y": 136,
-     "w": 44,
+     "w": 62,
      "h": 34,
      "rx": 4,
      "dolgu": "def2",
@@ -1098,7 +1370,7 @@
      "x1": 250,
      "y1": 176,
      "x2": 250,
-     "y2": 214,
+     "y2": 230,
      "renk": "warn",
      "kal": 3
     },
@@ -1108,15 +1380,15 @@
      "x1": 370,
      "y1": 176,
      "x2": 370,
-     "y2": 214,
+     "y2": 230,
      "renk": "warn",
      "kal": 3
     },
     {
      "id": "tl1",
      "t": "yazi",
-     "x": 244,
-     "y": 202,
+     "x": 240,
+     "y": 206,
      "s": "500 N",
      "fs": 13,
      "renk": "warn",
@@ -1125,8 +1397,8 @@
     {
      "id": "tl2",
      "t": "yazi",
-     "x": 364,
-     "y": 202,
+     "x": 360,
+     "y": 206,
      "s": "500 N",
      "fs": 13,
      "renk": "warn",
@@ -1165,7 +1437,7 @@
        "s": "Ay: g = 1,6 N/kg"
       },
       "ga": {
-       "y2": 112
+       "y2": 118
       },
       "gl": {
        "s": "G = 80 N"
@@ -1185,10 +1457,10 @@
      "ms": 1300,
      "d": {
       "ta1": {
-       "y2": 184
+       "y2": 196
       },
       "ta2": {
-       "y2": 184
+       "y2": 196
       },
       "tl1": {
        "s": "80 N"
