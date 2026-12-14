@@ -1027,12 +1027,13 @@
     {
      "id": "kocT",
      "t": "yazi",
-     "x": 105.7,
-     "y": 134.2,
+     "x": 111.7,
+     "y": 130.2,
      "s": "Kocaeli",
      "renk": "ink",
      "fs": 13,
      "kalin": true,
+     "hiza": "sol",
      "o": 0
     },
     {
@@ -1157,13 +1158,13 @@
     {
      "id": "goc",
      "t": "yol",
-     "d": "M83.3 14 Q81.3 62 89.3 148",
+     "d": "M84.3 14 L87.3 102 Q117.3 202 215.6 212.8",
      "renk": "def",
      "dolgu": "yok",
      "kal": 2.5,
      "kesik": true,
      "o": 0,
-     "bilgi": "Leylekler ve yırtıcı kuşlar uzun deniz geçişinden kaçınır; Avrupa ile Afrika arasında karadan, İstanbul Boğazı üzerinden geçerler."
+     "bilgi": "Leylekler ve yırtıcı kuşlar Avrupa ile Afrika arasında göç ederken Türkiye'den geçer; İstanbul Boğazı en bilinen geçiş noktalarındandır."
     },
     {
      "id": "gocT",
@@ -1694,7 +1695,7 @@
      "t": "daire",
      "cx": 134.2,
      "cy": 84.1,
-     "r": 11,
+     "r": 10,
      "renk": "navy",
      "dolgu": "sky",
      "kal": 3,
@@ -1765,7 +1766,7 @@
       "reg": {
        "dx": 205.90000000000003,
        "renk": "bad",
-       "dolgu": "gold2"
+       "dolgu": "bad"
       },
       "regT": {
        "o": 0
@@ -2353,19 +2354,19 @@
       },
       "f0": {
        "renk": "ink2",
-       "dolgu": "ink2",
+       "dolgu": "line",
        "rot": 180,
        "dy": 92
       },
       "f1": {
        "renk": "ink2",
-       "dolgu": "ink2",
+       "dolgu": "line",
        "rot": 180,
        "dy": 32
       },
       "f2": {
        "renk": "ink2",
-       "dolgu": "ink2",
+       "dolgu": "line",
        "rot": 180,
        "dy": 38
       }
@@ -2523,8 +2524,8 @@
     {
      "id": "lM",
      "t": "yazi",
-     "x": 107.0,
-     "y": 193.0,
+     "x": 112.4,
+     "y": 199.2,
      "s": "Mnemiopsis",
      "renk": "bad",
      "fs": 15,
@@ -2545,12 +2546,13 @@
     {
      "id": "vBT",
      "t": "yazi",
-     "x": 289.2,
+     "x": 295.2,
      "y": 66,
      "s": "Beroe gelir",
      "renk": "ok",
      "fs": 14,
      "kalin": true,
+     "hiza": "sol",
      "o": 0
     },
     {
@@ -2605,6 +2607,9 @@
       },
       "lB": {
        "o": 1
+      },
+      "vBT": {
+       "o": 0
       }
      }
     },
@@ -2619,9 +2624,6 @@
       },
       "cB": {
        "renk": "warn"
-      },
-      "vBT": {
-       "o": 0
       }
      }
     }
