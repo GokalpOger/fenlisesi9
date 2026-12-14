@@ -128,5 +128,1217 @@
   "fen lisesi",
   "açık uçlu",
   "açık uçlu"
+ ],
+ "gorsel": [
+  {
+   "bolum": "3.1",
+   "yer": "Modern atom modelinde",
+   "baslik": "Sınırı olmayan bir atomun yarıçapı nasıl ölçülür?",
+   "vb": [
+    420,
+    256
+   ],
+   "nesne": [
+    {
+     "id": "naA",
+     "t": "kutu",
+     "x": 60,
+     "y": 43,
+     "w": 150,
+     "h": 150,
+     "rx": 75,
+     "renk": "navy",
+     "dolgu": "def2",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "naB",
+     "t": "kutu",
+     "x": 210,
+     "y": 43,
+     "w": 150,
+     "h": 150,
+     "rx": 75,
+     "renk": "navy",
+     "dolgu": "def2",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "ac0",
+     "t": "daire",
+     "cx": 210,
+     "cy": 118,
+     "r": 54,
+     "renk": "yok",
+     "dolgu": "def",
+     "kal": 0,
+     "o": 0.14,
+     "bilgi": "Elektron bulutu: elektronun bulunma olasılığı çekirdekten uzaklaştıkça azalır ama hiçbir yerde birden sıfıra inmez. Bu yüzden atomun keskin bir kenarı yoktur."
+    },
+    {
+     "id": "ac1",
+     "t": "daire",
+     "cx": 210,
+     "cy": 118,
+     "r": 37,
+     "renk": "yok",
+     "dolgu": "def",
+     "kal": 0,
+     "o": 0.22
+    },
+    {
+     "id": "ac2",
+     "t": "daire",
+     "cx": 210,
+     "cy": 118,
+     "r": 20,
+     "renk": "yok",
+     "dolgu": "def",
+     "kal": 0,
+     "o": 0.34
+    },
+    {
+     "id": "bc0",
+     "t": "daire",
+     "cx": 250,
+     "cy": 118,
+     "r": 54,
+     "renk": "yok",
+     "dolgu": "def",
+     "kal": 0,
+     "o": 0
+    },
+    {
+     "id": "bc1",
+     "t": "daire",
+     "cx": 250,
+     "cy": 118,
+     "r": 37,
+     "renk": "yok",
+     "dolgu": "def",
+     "kal": 0,
+     "o": 0
+    },
+    {
+     "id": "bc2",
+     "t": "daire",
+     "cx": 250,
+     "cy": 118,
+     "r": 20,
+     "renk": "yok",
+     "dolgu": "def",
+     "kal": 0,
+     "o": 0
+    },
+    {
+     "id": "an",
+     "t": "daire",
+     "cx": 210,
+     "cy": 118,
+     "r": 5,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1,
+     "bilgi": "Çekirdek: atomun merkezi. Yarıçap hep çekirdeğin merkezinden ölçülür."
+    },
+    {
+     "id": "bn",
+     "t": "daire",
+     "cx": 250,
+     "cy": 118,
+     "r": 5,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "rul",
+     "t": "cizgi",
+     "x1": 216,
+     "y1": 118,
+     "x2": 316,
+     "y2": 118,
+     "renk": "bad",
+     "kal": 2,
+     "kesik": true
+    },
+    {
+     "id": "rq",
+     "t": "yazi",
+     "x": 336,
+     "y": 124,
+     "s": "?",
+     "renk": "bad",
+     "fs": 22,
+     "kalin": true
+    },
+    {
+     "id": "rqt",
+     "t": "yazi",
+     "x": 210,
+     "y": 212,
+     "s": "keskin bir kenar yok",
+     "renk": "ink2",
+     "fs": 15
+    },
+    {
+     "id": "dA",
+     "t": "ok",
+     "x1": 210,
+     "y1": 104,
+     "x2": 175,
+     "y2": 104,
+     "renk": "ink",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "dB",
+     "t": "ok",
+     "x1": 210,
+     "y1": 104,
+     "x2": 245,
+     "y2": 104,
+     "renk": "ink",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "dT",
+     "t": "yazi",
+     "x": 210,
+     "y": 40,
+     "s": "d = 198 pm",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "rr",
+     "t": "cizgi",
+     "x1": 170,
+     "y1": 132,
+     "x2": 210,
+     "y2": 132,
+     "renk": "gold",
+     "kal": 4,
+     "o": 0
+    },
+    {
+     "id": "rT",
+     "t": "yazi",
+     "x": 212,
+     "y": 214,
+     "s": "r = 198 / 2 ≈ 99 pm",
+     "renk": "navy",
+     "fs": 17,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "rS",
+     "t": "yazi",
+     "x": 212,
+     "y": 240,
+     "s": "kovalent yarıçap",
+     "renk": "ink2",
+     "fs": 14,
+     "o": 0
+    },
+    {
+     "id": "tt",
+     "t": "yazi",
+     "x": 16,
+     "y": 30,
+     "s": "tek atom",
+     "renk": "ink2",
+     "fs": 16,
+     "hiza": "sol",
+     "kalin": true
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Elektron bulutu dışa doğru giderek seyrelir; <b>keskin bir kenarı yoktur</b>. Tek bir atomun yarıçapını cetvelle ölçemezsin."
+    },
+    {
+     "yazi": "Çözüm: <b>elektron ortaklaşarak bağlanmış iki özdeş atom</b>. Çekirdekler arası uzaklık ölçülebilir: Cl₂ molekülünde yaklaşık <b>198 pm</b>.",
+     "ms": 1200,
+     "d": {
+      "ac0": {
+       "cx": 170
+      },
+      "ac1": {
+       "cx": 170
+      },
+      "ac2": {
+       "cx": 170
+      },
+      "bc0": {
+       "o": 0.14
+      },
+      "bc1": {
+       "o": 0.22
+      },
+      "bc2": {
+       "o": 0.34
+      },
+      "an": {
+       "cx": 170
+      },
+      "bn": {
+       "o": 1
+      },
+      "rul": {
+       "o": 0
+      },
+      "rq": {
+       "o": 0
+      },
+      "rqt": {
+       "o": 0
+      },
+      "dA": {
+       "o": 1,
+       "x2": 174
+      },
+      "dB": {
+       "o": 1,
+       "x2": 246
+      },
+      "dT": {
+       "o": 1
+      },
+      "tt": {
+       "s": "Cl₂ molekülü"
+      }
+     }
+    },
+    {
+     "yazi": "Bu uzaklığın yarısı bir atoma düşer: <b>kovalent yarıçap</b> ≈ 198 / 2 = <b>99 pm</b> (1 pm = 10⁻¹² m).",
+     "ms": 900,
+     "d": {
+      "rr": {
+       "o": 1
+      },
+      "rT": {
+       "o": 1
+      },
+      "rS": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Metal kristalinde komşu atomlar birbirine değer. Çekirdekler arası uzaklığın yarısı <b>metalik yarıçaptır</b>: sodyumda ≈ <b>186 pm</b>. Aynı ölçekte çizilen Na, Cl'den neredeyse iki kat büyük.",
+     "ms": 1300,
+     "d": {
+      "ac0": {
+       "o": 0
+      },
+      "ac1": {
+       "o": 0
+      },
+      "ac2": {
+       "o": 0
+      },
+      "bc0": {
+       "o": 0
+      },
+      "bc1": {
+       "o": 0
+      },
+      "bc2": {
+       "o": 0
+      },
+      "naA": {
+       "o": 1
+      },
+      "naB": {
+       "o": 1
+      },
+      "an": {
+       "cx": 135
+      },
+      "bn": {
+       "cx": 285
+      },
+      "dA": {
+       "x1": 210,
+       "x2": 139
+      },
+      "dB": {
+       "x1": 210,
+       "x2": 281
+      },
+      "dT": {
+       "s": "d ≈ 372 pm",
+       "y": 28
+      },
+      "rr": {
+       "x1": 135,
+       "x2": 210
+      },
+      "rT": {
+       "s": "r = 372 / 2 ≈ 186 pm"
+      },
+      "rS": {
+       "s": "metalik yarıçap"
+      },
+      "tt": {
+       "s": "Na metali"
+      }
+     }
+    }
+   ],
+   "katla": [
+    "Kovalent yarıçap:"
+   ]
+  },
+  {
+   "bolum": "3.6",
+   "yer": "Değerler kJ/mol",
+   "baslik": "Elektronları tek tek koparınca enerji nerede sıçrar?",
+   "vb": [
+    430,
+    286
+   ],
+   "nesne": [
+    {
+     "id": "s1",
+     "t": "daire",
+     "cx": 105,
+     "cy": 150,
+     "r": 22,
+     "renk": "line",
+     "kal": 2,
+     "kesik": true
+    },
+    {
+     "id": "s2",
+     "t": "daire",
+     "cx": 105,
+     "cy": 150,
+     "r": 50,
+     "renk": "line",
+     "kal": 2,
+     "kesik": true
+    },
+    {
+     "id": "s3",
+     "t": "daire",
+     "cx": 105,
+     "cy": 150,
+     "r": 78,
+     "renk": "line",
+     "kal": 2,
+     "kesik": true
+    },
+    {
+     "id": "nuc",
+     "t": "daire",
+     "cx": 105,
+     "cy": 150,
+     "r": 15,
+     "renk": "bad",
+     "dolgu": "bad",
+     "kal": 1,
+     "bilgi": "Çekirdek: 12 proton. Elektron koparıldıkça proton sayısı değişmez; aynı yük daha az elektronu çeker."
+    },
+    {
+     "id": "nucT",
+     "t": "yazi",
+     "x": 105,
+     "y": 155,
+     "s": "12+",
+     "renk": "paper",
+     "fs": 13,
+     "kalin": true
+    },
+    {
+     "id": "k1a",
+     "t": "daire",
+     "cx": 105,
+     "cy": 128,
+     "r": 4.5,
+     "renk": "ink2",
+     "dolgu": "ink2",
+     "kal": 1
+    },
+    {
+     "id": "k1b",
+     "t": "daire",
+     "cx": 105,
+     "cy": 172,
+     "r": 4.5,
+     "renk": "ink2",
+     "dolgu": "ink2",
+     "kal": 1
+    },
+    {
+     "id": "k20",
+     "t": "daire",
+     "cx": 155.0,
+     "cy": 150.0,
+     "r": 4.5,
+     "renk": "ink2",
+     "dolgu": "ink2",
+     "kal": 1
+    },
+    {
+     "id": "k21",
+     "t": "daire",
+     "cx": 140.4,
+     "cy": 114.6,
+     "r": 4.5,
+     "renk": "ink2",
+     "dolgu": "ink2",
+     "kal": 1
+    },
+    {
+     "id": "k22",
+     "t": "daire",
+     "cx": 105.0,
+     "cy": 100.0,
+     "r": 4.5,
+     "renk": "ink2",
+     "dolgu": "ink2",
+     "kal": 1
+    },
+    {
+     "id": "k23",
+     "t": "daire",
+     "cx": 69.6,
+     "cy": 114.6,
+     "r": 4.5,
+     "renk": "ink2",
+     "dolgu": "ink2",
+     "kal": 1
+    },
+    {
+     "id": "k24",
+     "t": "daire",
+     "cx": 55.0,
+     "cy": 150.0,
+     "r": 4.5,
+     "renk": "ink2",
+     "dolgu": "ink2",
+     "kal": 1
+    },
+    {
+     "id": "k25",
+     "t": "daire",
+     "cx": 69.6,
+     "cy": 185.4,
+     "r": 4.5,
+     "renk": "ink2",
+     "dolgu": "ink2",
+     "kal": 1
+    },
+    {
+     "id": "k26",
+     "t": "daire",
+     "cx": 105.0,
+     "cy": 200.0,
+     "r": 4.5,
+     "renk": "ink2",
+     "dolgu": "ink2",
+     "kal": 1
+    },
+    {
+     "id": "k27",
+     "t": "daire",
+     "cx": 140.4,
+     "cy": 185.4,
+     "r": 4.5,
+     "renk": "ink2",
+     "dolgu": "ink2",
+     "kal": 1
+    },
+    {
+     "id": "v1",
+     "t": "daire",
+     "cx": 183,
+     "cy": 150,
+     "r": 6,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1,
+     "bilgi": "Değerlik elektronu: en dış katmanda (n = 3). Mg'de iki tane vardır."
+    },
+    {
+     "id": "v2",
+     "t": "daire",
+     "cx": 27,
+     "cy": 150,
+     "r": 6,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1
+    },
+    {
+     "id": "ion",
+     "t": "yazi",
+     "x": 105,
+     "y": 272,
+     "s": "Mg: 2-8-2",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "axis",
+     "t": "cizgi",
+     "x1": 226,
+     "y1": 232,
+     "x2": 416,
+     "y2": 232,
+     "renk": "line",
+     "kal": 2
+    },
+    {
+     "id": "unit",
+     "t": "yazi",
+     "x": 416,
+     "y": 20,
+     "s": "kJ/mol",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sag"
+    },
+    {
+     "id": "b0",
+     "t": "kutu",
+     "x": 238,
+     "y": 232,
+     "w": 30,
+     "h": 0,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1
+    },
+    {
+     "id": "bv0",
+     "t": "yazi",
+     "x": 253,
+     "y": 226,
+     "s": "738",
+     "renk": "ink",
+     "fs": 13,
+     "o": 0
+    },
+    {
+     "id": "bl0",
+     "t": "yazi",
+     "x": 253,
+     "y": 252,
+     "s": "İE₁",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "b1",
+     "t": "kutu",
+     "x": 282,
+     "y": 232,
+     "w": 30,
+     "h": 0,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1
+    },
+    {
+     "id": "bv1",
+     "t": "yazi",
+     "x": 297,
+     "y": 226,
+     "s": "1451",
+     "renk": "ink",
+     "fs": 13,
+     "o": 0
+    },
+    {
+     "id": "bl1",
+     "t": "yazi",
+     "x": 297,
+     "y": 252,
+     "s": "İE₂",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "b2",
+     "t": "kutu",
+     "x": 326,
+     "y": 232,
+     "w": 30,
+     "h": 0,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1
+    },
+    {
+     "id": "bv2",
+     "t": "yazi",
+     "x": 341,
+     "y": 226,
+     "s": "7733",
+     "renk": "ink",
+     "fs": 13,
+     "o": 0
+    },
+    {
+     "id": "bl2",
+     "t": "yazi",
+     "x": 341,
+     "y": 252,
+     "s": "İE₃",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "b3",
+     "t": "kutu",
+     "x": 370,
+     "y": 232,
+     "w": 30,
+     "h": 0,
+     "renk": "navy",
+     "dolgu": "navy",
+     "kal": 1
+    },
+    {
+     "id": "bv3",
+     "t": "yazi",
+     "x": 385,
+     "y": 226,
+     "s": "10543",
+     "renk": "ink",
+     "fs": 13,
+     "o": 0
+    },
+    {
+     "id": "bl3",
+     "t": "yazi",
+     "x": 385,
+     "y": 252,
+     "s": "İE₄",
+     "renk": "ink2",
+     "fs": 13
+    },
+    {
+     "id": "jump",
+     "t": "yazi",
+     "x": 300,
+     "y": 64,
+     "s": "büyük sıçrama ×5,3",
+     "renk": "bad",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "br",
+     "t": "kutu",
+     "x": 230,
+     "y": 178,
+     "w": 90,
+     "h": 58,
+     "rx": 6,
+     "renk": "gold",
+     "kal": 2,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "brT",
+     "t": "yazi",
+     "x": 275,
+     "y": 166,
+     "s": "değerlik: 2",
+     "renk": "gold",
+     "fs": 14,
+     "kalin": true,
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Mg (2-8-2): değerlik katmanında (n = 3) <b>2 elektron</b> var. Elektronları dıştan içe tek tek koparalım; gereken enerjiyi çubuklar gösterecek."
+    },
+    {
+     "yazi": "<b>İE₁ = 738 kJ/mol:</b> dış katmandaki ilk elektron kopar, geriye Mg⁺ kalır.",
+     "ms": 1100,
+     "d": {
+      "v1": {
+       "dy": -120,
+       "o": 0
+      },
+      "b0": {
+       "y": 219.7,
+       "h": 12.3
+      },
+      "bv0": {
+       "o": 1,
+       "y": 213.7
+      },
+      "ion": {
+       "s": "Mg⁺: 2-8-1"
+      }
+     }
+    },
+    {
+     "yazi": "<b>İE₂ = 1451:</b> yaklaşık iki katı; aynı 12 proton artık daha az elektronu çeker. Elektron hâlâ <b>dış katmandan</b> gelir. Mg²⁺ soy gaz dizilimine ([Ne]) ulaştı.",
+     "ms": 1100,
+     "d": {
+      "v2": {
+       "dy": -120,
+       "o": 0
+      },
+      "s3": {
+       "o": 0.25
+      },
+      "b1": {
+       "y": 207.8,
+       "h": 24.2
+      },
+      "bv1": {
+       "o": 1,
+       "y": 201.8
+      },
+      "ion": {
+       "s": "Mg²⁺: 2-8 [Ne]"
+      }
+     }
+    },
+    {
+     "yazi": "<b>İE₃ = 7733: büyük sıçrama</b> (×5,3). Değerlik elektronları bitti; sıradaki elektron çekirdeğe çok daha yakın, az perdelenmiş <b>iç katmandan</b> (n = 2) koparılıyor.",
+     "ms": 1400,
+     "d": {
+      "k21": {
+       "dy": -110,
+       "o": 0
+      },
+      "s2": {
+       "renk": "bad",
+       "kal": 3
+      },
+      "b2": {
+       "y": 102.9,
+       "h": 129.1,
+       "renk": "bad",
+       "dolgu": "bad"
+      },
+      "bv2": {
+       "o": 1,
+       "y": 96.9
+      },
+      "jump": {
+       "o": 1
+      },
+      "ion": {
+       "s": "Mg³⁺: 2-7"
+      }
+     }
+    },
+    {
+     "yazi": "Sıçramadan önce <b>2 değer</b> var: 2 değerlik elektronu, <b>2A grubu</b>. [Ne] dizilimine ulaşan Mg²⁺ ve Na⁺ bu yüzden yeni elektron vermez.",
+     "ms": 1100,
+     "d": {
+      "k23": {
+       "dy": -110,
+       "o": 0
+      },
+      "b3": {
+       "y": 56.0,
+       "h": 176.0,
+       "renk": "bad",
+       "dolgu": "bad"
+      },
+      "bv3": {
+       "o": 1,
+       "y": 50.0
+      },
+      "br": {
+       "o": 1
+      },
+      "brT": {
+       "o": 1
+      },
+      "jump": {
+       "o": 0
+      },
+      "ion": {
+       "s": "Mg⁴⁺: 2-6"
+      }
+     }
+    }
+   ],
+   "katla": [
+    "Artış her basamakta vardır"
+   ]
+  },
+  {
+   "bolum": "3.6",
+   "yer": "Ardışık değerler arasındaki oranları",
+   "baslik": "Ardışık İE verisinden grup nasıl bulunur?",
+   "vb": [
+    420,
+    240
+   ],
+   "nesne": [
+    {
+     "id": "h0",
+     "t": "yazi",
+     "x": 52,
+     "y": 40,
+     "s": "İE₁",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "c0",
+     "t": "kutu",
+     "x": 12,
+     "y": 50,
+     "w": 80,
+     "h": 44,
+     "rx": 8,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "cv0",
+     "t": "yazi",
+     "x": 52,
+     "y": 79,
+     "s": "578",
+     "renk": "ink",
+     "fs": 17,
+     "kalin": true
+    },
+    {
+     "id": "h1",
+     "t": "yazi",
+     "x": 154,
+     "y": 40,
+     "s": "İE₂",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "c1",
+     "t": "kutu",
+     "x": 114,
+     "y": 50,
+     "w": 80,
+     "h": 44,
+     "rx": 8,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "cv1",
+     "t": "yazi",
+     "x": 154,
+     "y": 79,
+     "s": "1817",
+     "renk": "ink",
+     "fs": 17,
+     "kalin": true
+    },
+    {
+     "id": "h2",
+     "t": "yazi",
+     "x": 256,
+     "y": 40,
+     "s": "İE₃",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "c2",
+     "t": "kutu",
+     "x": 216,
+     "y": 50,
+     "w": 80,
+     "h": 44,
+     "rx": 8,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "cv2",
+     "t": "yazi",
+     "x": 256,
+     "y": 79,
+     "s": "2745",
+     "renk": "ink",
+     "fs": 17,
+     "kalin": true
+    },
+    {
+     "id": "h3",
+     "t": "yazi",
+     "x": 358,
+     "y": 40,
+     "s": "İE₄",
+     "renk": "ink2",
+     "fs": 14
+    },
+    {
+     "id": "c3",
+     "t": "kutu",
+     "x": 318,
+     "y": 50,
+     "w": 80,
+     "h": 44,
+     "rx": 8,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "cv3",
+     "t": "yazi",
+     "x": 358,
+     "y": 79,
+     "s": "11577",
+     "renk": "ink",
+     "fs": 17,
+     "kalin": true
+    },
+    {
+     "id": "a0",
+     "t": "ok",
+     "x1": 62,
+     "y1": 112,
+     "x2": 144,
+     "y2": 112,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "ra0",
+     "t": "yazi",
+     "x": 103.0,
+     "y": 138,
+     "s": "×3,1",
+     "renk": "ink",
+     "fs": 15,
+     "o": 0
+    },
+    {
+     "id": "df0",
+     "t": "yazi",
+     "x": 103.0,
+     "y": 162,
+     "s": "+1239",
+     "renk": "ink",
+     "fs": 15,
+     "o": 0
+    },
+    {
+     "id": "a1",
+     "t": "ok",
+     "x1": 164,
+     "y1": 112,
+     "x2": 246,
+     "y2": 112,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "ra1",
+     "t": "yazi",
+     "x": 205.0,
+     "y": 138,
+     "s": "×1,5",
+     "renk": "ink",
+     "fs": 15,
+     "o": 0
+    },
+    {
+     "id": "df1",
+     "t": "yazi",
+     "x": 205.0,
+     "y": 162,
+     "s": "+928",
+     "renk": "ink",
+     "fs": 15,
+     "o": 0
+    },
+    {
+     "id": "a2",
+     "t": "ok",
+     "x1": 266,
+     "y1": 112,
+     "x2": 348,
+     "y2": 112,
+     "renk": "ink2",
+     "kal": 1.5
+    },
+    {
+     "id": "ra2",
+     "t": "yazi",
+     "x": 307.0,
+     "y": 138,
+     "s": "×4,2",
+     "renk": "ink",
+     "fs": 15,
+     "o": 0
+    },
+    {
+     "id": "df2",
+     "t": "yazi",
+     "x": 307.0,
+     "y": 162,
+     "s": "+8832",
+     "renk": "ink",
+     "fs": 15,
+     "o": 0
+    },
+    {
+     "id": "lr",
+     "t": "yazi",
+     "x": 4,
+     "y": 138,
+     "s": "oran",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "ld",
+     "t": "yazi",
+     "x": 4,
+     "y": 162,
+     "s": "fark",
+     "renk": "ink2",
+     "fs": 13,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "br",
+     "t": "kutu",
+     "x": 6,
+     "y": 22,
+     "w": 302,
+     "h": 80,
+     "rx": 10,
+     "renk": "gold",
+     "kal": 2.5,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "g1",
+     "t": "yazi",
+     "x": 210,
+     "y": 200,
+     "s": "3 değer → 3 değerlik e⁻ → 3A",
+     "renk": "navy",
+     "fs": 16,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "g2",
+     "t": "yazi",
+     "x": 210,
+     "y": 228,
+     "s": "İE₁: 578 < 801 (B) → B'den aşağıda",
+     "renk": "ink",
+     "fs": 14,
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Bir A grubu elementi X'in ilk dört iyonlaşma enerjisi (kJ/mol) verilmiş. Grubunu adım adım bulalım."
+    },
+    {
+     "yazi": "<b>1. Oranları hesapla:</b> ×3,1, ×1,5, ×4,2. İlk ve son oran birbirine yakın; tek başına karar vermek zor. <b>Farklara da bak.</b>",
+     "ms": 1000,
+     "d": {
+      "ra0": {
+       "o": 1
+      },
+      "ra1": {
+       "o": 1
+      },
+      "ra2": {
+       "o": 1
+      },
+      "lr": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "<b>2. Farklar:</b> +1239, +928, <b>+8832</b>. Son artış ötekilerin yedi katından fazla: <b>büyük sıçrama İE₃ → İE₄ arasında</b>. Dördüncü elektron iç katmandan koparılıyor.",
+     "ms": 1200,
+     "d": {
+      "df0": {
+       "o": 1
+      },
+      "df1": {
+       "o": 1
+      },
+      "df2": {
+       "o": 1,
+       "renk": "bad",
+       "kalin": true,
+       "fs": 17
+      },
+      "ld": {
+       "o": 1
+      },
+      "a2": {
+       "renk": "bad",
+       "kal": 4
+      },
+      "c3": {
+       "renk": "bad",
+       "dolgu": "warn2"
+      }
+     }
+    },
+    {
+     "yazi": "<b>3. Sıçramadan önce 3 değer</b> var: 3 değerlik elektronu, <b>3A grubu</b>. Dikkat: verilen değer sayısı (4) grup değildir.",
+     "ms": 1000,
+     "d": {
+      "br": {
+       "o": 1
+      },
+      "g1": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "<b>4. Periyot ipucu:</b> İE₁ (578), aynı gruptaki B'nin İE₁'inden (801) küçük; X, B'den <b>daha aşağıdadır</b>. Bu değerler tablodaki Al'ye aittir.",
+     "ms": 900,
+     "d": {
+      "g2": {
+       "o": 1
+      },
+      "c0": {
+       "renk": "gold",
+       "dolgu": "gold2"
+      }
+     }
+    }
+   ]
+  }
  ]
 }
