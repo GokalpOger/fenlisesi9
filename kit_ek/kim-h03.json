@@ -1,0 +1,137 @@
+{
+ "paket": "kim-h03",
+ "kontrol": [
+  {
+   "bolum": "3.1",
+   "s": "Hidrojen atomunda elektron n = 2 düzeyinde. n = 2'den n = 3'e çıkmak 1,89 eV, n = 4'e çıkmak 2,55 eV ister. Atoma 2,0 eV enerjili bir foton gelirse ne olur?",
+   "o": [
+    "Foton soğurulmaz; elektron n = 2'de kalır",
+    "Elektron n = 3 ile n = 4 arasındaki bir yere çıkar",
+    "Elektron n = 3'e çıkar, fazla enerji ışık olarak yayılır",
+    "Elektron 2,0 eV enerjili ışık yayarak n = 1'e iner"
+   ],
+   "a": 0,
+   "ipucu": "Bohr modelinde elektron hangi enerjileri alabilir? Fotonun enerjisi iki düzey arasındaki farklardan birine tam eşit mi?",
+   "e": "Bohr modelinde elektron yalnız belirli düzeylerde bulunur ve yalnız iki düzey arasındaki farka tam eşit enerjili fotonu soğurur; 2,0 eV hiçbir farka eşit olmadığı için soğurulmaz. \"Arada bir yere çıkar\" demek, enerjinin sürekli olduğunu varsaymaktır."
+  },
+  {
+   "bolum": "3.2",
+   "s": "Modern atom modelinde hidrojenin tek elektronu için çizilen bulutta noktaların en yoğun olduğu bölge neyi gösterir?",
+   "o": [
+    "Elektronun bulunma olasılığının en yüksek olduğu bölgeyi",
+    "Çok sayıda elektronun aynı anda bir arada toplandığı bölgeyi",
+    "Elektronun kesin olarak dolandığı yörüngeyi",
+    "Atomdaki pozitif yükün yayıldığı bölgeyi"
+   ],
+   "a": 0,
+   "ipucu": "Hidrojende kaç elektron var? Bulut, tek bir elektronun pek çok ölçümde nerelerde bulunduğunu gösteriyorsa yoğunluk neyi anlatır?",
+   "e": "Bulut tek elektronun pek çok ölçümdeki konumlarıdır; noktaların yoğun olduğu yer, elektronun bulunma olasılığının büyük olduğu yerdir. Hidrojende tek elektron olduğu için \"çok sayıda elektron\" yorumu yanlıştır."
+  },
+  {
+   "bolum": "3.3",
+   "s": "Proton ve elektron, nötrondan çok önce keşfedildi. Nötronun geç bulunmasının temel nedeni nedir?",
+   "o": [
+    "Yüksüz olduğu için elektrik ve manyetik alanlarda sapmaz",
+    "Kütlesi elektronunkinden bile çok küçük olduğu için",
+    "Yalnız uranyum gibi çok ağır atomların çekirdeğinde bulunduğu için",
+    "Atomun çekirdeğinde değil dışında bulunduğu için"
+   ],
+   "a": 0,
+   "ipucu": "Proton ve elektron hangi özellikleri sayesinde deneylerde fark edildi? Nötronda bu özellik var mı?",
+   "e": "Yüklü parçacıklar alanlarda saparak kendini belli eder; nötron yüksüz olduğu için bu yöntemlerle görülmez. Nötronun kütlesi protonunkine yakındır, yani \"çok küçük kütle\" gerekçesi veriyle çelişir."
+  },
+  {
+   "bolum": "3.4",
+   "s": "Bir atomun hangi element olduğunu tek başına belirleyen bilgi hangisidir?",
+   "o": [
+    "Proton sayısı",
+    "Kütle numarası",
+    "Nötron sayısı",
+    "Elektron sayısı"
+   ],
+   "a": 0,
+   "ipucu": "Aynı elementin izotoplarında ve iyonlarında hangi sayı hiç değişmez?",
+   "e": "Elementin kimliğini atom numarası, yani proton sayısı belirler. Kütle numarası izotoplarda, elektron sayısı iyonlarda değişir; bu yüzden ikisi de elementi tek başına belirlemez."
+  },
+  {
+   "bolum": "3.5",
+   "s": "<sup>37</sup><sub>17</sub>Cl ile <sup>40</sup><sub>20</sub>Ca atomlarının ortak özelliği hangisidir?",
+   "o": [
+    "İzotondurlar",
+    "İzotopturlar",
+    "İzobardırlar",
+    "İzoelektroniktirler"
+   ],
+   "a": 0,
+   "ipucu": "Her iki atom için proton, nötron ve elektron sayılarını ayrı ayrı hesapla; hangisi eşit çıkıyor?",
+   "e": "Nötron sayıları 37 − 17 = 20 ve 40 − 20 = 20'dir; nötron sayısı aynı olan atomlar izotondur. Proton sayıları (17 ve 20) farklı olduğu için izotop değildirler; kütle numaraları da farklıdır."
+  },
+  {
+   "bolum": "3.6",
+   "s": "<sup>19</sup><sub>9</sub>F atomu F<sup>−</sup> iyonuna dönüştüğünde ne değişir?",
+   "o": [
+    "Yalnız elektron sayısı 9'dan 10'a çıkar",
+    "Proton sayısı 9'dan 8'e iner",
+    "Nötron sayısı 10'dan 11'e çıkar",
+    "Elektron eklendiği için kütle numarası 19'dan 20'ye çıkar"
+   ],
+   "a": 0,
+   "ipucu": "İyon oluşurken çekirdekte bir şey değişir mi? Eksi yük neyin fazlası demektir?",
+   "e": "İyon oluşumunda yalnız elektron sayısı değişir: F bir elektron alır, 10 elektronlu F<sup>−</sup> olur. Proton ya da nötron sayısını değiştirmek çekirdeği değiştirmek olurdu; yük yalnız elektron sayısına bağlıdır."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "Bohr atomu: uyar ve ışı",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: Elektronu n = 1'den n = 4'e uyarıp sonra doğrudan n = 1'e indirirsen yayılan ışık hangi bölgede olur?",
+   "o": [
+    "Kırmızı görünür ışık",
+    "Mor ötesi (UV) ışık",
+    "Kızılötesi ışık"
+   ],
+   "a": 1,
+   "e": "n = 4'ten n = 1'e iniş çok büyük bir enerji farkıdır; yayılan fotonun dalga boyu yaklaşık 97 nm olur, yani mor ötesi bölgededir. Kırmızı ışık (656 nm) çok daha küçük bir farka, n = 3'ten n = 2'ye inişe karşılık gelir."
+  },
+  {
+   "sim": "İzotop kurucu",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: Karbon atomunda (6 proton, 6 nötron) nötron sayısını 8'e çıkarırsan atom ne olur?",
+   "o": [
+    "Oksijene dönüşür",
+    "Azota dönüşür",
+    "Karbon kalır, kütle numarası 14 olur"
+   ],
+   "a": 2,
+   "e": "Elementi proton sayısı belirler; nötron eklemek elementi değiştirmez, yalnız kütle numarasını artırır. 6 proton + 8 nötron = 14: karbon-14 izotopu oluşur."
+  }
+ ],
+ "gozlem": [
+  "n = 6 → 2 geçişi daha kısa dalga boylu ışık verir: 3,02 eV enerjili, yaklaşık 410 nm (mor). n = 3 → 2 geçişi 1,89 eV, yaklaşık 656 nm (kırmızı) verir. Neden: düzeyler arasındaki enerji farkı büyüdükçe foton daha enerjik, dalga boyu daha kısa olur.",
+  "Evet, ölçüm sayısı arttıkça %90 dairesinin yarıçapı dalgalanmayı bırakıp yaklaşık 2,6-2,7 a₀ çevresinde sabitleşir. Sınır kesin değildir; çünkü elektronun daha uzakta bulunma olasılığı azalsa da hiçbir zaman sıfır olmaz, daire yalnız ölçümlerin %90'ını kapsar.",
+  "Mg (12 elektron) iki elektron verince 10 elektronlu olur ve Ne ile izoelektroniktir. Al (13 elektron) için 3 elektron vermek gerekir; Al<sup>3+</sup> de 10 elektronla Ne ile izoelektronik olur."
+ ],
+ "hesap": [
+  {
+   "kart": 2,
+   "s": "Önce sen hesapla: Bir kemik örneğindeki karbon-14 oranı, canlı bir örnektekinin 1/4'ü kadar ölçülüyor. Karbon-14 miktarı her 5730 yılda yarıya iniyorsa örnek yaklaşık kaç yıllıktır?",
+   "cevap": 11460,
+   "tol": 50,
+   "birim": "yıl"
+  }
+ ],
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "fen lisesi",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ]
+}

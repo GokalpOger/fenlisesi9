@@ -1,0 +1,109 @@
+{
+ "paket": "biy-h01",
+ "kontrol": [
+  {
+   "bolum": "3.2",
+   "s": "Schleiden ve Schwann'ın \"tüm bitki ve hayvanlar hücrelerden oluşur\" genellemesini yapabilmesi için daha önce hangi gelişmenin gerçekleşmiş olması gerekirdi?",
+   "o": [
+    "Mikroskopla hücrelerin ve tek hücrelilerin gözlenmesi",
+    "DNA'nın çift sarmal yapısının çözülmesi",
+    "Doğal seçilimle evrim kuramının ortaya konması ve kabul görmesi",
+    "PCR ile DNA'nın çoğaltılabilmesi"
+   ],
+   "a": 0,
+   "ipucu": "Zaman çizelgesinde 1838-39 kartından önceki kartlara bak: bir genelleme hangi gözlemler birikince yapılabilir?",
+   "e": "Hücre teorisi, Hooke ve Leeuwenhoek'un mikroskop gözlemleri üzerine kuruldu. DNA modeli (1953) ve PCR (1983) çok sonradır; Darwin'in kuramı da 1859'da, hücre teorisinden sonra geldi."
+  },
+  {
+   "bolum": "3.3",
+   "s": "Bir öğrenci \"müzik dinleyen bitki daha hızlı büyür\" hipotezini sınıyor. Müzik çalan saksıyı pencere önüne, müziksiz saksıyı odanın içine koyuyor. Deneyin asıl sorunu nedir?",
+   "o": [
+    "Işık da değiştiği için boy farkı müziğe bağlanamaz",
+    "Bu hipotez sınanamaz, bu yüzden bilimin konusu değildir",
+    "Bağımlı değişken boy değil yaprak sayısı olmalıdır",
+    "Müziksiz saksı olduğu için deney tek değişkenli değildir"
+   ],
+   "a": 0,
+   "ipucu": "İki saksı arasında kaç koşulun farklı olduğunu say. Kontrollü deneyde kaç değişken değiştirilebilir?",
+   "e": "Saksılar arasında hem müzik hem ışık farklı; fark çıkarsa nedeni ayırt edilemez. Hipotez ölçülebilir olduğu için sınanabilir; müziksiz saksı ise sorun değil, gerekli kontrol grubudur."
+  },
+  {
+   "bolum": "3.4",
+   "s": "Bir araştırmacı, planladığı ilaç denemesini fareler yerine laboratuvarda üretilen insan hücre kültüründe yapabileceğini öğreniyor ve yöntemini değiştiriyor. Bu karar 3R'nin hangi basamağıdır?",
+   "o": [
+    "Replace (yerine koy)",
+    "Reduce (azalt)",
+    "Refine (iyileştir)",
+    "Bilgilendirilmiş onam"
+   ],
+   "a": 0,
+   "ipucu": "3R'nin üç basamağını ayır: hayvan sayısını mı düşürüyor, hayvanın koşullarını mı iyileştiriyor, yoksa hayvanı başka bir yöntemle mi değiştiriyor?",
+   "e": "Hayvan yerine hücre kültürü kullanmak, hayvanı başka bir yöntemle değiştirmektir (Replace). Reduce hayvan sayısını azaltmak, Refine ise kullanılan hayvanın acısını azaltmaktır; onam insan katılımcılar içindir."
+  },
+  {
+   "bolum": "3.5",
+   "s": "Doymuş tuz çözeltisine asılan bir kristal günlerce büyüyor. Bu kristalin canlı sayılmamasının en doğru gerekçesi hangisidir?",
+   "o": [
+    "Büyüse de hücre, metabolizma, üreme gibi özellikleri bir arada taşımaz",
+    "Büyüme yalnız canlılarda görülür; kristaldeki boyut artışı gerçek bir büyüme değildir",
+    "Yer değiştirmediği için hareket özelliği yoktur, bu yeterlidir",
+    "Dışarıdan madde aldığı için beslenme ölçütünü karşılamaz"
+   ],
+   "a": 0,
+   "ipucu": "Tabloya dönmeden önceki paragrafı oku: tek bir özelliğin cansızlarda da görülebildiği söyleniyor. Ayırt edici olan nedir?",
+   "e": "Ortak özelliklerin tek tek bazıları cansızlarda da görülür; canlılık ölçütü hepsinin hücre temelinde bir arada bulunmasıdır. Hareket tek başına ölçüt olamaz: bitkiler yer değiştirmez ama canlıdır."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "Kontrollü deney laboratuvarı: fide büyütme",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: ışığı 8 saatte, gübreyi \"yok\" konumunda bırak; yalnız suyu 100 ml'den 200 ml'ye çıkar ve 3 hafta ilerlet. Fide boyu kontrol saksısına göre ne olur?",
+   "o": [
+    "Kontrolden daha uzun olur, çünkü daha çok su almıştır",
+    "Kontrolden daha kısa olur",
+    "Kontrolle aynı olur, su boyu etkilemez"
+   ],
+   "a": 1,
+   "e": "Fide 7,8 cm'de kalır, kontrol 11,2 cm'dir. Aşırı sulamada kökler zarar görür; bir etkenin \"daha çok\" olması her zaman daha iyi sonuç vermez. Bunu tahminle değil, tek değişkenli deneyle öğreniriz."
+  },
+  {
+   "sim": "Kontrollü deney laboratuvarı: fide büyütme",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: bir deneme yap; sonra ışığı ve gübreyi birlikte değiştirip ikinci denemeyi yap. Simülasyon iki deneme arasındaki boy farkını nasıl yorumlar?",
+   "o": [
+    "Farkı ışığa bağlar, çünkü ışık en güçlü etkendir",
+    "Farkı gübreye bağlar, çünkü gübre sonradan eklenmiştir",
+    "Farkın nedeninin söylenemeyeceği uyarısını verir"
+   ],
+   "a": 2,
+   "e": "İki değişken aynı anda değiştiği için simülasyon \"farkın nedenini söyleyemezsin, tek değişken değiştir\" uyarısı verir. Boy farkı ışıktan, gübreden ya da ikisinden birlikte gelebilir."
+  }
+ ],
+ "gozlem": [
+  "Kuru tohum hücrelerden oluşur ve solunumu, metabolizması çok yavaş da olsa sürer; beslenme ve boşaltım ise askıdadır. Su ve uygun sıcaklık bulunca çimlenip büyür, bu yüzden \"uyku hâlindeki canlı\" sayılır.",
+  "Alevin büyümesi ve oksijen tüketmesi yalnız fiziksel ve kimyasal bir yanmadır; hücresi, metabolizması, homeostazisi yoktur ve kendine benzer birey üretip kalıtsal özellik aktarmaz. Simülasyonda 12 özellikten yalnız hareket işaretlidir; canlılık için ortak özelliklerin bütünü gerekir.",
+  "Kendini kopyalamak tek başına yetmez: robot süpürge bugün yalnız hareket ve uyarıya tepki özelliklerini taşır. Hücresel yapı, metabolizma, homeostazi ve büyüme olmadan canlı sayılmaz; ama \"canlı\" tanımının ölçütlerini tartışmak bilimin değişebilir doğasına iyi bir örnektir."
+ ],
+ "hesap": [
+  {
+   "kart": 2,
+   "s": "Bakteriler 20 dakikada bir ikiye bölünüyor ve her bölünmede sayı iki katına çıkıyor. Kirli suya düşen tek bir bakteri, 8 saat sonra yaklaşık kaç milyon bakteri olur?",
+   "cevap": 16.8,
+   "tol": 0.9,
+   "birim": "milyon"
+  }
+ ],
+ "duzey": [
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "temel",
+  "temel",
+  "fen lisesi",
+  "temel",
+  "açık uçlu",
+  "açık uçlu"
+ ]
+}

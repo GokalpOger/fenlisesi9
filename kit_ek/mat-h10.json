@@ -1,0 +1,146 @@
+{
+ "paket": "mat-h10",
+ "kontrol": [
+  {
+   "bolum": "3.2",
+   "s": "f(x) = x grafiği önce 3 kat dikey uzatılıp sonra 2 birim sola ötelenirse hangi fonksiyonun grafiği elde edilir?",
+   "o": [
+    "g(x) = 3(x + 2)",
+    "g(x) = 3(x − 2)",
+    "g(x) = 3x + 2",
+    "g(x) = 3x − 2"
+   ],
+   "a": 0,
+   "ipucu": "Yatay öteleme f'nin içine, yani x'in yerine yazılır: g(x) = a · f(x − r) + k. Sola öteleme için r pozitif mi negatif mi olur? 0 çıktısını veren girdiyi düşün.",
+   "e": "Uzatma a = 3, sola 2 birim öteleme r = −2 demektir: g(x) = 3 · f(x + 2) = 3(x + 2) = 3x + 6. g(−2) = 0: referansın orijini 2 birim sola gitmiştir. 3(x − 2) sağa ötelemedir; 3x + 2 ise yatay ötelemeyi dikey öteleme gibi eklemektir."
+  },
+  {
+   "bolum": "3.3",
+   "s": "g(x) = −2(x − 4) + 3 fonksiyonunun ax + b biçimi hangisidir?",
+   "o": [
+    "g(x) = −2x + 11",
+    "g(x) = −2x − 1",
+    "g(x) = −2x − 5",
+    "g(x) = −2x + 5"
+   ],
+   "a": 0,
+   "ipucu": "−2, parantezin iki terimiyle de çarpılır; (−2) · (−4)'ün işaretine dikkat et. Sonuca 3'ü ekle ve kontrol için g(4)'ün 3 çıktığına bak.",
+   "e": "−2(x − 4) = −2x + 8, buna 3 eklenince −2x + 11. Kontrol: g(4) = −8 + 11 = 3 ✓. −2x − 1, −2'yi yalnız x ile çarpmaktır; −2x − 5 ise (−2) · (−4)'ü −8 almaktır."
+  },
+  {
+   "bolum": "3.4",
+   "s": "g(x) = 0 · (x − 2) + 5 fonksiyonu için aşağıdakilerden hangisi doğrudur?",
+   "o": [
+    "Görüntü kümesi {5}'tir",
+    "Sıfırı x = 2'dir",
+    "Bire birdir",
+    "ℝ'de artan bir fonksiyondur"
+   ],
+   "a": 0,
+   "ipucu": "Parantezin içi ne olursa olsun 0 ile çarpılınca ne kalır? Fonksiyonun her x için aldığı değeri yaz, sonra seçenekleri bu tek değerle sına.",
+   "e": "0 · (x − 2) = 0 olduğundan her x için g(x) = 5: sabit fonksiyon, görüntü kümesi tek elemanlı {5}. Hiçbir x için 0 olmadığından sıfırı yoktur; g(1) = g(3) = 5 olduğu için bire bir değildir; ne artan ne azalandır."
+  },
+  {
+   "bolum": "3.5",
+   "s": "g(x) = −4x − 6 fonksiyonu hangi aralıkta pozitif değer alır?",
+   "o": [
+    "(−∞; −1,5)",
+    "(−1,5; +∞)",
+    "(−∞; 1,5)",
+    "(1,5; +∞)"
+   ],
+   "a": 0,
+   "ipucu": "Önce sıfırı bul: −4x − 6 = 0. Sonra a'nın işaretine bak: sıfırın sağında g, a ile aynı işaretlidir. Bir deneme noktasıyla (ör. x = −5) kontrol et.",
+   "e": "Sıfır x = −6/4 = −1,5. a = −4 &lt; 0 olduğu için sıfırın sağında negatif, solunda pozitif: tablo \"+, 0, −\". Kontrol: g(−5) = 20 − 6 = 14 &gt; 0. (−1,5; ∞) tablonun yönünü ters okumak, ±1,5 karışıklığı ise sıfırı 6/4 almaktır."
+  },
+  {
+   "bolum": "3.8",
+   "s": "h(x) = −x + 4 fonksiyonunun [−2, 3) aralığındaki görüntü kümesi hangisidir?",
+   "o": [
+    "(1, 6]",
+    "[1, 6)",
+    "[1, 6]",
+    "(1, 6)"
+   ],
+   "a": 0,
+   "ipucu": "Uçlardaki değerleri hesapla ve hangisinin gerçekten alındığına bak: aralığa ait olan uç hangisi? h azalan olduğu için hangi uç büyük değeri verir?",
+   "e": "h(−2) = 6 ve h(3) = 1. −2 aralıkta olduğu için 6 alınır (en büyük değer); 3 aralıkta olmadığı için 1 alınmaz, en küçük değer yoktur. Azalan fonksiyonda uçlar yer değiştirir: (1, 6]. [1, 6) aralığın ayraçlarını olduğu gibi kopyalamaktır."
+  },
+  {
+   "bolum": "3.9",
+   "s": "Buz örneğinde (güç P) sıcaklık T(t) = 4t − 20 (0 ≤ t ≤ 5), T(t) = 0 (5 &lt; t ≤ 45), T(t) = 2(t − 45) (45 &lt; t ≤ 75) ile veriliyor. Termometre hangi anda 10 °C gösterir?",
+   "o": [
+    "50. dakikada",
+    "7,5. dakikada",
+    "55. dakikada",
+    "5. dakikada"
+   ],
+   "a": 0,
+   "ipucu": "10 °C değeri hangi parçanın görüntüsünde var? Her parçanın değer aralığına bak; denklemi yalnız o parçada çöz ve bulduğun t'nin o parçanın aralığında olduğunu kontrol et.",
+   "e": "1. parçanın değerleri −20 ile 0 arasındadır; 10 °C yalnız 3. parçada alınır: 2(t − 45) = 10 → t = 50, ve 50 ∈ (45, 75] ✓. 4t − 20 = 10'dan çıkan 7,5 ise 1. parçanın tanım aralığının dışındadır; o formül orada geçerli değildir."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "Dönüşüm tezgâhı: a, r, k",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: r = 1, k = 1 iken a kaydırıcısını 2'den −2'ye getirirsen sarı nokta, yani (r, k), nereye gider?",
+   "o": [
+    "(−1, −1)'e gider",
+    "(1, −1)'e gider: x eksenine göre yansır",
+    "Yerinde kalır: (1, 1)",
+    "Orijine gider"
+   ],
+   "a": 2,
+   "e": "Sarı nokta referansın orijininin gittiği yerdir ve yalnız r ile k'ye bağlıdır: (1, 1). a değişince doğru bu noktanın çevresinde döner; eğimi 2'den −2'ye geçer ve g artandan azalana döner. Uzatma ve yansıma 0'ı 0'a götürdüğü için bu noktayı etkilemez."
+  },
+  {
+   "sim": "İşaret tablosu oluşturucu",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: a = −2, b = 6 iken tablo \"+, 0, −\" ve sıfır x = 3. b'yi 6'dan −6'ya getirirsen tablo nasıl olur?",
+   "o": [
+    "Sıfır −3'e kayar, düzen \"−, 0, +\" olur",
+    "Sıfır −3'e kayar, düzen \"+, 0, −\" kalır",
+    "Sıfır 3'te kalır, işaretler ters döner",
+    "Sıfır kaybolur, her yerde negatif olur"
+   ],
+   "a": 1,
+   "e": "Sıfır x = −b/a = −(−6)/(−2) = −3 olur. Tablonun düzenini yalnız a'nın işareti belirler: a = −2 &lt; 0 olduğu için sıfırın solunda pozitif, sağında negatif kalır. b yalnız sıfırın yerini kaydırır."
+  }
+ ],
+ "gozlem": [
+  "Evet, çakışır. g(x) = 1 · (x − 2) + 2 = x. 2 birim sağa öteleme y = x için 2 birim aşağı ötelemeyle aynıdır; ardından 2 birim yukarı öteleme bunu geri alır. Sarı nokta (2, 2) de y = x doğrusunun üstündedir.",
+  "g(x) = −x + 2 azalan olduğu için en büyük değer sol uçta, kapalı olan x = −2'de alınır: g(−2) = 4. Sağ uç x = 4 aralıkta değildir; değerler g(4) = −2'ye yaklaşır ama ona ulaşmaz, bu yüzden en küçük değer yoktur. Görüntü kümesi (−2, 4].",
+  "P/2'de 3. parça T(t) = 1 · (t − 90), yani T = t − 90 (90 &lt; t ≤ 150). t − 90 = 20 → t = 110 dk; kaydırıcı 110'da 20 °C gösterir. 20 °C yalnız bu parçada alındığı için an tektir."
+ ],
+ "hesap": [
+  {
+   "kart": 3,
+   "s": "Bisikletli 2. km'den saatte 16 km hızla yola çıkıyor; yol 30. km'de bitiyor. Konum x(t) = 16(t − 9) + 2 (t günün saati). Bisikletli yola çıktıktan kaç saat sonra yolun sonuna ulaşır?",
+   "cevap": 1.75,
+   "tol": 0.01,
+   "birim": "sa"
+  },
+  {
+   "kart": 4,
+   "s": "Fener %100 dolu iken açılıyor ve pil saatte 8 puan azalıyor: B(t) = −8t + 100. Pilin en az %20 kalması isteniyorsa fener en çok kaç saat kullanılabilir?",
+   "cevap": 10,
+   "tol": 0,
+   "birim": "sa"
+  }
+ ],
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "fen lisesi",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ]
+}

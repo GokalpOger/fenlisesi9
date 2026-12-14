@@ -1,0 +1,145 @@
+{
+ "paket": "kim-h10",
+ "kontrol": [
+  {
+   "bolum": "3.1",
+   "s": "₁₁Na'dan ₁₇Cl'ye doğru aynı periyotta ilerlerken değerlik elektronlarının çekirdekçe daha güçlü çekilmesinin nedeni hangisidir?",
+   "o": [
+    "Proton sayısı artarken katman sayısı aynı kalır",
+    "Katman sayısı artar ve elektronlar çekirdeğe yaklaşır",
+    "Eklenen elektronlar çekirdeği daha güçlü perdeler",
+    "Proton sayısı azalır ve elektronlar arası itme azalır"
+   ],
+   "a": 0,
+   "ipucu": "Periyotta sağa her adımda çekirdeğe ne eklenir? Katman sayısı değişir mi? Aynı katmandaki elektronlar birbirini ne kadar perdeler?",
+   "e": "Periyotta sağa her adımda bir proton eklenir ama katman sayısı değişmez; aynı katmandaki elektronlar birbirini az perdelediği için net çekim artar. Katman sayısı periyotta değil grupta aşağı artar; katman eklenmesi çekimi zayıflatır."
+  },
+  {
+   "bolum": "3.2",
+   "s": "Hafta 7'de sodyumun metalik yarıçapı ≈ 186 pm, bu haftaki tabloda kovalent yarıçapı ≈ 166 pm verildi. Bu iki değer için doğru yorum hangisidir?",
+   "o": [
+    "Farklı türden verilerdir; birbiriyle karşılaştırılmaz",
+    "Sodyum atomu bir haftada küçülmüştür; yarıçap zamanla değişir",
+    "İki değerden biri kesinlikle yanlış ölçülmüştür",
+    "Kovalent yarıçap her zaman metalik yarıçapın yarısıdır"
+   ],
+   "a": 0,
+   "ipucu": "Bu paketteki yarıçap tablosunun altındaki \"aynı tür veriyi kullan\" kutusunu oku.",
+   "e": "Metalik ve kovalent yarıçap farklı yöntemlerle bulunur; ikisi de geçerlidir ama farklı türden yarıçaplar birbiriyle karşılaştırılmaz, eğilimler ise iki veri türünde de aynıdır. \"Biri yanlış ölçülmüştür\" demek, farklı veri türlerini aynı ölçüm sanmaktır."
+  },
+  {
+   "bolum": "3.3",
+   "s": "İE₁ değerleri P ≈ 1012, S ≈ 1000 kJ/mol'dür. S daha sağda olduğu hâlde değerinin biraz küçük olmasının nedeni hangisidir?",
+   "o": [
+    "S'de bir 3p orbitalindeki eşleşmiş iki elektron birbirini iter",
+    "S atomu P atomundan büyük olduğu için elektron daha uzaktadır",
+    "S'nin proton sayısı P'ninkinden küçük olduğu için çekim zayıftır",
+    "S'den koparılan elektron 3p'den değil, 3s orbitalinden gelir"
+   ],
+   "a": 0,
+   "ipucu": "P (3p³) ve S (3p⁴) için 3p orbital kutularını çiz. Hangisinin dizilimi küresel simetrik?",
+   "e": "P'nin yarı dolu 3p³ dizilimi küresel simetrik ve görece kararlıdır; S'de (3p⁴) bir orbitalde eşleşmiş iki elektron birbirini iter ve biri daha kolay kopar. Yarıçapla açıklamak veriyle çelişir: S (105 pm) P'den (107 pm) küçüktür."
+  },
+  {
+   "bolum": "3.4",
+   "s": "Elektronegatiflik tablosunda Ar için değer verilmemiş, hücre boş bırakılmıştır. Bunun doğru yorumu hangisidir?",
+   "o": [
+    "Ar bileşik oluşturmadığı için değeri tanımsızdır; sıfır değildir",
+    "Ar'nin elektronegatifliği sıfırdır; bağdaki elektronları hiç çekmez",
+    "Ar periyodun sonunda olduğu için değeri ölçülemeyecek kadar büyüktür",
+    "Değer kJ/mol biriminde olduğu için tabloya yazılmamıştır"
+   ],
+   "a": 0,
+   "ipucu": "Elektronegatiflik tanımında \"bir bağdaki atom\" ifadesi var. Ar bağ yapar mı?",
+   "e": "Elektronegatiflik bir bağdaki atomun ortak elektronları çekme yeteneğidir; bileşik oluşturmayan Ar'ye bu yüzden değer verilmez ve bu \"sıfır\" anlamına gelmez. Ayrıca elektronegatiflik birimsizdir; kJ/mol birimi yanlıştır."
+  },
+  {
+   "bolum": "3.5",
+   "s": "Aynı gruptaki X ve Y elementlerinden X'in kovalent yarıçapı Y'ninkinden büyüktür. Buna göre aşağıdakilerden hangisi doğrudur?",
+   "o": [
+    "X'in İE₁'i de elektronegatifliği de Y'ninkinden küçüktür",
+    "X'in İE₁'i Y'ninkinden büyük, elektronegatifliği küçüktür",
+    "X'in İE₁'i de elektronegatifliği de Y'ninkinden büyüktür",
+    "Yarıçap farkı İE₁ ve elektronegatiflik hakkında bilgi vermez"
+   ],
+   "a": 0,
+   "ipucu": "Üç özelliğin \"aynı hikâyenin parçası\" olduğunu anlatan paragrafı hatırla: değerlik elektronları çekirdekten uzaksa nasıl çekilir?",
+   "e": "Büyük atomda değerlik elektronları çekirdekten uzak ve zayıf çekilir: elektron koparmak kolaydır (İE₁ küçük) ve bağdaki elektronları zayıf çeker (elektronegatiflik küçük). Bu ilişki aynı grupta istisnasızdır; büyük atomun İE₁'inin büyük olduğunu sanmak ilişkiyi ters kurmaktır."
+  },
+  {
+   "bolum": "3.6",
+   "s": "Veri: Çok elektronlu atomlarda orbitallerin bağıl enerji diyagramı (ölçeksiz): 1s < 2s < 2p < 3s < 3p < 4s < 3d. Önerme: \"3p orbitalindeki elektron çekirdeğe 3s'dekinden daha uzaktır.\" Bu önerme bu veriye göre hangisidir?",
+   "o": [
+    "Dayanaksız: diyagram uzaklık bilgisi vermez",
+    "Geçerli: 3p, 3s'den yüksek enerjili olduğu için uzaktır",
+    "Geçersiz: diyagramda 3s ile 3p eşit enerjilidir",
+    "Geçerli: diyagram orbitallerin uzaklık sırasını gösterir"
+   ],
+   "a": 0,
+   "ipucu": "Diyagram neyi sıralıyor: enerjiyi mi, uzaklığı mı? Veri bir konuda bilgi vermiyorsa önerme hangi sınıfa girer?",
+   "e": "Bağıl enerji diyagramı yalnız enerji sırasını verir; orbitalin çekirdeğe uzaklığı hakkında bilgi içermez, bu yüzden önerme bu veriden çıkmaz (dayanaksız). \"Yüksek enerjili, öyleyse uzaktır\" demek, diyagramdan okunmayan bir bilgiyi okumaktır."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "İE₁ grafiği ve küresel simetri",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: Kaydırıcıyı ₇N'den ₈O'ya getirirsen İE₁ nasıl değişir?",
+   "o": [
+    "Artar, çünkü proton sayısı artar",
+    "Azalır",
+    "Değişmez"
+   ],
+   "a": 1,
+   "e": "İE₁ 1402'den 1314 kJ/mol'e düşer. N'nin 2p³ dizilimi yarı dolu ve küresel simetriktir; O'da bir 2p orbitalindeki eşleşmiş iki elektron birbirini iter ve biri daha kolay kopar. Genel artış eğilimi bu komşu çiftte bozulur."
+  },
+  {
+   "sim": "İzoelektronik sıralayıcı",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: 10 elektronlu dizide (Na<sup>+</sup>, O<sup>2−</sup>, Al<sup>3+</sup>, F<sup>−</sup>, Mg<sup>2+</sup>) en büyük tanecik hangisi çıkar?",
+   "o": [
+    "O<sup>2−</sup>",
+    "Al<sup>3+</sup>",
+    "Na<sup>+</sup>"
+   ],
+   "a": 0,
+   "e": "Beşinde de 10 elektron vardır; aynı bulutu en zayıf çeken, proton sayısı en küçük olan O<sup>2−</sup>'dir (8 proton, ≈ 140 pm). Al<sup>3+</sup> 13 protonla en küçüktür (≈ 54 pm). Na atomu büyük olsa da Na<sup>+</sup> iyonu F<sup>−</sup>'den küçüktür."
+  }
+ ],
+ "gozlem": [
+  "Be için oranlar ×2,0, ×8,5, ×1,4; Ca için ×1,9, ×4,3, ×1,3'tür. İkisinde de en büyük oran İE₂ ile İE₃ arasındadır (Be 1757 → 14849, Ca 1145 → 4912 kJ/mol). Demek ki ikisinin de 2 değerlik elektronu vardır: ikisi de 2A grubundadır, kararlı iyonları Be<sup>2+</sup> ve Ca<sup>2+</sup>'dır.",
+  "Örneğin Veri 2'deki \"Hidrojenin 1s elektronunu koparmak, helyumunkini koparmaktan daha az enerji ister.\" önermesi dayanaksızdır ama gerçekte doğrudur (İE₁ H 1312, He 2372 kJ/mol). Bir önermenin doğru olması, eldeki verinin onu desteklediği anlamına gelmez: veri yalnız hidrojeni gösterdiği için helyum hakkında bilgi vermez.",
+  "Simülasyondaki değerlere göre S<sup>2−</sup> (184) ile Cl<sup>−</sup> (181) arasında yalnız 3 pm, K<sup>+</sup> (138) ile Ca<sup>2+</sup> (100) arasında 38 pm fark vardır. Anyonlarda proton sayısı elektron sayısından azdır; fazla elektronlar birbirini iter ve bir proton eklemek bulutu az sıkıştırır. Katyonlarda protonlar elektronlardan fazladır; net artı yük +1'den +2'ye çıkınca bulut belirgin biçimde küçülür.",
+  "Elektronegatiflik modunda bir periyodun noktaları hiç geri dönmez: atom küçüldükçe değer her adımda artar. İE₁ modunda ise noktalar iki yerde geri döner: 2. periyotta Be-B ve N-O, 3. periyotta Mg-Al ve P-S. Bu kırılmalar küresel simetriden gelir."
+ ],
+ "hesap": [
+  {
+   "kart": 3,
+   "s": "Önce sen hesapla: Alüminyumun ardışık iyonlaşma enerjileri İE₁ 578, İE₂ 1817, İE₃ 2745, İE₄ 11577 kJ/mol'dür. Bir mol Al atomunu Al<sup>3+</sup> iyonuna dönüştürmek toplam kaç kJ enerji gerektirir?",
+   "cevap": 5140,
+   "tol": 5,
+   "birim": "kJ/mol"
+  },
+  {
+   "kart": 4,
+   "s": "Önce sen hesapla: Klorun İE₁'i ≈ 1251 kJ/mol, sodyumunki ≈ 496 kJ/mol'dür. Klorun İE₁'i sodyumunkinin kaç katıdır?",
+   "cevap": 2.5,
+   "tol": 0.05,
+   "birim": "kat"
+  }
+ ],
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "fen lisesi",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ]
+}

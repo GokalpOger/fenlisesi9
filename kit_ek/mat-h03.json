@@ -1,0 +1,132 @@
+{
+ "paket": "mat-h03",
+ "kontrol": [
+  {
+   "bolum": "3.1",
+   "s": "12/3, <span class=\"rad\"><i>20</i></span>, −0,5 ve 0 sayılarından kaç tanesi doğal sayıdır?",
+   "o": [
+    "2",
+    "1",
+    "3",
+    "0"
+   ],
+   "a": 0,
+   "ipucu": "Yazılışa değil değere bak: her sayıyı önce sadeleştir ya da hesapla, sonra ℕ'nin hangi sayılardan oluştuğunu hatırla.",
+   "e": "12/3 = 4 ve 0 doğal sayıdır; <span class=\"rad\"><i>20</i></span> irrasyonel, −0,5 ise rasyoneldir. \"1\" diyen ya 0'ı ℕ'den saymamış ya da 12/3'ü kesir görünüşü yüzünden dışarıda bırakmıştır."
+  },
+  {
+   "bolum": "3.2",
+   "s": "1/4 ile 1/3 arasında bir rasyonel sayı bulmak için ikisinin ortalaması alınıyor. Ortalama kaçtır?",
+   "o": [
+    "7/24",
+    "2/7",
+    "7/12",
+    "1/12"
+   ],
+   "a": 0,
+   "ipucu": "Ortalama için iki sayıyı ortak paydada topla, sonra sonucu 2'ye bölmeyi unutma.",
+   "e": "1/4 + 1/3 = 7/12 ve 7/12 ÷ 2 = 7/24; bu sayı 6/24 ile 8/24 arasındadır. 7/12 yazan 2'ye bölmeyi unutmuştur (7/12 ikisinden de büyüktür); 2/7 ise payları ve paydaları ayrı ayrı toplamaktan gelir, ortalama değildir."
+  },
+  {
+   "bolum": "3.3",
+   "s": "Aşağıdaki kesirlerden hangisinin ondalık açılımı sonludur?",
+   "o": [
+    "7/20",
+    "1/6",
+    "2/9",
+    "5/12"
+   ],
+   "a": 0,
+   "ipucu": "Her birinde bölmeyi yap ve kalana bak: kalan bir yerde 0 oluyor mu, yoksa daha önce çıkmış bir kalan yeniden mi geliyor?",
+   "e": "7/20 = 35/100 = 0,35: kalan 0 olur, bölme biter. 1/6 = 0,1(6), 2/9 = 0,(2) ve 5/12 = 0,41(6) devirlidir; hepsi rasyoneldir ama açılımları sonsuzdur."
+  },
+  {
+   "bolum": "3.4",
+   "s": "Aşağıdaki kümelerden hangisi çıkarma işlemine kapalıdır?",
+   "o": [
+    "ℤ",
+    "ℕ",
+    "ℚ′",
+    "Tek sayılar"
+   ],
+   "a": 0,
+   "ipucu": "Her küme için iki eleman seçip farkın yine kümede kalıp kalmadığını dene; tek bir kaçak kapalılığı bozar.",
+   "e": "İki tam sayının farkı daima tam sayıdır. ℕ'de 3 − 5 = −2, ℚ′'de <span class=\"rad\"><i>2</i></span> − <span class=\"rad\"><i>2</i></span> = 0, tek sayılarda 7 − 3 = 4 küme dışına çıkar."
+  },
+  {
+   "bolum": "3.5",
+   "s": "<span class=\"rad\"><i>2</i></span> ispatının başında \"a ile b aralarında asal olsun\" demek neden serbesttir?",
+   "o": [
+    "Her kesir sadeleştirilerek bu biçime getirilebilir",
+    "a ile b'nin ikisi de asal sayı olmalıdır",
+    "a ile b'nin ikisi de tek sayı olmalıdır",
+    "Sonuçta çelişki çıkacağı önceden bilinir"
+   ],
+   "a": 0,
+   "ipucu": "Bir kesrin pay ve paydasında ortak bölen varsa ne yapabileceğini düşün; bu işlem kesrin değerini değiştirir mi?",
+   "e": "Ortak bölenler sadeleştirilince kesrin değeri değişmez; bu yüzden <span class=\"rad\"><i>2</i></span> bir kesre eşitse sadeleşmiş bir kesre de eşittir. \"Aralarında asal\" ortak böleni olmamak demektir, a ile b'nin kendilerinin asal olması değil."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "İşlem özelliği sınayıcı",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: Eşitlik olarak a − b = b − a'yı seç, a ve b'yi aynı değere (ör. 3) getir. Terazi ve açıklama ne söyler?",
+   "o": [
+    "Terazi sağa ya da sola eğilir, karşı örnek bulunur",
+    "Terazi dengede kalır; simülasyon bunun bir özellik olduğunu onaylar",
+    "Terazi dengede kalır; ama simülasyon bunun şans eseri olduğunu, çıkarmada değişme özelliği olmadığını söyler"
+   ],
+   "a": 2,
+   "e": "a = b iken iki taraf da 0 olur, terazi dengededir. Ama eşitlik yalnız bu değerlerde tutar; a'yı değiştirince terazi eğilir. Özellik olması için her değerde tutması gerekir."
+  },
+  {
+   "sim": "Devirli ondalık ↔ kesir dönüştürücü",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: \"Kesir → ondalık\" modunda pay 1, payda 13 gir. Devir uzunluğu en fazla kaç olabilir?",
+   "o": [
+    "6",
+    "12",
+    "13",
+    "Sınır yoktur"
+   ],
+   "a": 1,
+   "e": "Bölmede kalan 1, 2, …, 12 değerlerinden birini alabilir; 0 gelmezse en geç 12 adımda bir kalan tekrar eder. Simülasyon \"en fazla 12 olabilirdi\" yazar; 1/13 = 0,(076923) için gerçek devir uzunluğu 6'dır."
+  }
+ ],
+ "gozlem": [
+  "En sık kök kılığına aldanılır: √16, −√25 ve √2 · √8 kök işaretine rağmen tam sayıdır (4, −5, 4). Kesir ve devirli kılıkta da önce değer bulunmalı: −7/2 = −3,5 rasyoneldir, 0,(6) = 2/3 rasyoneldir, 0,999… = 1 doğal sayıdır.",
+  "\"Karşı örnek yok\" denen iddialar ℚ'nun toplamaya ve çift sayıların çarpmaya kapalı olmasıdır. Ortak yanları, genel gösterimle sonucun kümede kaldığının ispatlanabilmesidir: a/b + c/d = (ad + bc)/bd yine kesirdir, 2m · 2n = 2(2mn) yine çifttir.",
+  "x rasyonel, y irrasyonel olsun. x + y = r rasyonel olsaydı y = r − x olurdu; ℚ çıkarmaya kapalı olduğu için y de rasyonel çıkardı, bu bir çelişkidir. Bu gerekçe ℚ'nun kapalılığına dayanır; ℚ′ kapalı olmadığından iki irrasyonel için aynı şey söylenemez."
+ ],
+ "hesap": [
+  {
+   "kart": 2,
+   "s": "Krank dişlisi 48, arka dişli 18 dişli. 48/18 oranını sadeleştir. Pedal ile tekerlek kaç pedal turu sonra yeniden \"tam tur\" hizasına gelir? (Sadeleşmiş kesrin paydası bu sayıyı verir.)",
+   "cevap": 3,
+   "tol": 0,
+   "birim": "pedal turu"
+  },
+  {
+   "kart": 4,
+   "s": "Tarif 3 kişiden 4 kişiye ölçekleniyor; ölçek çarpanı 4/3. 2/3 bardak süt kaç bardağa çıkar? Sonucu ondalık olarak yaz.",
+   "cevap": 0.889,
+   "tol": 0.01,
+   "birim": "bardak"
+  }
+ ],
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "fen lisesi",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ]
+}

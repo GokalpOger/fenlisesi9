@@ -16,7 +16,7 @@
   --navy:#9fb3ff; --navy2:#7d95f0; --sky:#1f2c55; --gold:#f0b642; --gold2:#3a2d0f;
   --ok:#5ed39a; --ok2:#123524; --bad:#ff8a80; --bad2:#3d1613; --tip:#f0c98a;
 }
-[data-theme="light"]{--navy:#9a3b00;--navy2:#d9540f;--sky:#ffe8d6;--gold:#1b4f9c;--gold2:#dce8ff}
+[data-theme="light"]{--navy:#9a3b00;--navy2:#b8470c;--sky:#ffe8d6;--gold:#1b4f9c;--gold2:#dce8ff}
 [data-theme="dark"]{--navy:#ffb37a;--navy2:#f07a2a;--sky:#4a2410;--gold:#8fb4ff;--gold2:#16264a}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -154,6 +154,64 @@ table.scrollx{box-shadow:inset -12px 0 10px -10px rgba(0,0,0,.35)}
 .btn.link{background:none;border:0;color:var(--ink2);text-decoration:underline;padding:0 4px;font-size:14px}
 #toast{position:fixed;left:50%;bottom:18px;transform:translate(-50%,16px);background:var(--ink);color:var(--paper);padding:10px 18px;border-radius:999px;font-size:15px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:50;max-width:92vw;text-align:center}
 #toast.on{opacity:1;transform:translate(-50%,0)}
+/* s5: sabit anlamsal renkler (ders paleti yalnız marka renklerini değiştirir) */
+:root{--def:#2f4aa8;--def2:#e3eaff;--warn:#a85b00;--warn2:#fff1d6}
+[data-theme="dark"]{--def:#8ea6ff;--def2:#1c2850;--warn:#f0b642;--warn2:#3a2d0f}
+.box,.box.def{border-left-color:var(--def);background:var(--def2)}
+.box.warn{border-left-color:var(--warn);background:var(--warn2)}
+.box.life{border-left-color:var(--ok);background:var(--ok2)}
+.opts label:has(input:checked){border-color:var(--ink2);background:var(--bg);box-shadow:inset 0 0 0 1px var(--ink2)}
+h3{scroll-margin-top:64px}
+.sub{font-weight:400;font-size:14px;color:var(--ink2)}
+/* s5: iki deneme */
+.q.try .fb{display:block;background:var(--warn2);border-left:4px solid var(--warn)}
+.opts label.off{opacity:.55;text-decoration:line-through}
+.opts input:disabled+span{cursor:default}
+/* s5: Dur ve dene */
+.dvd{margin:18px 0;border:2px dashed var(--def);border-radius:var(--r);padding:10px 12px 4px;background:var(--paper)}
+.dvdh{font-weight:700;color:var(--def);display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.dvd .q{border:0;padding:6px 0;margin:6px 0}
+nav.secchips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 14px;align-items:center}
+nav.secchips a{font-size:14px;border:1.5px solid var(--line);border-radius:999px;padding:6px 12px;text-decoration:none;color:var(--ink);background:var(--paper);min-height:36px;display:inline-flex;align-items:center;gap:4px}
+nav.secchips a.ok{border-color:var(--ok)}
+nav.secchips a.ok::after{content:"✓";color:var(--ok);font-weight:700}
+/* s5: tahmin, gözlem, hesap */
+.pred{border:1.5px solid var(--def);background:var(--def2);border-radius:8px;padding:10px 12px;margin:10px 0}
+.predh,.calch{font-weight:700;margin-bottom:4px}
+.pred .ctrl button{text-align:left}
+.predr{margin-top:8px;padding:8px 10px;border-radius:6px;background:var(--paper)}
+.predr.ok{border-left:4px solid var(--ok)}.predr.no{border-left:4px solid var(--warn)}
+.goz{margin:10px 0;padding-top:8px;border-top:1px solid var(--line)}
+.goz textarea{width:100%;min-height:70px;margin-top:6px}
+.goz .ans{background:var(--paper);border-left:4px solid var(--ok);padding:8px 10px;border-radius:0 6px 6px 0}
+.calc{border:1.5px solid var(--def);background:var(--def2);border-radius:8px;padding:10px 12px;margin:10px 0}
+.calc input{width:140px;font-size:16px;min-height:44px}
+.calcfb{font-size:15px;min-height:1.2em}
+.okc{color:var(--ok);font-weight:700}.noc{color:var(--bad);font-weight:700}
+/* s5: süre, düzey, hafta özeti */
+.dk{display:inline-block;font-size:13px;font-weight:600;color:var(--ink2);border:1px solid var(--line);border-radius:999px;padding:1px 9px;margin-left:8px;vertical-align:4px;white-space:nowrap}
+.plan{font-size:15px;color:var(--ink2);margin:6px 0 12px}
+.q .lv{display:inline-block;font-size:12px;font-weight:600;border-radius:10px;padding:1px 8px;margin-right:6px;vertical-align:1px;border:1px solid var(--line);color:var(--ink2)}
+.q .lv.l1{border-color:var(--ok);color:var(--ok)}.q .lv.l2{border-color:var(--def);color:var(--def)}.q .lv.l3{border-color:var(--warn);color:var(--warn)}
+.wk .wkg{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:8px 0}
+.wk .wkg div{background:var(--bg);border-radius:8px;padding:8px 10px;font-size:14px;color:var(--ink2)}
+.wk .wkg b{display:block;font-size:19px;color:var(--ink)}
+/* s5: bileşen kiti */
+.spd{margin:4px 0 8px}.spd button{min-width:56px}
+.zrow{display:flex;justify-content:flex-end;margin-top:4px}
+.zbtn{background:var(--paper);color:var(--ink);border:1.5px solid var(--line);border-radius:8px;font:inherit;font-size:14px;padding:6px 12px;min-height:40px;cursor:pointer}
+#k5zoom{position:fixed;inset:0;z-index:60;background:var(--bg);display:flex;flex-direction:column}
+#k5zoom .zbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 12px;background:var(--paper);border-bottom:1px solid var(--line);font-size:14px;color:var(--ink2)}
+#k5zoom .zin{flex:1;overflow:auto;padding:10px;-webkit-overflow-scrolling:touch}
+#k5zoom .zin svg{max-height:none;margin:0}
+.stickyfig{position:sticky;top:56px;z-index:5;background:var(--paper)}
+@media(max-width:600px){
+ table.tcards,table.tcards tbody{display:block;border:0;box-shadow:none;overflow:visible}
+ table.tcards thead,table.tcards tr.k5hr{display:none}
+ table.tcards tr{display:block;border:1px solid var(--line);border-radius:8px;margin:8px 0;padding:6px 10px;background:var(--paper)}
+ table.tcards td,table.tcards th{display:block;border:0;padding:3px 0;background:none;color:inherit;text-align:left}
+ table.tcards [data-th]::before{content:attr(data-th);display:block;font-size:12px;font-weight:700;color:var(--ink2)}
+}
 </style>
 </head>
 <body data-theme="light" data-motion="on">
@@ -446,8 +504,8 @@ function go(i){$$('section.tab').forEach(s=>s.classList.remove('active'));$('#t'
   $$('#tabbar button').forEach((b,j)=>{b.setAttribute('aria-selected',j===i-1);b.classList.toggle('done',state.done.includes(j+1));});
   window.scrollTo({top:0,behavior:motionOn()?'smooth':'auto'});location.hash='b'+i;renderProg();
   const tb=$('#tab'+i),bx=$('#tabbar');if(tb&&bx){const r=tb.getBoundingClientRect(),br=bx.getBoundingClientRect();bx.scrollLeft+=r.left-br.left-(br.width-r.width)/2;}
-  const c=$('#tabCnt');if(c)c.textContent=i+'/8';state.last={t:i,y:0};save();setTimeout(k4tblHints,40);}
-function k4tblHints(){const sec=$('section.tab.active');if(!sec)return;sec.querySelectorAll('table').forEach(t=>{const sc=t.scrollWidth>t.clientWidth+4,h=t.previousElementSibling,has=!!(h&&h.classList.contains('tblhint'));
+  const c=$('#tabCnt');if(c)c.textContent=i+'/8';state.last={t:i,y:0};save();setTimeout(k4tblHints,40);k5onTab(i);}
+function k4tblHints(){const sec=$('section.tab.active');if(!sec)return;k5tables(sec);sec.querySelectorAll('table').forEach(t=>{const sc=t.scrollWidth>t.clientWidth+4,h=t.previousElementSibling,has=!!(h&&h.classList.contains('tblhint'));
   if(sc&&!has)t.insertAdjacentHTML('beforebegin','<div class="tblhint">↔ Tablo yana kayıyor: kaydırarak tamamını gör</div>');else if(!sc&&has)h.remove();t.classList.toggle('scrollx',sc);});}
 window.addEventListener('resize',()=>{clearTimeout(k4tblHints.t);k4tblHints.t=setTimeout(k4tblHints,200);});
 function k4toast(t){let e=$('#toast');if(!e){e=document.createElement('div');e.id='toast';e.setAttribute('role','status');document.body.appendChild(e);}e.textContent=t;e.classList.add('on');clearTimeout(e.t);e.t=setTimeout(()=>e.classList.remove('on'),2800);}
@@ -459,13 +517,14 @@ function syncProgress(){if(!S||!WEBHOOK)return;clearTimeout(syncT);syncT=setTime
 function renderProg(){const p=Math.round(state.done.length/8*100);$('#progBar').style.width=p+'%';$('nav.tabs').style.setProperty('--p',p+'%');$('#progText').textContent='İlerleme %'+p;
   $$('#tabbar button').forEach((b,j)=>b.classList.toggle('done',state.done.includes(j+1)));}
 $$('[data-go]').forEach(b=>b.onclick=()=>{markDone(+b.dataset.done);go(+b.dataset.go);});
-$('#resetAll').onclick=()=>{if(confirm('Tüm ilerleme ve test sonuçları silinsin mi?')){state.done=[];state.quiz={};state.mini={};state.session.resets=(state.session.resets||0)+1;save();renderQuiz();renderMini();go(1);}};
+$('#resetAll').onclick=()=>{if(confirm('Tüm ilerleme ve test sonuçları silinsin mi?')){state.done=[];state.quiz={};state.mini={};state.chk={};state.pred={};state.goz={};state.hes={};state.last={t:1,y:0};state.session.resets=(state.session.resets||0)+1;save();location.hash='b1';location.reload();}};
 
 /* mini test */
 const MINI=[{"s": "<span class=\"tag\">Geçen hafta</span> Doğuyu + seçtiğimiz bir doğrultuda bir cismin yer değiştirmesi −7 m olarak veriliyor. Bu ne anlama gelir?", "o": ["Cisim 7 m batıya yer değiştirmiştir", "Yer değiştirmenin büyüklüğü −7 m'dir", "Cisim 7 m doğuya yer değiştirmiştir", "Cisim 7 m yol almıştır, yönü belirsizdir"], "a": 0, "e": "Eksi işareti yalnız yönü söyler: seçilen pozitif yönün (doğu) tersi, batı. Büyüklük 7 m'dir; büyüklük asla negatif olmaz. Bu hafta aynı işaret kuralını iki eksende (x ve y) kullanacağız."}, {"s": "<span class=\"tag\">2 hafta önce</span> 5 cm² kaç m²'dir?", "o": ["5×10<sup>−4</sup> m²", "5×10<sup>−2</sup> m²", "5×10<sup>−6</sup> m²", "5×10<sup>2</sup> m²"], "a": 0, "e": "1 cm = 10<sup>−2</sup> m olduğundan 1 cm² = (10<sup>−2</sup> m)² = 10<sup>−4</sup> m². 5×10<sup>−2</sup> cevabı karenin unutulmasıdır: birim karesi alınınca çevirme çarpanının da karesi alınır."}, {"s": "<span class=\"tag\">Matematik H3 köprüsü</span> Aynı noktaya 5 N doğuya ve 5 N kuzeye iki kuvvet etki ediyor. Bileşkenin büyüklüğü kaç N'dur?", "o": ["5√2 ≈ 7,1 N", "10 N", "0", "25 N"], "a": 0, "e": "Kuvvetler dik; uç uca eklenince kenarı 5 olan bir karenin köşegeni oluşur: √(5² + 5²) = √50 = 5√2 ≈ 7,1 N. 10 N yalnız iki kuvvet aynı yönde olsaydı doğru olurdu."}];
 function renderMini(){const box=$('#miniQuiz');box.innerHTML='';MINI.forEach((q,i)=>box.appendChild(makeQ(q,'m'+i,state.mini,true)));}
 /* ana test */
 const QUIZ=[{"s": "Aynı noktaya etki eden 3 N ve 4 N büyüklüğündeki iki kuvvetin bileşkesi aşağıdakilerden hangisi <b>olamaz</b>?", "o": ["8 N", "1 N", "5 N", "7 N"], "a": 0, "e": "Bileşke |4 − 3| = 1 N ile 4 + 3 = 7 N arasında (sınırlar dahil) olmalıdır. 1 N zıt yönde, 7 N aynı yönde, 5 N dik durumda elde edilir; 8 N üst sınırı aşar."}, {"s": "Uç uca ekleme yönteminde bileşke vektör nasıl çizilir?", "o": ["İlk vektörün başlangıcından son vektörün ucuna", "Son vektörün başlangıcından ilk vektörün ucuna", "En uzun vektörün üzerine", "İlk vektörün ucundan son vektörün başlangıcına"], "a": 0, "e": "Vektörler zincir gibi dizildikten sonra bileşke, \"nereden başladım\" noktasından \"nerede bittim\" noktasına giden oktur. Ters yönde çizilen ok bileşkenin zıttıdır."}, {"s": "Güneybatı tarafına yönelmiş bir vektörün dik bileşenlerinin işaretleri nedir? (Doğu ve kuzey pozitif.)", "o": ["x negatif, y negatif", "x pozitif, y negatif", "x negatif, y pozitif", "x pozitif, y pozitif"], "a": 0, "e": "Batı → x negatif, güney → y negatif: III. bölge. x pozitif, y negatif güneydoğu; x negatif, y pozitif kuzeybatıdır."}, {"s": "a⃗ − b⃗ işlemi aşağıdakilerden hangisine eşittir?", "o": ["a⃗ + (−b⃗)", "b⃗ − a⃗", "a⃗ + b⃗", "−a⃗ − b⃗"], "a": 0, "e": "Çıkarma, zıttını eklemektir: b⃗ ters çevrilip a⃗'ya uç uca eklenir. b⃗ − a⃗ aynı büyüklükte ama zıt yönde bir vektördür; çıkarmada sıra önemlidir."}, {"tag": "bağlam", "s": "İzmit Körfezi'nin 1200 m genişliğindeki bir bölümünü geçen bir tekne, burnunu tam karşı kıyıya (kuzeye) çevirerek suya göre 4 m/s hızla ilerliyor. Su, doğuya doğru 3 m/s hızla akıyor. Karşıya geçiş süresi ve teknenin varış noktasının doğuya kayma miktarı nedir?", "o": ["300 s ve 900 m", "240 s ve 720 m", "300 s ve 0 m", "400 s ve 1600 m"], "a": 0, "e": "Bileşenler birbirinden bağımsızdır. Kuzey bileşeni 4 m/s: 1200/4 = 300 s. Bu sürede doğu bileşeni 3 m/s: 3 · 300 = 900 m kayma. Yere göre hız 5 m/s'dir ama karşıya geçiş süresini yalnız kuzey bileşeni belirler; 240 s bu karışıklıktan doğar."}, {"s": "Büyüklükleri 5 N olan iki kuvvet arasındaki açı 0°'den 180°'ye kadar yavaş yavaş artırılıyor. Bileşkenin büyüklüğü için hangisi doğrudur?", "o": ["10 N'dan sıfıra kadar sürekli azalır", "Sıfırdan 10 N'a kadar sürekli artar", "Önce artar, sonra azalır", "Hep 5 N'da kalır"], "a": 0, "e": "0°'de aynı yön: 10 N (en büyük); 180°'de zıt yön: 0 (en küçük). Açı büyüdükçe bileşke küçülür; örneğin 90°'de 5√2 ≈ 7,1 N, 120°'de 5 N."}, {"s": "Bir noktaya 7 N doğuya, 3 N batıya ve 3 N kuzeye üç kuvvet etki ediyor. Bileşkenin büyüklüğü kaç N'dur?", "o": ["5 N", "13 N", "7 N", "≈ 10,4 N"], "a": 0, "e": "x: 7 − 3 = 4 N; y: 3 N. |R| = √(4² + 3²) = 5 N. 13 N büyüklüklerin toplamıdır; ≈ 10,4 N batı kuvvetinin işareti unutulup (7 + 3 = 10) Pisagor uygulanırsa çıkar."}, {"tag": "bağlam", "s": "Mutfakta 60 N ağırlığındaki bir tencere askılığı, tavana simetrik iki zincirle asılı ve hareketsiz. Zincirler arasındaki açı 120° ise her bir zincirin uyguladığı kuvvet kaç N'dur?", "o": ["60 N", "30 N", "120 N", "≈ 34,6 N"], "a": 0, "e": "Zincir kuvvetlerinin bileşkesi 60 N olmalı. Eşit büyüklükte iki kuvvet arasında 120° varsa paralelkenar iki eşkenar üçgene ayrılır ve bileşke her bir kuvvete eşittir: F = 60 N. 30 N yalnız zincirler paralel (0°) olsaydı, ≈ 34,6 N ise açı 60° olsaydı doğru olurdu."}, {"s": "Bir top 6 m/s hızla doğuya giderken duvara çarpıyor ve 6 m/s hızla batıya geri dönüyor. Topun hız değişimi nedir?", "o": ["12 m/s batıya", "Sıfır", "12 m/s doğuya", "6 m/s batıya"], "a": 0, "e": "Doğu +: Δv = v<sub>son</sub> − v<sub>ilk</sub> = (−6) − (+6) = −12 → 12 m/s batıya. Sürat değişmedi ama hız değişti. \"Sıfır\" büyüklükleri çıkarmaktır; \"doğuya\" ise ilk − son sırasının ters alınmasıdır."}, {"tag": "bağlam", "s": "<b>Bilgi:</b> Telefonlardaki ivmeölçer, yer çekimi ivmesini (g = 9,8 m/s², düşey aşağı) telefonun kendi eksenleri boyunca bileşenlerine ayırarak ölçer.<br>Bir telefon, ekranı yukarı bakacak şekilde, yatayla 30° açı yapan bir standa dayalı duruyor. İvmeölçerin ölçtüğü bileşenler ekran düzlemi boyunca (uzun kenar yönünde) ve ekrana dik doğrultuda sırasıyla yaklaşık kaçtır?", "o": ["4,9 m/s² ve 8,5 m/s²", "8,5 m/s² ve 4,9 m/s²", "9,8 m/s² ve 0", "4,9 m/s² ve 4,9 m/s²"], "a": 0, "e": "Ekran yatayla 30° eğik olduğundan ekranın diki de düşeyle 30° yapar. g⃗ hipotenüs; 30°'nin karşısındaki kenar ekran boyunca olan bileşendir: 9,8/2 = 4,9 m/s². Ekrana dik bileşen 4,9·√3 ≈ 8,5 m/s². Sırayı ters çeviren seçenek, 30°'nin karşısındaki kenarı yanlış eşleştirmekten doğar."}, {"s": "Aynı noktaya etki eden 4 N, 7 N ve F büyüklüğündeki üç kuvvetin bileşkesi uygun açılarda sıfır olabiliyor. F aşağıdakilerden hangisi <b>olamaz</b>?", "o": ["12 N", "3 N", "8 N", "11 N"], "a": 0, "e": "Bileşkenin sıfır olması kapalı üçgen demektir: F, 4 ve 7'nin farkı ile toplamı arasında olmalı → 3 ≤ F ≤ 11. 3 N ve 11 N sınır durumlardır (kuvvetler aynı doğrultuda); 12 N için 4 + 7 = 11 < 12 olduğundan en küçük bileşke 1 N'dur."}, {"tag": "bağlam", "s": "<b>Bilgi:</b> Hareket eden bir kişinin hissettiği rüzgâr, rüzgârın yere göre hızından kişinin yere göre hızı çıkarılarak bulunur.<br>Kocaeli'de sahil yolunda doğuya 6 m/s hızla giden bir bisikletli var. Rüzgâr kuzeyden güneye doğru 8 m/s hızla esiyor. Bisikletlinin hissettiği rüzgârın büyüklüğü ve geliş yönü nedir?", "o": ["10 m/s; kuzeydoğu tarafından gelir", "10 m/s; kuzeybatı tarafından gelir", "2 m/s; kuzeyden gelir", "14 m/s; kuzeydoğu tarafından gelir"], "a": 0, "e": "Göreli hız = (0, −8) − (6, 0) = (−6, −8): büyüklük √(36 + 64) = 10 m/s; hava güneybatıya doğru akar, yani kuzeydoğudan gelir. Kuzeybatı cevabı çıkarma yerine toplama yapmaktan (6, −8), 2 ve 14 m/s ise büyüklükleri aynı doğrultudaymış gibi işlemekten doğar."}, {"open": true, "s": "Bir öğrenci \"İki kuvvetin bileşkesi her zaman büyük olan kuvvetten daha büyüktür\" diyor. 5 N ve 3 N'luk kuvvetlerle bu iddiayı çürüt; bileşkenin alabileceği değer aralığını yaz.", "ans": "Bileşke 2 N ≤ R ≤ 8 N aralığındadır. Kuvvetler zıt yönde ise R = 5 − 3 = 2 N, büyük kuvvetten (5 N) küçüktür; açı büyükse (ör. 120°, 150°) bileşke yine 5 N'un altına düşer. Yalnız açı yeterince küçükse 5 N'dan büyük olur; en büyük değer aynı yönde 8 N'dur.", "e": "Karşı örnek (zıt yönde 2 N) ve aralık 2 ≤ R ≤ 8 beklenir; açıya göre değişim yorumu artı puan."}, {"open": true, "s": "İzmit'te bir drone önce 300 m doğuya, sonra 400 m kuzeye, en son 600 m batıya uçuyor. Bileşenleri kullanarak toplam yer değiştirmesinin büyüklüğünü ve yönünü bul; aldığı yolla karşılaştır.", "ans": "Doğu ve kuzey +: R<sub>x</sub> = 300 − 600 = −300 m, R<sub>y</sub> = 400 m. |R| = √(300² + 400²) = 500 m; x negatif, y pozitif → kuzeybatı tarafı (300 m batı, 400 m kuzey). Alınan yol 300 + 400 + 600 = 1300 m; yer değiştirme yoldan küçüktür.", "e": "Bileşenleri işaretle toplama, 3-4-5 (×100) ile 500 m ve yön (kuzeybatı) beklenir."}];
+const K5EK={"paket":"fiz-h04","kontrol":[{"bolum":"3.2","s":"Bir öğrenci önce 2 km kuzeye, sonra 5 km doğuya, en son 2 km güneye yürüyor. Uç uca ekleme yöntemine göre bileşke yer değiştirmesi nedir?","o":["5 km doğuya","9 km doğuya","√29 km kuzeydoğu tarafına","Sıfır, çünkü kuzey ve güney adımları birbirini götürür"],"a":0,"ipucu":"Üç oku zincir gibi diz ve yalnızca iki noktaya bak: zincirin başladığı nokta ve bittiği nokta. Ara noktalar bileşkeyi etkiler mi?","e":"Bileşke, ilk başlangıçtan son uca çizilen oktur; kuzey ve güney adımları birbirini götürür, geriye 5 km doğu kalır. 9 km büyüklükleri doğrudan toplamaktır; √29 km son vektörü unutmaktır; \"sıfır\" ise doğu adımını da götürülmüş saymaktır."},{"bolum":"3.3","s":"Aynı noktadan çizilen a⃗ ve b⃗ ile bir paralelkenar tamamlanıyor. a⃗ ile b⃗'nin uçlarını birleştiren köşegenin uzunluğu neyi verir?","o":["İki vektörün farkının büyüklüğünü","İki vektörün bileşkesinin büyüklüğünü","Bileşkenin büyüklüğünün yarısını","İki vektörün büyüklükleri toplamını"],"a":0,"ipucu":"Paralelkenarın iki köşegeni var. Hangisi ortak başlangıç noktasından çıkıyor? Öteki köşegen hangi işlemle ilgili olarak anlatıldı?","e":"Bileşke, ortak başlangıç noktasından çıkan köşegendir; iki ucu birleştiren öteki köşegen a⃗ − b⃗ farkının uzunluğunu verir. Yanlış köşegeni bileşke sanmak \"Sık yapılan 5 hata\" listesindeki tipik hatadır."},{"bolum":"3.4","s":"Düz bir yolda bir otomobil 20 m/s doğuya, aynı yöndeki bir kamyon 15 m/s doğuya gidiyor. Otomobildeki yolcuya göre kamyonun hızı nedir?","o":["5 m/s batıya","5 m/s doğuya","35 m/s batıya","35 m/s doğuya"],"a":0,"ipucu":"Göreli hız kuralını yaz: nesnenin hızından gözlemcinin hızı çıkarılır. Burada nesne hangisi, gözlemci hangisi? Doğuyu + seç.","e":"Göreli hız = v⃗kamyon − v⃗otomobil = (+15) − (+20) = −5, yani 5 m/s batıya: yolcu kamyonu geriye kayıyormuş gibi görür. \"5 m/s doğuya\" çıkarmanın sırasını ters almaktır; 35 m/s ise hızları toplamaktır."},{"bolum":"3.5","s":"Aynı noktaya etki eden iki kuvvetin bileşkesi, aradaki açıya göre en az 2 N, en çok 14 N olabiliyor. Kuvvetlerin büyüklükleri nedir?","o":["8 N ve 6 N","2 N ve 14 N","7 N ve 7 N","4 N ve 10 N"],"a":0,"ipucu":"Bileşkenin en büyük değeri hangi açıda, en küçük değeri hangi açıda oluşur? Bu iki durumda büyüklükler arasında hangi işlem yapılır?","e":"En büyük bileşke a + b = 14, en küçük |a − b| = 2 olduğundan a = 8 N, b = 6 N. 7 N ve 7 N'un en küçük bileşkesi 0, 4 N ve 10 N'unki 6 N olurdu; 2 N ve 14 N ise sınırları kuvvet sanmaktır."},{"bolum":"3.6","s":"10 N büyüklüğündeki bir kuvvet doğu ile kuzey arasında, yatayla 60° açı yapıyor. Bileşenleri hangisidir?","o":["Fx = 5 N, Fy = 5√3 N","Fx = 5√3 N, Fy = 5 N","Fx = 5 N, Fy = 5 N","Fx = 10 N, Fy = 5 N"],"a":0,"ipucu":"30-60-90 üçgeninde hipotenüsün yarısı hangi açının karşısındaki kenardır? Vektör hangi eksene daha yakın, o eksendeki bileşen büyük olmalı.","e":"Yatayla 60° yapan vektör düşeye daha yakındır; yatay bileşen 30°'nin karşısındadır, yani hipotenüsün yarısı: Fx = 5 N, Fy = 5√3 ≈ 8,7 N. Bileşenleri yer değiştirmek 30° ile 60°'yi karıştırmaktır; 5 N ve 5 N ise kareleri toplamı 100 etmediği için olamaz."},{"bolum":"3.7","s":"Bir noktaya 8 N doğuya, 3 N batıya, 15 N kuzeye ve 3 N güneye dört kuvvet etki ediyor. Bileşkenin büyüklüğü kaç N'dur?","o":["13 N","29 N","17 N","≈ 21,1 N"],"a":0,"ipucu":"x bileşenlerini kendi aralarında, y bileşenlerini kendi aralarında işaretleriyle topla. Sonra iki dik bileşeni birleştirmek için hangi bağıntı kullanılır?","e":"Rx = 8 − 3 = 5 N, Ry = 15 − 3 = 12 N; |R⃗| = √(5² + 12²) = 13 N. 29 N büyüklükleri işaretsiz toplamak, 17 N bileşenleri Pisagor yerine düz toplamak, 21,1 N ise batı ve güney bileşenlerini pozitif almaktır."}],"tahmin":[{"sim":"Bileşke aralığı keşfi: açıyı değiştir","s":"Simülasyonu çalıştırmadan önce tahmin et: a = 5 N, b = 3 N ve θ = 90° iken bileşke yaklaşık 5,8 N. θ'yı 150°'ye çıkarırsan bileşke ne olur?","o":["Büyür ve 8 N'a yaklaşır","Küçülür ama 2 N'un altına inmez","Değişmez, çünkü kuvvetlerin büyüklükleri aynı kaldı"],"a":1,"e":"Açı büyüdükçe bileşke küçülür: θ = 150°'de yaklaşık 2,8 N olur. Grafikteki eğri hep azalır ve en küçük değer θ = 180°'de |5 − 3| = 2 N'dur; bileşke bu sınırın altına inemez."},{"sim":"Toplama ve çıkarma laboratuvarı","s":"Simülasyonu çalıştırmadan önce tahmin et: a⃗ = (4, 0), b⃗ = (0, 3) iken a⃗ + b⃗ = (4, 3), büyüklük 5 birim. Yöntemi \"Çıkarma: a⃗ − b⃗\" yaparsan sonuç ne olur?","o":["Büyüklük 1 birime iner, çünkü 4 − 3 = 1","Sonuç değişmez: (4, 3)","Büyüklük 5 birim kalır ama yön güneydoğu tarafına döner"],"a":2,"e":"a⃗ − b⃗ = a⃗ + (−b⃗) = (4, −3): −b⃗ güneyi gösterdiği için fark güneydoğu tarafındadır, büyüklüğü yine √(16 + 9) = 5 birimdir. Dik vektörlerde büyüklükleri çıkarmak (4 − 3 = 1) yanlıştır."}],"gozlem":["Bileşke 5 N ile 9 N arasında kalır: en küçük değer |7 − 2| = 5 N (θ = 180°), en büyük değer 7 + 2 = 9 N (θ = 0°). 1 N ya da 10 N yapılamaz, çünkü bileşke |a − b| ≤ R ≤ a + b aralığının dışına çıkamaz.","Açı 120° olduğunda bileşke vektörlerden birine eşit olur (ör. 6 N ve 6 N için R = 6 N). Çizimde paralelkenar bir eşkenar dörtgendir ve köşegen onu iki eşkenar üçgene ayırır; bu yüzden köşegen kenara eşittir.","Büyüklükleri eşittir, yönleri zıttır: F⃗₃ = −(F⃗₁ + F⃗₂). Örneğin ilk turda F⃗₁ = (3, 0), F⃗₂ = (0, 4) için F⃗₃ = (−3, −4) olur ve |F⃗₃| = |F⃗₁ + F⃗₂| = 5 N; oklar kapalı bir üçgen oluşturur."],"hesap":[{"kart":1,"s":"Önce sen hesapla: Hissedilen rüzgâr = rüzgârın yere göre hızı − bisikletlinin hızı. Doğu ve kuzeyi + alarak iki hızı (x, y) biçiminde yaz, farkı bul ve büyüklüğünü hesapla. Hissedilen rüzgâr kaç m/s'dir?","cevap":10,"tol":0.1,"birim":"m/s"},{"kart":4,"s":"Önce sen hesapla: Binaya etki eden yatay ivme, iki dik yatay bileşenin bileşkesidir; büyüklüğü √(x² + y²) ile bulunur. Bu ivme kaç m/s²'dir?","cevap":5.0,"tol":0.1,"birim":"m/s²"}],"duzey":["temel","temel","temel","temel","orta","orta","orta","orta","orta","fen lisesi","fen lisesi","fen lisesi","açık uçlu","açık uçlu"]};
 function makeQ(q,id,store,instant){
   const d=document.createElement('div');d.className='q';d.dataset.id=id;
   let h='<div class="stem">'+q.s+(q.tag?'<span class="tag">Maarif tarzı · bağlam</span>':'')+'</div>';
@@ -473,7 +532,7 @@ function makeQ(q,id,store,instant){
   else{const order=shuf([0,1,2,3],id);h+='<div class="opts">'+order.map(k=>'<label><input type="radio" name="'+id+'" value="'+k+'"'+(store[id]==k?' checked':'')+'> <span>'+q.o[k]+'</span></label>').join('')+'</div><div class="fb"></div>';}
   d.innerHTML=h;
   if(q.open){const ta=d.querySelector('textarea'),fit=()=>{ta.style.height='auto';ta.style.height=Math.max(110,ta.scrollHeight+4)+'px';};ta.oninput=e=>{store[id]=e.target.value;save();fit();};ta.addEventListener('focus',fit);}
-  else{d.querySelectorAll('input').forEach(r=>r.onchange=()=>{store[id]=+r.value;save();if(instant)grade(d,q);});if(instant&&store[id]!=null)grade(d,q);}
+  else{d.querySelectorAll('input').forEach(r=>r.onchange=()=>{if(instant)k5ans(d,q,id,store,+r.value);else{store[id]=+r.value;save();}});if(instant&&store[id]!=null)k5show(d,q,id,store);}
   return d;
 }
 function shuf(arr,seed){let h=2166136261;for(const c of seed)h=Math.imul(h^c.charCodeAt(0),16777619)>>>0;const a=arr.slice();for(let i=a.length-1;i>0;i--){h=(Math.imul(h,1103515245)+12345)>>>0;const j=h%(i+1);[a[i],a[j]]=[a[j],a[i]];}return a;}
@@ -481,7 +540,7 @@ function grade(d,q){const v=d.querySelector('input:checked');if(!v){d.classList.
   const ok=+v.value===q.a;d.classList.toggle('right',ok);d.classList.toggle('wrong',!ok);
   d.querySelector('.fb').innerHTML=(ok?'<b>Doğru.</b> ':'<b>Yanlış.</b> Doğru cevap: '+q.o[q.a]+'. ')+q.e;return ok;}
 function lockQuiz(){const on=!!state.quiz.submitted;$$('#quiz input,#quiz textarea').forEach(i=>i.disabled=on);$('#quizCheck').disabled=on;$('#quizCheck').textContent=on?'Kaydedildi · kilitli 🔒':'Cevapları kaydet';$('#quizReset').style.display=on?'none':'';}
-function renderQuiz(){const box=$('#quiz');box.innerHTML='';QUIZ.forEach((q,i)=>{const d=makeQ(q,'q'+i,state.quiz,false);d.querySelector('.stem').insertAdjacentHTML('afterbegin','<span class="qn">Soru '+(i+1)+'/'+QUIZ.length+'</span>');box.appendChild(d);});lockQuiz();showResults();}
+function renderQuiz(){const box=$('#quiz');box.innerHTML='';QUIZ.forEach((q,i)=>{const d=makeQ(q,'q'+i,state.quiz,false);const LV={'temel':['Temel','l1'],'orta':['Orta','l2'],'fen lisesi':['Fen lisesi','l3'],'açık uçlu':['Açık uçlu','l4']}[(K5EK.duzey||[])[i]];d.querySelector('.stem').insertAdjacentHTML('afterbegin','<span class="qn">Soru '+(i+1)+'/'+QUIZ.length+'</span>'+(LV?'<span class="lv '+LV[1]+'">'+LV[0]+'</span>':''));box.appendChild(d);});lockQuiz();showResults();}
 /* test sonucu: kayıttan hemen sonra puan ve ✔/✘; doğru cevap ve açıklamalar RELEASE_DAYS gün sonra ya da öğretmen açınca */
 const RELEASE_DAYS=3;
 function qStage(){const s=state.quiz.submitted;if(!s)return 0;return (state.quiz.released||Date.now()-new Date(s).getTime()>=RELEASE_DAYS*864e5)?2:1;}
@@ -707,6 +766,146 @@ function setupScreen(){
 }
 if(location.hash==='#kurulum')setTimeout(setupScreen,100);
 window.addEventListener('hashchange',()=>{if(location.hash==='#kurulum')setupScreen();});
+/* ===== s5 · öğrenme akışı (İyileştirme 2) ve bileşen kiti (İyileştirme 3) ===== */
+/* animasyon hızı: requestAnimationFrame ve performance.now sanal saatle (0,5× · 1× · 2×) */
+const k5raf=window.requestAnimationFrame.bind(window),k5pn=performance.now.bind(performance);
+let k5spd=[0.5,1,2].includes(state.spd)?state.spd:1,k5base={r:k5pn(),v:k5pn()},k5evSim=null;
+const k5vnow=r=>k5base.v+(r-k5base.r)*k5spd;
+try{performance.now=()=>k5vnow(k5pn());}catch(e){}
+window.requestAnimationFrame=cb=>{if(k5evSim){k5spdStrip(k5evSim);}return k5raf(t=>cb(k5vnow(t)));};
+['click','input','change','keydown'].forEach(ev=>document.addEventListener(ev,e=>{const s=e.target&&e.target.closest&&e.target.closest('main .sim');if(!s)return;k5evSim=s;setTimeout(()=>{if(k5evSim===s)k5evSim=null;},0);},true));
+function k5setSpd(s){const r=k5pn();k5base={r,v:k5vnow(r)};k5spd=s;state.spd=s;save();$$('.spd button').forEach(b=>{const on=+b.dataset.s===s;b.className=on?'':'alt';b.setAttribute('aria-pressed',on);});}
+function k5spdStrip(sim){if(sim.querySelector('.spd'))return;const d=document.createElement('div');d.className='ctrl spd';d.setAttribute('role','group');d.setAttribute('aria-label','Animasyon hızı');
+  d.innerHTML='<span class="sub">Hız:</span>'+[0.5,1,2].map(s=>'<button type="button" data-s="'+s+'" class="'+(s===k5spd?'':'alt')+'" aria-pressed="'+(s===k5spd)+'">'+String(s).replace('.',',')+'×</button>').join('');
+  d.querySelectorAll('button').forEach(b=>b.onclick=()=>k5setSpd(+b.dataset.s));const cs=sim.querySelectorAll(':scope>.ctrl');const c=cs.length?cs[cs.length-1]:null;if(c)c.after(d);else(sim.querySelector('h3')||sim.firstChild).after(d);}
+['chk','pred','goz','hes'].forEach(k=>{if(!state[k]||typeof state[k]!=='object')state[k]={};});
+const k5pl=h=>{const t=document.createElement('div');t.innerHTML=h;return t.textContent.replace(/\s+/g,' ').trim();};
+const k5heads=()=>{const t3=$('#t3');return t3?[...t3.querySelectorAll('h3')].filter(h=>/^3\.\d+\s/.test(h.textContent.trim())&&!h.closest('.sim')):[];};
+function k5top(n,sec){while(n.parentElement&&n.parentElement!==sec)n=n.parentElement;return n;}
+/* iki deneme: ilk cevap puanlanır; yanlışsa ipucu ve bir hak daha */
+function k5ans(d,q,id,store,v){if(store[id]==null)store[id]=v;else if(+store[id]!==q.a&&store[id+'_2']==null)store[id+'_2']=v;else return;save();k5show(d,q,id,store);if(id[0]==='k')k5chipMarks();}
+function k5show(d,q,id,store){const f=store[id],s2=store[id+'_2'],fb=d.querySelector('.fb'),ins=[...d.querySelectorAll('input')];
+  d.classList.remove('right','wrong','try');ins.forEach(i=>{i.disabled=false;i.closest('label').classList.remove('off','key');});if(f==null)return;
+  if(+f===q.a){d.classList.add('right');ins.forEach(i=>{i.checked=+i.value===q.a;i.disabled=true;});fb.innerHTML='<b>Doğru.</b> '+q.e;return;}
+  if(s2==null){d.classList.add('try');ins.forEach(i=>{if(+i.value===+f){i.checked=false;i.disabled=true;i.closest('label').classList.add('off');}});
+    fb.innerHTML='<b>Henüz değil.</b> '+(q.ipucu?'İpucu: '+q.ipucu:'Hatırlatma notlarını aç, ilgili kartı oku ve yeniden düşün.')+' <span class="sub">Bir hakkın daha var.</span>';return;}
+  ins.forEach(i=>{i.disabled=true;i.checked=+i.value===+s2;if(+i.value===+f)i.closest('label').classList.add('off');});
+  if(+s2===q.a){d.classList.add('right');fb.innerHTML='<b>Doğru (ikinci denemede).</b> '+q.e;}else{d.classList.add('wrong');markKey(d,q);fb.innerHTML='<b>Yanlış.</b> Doğru cevap: '+q.o[q.a]+'. '+q.e;}}
+/* Konu: "Bu bölümde" çipleri ve "Dur ve dene" soruları */
+function k5chips(){const t3=$('#t3'),hs=k5heads();if(!t3||hs.length<3||$('nav.secchips'))return;
+  const nav=document.createElement('nav');nav.className='secchips';nav.setAttribute('aria-label','Bu bölümde');
+  nav.innerHTML='<span class="sub">Bu bölümde:</span>'+hs.map((h,i)=>{if(!h.id)h.id='k5h'+i;const m=h.textContent.trim().match(/^(3\.\d+)\s+(.*)$/);let l=m[2];if(l.length>28)l=l.slice(0,26).replace(/\s+\S*$/,'')+'…';return '<a href="#'+h.id+'" data-h="'+h.id+'" data-b="'+m[1]+'"><b>'+m[1]+'</b> '+l+'</a>';}).join('');
+  const h2=t3.querySelector('h2');if(h2)h2.after(nav);else t3.prepend(nav);
+  nav.querySelectorAll('a').forEach(a=>a.onclick=e=>{e.preventDefault();document.getElementById(a.dataset.h).scrollIntoView({behavior:motionOn()?'smooth':'auto',block:'start'});});k5chipMarks();}
+function k5chipMarks(){const K=K5EK.kontrol||[];$$('nav.secchips a').forEach(a=>{const i=K.findIndex(q=>q.bolum===a.dataset.b);a.classList.toggle('ok',i>=0&&state.chk['k'+i]!=null&&(+state.chk['k'+i]===K[i].a||+state.chk['k'+i+'_2']===K[i].a));});}
+function k5checks(){const t3=$('#t3'),hs=k5heads();if(!t3)return;
+  (K5EK.kontrol||[]).forEach((q,i)=>{const h=hs.find(x=>x.textContent.trim().startsWith(q.bolum+' '));if(!h||$('#dvd'+i))return;
+    let n=k5top(h,t3).nextElementSibling;while(n&&!hs.some(x=>x===n||n.contains(x))&&!n.classList.contains('nextbtn'))n=n.nextElementSibling;
+    const w=document.createElement('div');w.className='dvd';w.id='dvd'+i;w.innerHTML='<div class="dvdh">✋ Dur ve dene <span class="sub">'+q.bolum+' · ilk cevabın sayılır; yanlışsa ipucu ve bir hak daha</span></div>';
+    w.appendChild(makeQ(q,'k'+i,state.chk,true));if(n)n.before(w);else t3.appendChild(w);});}
+/* Etkileşim: önce tahmin et */
+function k5preds(){(K5EK.tahmin||[]).forEach((p,i)=>{const sim=$$('main .sim').find(s=>{const h=s.querySelector('h3');return h&&k5pl(h.innerHTML)===k5pl(p.sim);});if(!sim||sim.querySelector('.pred[data-i="'+i+'"]'))return;
+  const c=document.createElement('div');c.className='pred';c.dataset.i=i;const pv=sim.querySelectorAll('.pred');(pv.length?pv[pv.length-1]:(sim.querySelector(':scope>.hint')||sim.querySelector('h3'))).after(c);k5predDraw(c,p,i);});}
+function k5predDraw(c,p,i){const st=state.pred[i]||{};
+  let h='<div class="predh">🔮 Önce tahmin et</div><div>'+p.s+'</div><div class="ctrl">'+p.o.map((o,k)=>'<button type="button" class="'+(st.c===k?'':'alt')+'" data-k="'+k+'" aria-pressed="'+(st.c===k)+'"'+(st.c!=null?' disabled':'')+'>'+o+'</button>').join('')+'</div>';
+  if(st.c!=null&&!st.r)h+='<div class="sub">Tahminin kaydedildi. Şimdi aşağıda dene; sonra karşılaştır.</div><div class="ctrl"><button type="button" class="alt k5cmp">Simülasyonla karşılaştır</button></div>';
+  if(st.r)h+='<div class="predr '+(st.c===p.a?'ok':'no')+'">'+(st.c===p.a?'✔ Tahminin tuttu. ':'✘ Tahminin tutmadı; tahmin edip yanılmak da öğrenmenin parçası. ')+'<b>Doğrusu:</b> '+p.o[p.a]+'. '+p.e+'</div>';
+  c.innerHTML=h;c.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{if(state.pred[i]&&state.pred[i].c!=null)return;state.pred[i]={c:+b.dataset.k};save();k5predDraw(c,p,i);});
+  const cm=c.querySelector('.k5cmp');if(cm)cm.onclick=()=>{state.pred[i].r=1;save();k5predDraw(c,p,i);};}
+/* Etkileşim: gözlem sorularına yazılı cevap + örnek cevap */
+function k5goz(){const G=K5EK.gozlem;if(!G||!G.length)return;const box=$$('main .box').find(b=>{const t=b.querySelector(':scope>.t');return t&&t.textContent.trim()==='Gözlem soruları';});if(!box||box.querySelector('.goz'))return;
+  const t=box.querySelector(':scope>.t'),raw=box.innerHTML.replace(t.outerHTML,''),parts=raw.split(/(?:^\s*|&nbsp;\s*|\u00a0\s*)(\d)\)\s/),qs=[];
+  for(let k=1;k<parts.length;k+=2)qs.push(parts[k+1].replace(/(?:&nbsp;|\s| )+$/,''));if(qs.length!==G.length)return;
+  box.innerHTML='';box.appendChild(t);box.insertAdjacentHTML('beforeend','<div class="sub">Önce kendi gözlemini ve nedenini yaz; sonra örnek cevapla karşılaştır.</div>');
+  qs.forEach((q,i)=>{const d=document.createElement('div');d.className='goz';const v=state.goz[i]||{};
+    d.innerHTML='<div><b>'+(i+1)+')</b> '+q+'</div><textarea rows="2" placeholder="Gözlemini ve nedenini yaz…" aria-label="'+(i+1)+'. gözlem sorusuna cevabın"></textarea><div class="ctrl" style="margin:6px 0"><button type="button" class="alt">Örnek cevabı gör</button><span class="sub"></span></div><div class="ans" hidden><b>Örnek cevap:</b> '+G[i]+'</div>';
+    const ta=d.querySelector('textarea'),b=d.querySelector('button'),sb=d.querySelector('.ctrl .sub'),an=d.querySelector('.ans');ta.value=v.t||'';
+    const upd=()=>{const ok=ta.value.trim().length>=10;b.disabled=!ok&&!v.s;b.hidden=!!v.s;sb.textContent=v.s||ok?'':'En az bir cümle yaz, sonra karşılaştır.';an.hidden=!v.s;};
+    ta.oninput=()=>{v.t=ta.value;state.goz[i]=v;save();upd();};b.onclick=()=>{v.s=1;state.goz[i]=v;save();upd();};upd();box.appendChild(d);});}
+/* Günlük yaşam: önce sen hesapla */
+function k5num(s){s=String(s).trim().replace(/\s/g,'');if(/,/.test(s)&&/\./.test(s))s=s.replace(/\./g,'');else if(/^\d{1,3}(\.\d{3})+$/.test(s))s=s.replace(/\./g,'');return parseFloat(s.replace(',','.'));}
+function k5hesap(){const cards=$$('#t4 .card');(K5EK.hesap||[]).forEach((x,i)=>{const c=cards[x.kart-1];if(!c||c.querySelector('.calc'))return;
+  const dp=[...c.children].find(p=>p.tagName==='P'&&/Durum:/.test(p.textContent));if(!dp)return;const v=state.hes[i]||{};
+  const box=document.createElement('div');box.className='calc';
+  box.innerHTML='<div class="calch">🧮 Önce sen hesapla</div><div>'+x.s+'</div><div class="ctrl"><input type="text" inputmode="decimal" aria-label="Cevabın"><span>'+(x.birim||'')+'</span><button type="button">Kontrol et</button></div><div class="calcfb" aria-live="polite"></div>';
+  dp.after(box);const rest=[];for(let n=box.nextSibling;n;n=n.nextSibling)rest.push(n);
+  const det=document.createElement('details');det.className='fold';det.innerHTML='<summary>Çözüm ve açıklama <span class="sub">Önce dene, sonra aç</span></summary>';rest.forEach(r=>det.appendChild(r));box.after(det);
+  const inp=box.querySelector('input'),btn=box.querySelector('button'),fb=box.querySelector('.calcfb');
+  const show=()=>{if(v.ok){fb.innerHTML='<span class="okc">✔ Doğru'+(v.n>1?' ('+v.n+'. denemede)':'')+'.</span> Çözümü açıp adımlarını karşılaştır.';inp.value=v.last;inp.disabled=true;btn.disabled=true;}
+    else if(v.n){inp.value=v.last||'';fb.innerHTML='<span class="noc">✘ Henüz değil.</span> '+(v.n>=2?'Çözümü aç, adımları izle; sonra yeniden dene.':'İşlemini ve birimini kontrol edip bir daha dene.');}};
+  btn.onclick=()=>{const num=k5num(inp.value);if(inp.value.trim()===''||isNaN(num)){fb.textContent='Bir sayı yaz (ondalık için virgül kullanabilirsin).';return;}
+    v.n=(v.n||0)+1;v.last=inp.value;v.ok=Math.abs(num-x.cevap)<=(+x.tol||0)+1e-9;if(v.n===1)v.first=v.ok?1:0;state.hes[i]=v;save();show();};
+  inp.addEventListener('keydown',e=>{if(e.key==='Enter')btn.click();});show();});}
+/* süre rozeti: kelime, simülasyon ve soru sayısından */
+function k5minutes(){const per=[];for(let i=1;i<=8;i++){const s=$('#t'+i);if(!s){per.push(0);continue;}
+  const c=s.cloneNode(true);c.querySelectorAll('script,style,svg,.res').forEach(x=>x.remove());const w=(c.textContent.match(/[0-9A-Za-zÇĞİÖŞÜçğıöşüÂÎÛâîû]+/g)||[]).length;
+  let m=w/130+s.querySelectorAll('.sim').length*3+s.querySelectorAll('.q').length*1.2;
+  if(i===7)m=QUIZ.filter(q=>!q.open).length*1.5+QUIZ.filter(q=>q.open).length*5+2;per.push(Math.max(2,Math.round(m)));}return per;}
+function k5time(){const per=k5minutes(),tot=per.reduce((a,b)=>a+b,0);
+  per.forEach((m,i)=>{const s=$('#t'+(i+1));const h=s&&s.querySelector('h1,h2');if(h&&!h.querySelector('.dk'))h.insertAdjacentHTML('beforeend','<span class="dk" title="Tahmini çalışma süresi">~'+m+' dk</span>');const b=$('#tab'+(i+1));if(b)b.title='~'+m+' dk';});
+  const t1=$('#t1');if(t1&&!t1.querySelector('.plan')){const n=Math.max(1,Math.round(tot/20));const a=t1.querySelector('.lead')||t1.querySelector('h1');if(a)a.insertAdjacentHTML('afterend','<div class="plan">⏱ Bu paket yaklaşık <b>'+tot+' dakika</b>: 20 dakikalık yaklaşık <b>'+n+' oturum</b>. Her oturumda 1-2 sekme bitir; kaldığın yeri sayfa hatırlar.</div>');}}
+/* Özet: bu haftanın kişisel özeti */
+function k5summary(){const t8=$('#t8');if(!t8)return;let c=$('#k5sum');if(!c){c=document.createElement('div');c.id='k5sum';c.className='card wk';const h=t8.querySelector('h2');if(h)h.after(c);else t8.prepend(c);}
+  const cnt=(L,st,p)=>L.filter((q,i)=>st[p+i]!=null).length,okc=(L,st,p)=>L.filter((q,i)=>st[p+i]!=null&&+st[p+i]===q.a).length;
+  const K=K5EK.kontrol||[],P=K5EK.tahmin||[],G=K5EK.gozlem||[],H=K5EK.hesap||[];
+  const cells=[['Bölümler',state.done.length+'/8'],['Hatırlatma (ilk deneme)',okc(MINI,state.mini,'m')+'/'+MINI.length+(cnt(MINI,state.mini,'m')<MINI.length?' · '+(MINI.length-cnt(MINI,state.mini,'m'))+' boş':'')]];
+  if(K.length)cells.push(['Dur ve dene (ilk deneme)',okc(K,state.chk,'k')+'/'+K.length+(cnt(K,state.chk,'k')<K.length?' · '+(K.length-cnt(K,state.chk,'k'))+' boş':'')]);
+  if(P.length)cells.push(['Tahminler',P.filter((p,i)=>state.pred[i]&&state.pred[i].c!=null).length+'/'+P.length+' yapıldı']);
+  if(G.length)cells.push(['Gözlemler',G.filter((g,i)=>state.goz[i]&&(state.goz[i].t||'').trim().length>=10).length+'/'+G.length+' yazıldı']);
+  if(H.length)cells.push(['Önce sen hesapla',H.filter((x,i)=>state.hes[i]&&state.hes[i].first).length+'/'+H.length+' ilk denemede']);
+  const qs=qStage();let qt='kaydedilmedi';if(qs){const n=QUIZ.filter(q=>!q.open).length,ok=QUIZ.filter((q,i)=>!q.open&&state.quiz['q'+i]!=null&&+state.quiz['q'+i]===q.a).length;qt=ok+'/'+n;}
+  cells.push(['Test',qt]);cells.push(['Çalışma süresi',fmt(state.session?state.session.activeSec:0)]);
+  const weak=K.map((q,i)=>({q,i})).filter(x=>state.chk['k'+x.i]!=null&&+state.chk['k'+x.i]!==x.q.a);
+  c.innerHTML='<b>Bu haftanın özeti</b><div class="wkg">'+cells.map(x=>'<div><b>'+x[1]+'</b>'+x[0]+'</div>').join('')+'</div>'+
+    (weak.length?'<div class="sub">Yeniden bakman önerilen bölümler: '+weak.map(x=>'<a href="#" data-dvd="'+x.i+'">'+x.q.bolum+'</a>').join(', ')+'</div>':(qs?'':'<div class="sub">Test kaydedilmediyse "Kendini sına" sekmesine dön.</div>'));
+  c.querySelectorAll('a[data-dvd]').forEach(a=>a.onclick=e=>{e.preventDefault();go(3);setTimeout(()=>{const d=$('#dvd'+a.dataset.dvd);if(d)d.scrollIntoView({block:'center'});},120);});}
+/* ---- bileşen kiti ---- */
+/* SVG yazıları: telefonda en az 11 px (en çok 1,4 kat büyütme); yetmiyorsa "⤢ Büyüt" */
+const k5MIN=11,k5CAP=1.4;
+function k5fitOne(svg){if(svg.closest('#k5zoom'))return;const vb=svg.viewBox&&svg.viewBox.baseVal,w=svg.getBoundingClientRect().width;if(!vb||!vb.width||!w)return;const sc=w/vb.width;let minEff=99,n=0;
+  svg.querySelectorAll('text,tspan[font-size]').forEach(t=>{let f0=t.dataset.fs0;if(f0==null){f0=parseFloat(t.getAttribute('font-size'))||parseFloat(t.style.fontSize)||(t.tagName==='text'?parseFloat(getComputedStyle(t).fontSize):0)||0;t.dataset.fs0=f0;}f0=+f0;if(!f0)return;
+    let f=f0;if(f0*sc<k5MIN)f=Math.min(k5MIN/sc,f0*k5CAP);const cur=parseFloat(t.getAttribute('font-size'));if(Math.abs((cur||f0)-f)>0.01){t.setAttribute('font-size',f.toFixed(2));if(t.style.fontSize)t.style.fontSize=f.toFixed(2)+'px';}
+    if(t.textContent.trim()){n++;minEff=Math.min(minEff,f*sc);}});
+  k5zoomBtn(svg,n>0&&minEff<k5MIN-0.6);}
+function k5svgFit(root){const s=root||$('section.tab.active');if(s)s.querySelectorAll('svg').forEach(k5fitOne);}
+function k5zoomBtn(svg,need){let r=svg.k5z;if(!need){if(r)r.hidden=true;return;}if(!r){r=document.createElement('div');r.className='zrow';r.innerHTML='<button type="button" class="zbtn">⤢ Büyüt</button>';r.firstChild.onclick=()=>k5zoom(svg);svg.after(r);svg.k5z=r;}r.hidden=false;}
+function k5zoom(svg){const vb=svg.viewBox.baseVal;let mn=99;svg.querySelectorAll('text').forEach(t=>{const f=parseFloat(t.getAttribute('font-size'))||+t.dataset.fs0||12;if(t.textContent.trim())mn=Math.min(mn,f);});
+  const W=Math.round(Math.min(2600,Math.max(innerWidth*1.15,vb.width*13/mn))),ph=document.createComment('k5z'),o=document.createElement('div');o.id='k5zoom';o.setAttribute('role','dialog');o.setAttribute('aria-label','Büyütülmüş şekil');
+  o.innerHTML='<div class="zbar"><span>Büyütülmüş şekil · parmağınla kaydır</span><button type="button" class="btn">✕ Kapat</button></div><div class="zin"></div>';
+  const keep={w:svg.style.width,mw:svg.style.maxWidth,mh:svg.style.maxHeight};svg.before(ph);document.body.appendChild(o);svg.style.width=W+'px';svg.style.maxWidth='none';svg.style.maxHeight='none';o.querySelector('.zin').appendChild(svg);document.body.style.overflow='hidden';
+  const close=()=>{document.removeEventListener('keydown',esc);ph.replaceWith(svg);svg.style.width=keep.w;svg.style.maxWidth=keep.mw;svg.style.maxHeight=keep.mh;o.remove();document.body.style.overflow='';k5fitOne(svg);};
+  const esc=e=>{if(e.key==='Escape')close();};document.addEventListener('keydown',esc);o.querySelector('.zbar button').onclick=close;o.querySelector('.zbar button').focus();}
+let k5fitQ=new Set();
+new MutationObserver(ms=>{for(const r of ms){const s=r.target.closest?r.target.closest('svg')||(r.target.querySelector&&r.target.querySelector('svg')):null;if(s)k5fitQ.add(s);r.addedNodes.forEach(n=>{if(n.nodeType===1){if(n.tagName==='svg')k5fitQ.add(n);else if(n.closest&&n.closest('svg'))k5fitQ.add(n.closest('svg'));else if(n.querySelectorAll)n.querySelectorAll('svg').forEach(x=>k5fitQ.add(x));}});}
+  /* gözlemci boyamadan önce çalışır: her karede yeniden çizilen animasyonlarda yazı boyu titremez */
+  if(k5fitQ.size){const q=[...k5fitQ];k5fitQ.clear();q.forEach(s=>{if(s.isConnected&&s.closest('section.tab.active'))k5fitOne(s);});}}).observe(document.querySelector('main'),{subtree:true,childList:true});
+window.addEventListener('resize',()=>{clearTimeout(k5fitOne.t);k5fitOne.t=setTimeout(()=>k5svgFit(),200);});
+/* ↺ Sıfırla: sıfırlama düğmesi olmayan simülasyonlara, başlangıç değerlerine dönüş */
+const K5PLAY=/^\W*(oynat|başlat|durdur|duraklat|yürüt|devam|çalıştır|adım)/i;
+function k5resets(){$$('main .sim').forEach(sim=>{if(sim.hasAttribute('data-k5noreset'))return;const bs=[...sim.querySelectorAll('button')].filter(b=>!b.closest('.pred,.spd,.goz,.zrow'));
+  if(bs.some(b=>/sıfırla|baştan|yeniden|temizle|↺|başa dön/i.test(b.textContent)))return;
+  const ins=[...sim.querySelectorAll('input,select')].filter(x=>!x.closest('.pred,.spd,.goz')&&x.type!=='button');if(!ins.length)return;
+  /* seçmeli düğme grupları (biri seçili, diğerleri .alt) başlangıç seçimine döner; başka durum tutan düğme varsa genel sıfırlama güvenli değil */
+  const seg=[],used=new Set();const byKey={};bs.forEach(b=>{const k=Object.keys(b.dataset)[0];if(k)(byKey[k]=byKey[k]||[]).push(b);});
+  Object.values(byKey).forEach(g=>{if(g.length<2)return;const on=g.filter(b=>!b.classList.contains('alt')&&b.getAttribute('aria-pressed')!=='false');
+    if(on.length===1){seg.push(on[0]);g.forEach(b=>used.add(b));}});
+  if(bs.some(b=>!used.has(b)&&!K5PLAY.test(b.textContent.trim())))return;
+  const init=ins.map(x=>({x,v:x.value,c:x.checked}));const b=document.createElement('button');b.type='button';b.className='alt k5reset';b.textContent='↺ Sıfırla';
+  b.onclick=()=>{if(typeof stopAll==='function'){try{stopAll();}catch(e){}}seg.forEach(x=>x.click());init.forEach(o=>{o.x.value=o.v;o.x.checked=o.c;});init.forEach(o=>{if(o.x.type==='radio'&&!o.x.checked)return;o.x.dispatchEvent(new Event('input',{bubbles:true}));o.x.dispatchEvent(new Event('change',{bubbles:true}));});};
+  const cs=sim.querySelectorAll('.ctrl:not(.spd)');(cs.length?cs[cs.length-1]:sim).appendChild(b);});}
+/* dar ekranda taşan tablolar karta dönüşür */
+function k5tables(sec){if(!matchMedia('(max-width:600px)').matches)return;sec.querySelectorAll('table').forEach(t=>{if(t.dataset.k5c||t.closest('.sim')||!t.clientWidth)return;t.dataset.k5c=1;
+  const rows=[...t.rows];if(rows.length<3)return;const hr=rows[0],n=hr.cells.length;if(n<3||![...hr.cells].every(c=>c.tagName==='TH'))return;
+  if(t.querySelector('[rowspan],[colspan]')||rows.some(r=>r.cells.length!==n)||t.scrollWidth<=t.clientWidth+4)return;
+  const hs=[...hr.cells].map(c=>c.textContent.trim());rows.slice(1).forEach(r=>[...r.cells].forEach((c,j)=>{if(hs[j])c.dataset.th=hs[j];}));hr.classList.add('k5hr');t.classList.add('tcards');});}
+/* yeni paketler için yardımcılar: k5drag (SVG'de sürükleme), k5seg (tek seçili düğme grubu) */
+function k5drag(svg,el,cb){el.style.cursor='grab';el.style.touchAction='none';el.addEventListener('pointerdown',e=>{e.preventDefault();el.setPointerCapture(e.pointerId);
+  const mv=ev=>{const p=svg.createSVGPoint();p.x=ev.clientX;p.y=ev.clientY;const q=p.matrixTransform(svg.getScreenCTM().inverse());cb({x:q.x,y:q.y});},up=()=>{el.removeEventListener('pointermove',mv);el.removeEventListener('pointerup',up);};
+  el.addEventListener('pointermove',mv);el.addEventListener('pointerup',up);});}
+function k5seg(box,labels,cur,cb){box.setAttribute('role','group');box.innerHTML=labels.map((l,i)=>'<button type="button" class="'+(i===cur?'':'alt')+'" aria-pressed="'+(i===cur)+'" data-i="'+i+'">'+l+'</button>').join('');
+  box.querySelectorAll('button').forEach(b=>b.onclick=()=>{box.querySelectorAll('button').forEach(x=>{const on=x===b;x.className=on?'':'alt';x.setAttribute('aria-pressed',on);});cb(+b.dataset.i);});}
+function k5onTab(i){setTimeout(()=>{const s=$('#t'+i);if(s)k5svgFit(s);if(i===8)k5summary();},60);}
+function k5init(){k5chips();k5checks();k5preds();k5goz();k5hesap();k5resets();k5time();k5summary();}
 /* başlat */
 if(!S)$('#noLogin').style.display='';setTimeout(syncProgress,1500);applyTheme();applyMotion();renderMini();renderQuiz();drawTL();drawBZ();drawAR();drawBA();drawDN();flush();
 function k4enhance(){
@@ -721,7 +920,7 @@ function k4enhance(){
     if(h3)g.before(h3);g.before(tip);g.before(mq);const d=document.createElement('details');d.className='recall';d.innerHTML='<summary>Hatırlatma notları <span class="sub">Takılırsan aç</span></summary>';g.before(d);d.appendChild(g);}
   const nav=$('nav.tabs');if(nav&&!$('#tabCnt')){const c=document.createElement('span');c.id='tabCnt';c.setAttribute('aria-hidden','true');nav.appendChild(c);}
   const qr=$('#quizReset'),nb=qr&&qr.closest('.nextbtn');if(nb){const w=document.createElement('div');w.className='resetline';nb.after(w);w.appendChild(qr);qr.className='btn link';}}
-const k4LAST=state.last;k4enhance();k4themeFix();
+const k4LAST=state.last;k4enhance();k5init();k4themeFix();
 const k4hh=+(location.hash.replace('#b',''))||0,k4st0=k4hh>=1&&k4hh<=8?k4hh:((k4LAST&&k4LAST.t>=1&&k4LAST.t<=8)?k4LAST.t:1);go(k4st0);
 if(k4LAST&&k4LAST.t===k4st0&&(k4st0>1||k4LAST.y>400)){setTimeout(()=>{if(k4LAST.y>0)window.scrollTo(0,k4LAST.y);},80);k4toast('Kaldığın yerden devam: '+k4st0+'. '+TABS[k4st0-1]);}
 let k4lastSv=0;window.addEventListener('scroll',()=>{const n=Date.now();if(n-k4lastSv<800)return;k4lastSv=n;state.last={t:curTab(),y:Math.round(scrollY)};save();},{passive:true});

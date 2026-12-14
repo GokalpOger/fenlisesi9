@@ -1,0 +1,132 @@
+{
+ "paket": "kim-h08",
+ "kontrol": [
+  {
+   "bolum": "3.1",
+   "s": "Mg atomuna gaz hâlinde bir elektron eklendiğinde enerji açığa çıkmaz (tabloda \"yok\"). Bunun en iyi açıklaması hangisidir?",
+   "o": [
+    "3s dolu olduğundan elektron daha yüksek enerjili 3p'ye girmek zorundadır",
+    "Mg'nin katmanları tam dolu olduğundan elektron yeni bir katmana girmelidir",
+    "Mg bir metal olduğu için çekirdeği gelen elektronu hiç çekmez",
+    "İE₁'i küçük olduğu için elektron ilgisi de her zaman sıfır olur"
+   ],
+   "a": 0,
+   "ipucu": "Mg'nin dizilimini yaz ve 2A grubu için verilen istisna nedenini bul. Bu neden 8A grubu için verilen nedenle aynı mı?",
+   "e": "Mg 3s² dizilimindedir: s orbitali dolu olduğundan gelen elektron daha yüksek enerjili 3p'ye girmek zorundadır ve kararlı Mg<sup>−</sup> oluşmaz. \"Katman tam dolu, yeni katmana girer\" açıklaması soy gazlar (Ne, Ar) içindir; Mg'nin 3. katmanı dolu değildir."
+  },
+  {
+   "bolum": "3.2",
+   "s": "Bir öğrenci \"Klorun elektronegatifliği 3,0 kJ/mol'dür.\" yazıyor. Bu cümledeki hata nedir?",
+   "o": [
+    "Elektronegatiflik birimsizdir; kJ/mol bir enerji birimidir",
+    "Birim doğru, ama değer elektron ilgisi olan 349 olmalıdır",
+    "Birim doğru, ama klorun değeri flordan büyük, 4,0 olmalıdır",
+    "Halojenlere elektronegatiflik değeri verilmez, cümle yanlıştır"
+   ],
+   "a": 0,
+   "ipucu": "Elektronegatiflik ölçülen bir enerji mi, yoksa atomları karşılaştıran bir ölçek mi? Elektron ilgisiyle farkını anlatan tuzak kutusunu oku.",
+   "e": "Elektronegatiflik bağdaki atomları karşılaştıran birimsiz bir ölçektir; kJ/mol birimi elektron ilgisi gibi ölçülen enerjilere aittir. 349 kJ/mol klorun elektron ilgisidir; iki kavramı karıştırmak sık yapılan hatalardandır."
+  },
+  {
+   "bolum": "3.3",
+   "s": "Elektronegatiflikler: H 2,1 · C 2,5 · N 3,0 · O 3,5 · Cl 3,0 · Br 2,8. Aşağıdaki bağlardan hangisinde ortak elektron çifti en belirgin biçimde bir atoma kayar?",
+   "o": [
+    "O–H bağında, O atomuna doğru",
+    "H–Br bağında, büyük olan Br atomuna doğru",
+    "N–H bağında, H atomuna doğru",
+    "C–Cl bağında, C atomuna doğru"
+   ],
+   "a": 0,
+   "ipucu": "Her bağ için ΔEN değerini hesapla. Çift hangi atoma kayar: elektronegatifliği büyük olana mı, küçük olana mı?",
+   "e": "ΔEN değerleri O–H 1,4, N–H 0,9, H–Br 0,7, C–Cl 0,5'tir; en büyük fark O–H'dedir ve çift elektronegatif O'ya kayar. Kaymayı atomun büyüklüğüne bağlamak yanlıştır: Br büyüktür ama H ile farkı küçüktür."
+  },
+  {
+   "bolum": "3.4",
+   "s": "3. periyotta Al'nin İE₁'i (578 kJ/mol) Mg'ninkinden (738 kJ/mol) küçüktür. Na, Mg ve Al için metalik özellik sırası hangisidir?",
+   "o": [
+    "Na > Mg > Al; metalik özellik genel eğilime göre değerlendirilir",
+    "Na > Al > Mg; İE₁'i küçük olan her zaman daha metaliktir",
+    "Al > Mg > Na; proton sayısı arttıkça metalik özellik artar",
+    "Mg > Na > Al; iki elektron veren 2A metalleri 1A'dan daha metaliktir"
+   ],
+   "a": 0,
+   "ipucu": "Metalik özellik tek bir sayıyla mı ölçülür? Periyotta soldan sağa genel eğilim ne diyor?",
+   "e": "Periyotta soldan sağa metalik özellik azalır: Na > Mg > Al. Al'nin küçük İE₁'i küresel simetriden gelen bir istisnadır ve bu sırayı değiştirmez; metalik özellik tek bir sayıya değil genel eğilime ve gözlenen özelliklere bakılarak değerlendirilir."
+  },
+  {
+   "bolum": "3.5",
+   "s": "Periyodik tablonun sağ üst köşesindeki flor (F) için aşağıdakilerden hangisi doğrudur?",
+   "o": [
+    "Yarıçapı küçük, elektronegatifliği en büyük olan ametaldir",
+    "Elektronegatifliği de elektron ilgisi de en büyük olan elementtir",
+    "İE₁'i bütün elementler arasında en büyük olandır",
+    "Yarıçapı küçük olduğu için metalik özelliği belirgindir"
+   ],
+   "a": 0,
+   "ipucu": "Eğilimler tablosunda her özellik için \"en büyük\" sütununa bak: hepsinde F mi yazıyor?",
+   "e": "F küçük atomlu, en elektronegatif (4,0) ve ametalik özelliği en belirgin elementtir. En büyük elektron ilgisi ise Cl'nindir (349 > 328 kJ/mol); en büyük İE₁ de He'ye aittir. Küçük yarıçap metalik değil ametalik özelliğe işaret eder."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "Elektron ilgisi enerji basamağı",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: Cl seçiliyken atom miktarını 1,0 mol'den 2,0 mol'e çıkarırsan açığa çıkan toplam enerji ne olur?",
+   "o": [
+    "İki katına çıkar: 698 kJ",
+    "Değişmez: 349 kJ",
+    "Yarıya iner: 174,5 kJ"
+   ],
+   "a": 0,
+   "e": "Elektron ilgisi 1 mol atom içindir (349 kJ/mol); toplam enerji atom miktarıyla orantılıdır: 2,0 mol × 349 kJ/mol = 698 kJ. Elektron ilgisi değeri değişmez, değişen toplam enerjidir."
+  },
+  {
+   "sim": "Elektron çekişmesi: elektronegatiflik farkı",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: H–Cl çiftinden H–F çiftine geçersen ortak elektron çifti nasıl hareket eder?",
+   "o": [
+    "H atomuna doğru kayar",
+    "İki atomun tam ortasına gelir",
+    "F atomuna daha da çok kayar"
+   ],
+   "a": 2,
+   "e": "ΔEN H–Cl'de 3,0 − 2,1 = 0,9, H–F'de 4,0 − 2,1 = 1,9'dur. Fark büyüdüğü için çift en elektronegatif element olan F'ye daha çok yaklaşır. Tam ortada durma yalnız H–H gibi ΔEN = 0 olan bağlarda görülür."
+  }
+ ],
+ "gozlem": [
+  "Elektronegatiflik modunda bir periyotta soldan sağa değerler hiç düşmez; A gruplarında her adımda artar. İyonlaşma enerjisi modunda ise aynı satırda iki düşüş görülür: 2A'dan 3A'ya (Be > B, Mg > Al) ve 5A'dan 6A'ya (N > O, P > S).",
+  "\"Yok\" yazan hücreler 2A (Be, Mg), 5A (N) ve 8A (Ne, Ar) gruplarındadır. Ortak özellik küresel simetrik, görece kararlı dizilimdir: ns² dolu, np³ yarı dolu, ns² np⁶ tam dolu. Gelen elektron daha yüksek enerjili bir orbitale, eşleşmeye ya da yeni bir katmana zorlanır. (P'nin değeri yok değildir ama Si'ninkinden küçüktür.)",
+  "Sınır sağa doğru eğiktir: yukarıda B, sonra Si, sonra Ge ve As gelir. Neden: grupta aşağı inildikçe atom büyür ve metalik özellik artar; bu yüzden aşağıdaki periyotlarda metal bölgesi daha sağa uzanır.",
+  "P'nin elektronegatifliği (2,1) Si'ninkinden (1,8) büyüktür; çünkü periyotta sağa Z<sub>etkin</sub> artar ve atom küçülür. Elektron ilgisinde ise Si (134) P'den (72 kJ/mol) öndedir: P'nin 3p³ dizilimi yarı dolu ve kararlıdır, gelen elektron eşleşmek zorunda kalıp itilir; Si'ye gelen elektron ise yarı dolu 3p³ dizilimini oluşturur."
+ ],
+ "hesap": [
+  {
+   "kart": 1,
+   "s": "Önce sen hesapla: Elektronegatiflikler H 2,1, C 2,5, F 4,0'dır. C–F bağındaki elektronegatiflik farkı, C–H bağındakinin kaç katıdır?",
+   "cevap": 3.75,
+   "tol": 0.05,
+   "birim": "kat"
+  },
+  {
+   "kart": 2,
+   "s": "Önce sen hesapla: Na için İE₁ 496, elektron ilgisi 53 kJ/mol; Cl için İE₁ 1251, elektron ilgisi 349 kJ/mol. Gaz hâlinde elektronu Na'dan Cl'ye aktarmak 496 − 349 kJ/mol, ters yönde Cl'den Na'ya aktarmak 1251 − 53 kJ/mol ister. Ters yön yaklaşık kaç kat enerji gerektirir?",
+   "cevap": 8,
+   "tol": 0.2,
+   "birim": "kat"
+  }
+ ],
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "fen lisesi",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ]
+}

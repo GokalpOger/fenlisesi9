@@ -1,0 +1,46 @@
+{
+ "paket": "biy-h05",
+ "kontrol": [
+  {"bolum": "3.2", "s": "Bir küf mantarı ekmeğin nişastasıyla besleniyor. Bu mantarda nişastanın sindirimi nerede ve nasıl gerçekleşir?",
+   "o": ["Hücre dışında; hif uçlarının salgıladığı enzimlerle parçalanır, sonra emilir", "Hücre içinde; nişasta hayvanlardaki gibi önce yutulur, sonra besin kofulunda parçalanır", "Sindirim olmaz; nişasta büyük molekül olarak doğrudan emilir", "Kloroplastta; nişasta fotosentez ürünü şekerle birlikte işlenir"], "a": 0,
+   "ipucu": "\"Emerek beslenme\" paragrafında enzimlerin nereye salgılandığına ve hücre zarından hangi büyüklükteki moleküllerin geçtiğine bak.",
+   "e": "Mantar sindirim enzimlerini dışarı, besinin üzerine salgılar; parçalanan küçük moleküller hücre duvarı ve zarından emilir. Mantar besini yutmaz; kloroplastı da yoktur, heterotroftur."},
+  {"bolum": "3.3", "s": "Mantar sporu ile bitki tohumu arasındaki temel fark hangisidir?",
+   "o": ["Spor tek hücrelidir; içinde embriyo ve besin deposu yoktur", "Spor yalnız eşeyli üremeyle oluşur, tohum ise eşeysiz üremeyle", "Spor çok hücreli bir embriyo taşır ama kabuğu yoktur", "Spor yalnız uygun koşulda oluşur, kuraklıkta bekleyemez"], "a": 0,
+   "ipucu": "Bölümün son cümlesine ve tohumun neleri bir arada taşıdığına bak: embriyo, besin deposu, kabuk.",
+   "e": "Spor tek hücrelidir; embriyo ve besin deposu taşımaz. Tohum ise embriyoyu, besin deposunu ve kabuğu bir arada taşır. Mantarlarda spor hem eşeyli hem eşeysiz yolla oluşur ve kuraklıkta uzun süre bekleyebilir."},
+  {"bolum": "3.4", "s": "Nemli bir depoda bekletilen fındıklarda <i>Aspergillus flavus</i> küfü üremiş. Bu fındıklar kavrulursa güvenle yenebilir mi?",
+   "o": ["Hayır; küfün ürettiği aflatoksin ısıya dayanıklıdır", "Evet; kavurma küf hücrelerini öldürünce zehir de kalmaz", "Evet; aflatoksin yalnız canlı küf hücrelerinin içinde bulunur", "Hayır; kavrulan fındıkta maya fermantasyonla alkol üretir"], "a": 0,
+   "ipucu": "Tablodaki küf satırında <i>Aspergillus flavus</i>'un ürettiği maddenin ısıya karşı nasıl davrandığını oku.",
+   "e": "Aflatoksin küfün ürettiği, ısıya dayanıklı bir zehirdir; küf hücreleri ölse bile fındıkta kalır. Küfü öldürmek zehri yok etmez; fermantasyon ise mayaya özgüdür, kavurmayla ilgisi yoktur."},
+  {"bolum": "3.6", "s": "Mikoriza ortaklığında madde alışverişi hangi yönde olur?",
+   "o": ["Bitki mantara şeker verir; mantar bitkiye su ve mineral taşır", "Mantar bitkiye şeker verir; bitki mantara mineral taşır", "Mantar bitkiye hem şeker hem fosfat verir; bitki hiçbir şey vermez", "Bitki mantara fosfat verir; mantar bitkiye glikojen taşır"], "a": 0,
+   "ipucu": "Taraflardan hangisi fotosentez yapabiliyor, hangisi toprağın daha geniş bir hacmine ulaşabiliyor? Her biri neyi fazla üretebilir?",
+   "e": "Fotosentez yapan bitki mantara şekerinin bir kısmını verir; ince ve uzun hifleriyle geniş toprak hacmine yayılan mantar da bitkiye su, fosfat ve azot taşır. Mantar kloroplastsız olduğu için şeker üretemez."},
+  {"bolum": "3.7", "s": "Bir çam fidanının köklerine boyalı su veriliyor; birkaç saat sonra boya yaprakların iletim demetlerinde görülüyor. Boyayı kökten yaprağa taşıyan doku hangisidir?",
+   "o": ["Ksilem", "Floem", "Kütikula", "Stoma"], "a": 0,
+   "ipucu": "İletim demetindeki iki dokunun taşıma yönlerini karşılaştır: hangisi kökten yukarı su ve mineral taşır?",
+   "e": "Ksilem kökten yapraklara su ve mineral taşır; boyalı su da bu yolla yükselir. Floem yapraklarda üretilen besini diğer organlara taşır; kütikula ve stoma ise taşıma değil, su kaybı ve gaz alışverişiyle ilgilidir."},
+  {"bolum": "3.9", "s": "Bir kiraz çiçeğinde döllenme gerçekleştikten sonra yumurtalık ve tohum taslağı neye dönüşür?",
+   "o": ["Yumurtalık meyveye, tohum taslağı tohuma", "Yumurtalık tohuma, tohum taslağı meyveye", "Yumurtalık tohuma, taç yapraklar meyveye", "Tohum taslağı meyveye, polen tohuma"], "a": 0,
+   "ipucu": "Meyve tohumu sarar. Önce tohumu oluşturan yapıyı bul, sonra onu içinde barındıran yapıyı düşün.",
+   "e": "Kapalı tohumlularda tohum taslakları yumurtalığın içindedir: döllenmeden sonra tohum taslağı tohuma, onu saran yumurtalık meyveye dönüşür. Kirazın etli kısmı yumurtalıktan, çekirdeğin içi tohumdan gelir."}
+ ],
+ "tahmin": [
+  {"sim": "Maya balonu deneyi", "s": "Simülasyonu çalıştırmadan önce tahmin et: şeker 10 g, süre 30 dk ve maya açık kalsın; su sıcaklığını 35 °C'den 55 °C'ye çıkar. Balon ne olur?",
+   "o": ["Daha çok şişer, çünkü sıcakta tepkimeler hızlanır", "Biraz daha az şişer ama yine belirgin gaz toplanır", "Hiç şişmez, gaz toplanmaz"], "a": 2,
+   "e": "55 °C'de simülasyon 0 mL gösterir: maya hücreleri ölür, enzim proteinleri bozulur. 35 °C'de ise yaklaşık 214 mL CO<sub>2</sub> toplanır. Sıcaklık artışı enzimleri ancak optimuma (≈ 35 °C) kadar hızlandırır."},
+  {"sim": "Mantar yaşam döngüsü", "s": "Simülasyonu çalıştırmadan önce tahmin et: nemi %85'te bırak, sıcaklığı 15 °C'den 28 °C'ye çıkar. Ne değişir?",
+   "o": ["Şapka çıkmaz ama misel toprak altında büyümeyi sürdürür", "Hem misel büyümesi hem şapka oluşumu durur", "Şapkalar daha hızlı ve daha çok çıkar"], "a": 0,
+   "e": "28 °C'de çimlenme ve misel büyümesi sürer, ama şapka adımı ✕ olur: bu modelde şapka için serin hava (8-22 °C) gerekir. Mantar görünmez ama misel olarak oradadır."}
+ ],
+ "gozlem": [
+  "Nem %60'ta sıcaklık ne olursa olsun çimlenme (2. adım, en az %70 nem) ve şapka oluşumu (5. adım, en az %80 nem) hep ✕ kalır; 5-35 °C arasında yalnız var olan misel büyür. Kuru ormanda mantar \"yok\" görünür, çünkü şapka çıkmaz; ama canlı toprak altındaki misel ve bekleyen sporlar olarak oradadır.",
+  "Çünkü 70 °C'de maya hücreleri ölmüştür: enzim proteinleri kalıcı olarak bozulur. Soğutmak ölü hücreleri yeniden çalıştırmaz; bu yüzden 35 °C'de de eğri ve balon sıfırda kalır (simülasyon da bunu hatırlar ve \"maya daha önce öldü\" der). Soğuk ise mayayı yalnız yavaşlatır, öldürmez: 4 °C'den ısıtılan maya yeniden gaz üretir. Taze mayayla yeniden denemek için \"↺ Yeni şişe\".",
+  "Fosfat 100'deyken mikorizalı bitkinin büyümesi 84, mikorizasız bitkininki 88 çıkar. Toprak zaten fosfatça zengin olduğu için hiflerin getirdiği ek fosfat bir şey kazandırmaz, ama bitki şekerinin bir kısmını mantara vermeye devam eder. Doğada bitki böyle topraklarda ortaklığı azaltabilir, yani mantara daha az şeker verebilir."
+ ],
+ "hesap": [
+  {"kart": 1, "s": "Yüzde artış = (son hacim − ilk hacim) / ilk hacim × 100. Hamurun hacmi yüzde kaç artmıştır?", "cevap": 100, "tol": 0.5, "birim": "%"}
+ ],
+ "duzey": ["temel","temel","temel","temel","orta","orta","orta","orta","orta","fen lisesi","fen lisesi","fen lisesi","açık uçlu","açık uçlu"]
+}

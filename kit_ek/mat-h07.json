@@ -1,0 +1,145 @@
+{
+ "paket": "mat-h07",
+ "kontrol": [
+  {
+   "bolum": "3.1",
+   "s": "a < 0 olmak üzere |−a| aşağıdakilerden hangisine eşittir?",
+   "o": [
+    "−a",
+    "a",
+    "−|a|",
+    "a<sup>2</sup>"
+   ],
+   "a": 0,
+   "ipucu": "\"Eksiyi sil\" kuralına güvenme: a yerine bir negatif sayı (ör. −2) koy, içerinin işaretini bul ve sonucu seçeneklerle karşılaştır.",
+   "e": "a < 0 iken −a pozitiftir; pozitif bir sayının mutlak değeri kendisidir: |−a| = −a. a = −2 için |−a| = 2 = −a. \"a\" diyen, mutlak değerin eksiyi her zaman sildiğini sanmıştır; oysa sonuç −2 olurdu, negatif bir uzaklık."
+  },
+  {
+   "bolum": "3.2",
+   "s": "x < −2 iken |x + 2| ifadesi aşağıdakilerden hangisine eşittir?",
+   "o": [
+    "−x − 2",
+    "x + 2",
+    "x − 2",
+    "2 − x"
+   ],
+   "a": 0,
+   "ipucu": "Önce içerinin hangi x'te sıfır olduğunu bul; verilen bölgede içeri pozitif mi negatif mi? Negatifse parçalı tanımın hangi satırı kullanılır?",
+   "e": "x < −2 iken x + 2 negatiftir, işareti değiştirilerek çıkar: −(x + 2) = −x − 2. x = −5 için |−3| = 3 ve −(−5) − 2 = 3 ✓. \"x + 2\" negatif bir sonuç verirdi; mutlak değer negatif olamaz."
+  },
+  {
+   "bolum": "3.3",
+   "s": "|x + 1| = 4 koşulunu sağlayan x değerleri hangileridir?",
+   "o": [
+    "−5 ve 3",
+    "−3 ve 5",
+    "Yalnız 3",
+    "−4 ve 4"
+   ],
+   "a": 0,
+   "ipucu": "|x + 1| ifadesini \"x'in hangi sayıya uzaklığı\" diye oku; sonra o merkezden 4 birim sağa ve sola git.",
+   "e": "|x + 1| = |x − (−1)|: x'in −1'e uzaklığı. −1'den 4 birim sola −5, sağa 3. \"−3 ve 5\" diyen merkezi 1 almış, artı işaretini yanlış okumuştur; \"yalnız 3\" ise ikinci noktayı unutmaktır."
+  },
+  {
+   "bolum": "3.4",
+   "s": "f(x) = |x| fonksiyonu için hangisi doğrudur?",
+   "o": [
+    "x < 0 iken azalan, x > 0 iken artandır",
+    "Bütün gerçek sayılarda artandır",
+    "Görüntü kümesi bütün gerçek sayılardır",
+    "Grafiği tek bir doğrudur, doğrusal fonksiyondur"
+   ],
+   "a": 0,
+   "ipucu": "Tabloda x = −3'ten 3'e giderken |x| değerlerinin nasıl değiştiğine bak; grafiğin iki kolunun eğimlerini karşılaştır.",
+   "e": "Sol kol y = −x'in parçası (eğim −1, azalan), sağ kol y = x'in parçası (eğim 1, artan). Değerler hiç negatif olmadığından görüntü kümesi [0, ∞)'dur; grafik iki doğrunun parçalarından oluşan bir V'dir."
+  },
+  {
+   "bolum": "3.5",
+   "s": "f(x) = 3|x − 2| − 6 fonksiyonunun grafiği x-eksenini hangi noktalarda keser?",
+   "o": [
+    "x = 0 ve x = 4",
+    "x = −4 ve x = 8",
+    "Yalnız x = 4",
+    "x = −2 ve x = 2"
+   ],
+   "a": 0,
+   "ipucu": "f(x) = 0 yaz, mutlak değerli ifadeyi yalnız bırak; sonra sonucu \"2'ye uzaklığı kaç olan sayılar?\" diye oku.",
+   "e": "3|x − 2| = 6 → |x − 2| = 2: 2'ye uzaklığı 2 olan sayılar 0 ve 4. \"−4 ve 8\" diyen 3'e bölmeyi unutup |x − 2| = 6 almıştır; \"yalnız 4\" ise ikinci noktayı kaçırmaktır."
+  },
+  {
+   "bolum": "3.6",
+   "s": "Aşağıdaki eşitliklerden hangisi her a ve b gerçek sayısı için doğrudur?",
+   "o": [
+    "|a · b| = |a| · |b|",
+    "|a + b| = |a| + |b|",
+    "|a − b| = |a| − |b|",
+    "|a + b| = a + b"
+   ],
+   "a": 0,
+   "ipucu": "Her eşitliği a ile b'yi zıt işaretli seçerek (ör. a = 3, b = −5) dene; tek bir karşı örnek yeter.",
+   "e": "Çarpımda büyüklük işarete bağlı değildir: |3 · (−5)| = 15 = 3 · 5. Toplamada ise |3 + (−5)| = 2 ≠ 8; mutlak değer toplamaya ve çıkarmaya dağılmaz, yalnız |a + b| ≤ |a| + |b| doğrudur."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "Uzaklık modeli: sayı doğrusunda iki nokta",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: \"Merkez ve uzaklık\" kipinde c = 3 iken d'yi sırayla 2, 0 ve −1 yap. |x − c| = d koşulunu sağlayan yeşil nokta sayısı nasıl değişir?",
+   "o": [
+    "Hep 2 kalır",
+    "2, 2, 0",
+    "2, 1, 0",
+    "2, 1, 1"
+   ],
+   "a": 2,
+   "e": "d = 2'de merkezden 2 sola ve sağa iki nokta (1 ve 5) yanar; d = 0'da yalnız merkezin kendisi (3) kalır; d = −1'de hiçbir nokta yanmaz ve simülasyon \"uzaklık negatif olamaz\" yazar."
+  },
+  {
+   "sim": "Kırılma noktası kaydırıcı: a, h, k",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: h = 2, k = −3 iken a'yı 1'den −1'e çevir. Grafik ne olur?",
+   "o": [
+    "V ters döner ve x-eksenini hiç kesmez",
+    "V ters döner ama x-eksenini yine iki noktada keser",
+    "V yerinde kalır, yalnız 2 birim sola kayar"
+   ],
+   "a": 0,
+   "e": "a < 0 olunca V ters döner ve tepe (2, −3) en yüksek nokta olur. En büyük değer −3 olduğundan grafik hiç x-ekseninin üstüne çıkamaz, kesişim kalmaz. Tepe hep (h, k)'de durur; a yalnız kolların yönünü ve dikliğini değiştirir."
+  }
+ ],
+ "gozlem": [
+  "Değişmez: a = 1, k = −3 iken x-kesişimleri |x − h| = 3'ten h − 3 ve h + 3'tür, aralarındaki uzaklık her h için 6'dır. h grafiği bütünüyle yatay kaydırır, kesişimler de birlikte kayar. a = 0,5 olunca 0,5|x − h| = 3 → |x − h| = 6 olur ve aradaki uzaklık 12'ye çıkar: yayvan V ekseni daha geniş keser.",
+  "|4 + b| = 1 için 4 + b = 1 ya da 4 + b = −1, yani b = −3 ya da b = −5. Bu b'ler için |a| + |b| sırasıyla 7 ve 9'dur: ikinci adım geri döndüğü için yer değiştirme (1) yürünen yoldan çok küçük kalır.",
+  "|4 − x|, 4'ün x'e uzaklığı; |x − 4| ise x'in 4'e uzaklığıdır ve uzaklık yön bilmediği için ikisi her x için eşittir. Bu yüzden ikisinde de parçalar aynıdır: x ≥ 4 için f(x) = x − 3, x < 4 için f(x) = 5 − x."
+ ],
+ "hesap": [
+  {
+   "kart": 2,
+   "s": "Hedef 180 °C; termometre 172, 186, 179 ve 183 °C gösteriyor. Her ölçümün sapması s(T) = |T − 180| ise ortalama sapma kaç °C'dir?",
+   "cevap": 4.5,
+   "tol": 0.05,
+   "birim": "°C"
+  },
+  {
+   "kart": 4,
+   "s": "Duraklar 1. km ve 5. km'de. Buluşma noktası x ise toplam yürüme T(x) = |x − 1| + |x − 5| km. Toplam yürüme en az kaç km olabilir?",
+   "cevap": 4,
+   "tol": 0,
+   "birim": "km"
+  }
+ ],
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "fen lisesi",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ]
+}

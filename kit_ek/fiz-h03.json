@@ -1,0 +1,132 @@
+{
+ "paket": "fiz-h03",
+ "kontrol": [
+  {
+   "bolum": "3.1",
+   "s": "Bir hava durumu bülteninde verilen bilgilerden hangisi yön belirtilmeden eksik kalır?",
+   "o": [
+    "Rüzgârın hızı: 30 km/sa",
+    "Hava sıcaklığı: −3 °C",
+    "Bağıl nem: %60",
+    "Hava basıncı: 1013 hPa"
+   ],
+   "a": 0,
+   "ipucu": "Yön testini uygula: her değerin sonuna \"kuzeye\" ekle. Hangisinde bu ek saçma olur, hangisinde eksik bir bilgiyi tamamlar?",
+   "e": "Rüzgâr bir hava akışıdır; hızının yönü (ör. \"kuzeyden\") verilmezse bilgi eksik kalır, bu yüzden vektöreldir. −3 °C'deki eksi işareti yön değil, ölçekteki konumdur; sıcaklık, nem ve basınç skalerdir."
+  },
+  {
+   "bolum": "3.2",
+   "s": "Doğuya yönelmiş bir vektör ile batıya yönelmiş başka bir vektör için hangisi kesinlikle doğrudur?",
+   "o": [
+    "Doğrultuları aynı, yönleri zıttır",
+    "Doğrultuları da yönleri de farklıdır",
+    "Yönleri aynı, doğrultuları farklıdır",
+    "Büyüklükleri eşit olmak zorundadır"
+   ],
+   "a": 0,
+   "ipucu": "Doğrultu ile yönün tanımlarını ayır: doğrultu \"hangi doğru üzerinde\", yön \"o doğrunun hangi tarafına\" sorusunun cevabıdır. Doğu ve batı hangi doğru üzerindedir?",
+   "e": "Doğu ve batı aynı yatay doğrultunun iki yönüdür; bu yüzden doğrultu aynı, yön zıttır. Doğrultu ile yönü aynı şey sanmak tipik hatadır; büyüklükler hakkında ise soruda bilgi yoktur."
+  },
+  {
+   "bolum": "3.3",
+   "s": "Bileşenleri (doğu, kuzey) biçiminde a⃗ = (2, −1) olan vektörün zıttı hangisidir?",
+   "o": [
+    "(−2, 1)",
+    "(−2, −1)",
+    "(4, −2)",
+    "(1, −2)"
+   ],
+   "a": 0,
+   "ipucu": "Zıt vektörün hangi ögeleri a⃗ ile aynı, hangisi farklı olmalı? Bileşenlerin işaretleri yönü söyler.",
+   "e": "Zıt vektörde büyüklük ve doğrultu aynı kalır, yön ters döner: iki bileşenin de işareti değişir, (−2, 1). (−2, −1) farklı bir doğrultudadır; (4, −2) ise aynı yönde ama iki kat büyüklükte, yani 2a⃗'dır."
+  },
+  {
+   "bolum": "3.4",
+   "s": "Büyüklüğü 4 N olan a⃗ vektörü kuzeye yönelmiştir. k·a⃗ vektörü 12 N büyüklüğünde ve güneye yönelmişse k kaçtır?",
+   "o": [
+    "−3",
+    "3",
+    "−1/3",
+    "1/3"
+   ],
+   "a": 0,
+   "ipucu": "İki şeyi ayrı ayrı belirle: büyüklük kaç katına çıktı (|k|), yön aynı mı kaldı yoksa döndü mü (k'nin işareti)?",
+   "e": "Büyüklük 4 N'den 12 N'ye çıktığı için |k| = 3; yön kuzeyden güneye döndüğü için k negatiftir: k = −3. k = 3 yönün döndüğünü gözden kaçırır; −1/3 ise büyüklüğün küçüleceği durumdur."
+  },
+  {
+   "bolum": "3.5",
+   "s": "Aynı doğrultuda etki eden 6 N ve 10 N büyüklüğündeki iki kuvvetin bileşkesinin büyüklüğü aşağıdakilerden hangisi olabilir?",
+   "o": [
+    "4 N",
+    "8 N",
+    "12 N",
+    "0"
+   ],
+   "a": 0,
+   "ipucu": "Aynı doğru üzerinde iki kuvvet için yalnızca iki durum vardır: aynı yönde ya da zıt yönde. Her durumda işaretli toplamı yap.",
+   "e": "Aynı yönde 6 + 10 = 16 N, zıt yönde 10 − 6 = 4 N olur; aynı doğrultuda başka bir sonuç çıkamaz. 8 N ya da 12 N ancak kuvvetler arasında açı varsa mümkündür; bileşkenin sıfır olması için büyüklüklerin eşit olması gerekir."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "Vektörü sayıyla çarp",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: k = 2 iken k·a⃗ 2 birim uzunluğunda ve doğuya. Kaydırıcıyı k = −2'ye getirirsen ok ne olur?",
+   "o": [
+    "Uzunluğu 2 birim kalır, yönü batıya döner",
+    "Uzunluğu sıfıra iner",
+    "Uzunluğu 2 birim kalır, doğrultusu düşey olur",
+    "Doğuya bakar ama uzunluğu yarıya iner"
+   ],
+   "a": 0,
+   "e": "|k·a⃗| = |k|·|a⃗| = 2 birim olduğundan uzunluk değişmez; k negatif olduğu için yön ters döner ve ok batıyı gösterir. Doğrultu (yatay) hiç değişmez: sayıyla çarpma vektörü aynı doğru üzerinde tutar."
+  },
+  {
+   "sim": "Yol ve yer değiştirme kaydedici",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: Sıfırladıktan sonra önce \"5 m doğu\", sonra \"5 m batı\" düğmesine bas. Alınan yol ve yer değiştirme ne olur?",
+   "o": [
+    "Yol 0, yer değiştirme 10 m",
+    "Yol 10 m, yer değiştirme 0",
+    "Yol da yer değiştirme de 10 m"
+   ],
+   "a": 1,
+   "e": "Sayaç her adımın uzunluğunu ekler: yol 5 + 5 = 10 m. Başlangıca dönüldüğü için yer değiştirme 0'dır. Süre 10 s olduğundan ortalama sürat 1 m/s, ortalama hız 0 görünür."
+  }
+ ],
+ "gozlem": [
+  "Örneğin \"Enerji: −200 J\" ya da \"Elektrik yükü: −2 C\" için eksi işaretini yön sanıp vektörel demek tipik tuzaktır; oysa eksi referansı ya da yükün cinsini gösterir, \"kuzeye\" eklemek anlamsız olduğundan skalerdir. \"Deprem büyüklüğü: 7,4\" de \"büyüklük\" kelimesine rağmen yönsüz bir ölçek değeridir, yani skalerdir.",
+  "Sonsuz sayıda yolu var: başlangıca geri getiren her düğme dizisi yer değiştirmeyi sıfırlar (2 m doğu + 2 m batı, 5 m doğu + 5 m batı, beş kez 2 m doğu + iki kez 5 m batı gibi). Bu sırada alınan yol hiç azalmaz, her adımda büyür; bu yüzden ortalama sürat 1 m/s kalırken ortalama hız 0 olur.",
+  "(3, 4) ile (−3, −4) için dedektör \"zıt vektörler\" der: büyüklük ikisinde de 5 birim, doğrultu aynı eğik doğru, yönler ise ters (kuzeydoğu ve güneybatı). (6, 8) için \"ne eşit ne zıt\" der: doğrultu ve yön aynıdır, ama büyüklük √(36 + 64) = 10 birim olduğu için (3, 4)'ün 2 katıdır (çizicide kuzey bileşeni en çok 4 olduğundan bu değer hesapla bulunur)."
+ ],
+ "hesap": [
+  {
+   "kart": 1,
+   "s": "Önce sen hesapla: Gidiş ve dönüşün toplam yolu 90 km, toplam süresi 3 sa + 2 sa. Tüm yolculuğun ortalama sürati kaç km/sa'tir? (ortalama sürat = toplam yol / toplam süre)",
+   "cevap": 18,
+   "tol": 0.1,
+   "birim": "km/sa"
+  },
+  {
+   "kart": 4,
+   "s": "Önce sen hesapla: Kıyıya göre hız, kanonun suya göre hızı ile akıntı hızının bileşkesidir (aynı yönde toplanır, zıt yönde çıkarılır). 400 m gidip aynı yolu dönen kanonun toplam süresi kaç saniyedir?",
+   "cevap": 300,
+   "tol": 1,
+   "birim": "s"
+  }
+ ],
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "fen lisesi",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ]
+}

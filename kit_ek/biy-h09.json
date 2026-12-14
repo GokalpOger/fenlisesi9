@@ -1,0 +1,145 @@
+{
+ "paket": "biy-h09",
+ "kontrol": [
+  {
+   "bolum": "3.1",
+   "s": "Bir araştırma ekibi yeni bir mikroskop tekniği geliştiriyor; bu teknik sayesinde sonraki yıllarda başka ekipler yüzlerce yeni araştırma yapabiliyor. Bu buluş en çok hangi ölçüte göre dönüm noktası sayılır?",
+   "o": [
+    "Yeni bir araç ya da yöntem kazandırıp başka araştırmaları mümkün kılması",
+    "Büyük bir soruyu tek başına ve bir daha değişmeyecek biçimde cevaplaması",
+    "Sağlık alanında hastaların tedavisine doğrudan ve hemen katkı yapması",
+    "Geliştiren ekibin bu buluş sayesinde ödül alıp tanınmış hâle gelmesi"
+   ],
+   "a": 0,
+   "ipucu": "Bu tekniğin değeri, kendi cevapladığı sorudan mı, yoksa başkalarına sağladığı olanaktan mı geliyor?",
+   "e": "Mikroskop, PZR ve CRISPR-Cas gibi buluşlar yeni bir araç kazandırdıkları için dönüm noktasıdır: sonraki araştırmaları mümkün kılarlar. Burada tedaviye doğrudan bir katkı anlatılmıyor; ödül ya da ün ise bir ölçüt değildir."
+  },
+  {
+   "bolum": "3.2",
+   "s": "Bir sunumda \"Akşemseddin mikropları ilk gören bilim insanıdır\" deniyor. Bu cümle için hangisi doğrudur?",
+   "o": [
+    "Anlamı değiştirir; Akşemseddin görünmez canlıları öngördü ama onları gözlemedi",
+    "Doğrudur; Maddetü'l-Hayat'ta mikropların ayrıntılı çizimleri yer almaktadır",
+    "Doğrudur; mikroskobu Akşemseddin yapmış, Leeuwenhoek yalnız geliştirmiştir",
+    "Yanlıştır; çünkü Akşemseddin hastalıkların doğaüstü etkenlerle oluştuğunu savunmuştur"
+   ],
+   "a": 0,
+   "ipucu": "Bir canlının varlığını düşünmek ile onu bir araçla görmek aynı şey midir? Mikroorganizmalar ilk kez ne zaman gözlendi?",
+   "e": "Akşemseddin 15. yüzyılda hastalıkların görünmez canlılarla bulaştığı fikrini ileri sürdü; mikroorganizmalar ise ancak 1670'lerde Leeuwenhoek'in mercekleriyle gözlendi. Fikri doğaüstü değil, kişiden kişiye geçen canlılara dayanıyordu; bu yüzden öngörü ile gözlem birbirinden ayrılmalıdır."
+  },
+  {
+   "bolum": "3.3",
+   "s": "1970'lerde geliştirilen rekombinant DNA teknikleriyle insan insülini bakterilere ürettirildi. Bu dönüm noktası öncelikle hangi soruyu cevapladı?",
+   "o": [
+    "Bir canlının geni başka bir canlıya aktarılıp çalıştırılabilir mi?",
+    "Çok az miktardaki DNA incelenebilecek kadar çoğaltılabilir mi?",
+    "Yetişkin bir hücrenin çekirdeği bütün bir canlıyı oluşturabilir mi?",
+    "DNA istenen bir noktadan hassasça kesilip düzenlenebilir mi?"
+   ],
+   "a": 0,
+   "ipucu": "İnsülin geni hangi canlıya ait, insülini hangi canlı üretti?",
+   "e": "İnsana ait insülin geni bakteriye aktarıldı ve bakteri bu geni kullanarak insülin üretti: gen aktarımı. DNA'yı çoğaltmak PZR'nin, yetişkin hücreden canlı oluşturmak klonlamanın (Dolly), DNA'yı istenen yerden kesmek CRISPR-Cas'ın sorusudur."
+  },
+  {
+   "bolum": "3.4",
+   "s": "Bir ödev için PZR'nin tarihini araştırıyorsun. Uzmanların yazdığı güncel bir ansiklopedi maddesinde PZR'nin 1983'te geliştirildiği yazıyor. Bilginin doğruluğundan emin olmak için en uygun sonraki adım hangisidir?",
+   "o": [
+    "Bilgiyi bağımsız ve güvenilir başka bir kaynakla, ör. hakemli bir yayınla karşılaştırmak",
+    "Kaynak güvenilir olduğu için başka bir kaynağa bakmadan bilgiyi doğrudan ödeve yazmak",
+    "Aynı bilgiyi paylaşan sosyal medya hesaplarının sayısına bakarak ne kadar yaygın olduğunu ölçmek",
+    "Bilgiyi aynı konuyu çalışan bir arkadaşının ödeviyle karşılaştırıp aynıysa doğru kabul etmek"
+   ],
+   "a": 0,
+   "ipucu": "Güvenilir bir kaynak bile tek başına mı kullanılmalı? Karşılaştırma yapılacak kaynağın kendisi hangi özellikleri taşımalı?",
+   "e": "Güvenilir kaynaklar bile birbirini tamamlamalıdır: bilgi en az iki bağımsız ve güvenilir kaynakta karşılaştırılır. Paylaşım sayısı bir güvenilirlik ölçütü değildir; arkadaşının ödevi de bağımsız ve denetlenmiş bir kaynak sayılmaz."
+  },
+  {
+   "bolum": "3.5",
+   "s": "COVID-19 salgını sırasında aşı ve test araştırmalarına çok büyük kaynak ayrıldı ve bu çalışmalar hızlandı. Bu örnek bilimin doğasının hangi özelliğini en iyi gösterir?",
+   "o": [
+    "Toplumun ihtiyaçları hangi soruların araştırılacağını ve ayrılan kaynağı etkiler",
+    "Bilim insanları kanıt yerine toplumun beklediği sonuçları yayımlamak zorunda kalır",
+    "Salgın sırasında önceki bütün bilimsel bilgiler geçersiz sayılıp baştan üretildi",
+    "Hızlı sonuç alınması, bütün ekiplerin aynı tek bilimsel yöntemi izlediğini gösterir"
+   ],
+   "a": 0,
+   "ipucu": "Salgın araştırmaların neyini değiştirdi: sonuçlarını mı, yoksa hangi konulara ne kadar emek ve para ayrıldığını mı?",
+   "e": "Hangi sorunun araştırılacağı toplumun ihtiyaçlarından ve değerlerinden etkilenir; savaş yıllarında penisilin üretiminin hızlanması da bunun örneğidir. Toplumsal bağlamdan etkilenmek sonuçların kanıt yerine beklentiye göre yazılması demek değildir: bulgular yine kanıtla sınanır."
+  },
+  {
+   "bolum": "3.6",
+   "s": "\"Ortam sıcaklığı sütün yoğurda dönüşme süresini nasıl etkiler?\" sorusu araştırılacak. Aşağıdakilerden hangisi iyi kurulmuş bir hipotezdir?",
+   "o": [
+    "Sıcaklık 20 °C'den 40 °C'ye arttıkça yoğurt daha kısa sürede oluşur, çünkü bakteriler ılıkta hızlı çoğalır",
+    "Deney bittiğinde ılık ortamda yoğurdun daha hızlı oluştuğu kanıtlanmış ve konu kapanmış olacaktır",
+    "Yoğurt bakterileri ılık ortamı sever; bu yüzden ılık bir mutfakta kendilerini daha iyi hissederler",
+    "Ortam sıcaklığı, yoğurdun hem oluşma süresini hem tadını hem de kıvamını bir şekilde etkiler mi?"
+   ],
+   "a": 0,
+   "ipucu": "Hipotez bir soru mu, yoksa soruya verilen ön cevap mı? İyi bir hipotez neyi ölçülebilir biçimde söyler ve neye dayanır?",
+   "e": "Hipotez, soruya gerekçeli ve sınanabilir bir ön cevaptır: neyin nasıl değişeceğini ölçülebilir biçimde söyler ve bir gerekçeye dayanır. Deneyden sonra hipotez desteklenir ya da desteklenmez, \"kanıtlandı\" denmez; \"sever, iyi hisseder\" ölçülemez; son seçenek ise bir hipotez değil, birden çok sonucu birlikte soran bir sorudur."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "Sanal deney: sıcaklık mayanın CO₂ üretimini nasıl etkiler?",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: 5 g şekerle 35 °C'de yapılan ölçümlerin ortalaması yaklaşık 30 mL. Şekeri değiştirmeden sıcaklığı 55 °C'ye çıkarırsan toplanan CO₂ ne olur?",
+   "o": [
+    "Daha da artar; sıcaklık yükseldikçe maya daha hızlı çalışır",
+    "Yaklaşık aynı kalır; maya 35 °C'den sonra en yüksek hızına ulaşmıştır",
+    "Çok azalır; 55 °C'de yalnız birkaç mL CO₂ toplanır"
+   ],
+   "a": 2,
+   "e": "Modelde CO₂ 35 °C'ye kadar artar (yaklaşık 30 mL), 45 °C'de yaklaşık 20 mL'ye, 55 °C'de yaklaşık 2 mL'ye düşer. Fazla sıcaklık mayaya zarar verir (nedeni enzimler konusunda işlenecek); bu yüzden sonuç cümlesi yalnız ölçülen aralık için kurulur ve 15-35 °C'deki artış daha yüksek sıcaklıklara genellenemez."
+  },
+  {
+   "sim": "Sanal deney: sıcaklık mayanın CO₂ üretimini nasıl etkiler?",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: 25 °C'de 5 g şekerle ortalama yaklaşık 18 mL CO₂ toplanıyor. Sıcaklığı 25 °C'de bırakıp \"Şekeri 10 g'a çıkar\" kutusunu işaretlersen ortalama ne olur?",
+   "o": [
+    "Tam iki katına çıkar, yaklaşık 36 mL olur",
+    "Biraz artar, yaklaşık 22 mL olur",
+    "Değişmez, çünkü yalnız sıcaklık CO₂ miktarını etkiler"
+   ],
+   "a": 1,
+   "e": "Modelde 10 g şeker CO₂'yi yaklaşık %20 artırır: 25 °C'de yaklaşık 22 mL. Şeker iki katına çıktı diye CO₂ iki katına çıkmaz, ama değişir de; bu yüzden şeker bir kontrol değişkenidir ve 10 g'lık ölçüm 5 g'lık ölçümlerle karşılaştırılamaz."
+  }
+ ],
+ "gozlem": [
+  "En açık bağlar şunlardır: Akşemseddin kartının \"Bu görünmez canlılar gözle ya da bir araçla nasıl görülebilir?\" sorusunu Leeuwenhoek'in mercekleriyle yaptığı gözlem cevaplar. Mendel kartının \"Kalıtsal birimler hücrenin neresinde, neyden yapılmış?\" sorusu DNA çift sarmalıyla, PZR kartının \"Çok az DNA'dan bütün genom okunabilir mi?\" sorusu İnsan Genom Projesi ile cevaplanmaya yaklaşır. Bir dönüm noktasının doğurduğu soru sonrakinin sorusu olur: bilim birikimli ilerler.",
+  "Sürüş süresi de nabzı etkiler; onu sürüş hızıyla birlikte bağımsız değişken yaparsan iki etken aynı anda değişir. Sonuçta nabız farklı çıktığında farkın hızdan mı süreden mi geldiğini ayırt edemezsin; simülasyon da bu yüzden \"birden çok bağımsız değişken\" uyarısı verir. Süre her denemede 10 dakikada sabit tutulmalı, yani kontrol değişkeni olmalıdır.",
+  "1990 basımı kitap \"tarih belli ve güncel\" ölçütünü sağlamaz; öteki dört ölçütü (uzman yazar, kanıt, editör denetimi, çıkar yok) sağladığı için 4 / 5 alır. Bu, kitabın yanlış olduğu anlamına gelmez: \"yaklaşık 100 000 gen\" tahmini zamanının bilgisini yansıtır; İnsan Genom Projesi sonrasında protein kodlayan gen sayısının yaklaşık 20 000 olduğu anlaşıldı. Bilimsel bilgi yeni kanıtla değişebildiği için eski bir kaynak güncel bir kaynakla karşılaştırılmalıdır.",
+  "35 °C'de tek tekrar 32 mL verir; beş tekrarda ölçümler 32, 28, 31, 29, 30 mL olur ve ortalama 30,0 mL'ye iner: tek ölçüm 2 mL fazla çıkmıştı, tekrar rastlantısal hatayı dengeler. 10 g şekerle 45 °C'de ortalama yaklaşık 24 mL çıkar (5 g şekerle bu sıcaklıkta yaklaşık 20 mL olurdu). Bu ölçümde hem sıcaklık hem şeker değiştiği için farkın nedeni ayırt edilemez; simülasyon kontrol değişkeninin bozulduğunu belirtip bu ölçümü sonuç cümlesine katmaz."
+ ],
+ "hesap": [
+  {
+   "kart": 2,
+   "s": "Ortalama, ölçümlerin toplamının ölçüm sayısına bölünmesiyle bulunur. Soğuk tezgâhtaki üç denemede bir saatteki hacim artışları %20, %30 ve %25 ölçülürse ortalama hacim artışı yüzde kaçtır?",
+   "cevap": 25,
+   "tol": 0.5,
+   "birim": "%"
+  },
+  {
+   "kart": 3,
+   "s": "Örnekte aranan DNA bölgesinin 10 kopyası var. İdeal koşullarda her PZR döngüsü kopya sayısını iki katına çıkarır (n döngü sonra kopya sayısı = başlangıç × 2<sup>n</sup>). 25 döngü sonra yaklaşık kaç milyon kopya olur?",
+   "cevap": 335.5,
+   "tol": 1,
+   "birim": "milyon"
+  }
+ ],
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "fen lisesi",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ]
+}

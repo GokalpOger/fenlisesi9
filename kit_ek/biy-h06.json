@@ -1,0 +1,47 @@
+{
+ "paket": "biy-h06",
+ "kontrol": [
+  {"bolum": "3.1", "s": "Hayvanları mantarlardan ayıran özellik hangisidir?",
+   "o": ["Hücre duvarı olmaması ve çoğunun besini içeride sindirmesi", "Hazır besin alan heterotrof canlılar olmaları; mantarlar ise kendi besinini üretir", "Karbonhidratı glikojen olarak depolamaları", "Zarla çevrili çekirdekli ökaryot hücreleri olması"], "a": 0,
+   "ipucu": "Hayvanlar, Mantarlar, Bitkiler tablosunda iki sütunu karşılaştır: hangi satırlarda hayvan ile mantar aynı, hangilerinde farklı?",
+   "e": "Mantarların kitin duvarı vardır ve besini dışarıda sindirip emerler; hayvanlarda duvar yoktur, çoğu besini yutup içeride sindirir. Heterotrofluk, glikojen depolama ve ökaryot hücre ikisinde de ortaktır, bu yüzden ayırt edici değildir."},
+  {"bolum": "3.3", "s": "Bir solucanın vücudu birbirine benzeyen halkalara bölünmüş; ağzı ve anüsü var, kanı damarlar içinde dolaşıyor. Bu canlı hangi gruptadır?",
+   "o": ["Halkalı solucanlar", "Yuvarlak solucanlar", "Yassı solucanlar", "Eklem bacaklılar"], "a": 0,
+   "ipucu": "Solucan tablosunda vücut, sindirim kanalı ve dolaşım satırlarını birlikte kullan; sonra eklem bacaklıların dolaşım tipini hatırla.",
+   "e": "Halkalı vücut, tam sindirim kanalı ve kapalı dolaşım birlikte halkalı solucanları gösterir. Yuvarlak solucanlarda halka ve dolaşım yoktur; yassı solucanlarda tek açıklık vardır; eklem bacaklılar halkalıdır ama dolaşımları açıktır."},
+  {"bolum": "3.4", "s": "Çekirgenin yumurtadan çıkan yavrusu kanatsız, küçük bir ergine benzer ve pupa evresi görülmez. Bu gelişme biçimi hangisidir?",
+   "o": ["Eksik başkalaşım: yumurta → nimf → ergin", "Tam başkalaşım: yumurta → larva → pupa → ergin", "Doğrudan gelişme; böceklerde başkalaşım olmaz", "Tam başkalaşım; nimf, pupanın başka bir adıdır"], "a": 0,
+   "ipucu": "Bölümün son paragrafında iki başkalaşım türünü karşılaştır: hangisinde pupa vardır, hangisinde yavru ergine benzer?",
+   "e": "Pupa evresi olmadan, ergine benzeyen nimf üzerinden ergin olmak eksik başkalaşımdır (çekirge, hamamböceği). Tam başkalaşımda larva ergine benzemez ve pupa evresi vardır (kelebek, arı); nimf ile pupa farklı evrelerdir."},
+  {"bolum": "3.5", "s": "Deniz yıldızının hareket etmesini, beslenmesini ve gaz alışverişini sağlayan yapı hangisidir?",
+   "o": ["Su damarları sistemine bağlı tüp ayaklar", "Kitinden yapılmış eklemli bacaklar", "Yumuşakçalardaki gibi kaslı tek bir ayak", "Dokunaçlardaki yakıcı hücreler"], "a": 0,
+   "ipucu": "Bölümde deniz suyunun vücutta dolaştığı sistemi ve bu sisteme bağlı yapıları bul.",
+   "e": "Deniz yıldızında deniz suyunun dolaştığı su damarları sistemine bağlı yüzlerce tüp ayak vantuz gibi tutunur; hareket, beslenme ve gaz alışverişi bunlarla olur. Eklemli bacak eklem bacaklılara, kaslı ayak yumuşakçalara, yakıcı hücreler sölenterlere özgüdür."},
+  {"bolum": "3.6", "s": "Eklem bacaklılar büyürken deri değiştirmek zorundadır, omurgalılar ise değildir. Bu farkın nedeni hangisidir?",
+   "o": ["Omurgalıların iç iskeleti hayvanla birlikte büyür", "Omurgalıların dış iskeleti esnek kitinden yapılmıştır", "Omurgalıların iskeleti yalnız kıkırdaktan oluşur", "Omurgalıların büyümesi yumurtadayken tamamlanır"], "a": 0,
+   "ipucu": "İki grubun iskeletinin vücudun neresinde olduğunu ve büyüyüp büyüyemediğini karşılaştır.",
+   "e": "Omurgalıların kemik ya da kıkırdaktan iç iskeleti canlı dokudur ve hayvanla birlikte büyür. Eklem bacaklıların kitin dış iskeleti büyümez, bu yüzden atılıp yenilenir; omurgalılarda dış iskelet yoktur ve çoğunun iskeleti kemiktir."},
+  {"bolum": "3.7", "s": "Kirpi kışı kış uykusunda geçirir. Kirpi için hangisi doğrudur?",
+   "o": ["Endotermdir; kış uykusunda vücut sıcaklığını düşürür", "Ektotermdir; çünkü kış uykusuna yalnız ektoterm hayvanlar yatar", "Kışın ektoterme, yazın yeniden endoterme dönüşür", "Kış uykusunda da vücut sıcaklığını 37 °C'de tutar"], "a": 0,
+   "ipucu": "Kirpinin hangi sınıfta olduğunu ve o sınıfın vücut sıcaklığı tipini düşün; sonra \"Endoterm: üret ve koru\" kutusunun son cümlesini oku.",
+   "e": "Kirpi bir memelidir, yani endotermdir; kış uykusunda vücut sıcaklığını düşürerek enerji tasarrufu yapar. Kış uykusu ektotermlere özgü değildir; kirpi bu sırada ektoterme dönüşmez, sıcaklık düzenlemesini daha düşük bir değere ayarlar."}
+ ],
+ "tahmin": [
+  {"sim": "Vücut sıcaklığı düzenleme", "s": "Simülasyonu çalıştırmadan önce tahmin et: \"Güneşli ortam\" kapalı olsun; ortam sıcaklığını 10 °C'den 30 °C'ye çıkar. Kertenkele ile farenin vücut sıcaklıkları nasıl değişir?",
+   "o": ["İkisinin vücut sıcaklığı da yaklaşık 20 °C artar", "Kertenkeleninki yaklaşık 20 °C artar, fareninki yaklaşık 37 °C'de kalır", "Kertenkeleninki sabit kalır, fareninki ortamla birlikte artar"], "a": 1,
+   "e": "Kertenkele 10 °C'den 30 °C'ye ısınır, çünkü ektotermin vücut sıcaklığı ortamı izler (grafikte eğik çizgi). Fare ise iki ortamda da yaklaşık 37 °C'dedir: endoterm ısıyı kendi metabolizmasıyla üretip sabit tutar (yatay çizgi)."},
+  {"sim": "Vücut sıcaklığı düzenleme", "s": "Simülasyonu çalıştırmadan önce tahmin et: yine güneş kapalıyken ortamı 10 °C'den 30 °C'ye çıkar. Sağdaki enerji (besin) ihtiyacı çubukları nasıl değişir?",
+   "o": ["İkisinin de enerji ihtiyacı artar", "Farenin artar, kertenkelenin azalır", "Farenin azalır, kertenkelenin artar"], "a": 2,
+   "e": "Farenin enerji ihtiyacı 19,5'ten 8'e düşer: 30 °C ona en az enerjiyle rahat ettiği aralıktadır, ısı kaybını karşılamak zorunda kalmaz. Kertenkeleninki 0,25'ten 1'e çıkar: ısınan vücudunda metabolizma hızlanır. Yine de fare 30 °C'de bile yaklaşık 8 kat fazla enerji harcar."}
+ ],
+ "gozlem": [
+  "Sölenterlerde (denizanası) ve yassı solucanlarda (planarya) tek açıklık vardır: ağız aynı zamanda anüs görevi görür. Süngerlerde ise sindirim boşluğu hiç yoktur; besin hücre içinde sindirilir. Yuvarlak solucandan başlayarak öbür şubelerde ağız ve anüslü, tek yönlü tam sindirim kanalı bulunur.",
+  "10 °C'de güneş açılınca kertenkele güneşlenerek 10 °C'den 22 °C'ye ısınır ve enerji ihtiyacı 0,25'ten yaklaşık 0,57'ye çıkar; güneş kapanınca yeniden ortamla birlikte soğur. Fare her iki durumda 37 °C'dedir ve enerji ihtiyacı 19,5'te kalır, çünkü ısıyı kendi metabolizmasıyla üretir ve bu modelde ihtiyacı yalnız ortam sıcaklığına bağlıdır.",
+  "4 odacıklı kalbi olan iki sınıf (kuşlar, memeliler) aynı zamanda sabit vücut sıcaklıklı; 2-3 odacıklılar değişken sıcaklıklıdır. Kanın karışmaması dokulara daha çok oksijen taşıyarak yüksek metabolizmayı destekler. Timsahın kalbi 4 odacıklı olduğu hâlde vücut sıcaklığı değişkendir: 4 odacıklı kalp sabit sıcaklığı destekler ama tek başına sağlamaz."
+ ],
+ "hesap": [
+  {"kart": 1, "s": "Denizanası vücudunun yaklaşık %95'i sudur. 200 g'lık bir denizanasında kaç gram su vardır?", "cevap": 190, "tol": 0.5, "birim": "g"},
+  {"kart": 4, "s": "Bir köpeğin burnunda yaklaşık 3 × 10<sup>8</sup>, bir insanın burnunda yaklaşık 6 × 10<sup>6</sup> koku algılayıcı hücre bulunur. Köpeğin koku algılayıcı hücresi insanınkinin kaç katıdır?", "cevap": 50, "tol": 0.5, "birim": "kat"}
+ ],
+ "duzey": ["temel","temel","temel","temel","orta","orta","orta","orta","orta","fen lisesi","fen lisesi","fen lisesi","açık uçlu","açık uçlu"]
+}

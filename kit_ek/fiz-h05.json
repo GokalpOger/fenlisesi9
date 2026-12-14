@@ -1,0 +1,144 @@
+{
+ "paket": "fiz-h05",
+ "kontrol": [
+  {
+   "bolum": "3.1",
+   "s": "Yukarı doğru atılan bir top elden çıktıktan sonra yükselmeye devam ediyor. Yükselirken topa etki eden kuvvetler hangileridir?",
+   "o": [
+    "Dünya'nın çekimi ve hava direnci",
+    "Elin verdiği kuvvet, Dünya'nın çekimi ve hava direnci",
+    "Yalnız elin verdiği yukarı yönlü kuvvet",
+    "Hiçbir kuvvet etki etmez"
+   ],
+   "a": 0,
+   "ipucu": "Kuvvet iki cisim arasındaki etkileşimdir. Top elden çıktıktan sonra hangi cisimlerle etkileşmeye devam ediyor? El hâlâ topa değiyor mu?",
+   "e": "El topa yalnız temas ettiği sürece kuvvet uygular; top elden çıkınca ona yalnız Dünya'nın çekimi ve havanın direnci etki eder. \"Topun içinde elden aldığı bir kuvvet taşınır\" düşüncesi tipik bir yanılgıdır."
+  },
+  {
+   "bolum": "3.2",
+   "s": "Yaklaşık 3 N olduğu tahmin edilen bir kuvvet ölçülecek. Aşağıdaki dinamometrelerden hangisi en uygundur?",
+   "o": [
+    "0–5 N, bölme 0,1 N",
+    "0–20 N, bölme 0,5 N",
+    "0–2 N, bölme 0,05 N",
+    "0–10 N, bölme 0,2 N"
+   ],
+   "a": 0,
+   "ipucu": "İki ölçme kuralını birlikte uygula: önce kuvvet ölçüm aralığının içinde mi, sonra aralığı uygun olanlardan hangisinin en küçük bölmesi en küçük?",
+   "e": "0–5 N'luk dinamometre 3 N'u aralığı içinde ve en küçük bölmeyle (0,1 N) ölçer. 0–2 N'luk daha duyarlıdır ama 3 N aralığını aşar, yay zarar görür; 0–10 N ve 0–20 N'luklar daha kaba bölmeli olduğu için daha az hassas okur."
+  },
+  {
+   "bolum": "3.3",
+   "s": "Rüzgârın bir yelkenliyi itmesi hangi gruptaki bir kuvvettir?",
+   "o": [
+    "Temas kuvvetidir; elektromanyetik kökenlidir",
+    "Alan kuvvetidir; çünkü hava görünmez",
+    "Temas kuvvetidir; kütle çekim kökenlidir",
+    "Alan kuvvetidir; elektromanyetik kökenlidir"
+   ],
+   "a": 0,
+   "ipucu": "Ayrım için \"görünüyor mu?\" değil, \"cisimler birbirine dokunuyor mu?\" diye sor. Hava molekülleri yelkene çarpıyor mu? Temas kuvvetlerinin kökeni tabloda hangi temel kuvvet olarak yazıyor?",
+   "e": "Hava molekülleri yelkene çarparak onu iter: bu bir temas kuvvetidir ve tüm temas kuvvetleri gibi atom düzeyinde elektromanyetik kökenlidir. Havanın görünmez olması onu alan kuvveti yapmaz."
+  },
+  {
+   "bolum": "3.4",
+   "s": "Güçlü çekirdek kuvveti temel kuvvetlerin en güçlüsü olduğu hâlde atomları birbirine bağlayan kuvvet değildir. Bunun nedeni nedir?",
+   "o": [
+    "Menzili çekirdek boyuyla sınırlıdır",
+    "Yalnız iter, hiçbir zaman çekmez",
+    "Yalnız elektronlar arasında etki eder",
+    "Aslında kütle çekimden daha zayıftır"
+   ],
+   "a": 0,
+   "ipucu": "Dört temel kuvvet tablosundaki \"Menzil\" sütununa bak ve onu bir atomun boyutuyla karşılaştır.",
+   "e": "Güçlü kuvvetin menzili yaklaşık 10<sup>−15</sup> m'dir; bir atom ötede etkisi kalmaz, bu yüzden atomları elektromanyetik kuvvet bağlar. Güçlü kuvvet proton ve nötronları çeker; elektronlarla değil kuarklarla etkileşir."
+  },
+  {
+   "bolum": "3.5",
+   "s": "Bir halkaya 12 N doğuya, 7 N batıya ve 12 N kuzeye üç kuvvet etki ediyor. Net kuvvetin büyüklüğü kaç N'dur?",
+   "o": [
+    "13 N",
+    "31 N",
+    "17 N",
+    "≈ 22,5 N"
+   ],
+   "a": 0,
+   "ipucu": "Önce aynı doğrultudaki kuvvetleri işaretleriyle birleştir, sonra kalan iki dik kuvveti hangi bağıntıyla toplayacağını düşün.",
+   "e": "x: 12 − 7 = 5 N, y: 12 N; net √(5² + 12²) = 13 N. 31 N büyüklükleri doğrudan toplamak, 17 N dik kuvvetleri düz toplamak, 22,5 N ise batıya olan kuvvetin işaretini unutmaktır."
+  },
+  {
+   "bolum": "3.6",
+   "s": "Bir asansör kabini sabit hızla yukarı çıkıyor. Kabine etki eden net kuvvet için ne söylenebilir?",
+   "o": [
+    "Sıfırdır, çünkü hareket durumu değişmiyor",
+    "Yukarı yönlüdür, çünkü kabin yukarı çıkıyor",
+    "Aşağı yönlüdür, çünkü ağırlık hep etki eder",
+    "Kabinin hızıyla orantılı ve yukarı yönlüdür"
+   ],
+   "a": 0,
+   "ipucu": "Net kuvvet hareketi mi, yoksa hareketin değişimini mi belirler? Hızın büyüklüğü ya da yönü değişiyor mu?",
+   "e": "Hız sabit olduğu için hareket durumu değişmiyor; bu, net kuvvetin sıfır olduğu denge durumudur: halatın yukarı çekişi ağırlığa eşittir. \"Hareket ediyor, öyleyse hareket yönünde net kuvvet var\" düşüncesi \"Sık yapılan 5 hata\" listesindeki tipik hatadır."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "Net kuvvet ve hareket durumu",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: Başlangıç \"3 m/s sağa gidiyor\", F₁ = 20 N sağa. F₂'yi 30 N'a çıkarıp başlatırsan kızak ne yapar?",
+   "o": [
+    "Hemen durur",
+    "Sağa sabit hızla gitmeye devam eder",
+    "Yavaşlar, durur, sonra sola doğru hızlanır"
+   ],
+   "a": 2,
+   "e": "Net kuvvet 10 N sola, yani harekete zıttır: hız azalır (izler sıklaşır), sıfıra iner ve kızak geri dönüp sola hızlanır. Net kuvvet hareketi anında durdurmaz, hızı zamanla değiştirir."
+  },
+  {
+   "sim": "Dinamometre simülatörü",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: 0–5 N'luk dinamometreyi seç ve kancaya yaklaşık 10 N'luk su şişesini as. Ne olur?",
+   "o": [
+    "İbre 10 N'u gösterir",
+    "Ölçüm aralığı aşılır; bu dinamometreyle doğru ölçüm yapılamaz",
+    "İbre 5 N'da durur ve şişenin ağırlığı 5 N olarak okunur"
+   ],
+   "a": 1,
+   "e": "Kuvvet (10 N) ölçüm aralığını (5 N) aştığı için simülasyon \"Ölçüm aralığı aşıldı!\" uyarısı verir: yay esneklik sınırını geçip kalıcı uzayabilir. 0–10 N ya da 0–20 N'luk dinamometre seçilmelidir."
+  }
+ ],
+ "gozlem": [
+  "8 N doğu ve 8 N batı aynı doğrultuda zıt yönlü ve eşit olduğu için net kuvvet 0'dır (denge). F₂ 8 N kuzeye çevrilince kuvvetler dik olur: net kuvvet 8√2 ≈ 11,3 N, kuzeydoğu tarafına (doğudan 45°); büyüklükler toplamı 16 N'dan küçüktür.",
+  "Elektromanyetik kuvvet kütle çekimden yaklaşık 10<sup>36</sup> kat güçlüdür. Yine de Dünya ve Ay elektrikçe yaklaşık nötr olduğu için elektriksel çekme ve itmeler birbirini götürür; kütle ise hep pozitiftir ve kütle çekim hep çekerek birikir. Bu yüzden Ay'ı yörüngede tutan kütle çekimdir.",
+  "Evet. Oyundaki temas kuvvetlerinin (ipteki gerilme, masanın normal kuvveti, frendeki sürtünme) hepsinin kökeni elektromanyetik kuvvettir; çünkü \"temas\" aslında iki yüzeyin elektronlarının birbirini elektriksel olarak itmesidir. \"Kütle çekim kökenli temas kuvveti\" seçeneği hiçbir durumda doğru değildir."
+ ],
+ "hesap": [
+  {
+   "kart": 2,
+   "s": "Önce sen hesapla: Eksenle 30° yapan F kuvvetinin eksen boyunca bileşeni F√3/2, eksene dik bileşeni F/2'dir. İki halatın dik bileşenleri birbirini götürüyorsa tankere eksen boyunca etki eden net kuvvet kaç kN'dur? (√3 ≈ 1,73)",
+   "cevap": 52,
+   "tol": 0.5,
+   "birim": "kN"
+  },
+  {
+   "kart": 4,
+   "s": "Önce sen hesapla: Birbirine dik, eşit büyüklükteki (T) iki kuvvetin bileşkesi T√2'dir. Kablo kuvvetlerinin bileşkesi ağırlığı dengelediğine göre her kablo kaç N çeker? (√2 ≈ 1,41)",
+   "cevap": 141,
+   "tol": 1,
+   "birim": "N"
+  }
+ ],
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "fen lisesi",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ]
+}

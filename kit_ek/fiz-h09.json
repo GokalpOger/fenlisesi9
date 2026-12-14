@@ -1,0 +1,116 @@
+{
+ "paket": "fiz-h09",
+ "kontrol": [
+  {
+   "bolum": "3.1",
+   "s": "Bir öğrenci, masada hareket eden bir oyuncak arabanın hareketini sınıflandırmak istiyor. Niteliklerini belirlemek için ilk olarak ne yapması uygundur?",
+   "o": [
+    "Arabaya hayalî bir ok çizip okun yönünü izlemek",
+    "Arabanın ne kadar hızlı gittiğini ölçmek",
+    "Arabanın pille mi yayla mı çalıştığına bakmak",
+    "Arabanın ne kadar büyük olduğunu ölçmek"
+   ],
+   "a": 0,
+   "ipucu": "Nitelik sorularını hatırla: hepsi cismin nasıl yer değiştirdiğiyle ilgilidir. Hız, büyüklük ya da güç kaynağı bu sorulardan birinde geçiyor mu?",
+   "e": "Nitelik belirlemek, cisme bir ok çizip okun yönünü ve noktaların nasıl yer değiştirdiğini izlemekle başlar. Hız ya da güç kaynağı hareketin türünü söylemez; hızlı ya da yavaş bir araba aynı türde hareket edebilir."
+  },
+  {
+   "bolum": "3.2",
+   "s": "Oyuncak bir vagon, yere konmuş çember biçimli bir rayda dolaşıyor. Vagona çizilen ok, vagon rayda ilerledikçe sırayla kuzeyi, doğuyu, güneyi ve batıyı gösteriyor. Vagonun yere göre hareketi için hangisi doğrudur?",
+   "o": [
+    "Öteleme değildir; ok yönünü korumuyor",
+    "Eğrisel ötelemedir; çünkü yolu eğridir",
+    "Doğrusal ötelemedir; çünkü vagon rayın dışına çıkmaz",
+    "Ötelemedir; çünkü vagonun bütün noktaları ilerler"
+   ],
+   "a": 0,
+   "ipucu": "Ötelemede belirleyici olan yolun biçimi değil, cisme çizilen okun hareket boyunca ne yaptığıdır.",
+   "e": "Ötelemede cisme çizilen ok kendine paralel kalır; burada ok sürekli yön değiştirdiği için vagon ötelenmez. Eğri bir yolda gitmek tek başına eğrisel öteleme demek değildir: eğrisel ötelemede de ok yönünü korumalıdır."
+  },
+  {
+   "bolum": "3.3",
+   "s": "Bir öğrenci, saatin akrebi 12 saatte ancak bir tur attığı için \"akrebin hareketi dönme sayılmaz\" diyor. Bu görüş için hangisi doğrudur?",
+   "o": [
+    "Yanlıştır; yavaş dönmek de dönmedir",
+    "Doğrudur; dönme için cismin hızlı dönmesi gerekir",
+    "Doğrudur; dönme ekseni cismin ortasından geçmelidir",
+    "Yanlıştır; akrep aslında öteleme yapar"
+   ],
+   "a": 0,
+   "ipucu": "Akrebin bir ucu yerinde kalıyor, öteki noktaları yay çiziyor. Hareketin türü hangi niteliklere bağlıdır?",
+   "e": "Akrep, saatin merkezinden geçen eksen çevresinde döner; hareketin hızlı ya da yavaş olması türünü değiştirmez. Eksenin cismin ortasından geçmesi de gerekmez: kapıda olduğu gibi akrepte de eksen cismin bir ucundadır."
+  },
+  {
+   "bolum": "3.4",
+   "s": "Bir boya rulosu, sapından tutularak duvarda kaymadan yukarı doğru yuvarlanıyor. Rulonun hareketi, sapı tutan ele göre ve duvara göre nasıldır?",
+   "o": [
+    "Ele göre yalnız dönme; duvara göre öteleme + dönme",
+    "Ele göre öteleme + dönme; duvara göre yalnız dönme",
+    "Hem ele hem duvara göre yalnız dönme",
+    "Hem ele hem duvara göre öteleme + dönme"
+   ],
+   "a": 0,
+   "ipucu": "Rulonun ekseni el ile birlikte taşınır. Bisiklet sürücüsüne göre tekerleğin hareketini düşün.",
+   "e": "El, rulonun ekseniyle birlikte yukarı gider; ele göre eksen yerinde kalır ve rulo yalnız döner. Duvara göre ise eksen yukarı taşınır (öteleme) ve rulo bu eksen çevresinde döner; ikisini karıştırmak hareket türünü gözlemciye göre belirtmemekten doğar."
+  },
+  {
+   "bolum": "3.5",
+   "s": "Yaya asılı bir kütle aşağı çekilip bırakılıyor ve aşağı yukarı gidip gelmeye başlıyor. Kütle nerede bir an durur, nerede en hızlıdır?",
+   "o": [
+    "Uç konumlarda bir an durur; denge konumunda en hızlıdır",
+    "Denge konumunda bir an durur; uç konumlarda en hızlıdır",
+    "Hiç durmaz; gidip gelme boyunca hızı hep aynıdır",
+    "Yalnız en alt uçta durur; en üst uçta en hızlıdır"
+   ],
+   "a": 0,
+   "ipucu": "Kütle yön değiştirmek için ne yapmak zorundadır? Yön değiştirme hangi konumlarda olur?",
+   "e": "Kütle uç konumlarda yön değiştirdiği için orada bir an durur, denge konumundan geçerken en hızlıdır. \"Denge konumunda durur\" düşüncesi, titreşim sönüp bittiğinde cismin denge konumunda kalmasıyla karıştırılmasından gelir."
+  },
+  {
+   "bolum": "3.6",
+   "s": "Rüzgârda bir ağaç dalı, gövdeye bağlandığı nokta çevresinde bir öne bir arkaya eğilerek tekrar tekrar sallanıyor. Tek etiketli sınıflandırmada bu hareket hangi gruba konur?",
+   "o": [
+    "Titreşim",
+    "Dönme; çünkü dal bir nokta çevresinde eğilir",
+    "Öteleme; çünkü dal yerinden kopmaz",
+    "Hiçbiri; hareket hem dönme hem titreşim olduğu için"
+   ],
+   "a": 0,
+   "ipucu": "Karar sırasının ilk sorusu hangisidir? Bu hareket o soruya ne cevap verir?",
+   "e": "Karar sırasında önce tekrarlı gidip gelmeye bakılır; dal denge konumu çevresinde tekrar tekrar gidip geldiği için titreşim grubuna girer. Dalın dönme niteliği de vardır, ama tek etiket gerektiğinde sarkaçta olduğu gibi titreşim öncelenir."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "Bir noktayı izle: tekerlek",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: \"Kilitli, kayıyor\" düğmesini seçip hareketi oynatırsan kenardaki K noktası nasıl bir iz çizer?",
+   "o": [
+    "Yerde kemerler çizer",
+    "Merkezin çevresinde bir çember çizer",
+    "M'nin iziyle aynı biçimde, ona paralel düz bir çizgi çizer",
+    "Bir alçalıp bir yükselen basık dalgalar çizer"
+   ],
+   "a": 2,
+   "e": "Kilitli tekerlek dönmeden kayar; bütün noktaları aynı yönde, aynı miktarda yer değiştirir ve mavi ok yönünü korur. Bu yüzden M, K ve A birbirine paralel düz çizgiler çizer: yalnız öteleme. Kemerler ancak dönme de eklendiğinde, yolda yuvarlanırken oluşur."
+  },
+  {
+   "sim": "Titreşim: denge konumu çevresinde gidip gelme",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: Yaydaki kütle seçiliyken \"Sönüm\" kutusunu açıp hareketi oynatırsan uç konumlar ve denge konumu nasıl değişir?",
+   "o": [
+    "Uç konumlar denge konumuna yaklaşır; denge konumu değişmez",
+    "Uç konumlar değişmez; denge konumu yukarı kayar",
+    "Uç konumlar da denge konumu da yerinde kalır; kütle yalnız yavaşlar",
+    "Uç konumlar denge konumuna yaklaşır; denge konumu da aşağı kayar"
+   ],
+   "a": 0,
+   "e": "Sönüm açıkken her gidip gelme bir öncekinden küçüktür: uç konumlar giderek denge konumuna yaklaşır ve kütle sonunda denge konumunda durur. Denge konumu ise cismin kendi başına durduğu yer olduğu için hiç değişmez."
+  }
+ ],
+ "gozlem": [
+  "Galeride 5 öteleme (çekmece, asansör kabini, rampadan kayan kutu, vagon gövdesi, dönme dolap kabini), 5 dönme (pervane, kapı, yelkovan, topaç, kazan) ve 5 titreşim (gitar teli, yaydaki kütle, diyapazon, telefon, sarkaç) kartı vardır. En sık takılınan kart dönme dolap kabinidir: çember üzerinde gitse de mavi ok hep yukarıyı gösterdiği için öteleme kutusuna girer; sarkaç ve yaydaki kütlede ise ilk soru (tekrarlı gidip gelme) karar verdirir.",
+  "Tekerlekte ayrıştırıcı merkezin düz yolunu (öteleme) ve merkez çevresindeki dönmeyi ayrı çizer; mavi ok döner, yani tekerlek öteleme + dönme yapar. Dönme dolap kabininde ise mavi ok hep yukarıyı gösterir ve kabinin iki köşesi aynı büyüklükte ama birbirinden kaymış çemberler çizer: kabin yere göre eğrisel öteleme yapar, dönen yalnız çarkın kollarıdır.",
+  "Yalnız gidip gelme ölçütüyle titreşim grubunda salıncak, yaydaki kütle ve titreşen telefon toplanır. Ok ölçütü eklenince bu grup ikiye ayrılır: ok yön değiştiren salıncak \"dönerek titreşim\", ok yönünü koruyan yaydaki kütle ve telefon \"ötelenerek titreşim\" grubuna düşer."
+ ],
+ "hesap": [],
+ "duzey": ["temel", "temel", "temel", "temel", "orta", "orta", "orta", "orta", "orta", "fen lisesi", "fen lisesi", "fen lisesi", "açık uçlu", "açık uçlu"]
+}

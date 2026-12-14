@@ -1,0 +1,137 @@
+{
+ "paket": "fiz-h06",
+ "kontrol": [
+  {
+   "bolum": "3.1",
+   "s": "Sürtünmenin ve kütle çekimin etkisinin olmadığı uzak bir bölgede, giden bir uzay aracının motorları kapatılıyor. Araç ne yapar?",
+   "o": [
+    "Aynı hızla, aynı doğrultuda gider",
+    "Yavaşlayarak bir süre sonra durur",
+    "Motor kapandığı anda hemen durur",
+    "Hızlanarak gitmeye devam eder"
+   ],
+   "a": 0,
+   "ipucu": "Motor kapandıktan sonra araca net bir kuvvet etki ediyor mu? Birinci yasa, net kuvvet sıfır olunca hareket durumu için ne söylüyor?",
+   "e": "Net kuvvet sıfır olduğu için araç hareket durumunu korur: aynı hızla, aynı doğrultuda gider. \"Kuvvet bitince cisim durur\" düşüncesi yanlıştır; Dünya'da cisimleri durduran sürtünme ve dirençtir."
+  },
+  {
+   "bolum": "3.2",
+   "s": "Düz yolda giden bir otomobilin hızı 4 s içinde 20 m/s'den 8 m/s'ye düşüyor. Otomobilin ivmesi için hangisi doğrudur?",
+   "o": [
+    "3 m/s², harekete zıt yönde",
+    "3 m/s², hareket yönünde",
+    "7 m/s², harekete zıt yönde",
+    "2 m/s², harekete zıt yönde"
+   ],
+   "a": 0,
+   "ipucu": "İvmenin tanımını kullan: hızdaki değişim (son hız − ilk hız) bölü süre. Çıkan işaret ivmenin yönü hakkında ne söylüyor?",
+   "e": "a = (8 − 20) / 4 = −3 m/s²: büyüklüğü 3 m/s², eksi işareti ivmenin harekete zıt olduğunu gösterir; otomobil yavaşlıyor. 7 m/s² hızları toplamaktan, 2 m/s² ise yalnız son hızı süreye bölmekten çıkar."
+  },
+  {
+   "bolum": "3.3",
+   "s": "Sürtünmesiz bir yüzeydeki bir cisme etki eden net kuvvet 3 katına, cismin kütlesi de 2 katına çıkarılıyor. Cismin ivmesi ne olur?",
+   "o": [
+    "1,5 katına çıkar",
+    "6 katına çıkar",
+    "Değişmez",
+    "2/3'üne iner"
+   ],
+   "a": 0,
+   "ipucu": "a = F<sub>net</sub> / m bağıntısında payı ve paydayı ayrı ayrı değiştir; ivme kuvvetle nasıl, kütleyle nasıl orantılı?",
+   "e": "İvme net kuvvetle doğru, kütleyle ters orantılıdır: a' = 3F / 2m = 1,5·a. 6 kat çarpanları çarpmaktır; 2/3 ise oranı ters kurmaktır."
+  },
+  {
+   "bolum": "3.4",
+   "s": "Sürtünmesiz bir buz pistinde sabit hızla kayan bir hokey diskinin serbest cisim diyagramında hangi kuvvetler bulunmalıdır? (Hava direnci ihmal ediliyor.)",
+   "o": [
+    "Ağırlık ve buzun uyguladığı normal kuvvet",
+    "Ağırlık, normal kuvvet ve hareket yönünde itme kuvveti",
+    "Yalnız hareket yönünde itme kuvveti",
+    "Ağırlık, normal kuvvet ve eylemsizlik kuvveti"
+   ],
+   "a": 0,
+   "ipucu": "Her kuvvet için \"bunu hangi cisim uyguluyor?\" diye sor. Diske o anda değen cisimler hangileri? Uygulayanı söylenemeyen bir kuvvet diyagrama girer mi?",
+   "e": "Diske yalnız Dünya (ağırlık) ve buz (normal kuvvet) etki eder; ikisi birbirini dengeler, disk eylemsizlikle sabit hızla kayar. \"Hareket yönünde itme\" ya da \"eylemsizlik kuvveti\" çizmek, uygulayanı olmayan bir kuvvet uydurmaktır."
+  },
+  {
+   "bolum": "3.5",
+   "s": "Bir kamyon ile küçük bir otomobil kafa kafaya çarpışıyor. Çarpışma sırasında hangisi doğrudur?",
+   "o": [
+    "Birbirlerine eşit büyüklükte kuvvet uygularlar; otomobilin ivmesi daha büyüktür",
+    "Kamyon otomobile daha büyük kuvvet uygular; ivmeleri eşittir",
+    "Kuvvetler eşit ve zıttır, birbirini götürür; hiçbiri ivme kazanmaz",
+    "Otomobilin ivmesi daha büyük olduğu için ona etki eden kuvvet de daha büyük olmalıdır"
+   ],
+   "a": 0,
+   "ipucu": "Üçüncü yasaya göre etki-tepki kuvvetlerinin büyüklükleri hakkında ne söylenebilir? Sonra ikinci yasayla aynı kuvvetin farklı kütlelere ne yaptığını düşün.",
+   "e": "Etki-tepki kuvvetleri kütleler ne olursa olsun eşit büyüklüktedir; a = F/m olduğundan kütlesi küçük olan otomobilin ivmesi daha büyüktür. Kuvvetler farklı cisimlere etki ettiği için birbirini götürmez."
+  },
+  {
+   "bolum": "3.6",
+   "s": "Kütlesi 20 kg olan bir gezgin robot Mars'a (g = 3,7 m/s²) indiriliyor. Robotun Mars'taki kütlesi ve ağırlığı nedir?",
+   "o": [
+    "20 kg ve 74 N",
+    "7,4 kg ve 74 N",
+    "20 kg ve 200 N",
+    "74 kg ve 20 N"
+   ],
+   "a": 0,
+   "ipucu": "Yerden yere hangisi değişmez, hangisi g ile değişir? Ağırlık için G = m·g bağıntısını Mars'ın g değeriyle kullan.",
+   "e": "Kütle madde miktarıdır, Mars'ta da 20 kg'dır; ağırlık G = 20 · 3,7 = 74 N olur. 200 N Dünya'daki ağırlıktır (g = 10); 7,4 kg ise kütlenin de azaldığını sanmaktır."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "Kuvvet–ivme deneyi: kütleyi değiştir",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: 2 kg'lık araba için \"Otomatik\" ölçüm yap, sonra arabayı 4 kg seçip yine \"Otomatik\" ölçüm yap. Grafikte (düşey eksen F, yatay eksen a) 4 kg'ın doğrusu nasıl olur?",
+   "o": [
+    "2 kg'ınkinden daha yatık olur",
+    "2 kg'ınkinden daha dik olur",
+    "2 kg'ın doğrusunun tam üstüne düşer"
+   ],
+   "a": 1,
+   "e": "Doğrunun eğimi ΔF/Δa = m, yani kütledir: 4 kg'ın eğimi 4, 2 kg'ınki 2 olduğundan 4 kg'ın doğrusu daha diktir. Aynı kuvvet, kütlesi büyük arabaya daha küçük ivme verir: 8 N, 2 kg'lık arabaya 4 m/s², 4 kg'lığa 2 m/s² ivme kazandırır."
+  },
+  {
+   "sim": "Etki-tepki: birbirini iten kaykaycılar",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: \"Duvarı itmek\" hazır ayarını seç (60 kg'lık kaykaycı duvarı 120 N ile itiyor) ve \"İt!\" düğmesine bas. Kaykaycı ne yapar?",
+   "o": [
+    "Yerinde kalır, çünkü duvar hareket etmez",
+    "Geriye (sola) doğru gitmeye başlar",
+    "Duvara doğru çekilir"
+   ],
+   "a": 1,
+   "e": "Kaykaycı duvarı 120 N ile iterken duvar da kaykaycıyı 120 N ile geriye iter (etki-tepki). Bu kuvvet kaykaycıya a = 120 / 60 = 2 m/s² ivme verir; itme bitince 1 m/s hızla sola kayar."
+  }
+ ],
+ "gozlem": [
+  "Net kuvvet aşağı doğrudur (yalnız ağırlık, 0,5 kg'lık top için 5 N), top ise yukarı gidiyor. Bu bir çelişki değildir: net kuvvet hareketin yönünü değil, hızın değişimini belirler. İvme (10 m/s² aşağı) hıza zıt olduğu için top yükselirken yavaşlar, tepede bir an durur, sonra düşer.",
+  "Ay'da 50 kg'lık cismin ağırlığı 50 · 1,6 = 80 N'dur; Dünya'ya ayarlı baskül bunu 10'a böldüğü için 8 \"kg\" gösterir. Eşit kollu terazi kütleleri karşılaştırdığı için 50 kg gösterir; kütleyi doğru ölçen terazidir.",
+  "İkisine de aynı büyüklükte kuvvet etki eder (ör. itme 150 N ise her birine 150 N, zıt yönlerde). 25 kg'lık kaykaycının ivmesi 150 / 25 = 6 m/s², 100 kg'lığınki 150 / 100 = 1,5 m/s²'dir: hafif olan 4 kat daha büyük ivme kazanır, çünkü ivmeler kütlelerle ters orantılıdır (a₁/a₂ = m₂/m₁)."
+ ],
+ "hesap": [
+  {
+   "kart": 2,
+   "s": "Önce sen hesapla: Önce net kuvveti bul (ileri yönlü kuvvet − dirençler), sonra ikinci yasayı kullan: a = F<sub>net</sub> / m. Kalkışta bisikletin ivmesi kaç m/s²'dir?",
+   "cevap": 1,
+   "tol": 0.05,
+   "birim": "m/s²"
+  }
+ ],
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "fen lisesi",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ]
+}

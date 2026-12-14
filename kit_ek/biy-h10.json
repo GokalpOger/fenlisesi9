@@ -1,0 +1,130 @@
+{
+ "paket": "biy-h10",
+ "kontrol": [
+  {
+   "bolum": "3.1",
+   "s": "Bir ilacın etkisini inceleyen araştırma, o ilacı üreten şirketin parasal desteğiyle yapılıyor. Bilim etiğine göre hangisi doğrudur?",
+   "o": [
+    "Bu durum tek başına ihlal değildir; destek kaynağının makalede açıklanması gerekir",
+    "Şirketten destek alan bir araştırmanın sonuçları her durumda geçersiz sayılır ve yayımlanamaz",
+    "Verilerin doğru olması yeterlidir; destek kaynağının açıklanmasına gerek yoktur",
+    "Destek kaynağı yalnız ilacın etkili çıktığı durumlarda okura açıklanmalıdır"
+   ],
+   "a": 0,
+   "ipucu": "Çıkar çatışmasının kendisi mi, yoksa gizlenmesi mi okuru yanıltır?",
+   "e": "Çıkar çatışması tek başına ihlal değildir; açıklanmaması ihlaldir, çünkü okur sonucu değerlendirirken araştırmayı kimin desteklediğini bilmelidir. Destek sonuçları kendiliğinden geçersiz kılmaz, ama sonuç ne çıkarsa çıksın açıklanmalıdır."
+  },
+  {
+   "bolum": "3.2",
+   "s": "Franklin vakasının ayrıntıları (kim, neyi, ne zaman gördü) hakkında farklı anlatımlar bulunuyor. Bu vakayı inceleyen bir öğrenci için en uygun yaklaşım hangisidir?",
+   "o": [
+    "Mektuplar, arşiv belgeleri ve tarihçi çalışmaları gibi birden çok kaynağı karşılaştırmak",
+    "Olayın taraflarından yalnız birinin yazdığı anıları tek ve yeterli kaynak saymak",
+    "Vakayı anlatan en çok izlenen belgeseldeki anlatımı esas alıp ötekileri yok saymak",
+    "Ayrıntılar hâlâ tartışmalı olduğu için vakada hiçbir etik sorun bulunmadığına karar vermek"
+   ],
+   "a": 0,
+   "ipucu": "Tarihçiler bu olayın ayrıntılarını hangi tür belgelerle inceliyor? Bir kişinin anlatımı neden tek başına yetmeyebilir?",
+   "e": "Ayrıntılar hâlâ tarihçilerce mektuplar ve arşiv belgeleriyle inceleniyor; bu yüzden birden çok kaynak karşılaştırılır. Taraflardan birinin anıları olaya yakın bir kaynaktır ama tek bir bakış açısı taşır; ayrıntıların tartışmalı olması da izinsiz veri paylaşımı ve atıf sorununu ortadan kaldırmaz."
+  },
+  {
+   "bolum": "3.3",
+   "s": "2013'te HeLa hücrelerinin genom dizisi yayımlandığında Lacks ailesinin gizliliği tartışıldı. Tartışmanın temel nedeni hangisidir?",
+   "o": [
+    "DNA akrabalar arasında kısmen ortak olduğundan veri, yaşayan aile üyeleri hakkında da ipucu verebilir",
+    "Genom verisinde Henrietta Lacks'in ve ailesinin adı, adresi ve tıbbi kayıtları ayrıca açıkça yazılıdır",
+    "Genom verisi, ailenin bütün üyelerinin aynı kanser türünü taşıdığını ortaya koyan bir belgedir",
+    "Hücre hattı ticari olarak satıldığı için genomun yayımlanması ailenin hak ettiği kazancı azaltır"
+   ],
+   "a": 0,
+   "ipucu": "Anne-baba, kardeşler ve çocuklar arasında hangi bilgi ortaktır?",
+   "e": "Genetik bilgi akrabalar arasında kısmen ortaktır; bu yüzden HeLa genomu aile üyelerinin genetik bilgisi hakkında da ipucu verebilir ve aynı yıl veriye erişim bir kurulun değerlendirmesine bağlandı. Genom dizisi bir ad ya da adres listesi değildir; kanser hücresinin genomu da ailenin kanser taşıdığını göstermez."
+  },
+  {
+   "bolum": "3.4",
+   "s": "Yeni bir aşı insanlarda ilk kez faz 1'de onlarca sağlıklı yetişkin gönüllüyle denenir. Bunun nedeni hangisidir?",
+   "o": [
+    "Riskin en az bilindiği bu aşamada küçük bir grupta güvenlik ve doz sıkı izlenir",
+    "Aşının hastalığa karşı koruyup korumadığı en güvenilir biçimde küçük grupta anlaşılır",
+    "Sağlıklı yetişkinler yan etki göstermediği için aşı onlarda tamamen risksiz kabul edilir",
+    "Çok seyrek görülen yan etkiler en kolay küçük ve sıkı izlenen bir grupta yakalanır"
+   ],
+   "a": 0,
+   "ipucu": "Faz 1'de aşı hakkında henüz ne kadar şey biliniyor? Bilinmeyen bir riski ilk kez kaç kişiye yüklemek isterdin?",
+   "e": "Faz 1'in temel sorusu güvenlik ve uygun dozdur; risk en az bu aşamada bilindiği için grup küçük tutulur ve sıkı izlenir. Koruma etkisi ve seyrek yan etkiler ancak binlerce gönüllünün katıldığı faz 3'te görülebilir; sağlıklı yetişkinlerde de yan etki olabilir."
+  },
+  {
+   "bolum": "3.5",
+   "s": "Yeni koronavirüsün genom dizisi Ocak 2020'de araştırmacılar tarafından herkese açık paylaşıldı. Bu paylaşımın en doğrudan yararı hangisidir?",
+   "o": [
+    "Dünyanın her yerindeki ekiplerin aşı ve test geliştirme çalışmalarını hızlandırması",
+    "Hakem değerlendirmesinin salgın döneminde artık gereksiz ve zaman kaybı olduğunu göstermesi",
+    "Virüsün insandan insana yayılmasını kendi başına ve doğrudan durdurması",
+    "Aşıların aşamalı denenmesine gerek bırakmadan hemen dağıtılmasını sağlaması"
+   ],
+   "a": 0,
+   "ipucu": "Genom dizisini bilmek, bir virüse karşı araç geliştirmek isteyen araştırmacının hangi işini kolaylaştırır?",
+   "e": "Veri şeffaflığı, araştırmacıların virüsü tanıyan testleri ve aşıları hızla tasarlamasını sağladı. Paylaşım yayılmayı kendi başına durdurmaz; hakem değerlendirmesini ve aşamalı denemeyi de gereksiz kılmaz: salgında aşamalar örtüşebilir ama atlanmaz."
+  },
+  {
+   "bolum": "3.6",
+   "s": "Bir öğrenci ödevindeki bir iddia için yalnız bir kaynak bulabiliyor; bağımsız ikinci bir kaynağa ulaşamıyor. Bu bilgiyi ödevine nasıl kaydetmelidir?",
+   "o": [
+    "Kesin bilgi gibi yazmadan, \"tek kaynak\" ya da \"doğrulanamadı\" notuyla kaydetmeli",
+    "Kaynak güvenilir ve tanınmış görünüyorsa \"doğrulandı\" diyerek kesin bilgi gibi yazmalı",
+    "Bilgiyi kaynağını belirtmeden kendi cümleleriyle ödevin metnine eklemeli",
+    "İddiayı çürütülmüş saymalı ve ödevinde \"yanlış bilgi\" olarak belirtmeli"
+   ],
+   "a": 0,
+   "ipucu": "Doğrulamanın üç olası sonucu nedir? İkinci bir kaynak bulunamaması iddianın yanlış olduğunu mu gösterir?",
+   "e": "Doğrulama \"doğrulandı\", \"çürütüldü\" ya da \"doğrulanamadı\" sonucunu verebilir; ikinci bağımsız kaynak yoksa bilgi kesin gibi yazılmaz, notuyla kaydedilir. Kaynak bulunamaması iddiayı çürütmez; kaynağı belirtmemek ise kayıt adımını atlamaktır."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "Aşı araştırması faz tasarlayıcı",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: \"Etik kurala uygun plan\" düğmesine bas (etik uygunluk 100). Başka hiçbir şeyi değiştirmeden yalnız \"Zaman kazanmak için faz 2 atlanacak\" kutusunu işaretlersen etik kurulun kararı ne olur?",
+   "o": [
+    "Değişmez; salgında aşamaları hızlandırmak kabul edilir ve plan onaylanır",
+    "Etik uygunluk 80'e düşer ve plan için düzeltme istenir",
+    "Etik uygunluk 0'a düşer ve plan doğrudan reddedilir"
+   ],
+   "a": 1,
+   "e": "Faz 2'yi atlamak \"düzeltilmeli\" türünde bir eksiktir: puan 20 düşer (80) ve karar \"Düzeltme gerekli\" olur. Plan reddedilmez, çünkü onam, etik kurul ve ayrılma hakkı gibi vazgeçilmez güvenceler yerindedir; ama aşamalar örtüşebilir, atlanamaz."
+  },
+  {
+   "sim": "Etik kontrol listesi: vaka değerlendirici",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: \"Örnek araştırma (kurgusal)\" vakasını seç ve hiçbir maddeyi işaretlemeden \"Değerlendir\"e dokun. Sonuç ne olur?",
+   "o": [
+    "Doğru sayılır; bu vakada hiçbir ilke çiğnenmemiştir",
+    "Uyarı verilir; hiçbir madde işaretlenmeden değerlendirme yapılamaz",
+    "Emeğin tanınması maddesi gözden kaçmış sayılır; teknisyen yazar olmalıydı"
+   ],
+   "a": 0,
+   "e": "Bu vakada etik kurul onayı, yazılı onam, ayrılma hakkı, kodlu veri, doğru yazarlık, olumsuz sonuçların yayımlanması ve fon kaynağının açıklanması vardır: değerlendirici \"ilke ihlali yok\" der. Cihaz bakımı yapan teknisyen bilimsel karara katılmadığı için teşekkür bölümünde anılır; her araştırma bir ihlal değildir."
+  }
+ ],
+ "gozlem": [
+  "HeLa vakasında etik kurul onayı \"koşullu\" sayılır: 1951'de bugünkü gibi bir etik kurul düzeni yoktu, ama bugün böyle bir kullanım kurul onayı gerektirir; bu yüzden iki cevap da kabul edilir. Onam maddesini işaretlemezsen değerlendirici onamı (ve gizliliği) \"gözden kaçtı\" olarak gösterir ve bulunan ihlal 0 / 2 olur: vakanın asıl sorunu dokunun hastanın bilgisi ve onamı olmadan kullanılmasıdır.",
+  "Öteki kartlar doğru yerleştirilmişse terazi \"tanınma\" tarafına eğilir. Katkısı olmayan yöneticiyi yazar yapmak ona hak etmediği iki birim tanınma verir; teknisyenin teşekkürde anılmaması ise yalnız bir birimlik emeği tanınmamış bırakır. Sonuç olarak hediye yazarlık, kaybolan teşekkürden ağır basar (iki hata birbirini dengelemez, ikisi de emeğin tanınması ilkesine aykırıdır).",
+  "\"Etik kurala uygun plan\" 30 000 gönüllüyle etik uygunluk 100 verir; 1000 kişide birinde görülen yan etkiyi yakalama olasılığı %99'dan fazla, 10 000 kişide birinde görüleni %95'tir. 3000 gönüllüde etik uygunluk 100'de kalır ama olasılıklar %95 ve %26'ya düşer. 1000 gönüllüde \"Faz 3 çok küçük\" eksiği eklenir, puan 90'a iner ve olasılıklar %63 ve %10 olur: küçük grupta seyrek yan etkiler görülemez, gönüllüler yararlı bilgi üretmeden riske girer.",
+  "2008'de yazılmış bir yazı, 2013'te yapılan NIH anlaşmasından önce yazıldığı için o olayı bilemez ve doğrulayamaz; ne kadar özenli ve kaynakçalı olursa olsun tarih ölçütünü sağlamaz. Bu olay için olayın tarafı olan NIH'nin resmî açıklaması (birincil kaynak) ve onu aktaran bağımsız bir hakemli kaynak kullanılır."
+ ],
+ "hesap": [],
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "fen lisesi",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ]
+}

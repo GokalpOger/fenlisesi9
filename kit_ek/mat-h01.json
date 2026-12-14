@@ -1,0 +1,142 @@
+{
+ "paket": "mat-h01",
+ "kontrol": [
+  {
+   "bolum": "3.2",
+   "s": "a ≠ 0 için (a<sup>2</sup>)<sup>3</sup> · a<sup>4</sup> ifadesi aşağıdakilerden hangisine eşittir?",
+   "o": [
+    "a<sup>10</sup>",
+    "a<sup>9</sup>",
+    "a<sup>24</sup>",
+    "a<sup>20</sup>"
+   ],
+   "a": 0,
+   "ipucu": "Önce parantezin içindeki 2 çarpanlık bloğun kaç kez yazıldığını say, sonra aynı tabanlı çarpımda çarpanları birleştir.",
+   "e": "(a<sup>2</sup>)<sup>3</sup> = a<sup>6</sup> (üssün üssü çarpılır), a<sup>6</sup> · a<sup>4</sup> = a<sup>10</sup> (aynı tabanda üsler toplanır). a<sup>9</sup> bütün üsleri toplamaktan, a<sup>24</sup> hepsini çarpmaktan gelir."
+  },
+  {
+   "bolum": "3.3",
+   "s": "2<sup>−2</sup> + 2<sup>0</sup> işleminin sonucu kaçtır?",
+   "o": [
+    "5/4",
+    "−3",
+    "1/4",
+    "−4"
+   ],
+   "a": 0,
+   "ipucu": "Negatif üssün işareti değil, tabanın yerini değiştirdiğini hatırla; sıfırıncı kuvvetin neden tanımlandığını düşün.",
+   "e": "2<sup>−2</sup> = 1/2<sup>2</sup> = 1/4 ve 2<sup>0</sup> = 1, toplam 5/4. −3 çıkaran, negatif üssü \"eksi yap\" diye okuyup 2<sup>−2</sup> = −4 almıştır."
+  },
+  {
+   "bolum": "3.4",
+   "s": "(3 × 10<sup>5</sup>) · (4 × 10<sup>−2</sup>) çarpımının bilimsel gösterimi hangisidir?",
+   "o": [
+    "1,2 × 10<sup>4</sup>",
+    "1,2 × 10<sup>3</sup>",
+    "1,2 × 10<sup>−10</sup>",
+    "7 × 10<sup>3</sup>"
+   ],
+   "a": 0,
+   "ipucu": "Katsayıları kendi arasında, 10'un kuvvetlerini kendi arasında çarp; sonra katsayının 1 ile 10 arasında olup olmadığına bak.",
+   "e": "3 · 4 = 12 ve 10<sup>5</sup> · 10<sup>−2</sup> = 10<sup>3</sup>; 12 × 10<sup>3</sup> = 1,2 × 10<sup>4</sup>. 1,2 × 10<sup>3</sup> yazan, katsayıyı küçültürken üssü artırmayı unutmuştur."
+  },
+  {
+   "bolum": "3.6",
+   "s": "x > 0 için ∛(x<sup>2</sup>) ifadesinin üslü biçimi hangisidir?",
+   "o": [
+    "x<sup>2/3</sup>",
+    "x<sup>3/2</sup>",
+    "x<sup>6</sup>",
+    "x<sup>5</sup>"
+   ],
+   "a": 0,
+   "ipucu": "Rasyonel üste pay ve paydanın neyi gösterdiğine bak: kökün derecesi hangisine, kök içindeki üs hangisine yazılır?",
+   "e": "Payda kökün derecesi (3), pay kök içindeki üs (2): x<sup>2/3</sup>. x<sup>3/2</sup> pay ile paydayı yer değiştirmektir; o ifade (√x)<sup>3</sup> olur."
+  },
+  {
+   "bolum": "3.7",
+   "s": "Aşağıdakilerden hangisi 3<span class=\"rad\"><i>5</i></span> sayısına eşittir?",
+   "o": [
+    "<span class=\"rad\"><i>45</i></span>",
+    "<span class=\"rad\"><i>15</i></span>",
+    "<span class=\"rad\"><i>75</i></span>",
+    "<span class=\"rad\"><i>8</i></span>"
+   ],
+   "a": 0,
+   "ipucu": "Kök dışındaki bir sayıyı içeri almak için onu hangi kuvvetiyle kök içine yazman gerektiğini düşün.",
+   "e": "3 = <span class=\"rad\"><i>9</i></span> olduğundan 3<span class=\"rad\"><i>5</i></span> = <span class=\"rad\"><i>9·5</i></span> = <span class=\"rad\"><i>45</i></span>. <span class=\"rad\"><i>15</i></span> yazan, 3'ü karesini almadan içeri koymuştur; <span class=\"rad\"><i>75</i></span> ise 5<span class=\"rad\"><i>3</i></span> sayısıdır."
+  },
+  {
+   "bolum": "3.9",
+   "s": "<span class=\"rad\"><i>90</i></span> hangi iki ardışık tam sayı arasındadır?",
+   "o": [
+    "9 ile 10",
+    "8 ile 9",
+    "44 ile 45",
+    "10 ile 11"
+   ],
+   "a": 0,
+   "ipucu": "90'ın hemen altındaki ve hemen üstündeki tam kareleri bul.",
+   "e": "81 < 90 < 100 olduğundan 9 < <span class=\"rad\"><i>90</i></span> < 10. 44 ile 45 diyen, karekökü \"ikiye bölmek\" sanmıştır."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "Sayı doğrusunda kökü sıkıştır",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: Kök içini 50'de bırakıp Adım düğmesine art arda basarsan altta yazan aralık genişliği nasıl değişir?",
+   "o": [
+    "Her adımda 0,1 azalır",
+    "Her adımda yarıya iner",
+    "İlk adımda sıfır olur, kök tam bulunur"
+   ],
+   "a": 1,
+   "e": "Her adımda aralığın orta noktası alınır ve kökün bulunduğu yarı tutulur; genişlik 1, 0,5, 0,25, 0,125 … diye yarıya iner. Sıfıra hiç inmez, çünkü <span class=\"rad\"><i>50</i></span> tam sayı ya da sonlu ondalık değildir; yalnız çok dar bir aralığa sıkışır."
+  },
+  {
+   "sim": "Kural sınayıcı: doğru mu, tuzak mı?",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: Eşitlik olarak √(a²) = a'yı seç ve a'yı −3'e kaydır. Ne görürsün?",
+   "o": [
+    "İki taraf da −3 olur, eşitlik tutar",
+    "Sol taraf tanımsız olur",
+    "Sol taraf 3, sağ taraf −3 olur; eşitlik bozulur"
+   ],
+   "a": 2,
+   "e": "(−3)<sup>2</sup> = 9 ve <span class=\"rad\"><i>9</i></span> = 3 olduğundan sol taraf 3, sağ taraf −3 çıkar ve araç ≠ gösterir. √(a²) = |a| olduğu için eşitlik yalnız a ≥ 0 iken tutar."
+  }
+ ],
+ "gozlem": [
+  "10. adımda 2<sup>10</sup> = 1024 bakteri vardır. Her adımda sayı ikiye katlandığı için 10 adımda 1 bakteri on kez 2 ile çarpılır; 1000 civarında bir tahmin yakındır.",
+  "3<sup>5</sup> = 243, 2<sup>8</sup> = 256 sayısına en yakın değerdir (2<sup>7</sup> = 128 çok küçük kalır). Yani taban 3'te 5. adım, taban 2'de yaklaşık 8. adıma denk gelir: taban büyüdükçe aynı sayıya daha az adımda ulaşılır.",
+  "Grafiğin dikey ölçeği en son değere (2<sup>10</sup> = 1024) göre ayarlanır; ilk adımlardaki 2, 4, 8, 16 gibi değerler bunun yanında çok küçük kalır ve eksene yapışık görünür. Üstel büyümede her adım, önceki bütün artışların toplamından fazlasını ekler; bu yüzden eğri sonlara doğru birden dikleşir."
+ ],
+ "hesap": [
+  {
+   "kart": 2,
+   "s": "Açığa çıkan enerji E, büyüklük M ile E ∝ 10<sup>1,5·M</sup> biçiminde bağlıdır. 7,4 büyüklüğündeki deprem, 6,4 büyüklüğündekinden kaç kat enerji açığa çıkarır? (10<sup>1/2</sup> ≈ 3,16)",
+   "cevap": 31.6,
+   "tol": 0.5,
+   "birim": "kat"
+  },
+  {
+   "kart": 3,
+   "s": "50 m² lik kare alanın bir kenarı <span class=\"rad\"><i>50</i></span> m'dir. Kenarı kök dışına çıkararak sadeleştir ve alanı çevirmek için gereken tel uzunluğunu (çevreyi) hesapla. (<span class=\"rad\"><i>2</i></span> ≈ 1,414)",
+   "cevap": 28.3,
+   "tol": 0.15,
+   "birim": "m"
+  }
+ ],
+ "duzey": [
+  "temel",
+  "temel",
+  "orta",
+  "temel",
+  "orta",
+  "orta",
+  "temel",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ]
+}

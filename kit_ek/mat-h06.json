@@ -1,0 +1,131 @@
+{
+ "paket": "mat-h06",
+ "kontrol": [
+  {
+   "bolum": "3.1",
+   "s": "f(x) = −3 + 4x ve g(x) = −2 fonksiyonları için hangisi doğrudur?",
+   "o": [
+    "f artan, g sabittir",
+    "f azalan, g azalandır",
+    "f artan, g azalandır",
+    "f azalan, g sabittir"
+   ],
+   "a": 0,
+   "ipucu": "Davranışı yalnız x'in katsayısının işareti belirler; sabit terimin ya da değerlerin negatif olması bir şey söylemez.",
+   "e": "f'de a = 4 > 0: artan (sabit terim −3 olsa da). g'de a = 0: her x için −2, yani sabittir; değerlerinin negatif olması onu azalan yapmaz."
+  },
+  {
+   "bolum": "3.2",
+   "s": "f(x) = −2x + 8 fonksiyonunun grafiği hangi x değerlerinde x-ekseninin üstündedir (f(x) > 0)?",
+   "o": [
+    "x < 4",
+    "x > 4",
+    "x < 8",
+    "x > −4"
+   ],
+   "a": 0,
+   "ipucu": "Önce f(x) = 0 denkleminden fonksiyonun sıfırını bul; sonra fonksiyonun artan mı azalan mı olduğuna bakarak sıfırın hangi yanında pozitif olduğunu düşün.",
+   "e": "−2x + 8 = 0 → x = 4. f azalan (a = −2) olduğu için sıfırın solunda (x < 4) değerler pozitif, sağında negatiftir. \"x > 4\" diyen artan fonksiyon gibi düşünmüştür; 8 ise y-kesişimidir."
+  },
+  {
+   "bolum": "3.3",
+   "s": "f(x) = 3x − 1 ve g(x) = x + 5 doğrularının kesişim noktası ve kesişimin sağında üstte kalan doğru hangisidir?",
+   "o": [
+    "(3, 8); f üstte",
+    "(3, 8); g üstte",
+    "(2, 5); f üstte",
+    "(8, 3); f üstte"
+   ],
+   "a": 0,
+   "ipucu": "Fonksiyonları eşitleyip x'i, sonra ikisinden de y'yi bul. Kesişimin sağında hangi doğrunun daha hızlı yükseldiğine bak.",
+   "e": "3x − 1 = x + 5 → x = 3, y = 8. Kesişimin sağında eğimi büyük olan f üsttedir (x = 4'te f = 11, g = 9). \"g üstte\" diyen, sabit terimi büyük olanı üstte sanmıştır; (8, 3) koordinatların sırasını karıştırmaktır."
+  },
+  {
+   "bolum": "3.4",
+   "s": "y = (2/3)x + 1 ve y = −(3/2)x + 4 doğruları için hangisi doğrudur?",
+   "o": [
+    "Birbirine diktir",
+    "Birbirine paraleldir",
+    "Kesişirler ama dik değildir",
+    "Hiç kesişmezler"
+   ],
+   "a": 0,
+   "ipucu": "Eğimleri karşılaştır: eşit mi? Değilse çarpımlarını hesapla ve dikliğin koşuluyla karşılaştır.",
+   "e": "Eğimler farklı, çarpımları (2/3) · (−3/2) = −1: doğrular diktir. Paralellik için eğimlerin eşit olması gerekirdi; eğimler farklı olduğundan hiç kesişmemeleri de mümkün değildir."
+  },
+  {
+   "bolum": "3.5",
+   "s": "Bir dağda yükseklik h (km) iken sıcaklık T(h) = 12 − 6h (°C) ile modelleniyor. Grafiğin h-eksenini kestiği nokta neyi anlatır?",
+   "o": [
+    "2 km yükseklikte sıcaklığın 0 °C olduğunu",
+    "Sıcaklığın her km'de 2 °C düştüğünü",
+    "Başlangıç sıcaklığının 2 °C olduğunu",
+    "12 km yükseklikte sıcaklığın 0 °C olduğunu"
+   ],
+   "a": 0,
+   "ipucu": "h-ekseni üzerinde T = 0'dır; T(h) = 0 denklemini çöz ve bulduğun sayının birimine bak.",
+   "e": "12 − 6h = 0 → h = 2 km: sıcaklığın 0 °C'ye indiği yükseklik. Düşme hızı eğimden okunur (6 °C/km), başlangıç sıcaklığı y-kesişiminden (12 °C)."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "Davranış gözlemcisi: artan mı, azalan mı, nerede keser?",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: a = −1,5 kalsın, b'yi 3'ten −3'e indir. Fonksiyonun davranışı ne olur?",
+   "o": [
+    "Artan olur, çünkü doğru x-ekseninin altına iner",
+    "Azalan kalır; doğru yalnız aşağı kayar ve x-kesişimi yer değiştirir",
+    "Sabit olur, çünkü b negatif oldu"
+   ],
+   "a": 1,
+   "e": "Davranışı yalnız a belirler: f(x₂) − f(x₁) = a(x₂ − x₁) ifadesinde b yoktur. b değişince doğru kendine paralel kayar; x-kesişimi 2'den −2'ye gider, ama a < 0 olduğu için fonksiyon hep azalandır."
+  },
+  {
+   "sim": "Paralel ve dik doğru kurucu",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: İlişki \"Dik\" seçiliyken \"Ölçeği boz\" kutusunu işaretle. Ne olur?",
+   "o": [
+    "Doğrular dik görünmez ve eğimlerin çarpımı −1 olmaktan çıkar",
+    "Doğrular dik görünmez ama eğimlerin çarpımı yine −1'dir",
+    "Hiçbir şey değişmez; doğrular yine dik görünür"
+   ],
+   "a": 1,
+   "e": "y-ekseninde birim uzunluk küçülünce ekrandaki açı bozulur, dik doğrular dik görünmez. Ama denklemler değişmediği için a₁ · a₂ = −1 kalır; diklik bir çizim izlenimi değil, eğimler arasındaki bir ilişkidir."
+  }
+ ],
+ "gozlem": [
+  "Eğimler birbirine yaklaştıkça kesişim noktası pencereden uzaklaşır, giderek daha uzağa kaçar. Kesişimin x'i (b₂ − b₁)/(a₁ − a₂) olduğundan payda sıfıra yaklaşır; eğimler eşitlenince doğrular paralel olur ve kesişim kalmaz (çözüm yok), b'ler de eşitse çakışırlar.",
+  "Hayır. C'nin sabit ücreti 250 olunca üç doğru da (12, 400) noktasında buluşur: 12 GB'a kadar B, 12 GB'tan sonra A en ucuzdur ve C hiçbir aralıkta tek başına en ucuz olmaz. Artık tek karar sınırı B ile A'nın kesişimi olan 12 GB'tır.",
+  "Konum-zaman grafiğinde kesişim, iki aracın aynı anda aynı konumda olduğu, yani yan yana geldikleri anı gösterirdi. Hız-zaman grafiğindeki kesişim ise yalnız hızların eşit olduğu andır; araçların nereden başladığı bilinmeden konumları hakkında bir şey söylemez."
+ ],
+ "hesap": [
+  {
+   "kart": 2,
+   "s": "Tarif fırını 350 °F'ye ayarlamayı söylüyor. Dönüşüm kuralı F = 1,8C + 32 ise bu sıcaklık kaç °C'dir?",
+   "cevap": 176.7,
+   "tol": 0.2,
+   "birim": "°C"
+  },
+  {
+   "kart": 4,
+   "s": "Birinci bisikletlinin uzaklığı d₁ = 18t, 09.30'da çıkan ikincininki d₂ = 24(t − 0,5) (km, t: 09.00'dan beri geçen saat). İkinci bisikletli birincisine 09.00'dan kaç saat sonra yetişir?",
+   "cevap": 2,
+   "tol": 0.01,
+   "birim": "sa"
+  }
+ ],
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "fen lisesi",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ]
+}

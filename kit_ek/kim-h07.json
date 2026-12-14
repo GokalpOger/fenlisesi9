@@ -1,0 +1,132 @@
+{
+ "paket": "kim-h07",
+ "kontrol": [
+  {
+   "bolum": "3.1",
+   "s": "Br₂ molekülünde iki brom çekirdeği arasındaki uzaklık 228 pm ölçülüyor. Bromun kovalent yarıçapı kaç pm'dir?",
+   "o": [
+    "114",
+    "228",
+    "456",
+    "57"
+   ],
+   "a": 0,
+   "ipucu": "Yarıçap tanımında çekirdekler arası uzaklıkla ne yapılıyordu? Bu uzaklık iki atomun nelerinin toplamıdır?",
+   "e": "Çekirdekler arası uzaklık iki yarıçapın toplamıdır; yarıçap bunun yarısıdır: 228 / 2 = 114 pm. 228 pm'yi doğrudan yarıçap sanmak, iki atomun yarıçaplarını tek atomunki gibi okumaktır."
+  },
+  {
+   "bolum": "3.2",
+   "s": "Basit modelle (Z<sub>etkin</sub> ≈ Z − iç katmanlardaki elektron sayısı) ₁₆S atomunun değerlik elektronlarının hissettiği Z<sub>etkin</sub> kaçtır?",
+   "o": [
+    "+6",
+    "+16",
+    "+10",
+    "+8"
+   ],
+   "a": 0,
+   "ipucu": "S'nin katman dağılımını yaz (2-8-?). Değerlik katmanının içinde kalan elektronlar hangileri?",
+   "e": "S: 2-8-6; iç katmanlarda 2 + 8 = 10 elektron vardır, Z<sub>etkin</sub> ≈ 16 − 10 = +6. +16 yanıtı perdelemeyi hiç hesaba katmamaktır; +10 ise iç elektron sayısını Z<sub>etkin</sub> sanmaktır."
+  },
+  {
+   "bolum": "3.3",
+   "s": "S<sup>2−</sup>, Cl<sup>−</sup>, K<sup>+</sup> ve Ca<sup>2+</sup> iyonlarının hepsinde 18 elektron vardır (₁₆S, ₁₇Cl, ₁₉K, ₂₀Ca). Bunlardan yarıçapı en küçük olan hangisidir?",
+   "o": [
+    "Ca<sup>2+</sup>",
+    "S<sup>2−</sup>",
+    "Cl<sup>−</sup>",
+    "K<sup>+</sup>"
+   ],
+   "a": 0,
+   "ipucu": "Elektron sayısı aynıysa aynı elektron bulutunu en güçlü hangi çekirdek çeker? Proton sayılarını karşılaştır.",
+   "e": "İzoelektronik dizide proton sayısı en büyük olan bulutu en güçlü çeker ve en küçük olur: Ca<sup>2+</sup> (20 proton, ≈ 100 pm). S<sup>2−</sup> 16 protonla en büyüktür (≈ 184 pm); \"yük büyükse iyon büyüktür\" düşüncesi işaretleri hesaba katmaz."
+  },
+  {
+   "bolum": "3.4",
+   "s": "3. periyotta (Na'dan Ar'a) 1. iyonlaşma enerjisi en küçük ve en büyük olan elementler sırasıyla hangileridir?",
+   "o": [
+    "Na ve Ar",
+    "Ar ve Na",
+    "Al ve Cl",
+    "Na ve Cl"
+   ],
+   "a": 0,
+   "ipucu": "Periyotta sağa Z<sub>etkin</sub> nasıl değişiyor, yarıçap nasıl değişiyor? Periyodun sonunda hangi grup var?",
+   "e": "Periyotta sağa Z<sub>etkin</sub> artar ve yarıçap küçülür; elektron koparmak zorlaşır: en küçük Na (496), en büyük soy gaz Ar (1521 kJ/mol). Cl'yi en büyük seçmek soy gazı unutmaktır; Al'nin değeri küçüktür ama Na'nınkinden büyüktür (578)."
+  },
+  {
+   "bolum": "3.5",
+   "s": "İE₁ değerleri N ≈ 1402, O ≈ 1314 kJ/mol'dür. O'nun daha sağda olduğu hâlde değerinin küçük olmasının nedeni hangisidir?",
+   "o": [
+    "O'da koparılan elektron, eşleşmiş ve birbirini iten iki 2p elektronundan biridir",
+    "O atomu N atomundan daha büyük olduğu için dış elektronu çekirdekten daha uzaktadır",
+    "O'nun proton sayısı N'ninkinden küçük olduğu için çekimi zayıftır",
+    "O'dan koparılan elektron 2p'den değil, 2s orbitalinden gelir"
+   ],
+   "a": 0,
+   "ipucu": "İki atomun 2p orbital kutularını çiz: N'de 2p³, O'da 2p⁴. Hangisinde aynı kutuda iki elektron var?",
+   "e": "O (2p⁴) atomunda bir 2p orbitalinde iki elektron eşleşmiştir; birbirini iten bu elektronlardan biri daha kolay kopar, N'nin yarı dolu 2p³ dizilimi ise görece kararlıdır. Yarıçapla açıklamak yanlıştır: O (73 pm) N'den (75 pm) küçüktür."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "Perdeleme etkisi",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: Cl'den bir sonraki element olan K'ye geçersen atom yarıçapı nasıl değişir?",
+   "o": [
+    "Biraz küçülür",
+    "Aniden ve belirgin biçimde büyür",
+    "Değişmez"
+   ],
+   "a": 1,
+   "e": "K'de değerlik elektronu yeni bir katmana (n = 4) girer; iç elektronlar 10'dan 18'e çıkar ve Z<sub>etkin</sub> 7'den 1'e düşer. Yarıçap yaklaşık 99 pm'den 227 pm'ye sıçrar; periyot içindeki küçülme yeni periyotta yeniden başlar."
+  },
+  {
+   "sim": "Atom mu, iyon mu? Boyut karşılaştırıcı",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: S atomundan S<sup>2−</sup> iyonuna geçersen tanecik boyutu nasıl değişir?",
+   "o": [
+    "Küçülür",
+    "Aynı kalır",
+    "Belirgin biçimde büyür"
+   ],
+   "a": 2,
+   "e": "S<sup>2−</sup> iki elektron fazladır; aynı 16 proton daha çok elektronu tutar ve elektronlar birbirini iter. Boyut yaklaşık 103 pm'den 184 pm'ye çıkar: anyon atomundan büyüktür."
+  }
+ ],
+ "gozlem": [
+  "Na'dan Cl'ye giderken iç elektron sayısı hiç değişmez (hep 10). Z<sub>etkin</sub> her adımda bir artar (1'den 7'ye), yarıçap ise küçülür (Na 186 pm'den Cl 99 pm'ye).",
+  "Yarıçap modunda en koyu hücre Cs (265 pm), en açık hücre F (72 pm) olur. İE modunda durum tersine döner: Cs en açık (376 kJ/mol, en küçük İE), F koyu renktedir (1681 kJ/mol); en koyu hücre He'dir (2372 kJ/mol).",
+  "Mg (738) Al'den (578), P (1012) S'den (1000) büyüktür. Al'de koparılan elektron 3s²'nin perdelediği, daha yüksek enerjili 3p¹ orbitalindedir. S'de (3p⁴) bir orbitalde eşleşmiş iki elektron birbirini iter; P'nin yarı dolu 3p³ dizilimi görece kararlıdır.",
+  "Evet, üçünde de sıçrama aynı basamakta, İE₂ ile İE₃ arasındadır: Be 1757 → 14849, Mg 1451 → 7733, Ca 1145 → 4912 kJ/mol; üçü de 2A grubundadır. İE₁ Be 899 > Mg 738 > Ca 590 olduğundan yukarıdan aşağıya sıra Be, Mg, Ca'dır."
+ ],
+ "hesap": [
+  {
+   "kart": 1,
+   "s": "Önce sen hesapla: İyon yarıçapları yaklaşık Na<sup>+</sup> 102 pm, K<sup>+</sup> 138 pm'dir. K<sup>+</sup> iyonunun yarıçapı Na<sup>+</sup> iyonununkinin kaç katıdır?",
+   "cevap": 1.35,
+   "tol": 0.01,
+   "birim": "kat"
+  },
+  {
+   "kart": 3,
+   "s": "Önce sen hesapla: 1. iyonlaşma enerjileri He ≈ 2372 kJ/mol, Ar ≈ 1521 kJ/mol'dür. Helyumu iyonlaştırmak argona göre kaç kat enerji ister?",
+   "cevap": 1.56,
+   "tol": 0.01,
+   "birim": "kat"
+  }
+ ],
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "fen lisesi",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ]
+}

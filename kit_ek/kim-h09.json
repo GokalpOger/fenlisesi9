@@ -1,0 +1,104 @@
+{
+ "paket": "kim-h09",
+ "kontrol": [
+  {
+   "bolum": "3.1",
+   "s": "₂₀Ca<sup>2+</sup> iyonunda kaç proton ve kaç elektron vardır?",
+   "o": [
+    "20 proton, 18 elektron",
+    "18 proton, 18 elektron",
+    "20 proton, 22 elektron",
+    "18 proton, 20 elektron"
+   ],
+   "a": 0,
+   "ipucu": "İyon oluşurken çekirdek değişir mi? Elektron sayısı için verilen formülü (proton sayısı ve yük) kullan.",
+   "e": "Proton sayısı değişmez (20); elektron sayısı = 20 − (+2) = 18. Proton sayısını da değiştirmek ya da artı yükü elektron fazlası sanmak (22 elektron), sık yapılan hatalar listesindeki ilk iki hatadır."
+  },
+  {
+   "bolum": "3.2",
+   "s": "₁₅P atomunun (1s² 2s² 2p⁶ 3s² 3p³) tipik iyonu ve ulaştığı dizilim hangisidir?",
+   "o": [
+    "P<sup>3−</sup>; Ar dizilimi",
+    "P<sup>5+</sup>; Ne dizilimi",
+    "P<sup>3−</sup>; Ne dizilimi",
+    "P<sup>5−</sup>; Ar dizilimi"
+   ],
+   "a": 0,
+   "ipucu": "P bir ametal mi, metal mi? Değerlik elektronu sayısı 5 ise 8'e tamamlamak için kaç elektron gerekir ve elektron alan ametal hangi soy gazın dizilimine ulaşır?",
+   "e": "P 5 değerlik elektronlu bir ametaldir; 8 − 5 = 3 elektron alır ve P<sup>3−</sup> olur. 18 elektronla aynı periyodun sonundaki Ar dizilimine ulaşır. Değerlik elektronu sayısını yük sanmak (P<sup>5+</sup> ya da P<sup>5−</sup>) sık yapılan bir hatadır."
+  },
+  {
+   "bolum": "3.3",
+   "s": "₈O atomu (1s² 2s² 2p⁴) O<sup>2−</sup> iyonuna dönüşürken gelen iki elektron nasıl yerleşir?",
+   "o": [
+    "İki yarı dolu 2p orbitaline birer tane, zıt spinle",
+    "3s orbitaline ikisi birlikte; katman sayısı 3 olur",
+    "İki yarı dolu 2p orbitaline birer tane, aynı spinle",
+    "2s orbitaline; 2p⁴ olduğu gibi kalır"
+   ],
+   "a": 0,
+   "ipucu": "Anyonda elektronlar aynı katmanın yarı dolu ya da boş orbitallerine girer. Bir orbitalde iki elektron bulunursa spinleri nasıl olmalı (Pauli)?",
+   "e": "O'nun 2p⁴ diziliminde iki yarı dolu 2p orbitali vardır; gelen elektronlar bunlara oradaki elektronla zıt spinle girer ve 2p⁶ oluşur. Yeni bir katman (3s) açılmaz: 2p dolmadan 3s'ye geçilmez."
+  },
+  {
+   "bolum": "3.4",
+   "s": "N<sup>3−</sup>, Ne ve Al<sup>3+</sup> taneciklerinin üçünde de 10 elektron vardır (₇N, ₁₀Ne, ₁₃Al). Bu üç tanecikten proton sayısı en büyük olan hangisidir?",
+   "o": [
+    "Al<sup>3+</sup>",
+    "N<sup>3−</sup>",
+    "Ne",
+    "Üçünün proton sayısı eşittir"
+   ],
+   "a": 0,
+   "ipucu": "İzoelektronik tanecikler aynı element midir? Proton sayısını bulmak için elektron sayısına yükü nasıl eklersin?",
+   "e": "Proton sayısı = elektron sayısı + yük: N<sup>3−</sup> 10 − 3 = 7, Ne 10, Al<sup>3+</sup> 10 + 3 = 13. İzoelektronik tanecikleri aynı tanecik sanmak (\"proton sayıları da eşittir\") sık yapılan bir hatadır: yalnız elektron sayıları aynıdır."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "İyon kurucu",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: Na (Z = 11) seçiliyken \"Elektron al\" düğmesine bir kez basarsan Na<sup>−</sup> için ne olur?",
+   "o": [
+    "Soy gaz dizilimine ulaşır; Ne ile izoelektronik olur",
+    "Mg ile izoelektronik olur ama soy gaz diziliminde olmaz",
+    "Proton sayısı 12 olur ve Mg atomuna dönüşür"
+   ],
+   "a": 1,
+   "e": "Na<sup>−</sup> 12 elektronludur: 1s² 2s² 2p⁶ 3s². Bu dizilim Mg atomununkiyle aynıdır, yani Na<sup>−</sup> ile Mg izoelektroniktir; ama soy gaz dizilimi değildir. Proton sayısı ise hiç değişmez; sodyum yine sodyumdur."
+  },
+  {
+   "sim": "Orbital kutuları: elektron nereden çıkıyor, nereye giriyor?",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: Al<sup>3+</sup> seçiliyken \"Bir adım\"a ilk kez basınca elektron hangi orbitalden ayrılır?",
+   "o": [
+    "3s orbitalinden",
+    "2p orbitalinden",
+    "3p orbitalinden"
+   ],
+   "a": 2,
+   "e": "Elektronlar en dış katmandan ayrılır; aynı katmanda önce daha yüksek enerjili p, sonra s elektronları gider. Al (3s² 3p¹) için ilk adımda 3p'deki tek elektron, sonraki iki adımda 3s'deki elektronlar ayrılır."
+  }
+ ],
+ "gozlem": [
+  "Ca (2-8-8-2) iki elektron verince Ca<sup>2+</sup> (2-8-8) olur: katman sayısı 4'ten 3'e iner, çünkü 4s'deki iki elektron gidince en dış katman boşalır. Cl (2-8-7) bir elektron alınca Cl<sup>−</sup> (2-8-8) olur ve katman sayısı 3 kalır; gelen elektron aynı katmandaki yarı dolu 3p orbitaline girer.",
+  "Beşinin ortak dizilimi 1s² 2s² 2p⁶'dır (Ne dizilimi, 10 elektron). O (8) ve F (9) protonu 10'dan azdır: 10 elektrona ulaşmak için elektron alır, yükleri eksidir (O<sup>2−</sup>, F<sup>−</sup>). Na (11), Mg (12) ve Al (13) protonu 10'dan fazladır: elektron verir, yükleri artıdır. Yük = proton sayısı − 10.",
+  "3p orbitali boşalır; Al<sup>+</sup> 1s² 2s² 2p⁶ 3s² dizilimindedir. Bu bir soy gaz dizilimi değildir: Mg atomuyla izoelektroniktir ama 3s'de hâlâ iki elektron vardır.",
+  "Her grupta proton sayısı bir arttıkça yük de bir artar: 10 elektronlu grupta O<sup>2−</sup> (8), F<sup>−</sup> (9), Ne (10), Na<sup>+</sup> (11), Mg<sup>2+</sup> (12), Al<sup>3+</sup> (13). Proton sayısı elektron sayısından küçükse yük eksi, eşitse sıfır, büyükse artıdır; yük = proton sayısı − elektron sayısı."
+ ],
+ "hesap": [],
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "fen lisesi",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ]
+}

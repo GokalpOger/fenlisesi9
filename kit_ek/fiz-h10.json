@@ -1,0 +1,131 @@
+{
+ "paket": "fiz-h10",
+ "kontrol": [
+  {
+   "bolum": "3.1",
+   "s": "Uçuş sırasında koltuğunda oturan bir yolcu için \"yolcu hareketsizdir\" cümlesi hangi referansa göre doğrudur?",
+   "o": [
+    "Uçağın koltuklarına göre",
+    "Havalimanının kulesine göre",
+    "Uçağın altındaki bulutlara göre",
+    "Hiçbir referansa göre; uçak uçmaktadır"
+   ],
+   "a": 0,
+   "ipucu": "Yolcunun konumu hangi cisme göre zamanla değişmiyor? Konumu değişmeyen referansa göre cisim durgundur.",
+   "e": "Yolcu koltuklarla birlikte gittiği için uçağın içindeki noktalara göre konumu değişmez; bu referansa göre durgundur. Yere ya da bulutlara göre ise hareketlidir; \"uçak uçtuğu için hiçbir referansa göre durgun değildir\" demek mutlak hareket varmış gibi düşünmektir."
+  },
+  {
+   "bolum": "3.2",
+   "s": "Düz bir sokakta doğu + yön alınıyor. Kütüphane, okulun 150 m batısındadır. Referans noktası olarak okul yerine kütüphane seçilirse okulun konumu ne olur?",
+   "o": [
+    "x = +150 m",
+    "x = −150 m",
+    "x = 0",
+    "x = +300 m"
+   ],
+   "a": 0,
+   "ipucu": "Yeni referans noktasında durup okula bak: okul hangi yönde ve ne kadar uzakta?",
+   "e": "Kütüphaneden bakınca okul 150 m doğudadır; doğu + seçildiği için konumu +150 m olur. −150 m, kütüphanenin okula göre konumudur: referansı değiştirince işaretin de değişebileceğini gözden kaçırmak bu hataya yol açar."
+  },
+  {
+   "bolum": "3.3",
+   "s": "Bir cismin bir hareket boyunca aldığı yol 40 m'dir. Bu hareketteki yer değiştirmenin büyüklüğü aşağıdakilerden hangisi olamaz?",
+   "o": [
+    "50 m",
+    "0 m",
+    "25 m",
+    "40 m"
+   ],
+   "a": 0,
+   "ipucu": "Yer değiştirmenin büyüklüğü ile alınan yol arasındaki eşitsizliği hatırla. Hangi değer bu eşitsizliği bozar?",
+   "e": "Yer değiştirmenin büyüklüğü hiçbir zaman alınan yoldan büyük olamaz, bu yüzden 50 m imkânsızdır. 0 m mümkündür: cisim başladığı yere dönmüş olabilir; 40 m ise cisim düz bir çizgide yön değiştirmeden gittiğinde olur."
+  },
+  {
+   "bolum": "3.4",
+   "s": "Bir bisikletli 6 km'lik bir yolun ilk 3 km'sini 10 km/sa, kalan 3 km'sini 30 km/sa sabit süratle alıyor. Bütün yoldaki ortalama sürati kaç km/sa'tir?",
+   "o": [
+    "15 km/sa",
+    "20 km/sa",
+    "25 km/sa",
+    "10 km/sa"
+   ],
+   "a": 0,
+   "ipucu": "İki süratin ortalamasını almak yerine her bölümün kaç saat sürdüğünü bul; sonra toplam yolu toplam süreye böl.",
+   "e": "Süreler 3/10 = 0,3 sa ve 3/30 = 0,1 sa; toplam 0,4 sa. Ortalama sürat 6 km / 0,4 sa = 15 km/sa olur. 20 km/sa, iki süratin ortalamasıdır; bisikletli yavaş bölümde daha uzun kaldığı için ortalama 10 km/sa'e daha yakındır."
+  },
+  {
+   "bolum": "3.5",
+   "s": "Bir otomobil 2 saatlik bir yolculukta 160 km yol alıyor. Yolculuğun tam ortasındaki anda göstergede okunan değer için hangisi söylenebilir?",
+   "o": [
+    "Bu bilgiyle kesin söylenemez",
+    "Kesinlikle 80 km/sa'tir",
+    "80 km/sa'ten küçük olmalıdır",
+    "80 km/sa'ten büyük olmalıdır"
+   ],
+   "a": 0,
+   "ipucu": "160 km / 2 sa hangi niceliği verir? Göstergedeki değer hangi niceliktir? Bu ikisi her zaman aynı mıdır?",
+   "e": "160 km / 2 sa = 80 km/sa ortalama sürattir; gösterge ise anlık sürati gösterir. Araç yolculuk boyunca hızlanıp yavaşlamış olabileceği için ortasındaki anlık sürat bu bilgiyle bulunamaz; \"kesinlikle 80\" demek anlık ve ortalama değeri karıştırmaktır."
+  },
+  {
+   "bolum": "3.6",
+   "s": "Aşağıdaki araçlardan hangisinin ivmesi yoktur?",
+   "o": [
+    "Düz yolda geri viteste sabit 5 km/sa ile giden araç",
+    "Döner kavşakta sabit 30 km/sa ile dönen araç",
+    "Yeşil ışık yanınca kalkışa geçen motosiklet",
+    "Kırmızı ışığı görünce yavaşlayan otobüs"
+   ],
+   "a": 0,
+   "ipucu": "İvme için hızın büyüklüğünün ya da yönünün değişmesi gerekir. Her araçta bu ikisinden biri değişiyor mu?",
+   "e": "Düz yolda sabit süratle geri giden aracın hızının ne büyüklüğü ne yönü değişir; ivmesi sıfırdır. Döner kavşakta sabit süratle dönen aracın ise sürati sabit olsa da hızının yönü değiştiği için ivmesi vardır."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "Yeşil dalga: aynı süratle, durmadan",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: \"Işıklar senkron\" açıkken \"70 km/sa\" düğmesini seçip sürersen ne olur? (50 km/sa ile giden araç hiç durmadan 4. ışıktan 144 s'de geçer.)",
+   "o": [
+    "Hiç durmaz; 4. ışıktan yaklaşık 103 s'de geçer",
+    "3 kez durur; 50 km/sa ile gidenden yalnız yaklaşık 15 s önce geçer",
+    "3 kez durur; 50 km/sa ile gidenden daha geç geçer",
+    "1 kez durur; 50 km/sa ile gidenden yaklaşık 40 s önce geçer"
+   ],
+   "a": 1,
+   "e": "70 km/sa ile araç ışıklara erken varır ve kırmızıda bekler: 3 kez durur, toplam yaklaşık 26 s bekler ve 4. ışıktan 129 s'de geçer. Kazanç yalnız 15 s'dir; bunun karşılığında üç kez durup kalkmak gerekir."
+  },
+  {
+   "sim": "Cetvel üzerinde yürüyüş: referans noktası ve konum",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: \"Üç bölüm\" rotası bittiğinde (referans noktası 0, + yön sağ) Δx = −4 m ve alınan yol 28 m. \"+ yön\" düğmesiyle pozitif yönü sola çevirirsen bu iki değer ne olur?",
+   "o": [
+    "Δx = −4 m, alınan yol 28 m; hiçbiri değişmez",
+    "Δx = +4 m, alınan yol −28 m",
+    "Δx = +4 m, alınan yol 28 m"
+   ],
+   "a": 2,
+   "e": "Pozitif yönü ters çevirmek bütün konumların ve Δx'in işaretini değiştirir: Δx = +4 m olur. Alınan yol skalerdir, yönü yoktur ve hep pozitiftir; 28 m olarak kalır."
+  }
+ ],
+ "gozlem": [
+  "Evet, ikisinde de koşucu S'nin tam karşısındadır ve yer değiştirme çap kadar, 100 m'dir. Alınan yol ise farklıdır: 0,5 turda yaklaşık 157 m, 1,5 turda yaklaşık 471 m (üç katı).",
+  "Koridoru geçiş süresi 5 dk 20 s olur; ortalama sürat 12 km / (16/3 dk) = 135 km/sa'tir. Kamera önündeki 90 km/sa sınırın altında olduğu için noktasal ölçümde ceza yoktur, ama koridor ölçümü sınırın aşıldığını gösterir: ceza vardır.",
+  "Senkron kapalıyken 50 km/sa ile araç 4 ışığın dördünde de durur (toplam 81 s bekler) ve 4. ışıktan 225 s'de (3 dk 45 s) geçer. Senkron açıkken aynı süratle hiç durmadan 144 s'de (2 dk 24 s) geçiyordu.",
+  "Git-dön rotasında cisim 4'ten 16'ya gidip 10'a döner: alınan yol 12 + 6 = 18 m, yer değiştirme Δx = +6 m'dir. Referans noktası 10 yapılınca ilk konum −6 m, son konum 0 olur; yani yalnız konum değerleri değişir, Δx ve alınan yol aynı kalır."
+ ],
+ "hesap": [
+  {
+   "kart": 1,
+   "s": "Önce sen hesapla: Ortalama sürat = kameralar arası yol / geçiş süresi. 18 km'lik koridor 7 dk 30 s'de geçildiyse ortalama sürat kaç km/sa'tir? (7 dk 30 s = 7,5 dk; 1 sa = 60 dk)",
+   "cevap": 144,
+   "tol": 0.5,
+   "birim": "km/sa"
+  },
+  {
+   "kart": 4,
+   "s": "Önce sen hesapla: Çok kısa sürede hesaplanan ortalama sürat anlık sürate yakındır. Araç son 1 s'de 14 m ilerlediyse sürati kaç km/sa'tir? (1 m/s = 3,6 km/sa)",
+   "cevap": 50.4,
+   "tol": 0.2,
+   "birim": "km/sa"
+  }
+ ],
+ "duzey": ["temel", "temel", "temel", "temel", "orta", "orta", "orta", "orta", "orta", "fen lisesi", "fen lisesi", "fen lisesi", "açık uçlu", "açık uçlu"]
+}

@@ -1,0 +1,144 @@
+{
+ "paket": "mat-h04",
+ "kontrol": [
+  {
+   "bolum": "3.1",
+   "s": "Aşağıdaki eşitliklerden hangisi bir özdeşliktir?",
+   "o": [
+    "3(x − 2) = 3x − 6",
+    "3x − 2 = 7",
+    "(x + 2)<sup>2</sup> = x<sup>2</sup> + 4",
+    "x + x = x<sup>2</sup>"
+   ],
+   "a": 0,
+   "ipucu": "Her eşitlikte x yerine iki üç farklı sayı koy; her değerde tutan eşitliği ara. Tutmayan tek bir değer bulmak yeter.",
+   "e": "3(x − 2) = 3x − 6 dağılma özelliğinden gelir, her x için doğrudur. (x + 2)<sup>2</sup> = x<sup>2</sup> + 4 yalnız x = 0 iken, x + x = x<sup>2</sup> yalnız x = 0 ve x = 2 iken tutar: bunlar denklemdir."
+  },
+  {
+   "bolum": "3.2",
+   "s": "(x + 4)<sup>2</sup> − x<sup>2</sup> ifadesi aşağıdakilerden hangisine eşittir?",
+   "o": [
+    "8x + 16",
+    "16",
+    "8x",
+    "4x + 16"
+   ],
+   "a": 0,
+   "ipucu": "Önce (x + 4)<sup>2</sup> ifadesini alan modelindeki dört parçayla aç, sonra x<sup>2</sup> parçasını çıkar.",
+   "e": "(x + 4)<sup>2</sup> = x<sup>2</sup> + 8x + 16; x<sup>2</sup> çıkınca 8x + 16 kalır. \"16\" diyen, iki dikdörtgeni (2ab = 8x) unutmuştur; 4x + 16 ise orta terimdeki 2 çarpanını atlamaktır."
+  },
+  {
+   "bolum": "3.3",
+   "s": "Aşağıdakilerden hangisi her x için (x − 3)<sup>2</sup> ifadesine eşittir?",
+   "o": [
+    "(3 − x)<sup>2</sup>",
+    "−(3 − x)<sup>2</sup>",
+    "x<sup>2</sup> − 9",
+    "(x + 3)<sup>2</sup>"
+   ],
+   "a": 0,
+   "ipucu": "Parantez içindeki ifadenin işaretini değiştirmenin karesini nasıl etkilediğini düşün; eksinin karenin içinde mi dışında mı olduğuna dikkat et.",
+   "e": "3 − x = −(x − 3) ve bir sayının karesi negatifinin karesine eşittir. −(3 − x)<sup>2</sup> ise eksi dışarıda kaldığı için hiç pozitif olmaz; x<sup>2</sup> − 9 orta terimi unutmaktır."
+  },
+  {
+   "bolum": "3.4",
+   "s": "(<span class=\"rad\"><i>6</i></span> − <span class=\"rad\"><i>2</i></span>)(<span class=\"rad\"><i>6</i></span> + <span class=\"rad\"><i>2</i></span>) çarpımı kaçtır?",
+   "o": [
+    "4",
+    "8",
+    "2",
+    "16"
+   ],
+   "a": 0,
+   "ipucu": "Çarpımı (fark)(toplam) kalıbında gör; kalıp hangi iki terimin karesini bırakıyor?",
+   "e": "İki kare farkı: (<span class=\"rad\"><i>6</i></span>)<sup>2</sup> − (<span class=\"rad\"><i>2</i></span>)<sup>2</sup> = 6 − 2 = 4; orta terimler birbirini götürür. 8 diyen kareleri toplamıştır; 16 ise farkın karesini almaktır."
+  },
+  {
+   "bolum": "3.6",
+   "s": "(x + 2)<sup>3</sup> açılımında x<sup>2</sup> teriminin katsayısı kaçtır?",
+   "o": [
+    "6",
+    "3",
+    "12",
+    "0"
+   ],
+   "a": 0,
+   "ipucu": "(a + b)<sup>3</sup> açılımındaki dört terimi yaz; hangisinde a'nın kuvveti 2'dir? Sonra a = x, b = 2 koy.",
+   "e": "x<sup>2</sup> terimi 3a<sup>2</sup>b = 3 · x<sup>2</sup> · 2 = 6x<sup>2</sup> olur. 12, x'in katsayısıdır (3ab<sup>2</sup> = 12x); 0 diyen (a + b)<sup>3</sup> = a<sup>3</sup> + b<sup>3</sup> tuzağına düşmüştür."
+  },
+  {
+   "bolum": "3.7",
+   "s": "xy + 3x + 2y + 6 ifadesinin çarpanlarına ayrılmış biçimi hangisidir?",
+   "o": [
+    "(x + 2)(y + 3)",
+    "(x + 3)(y + 2)",
+    "(x + 6)(y + 1)",
+    "(x − 2)(y − 3)"
+   ],
+   "a": 0,
+   "ipucu": "Dört terim var: ilk ikisinden ve son ikisinden ortak çarpanı al, ortaya çıkan ortak parantezi bir kez daha dışarı al. Sonucu geri dağıtarak sına.",
+   "e": "x(y + 3) + 2(y + 3) = (x + 2)(y + 3). (x + 3)(y + 2) geri dağıtınca xy + 2x + 3y + 6 verir; katsayılar yer değiştirmiş olur."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "Alan modeli: kareyi parçala",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: (a + b)<sup>2</sup> modunda a = 6, b = 3 iken a<sup>2</sup> + b<sup>2</sup> ile (a + b)<sup>2</sup> arasındaki eksik 36'dır. a'yı 6'da tutup b'yi 6'ya çıkarırsan bu eksik ne olur?",
+   "o": [
+    "Değişmez, yine 36 kalır",
+    "İki katına çıkar",
+    "Dört katına çıkar"
+   ],
+   "a": 1,
+   "e": "Eksik, iki sarı dikdörtgenin alanı olan 2ab'dir: 2 · 6 · 3 = 36'dan 2 · 6 · 6 = 72'ye çıkar. a sabitken 2ab, b ile doğru orantılıdır; dört kat büyüyen b<sup>2</sup> parçasıdır, eksik değil."
+  },
+  {
+   "sim": "Eşlenik makinesi",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: p ve q'yu aynı sayı (ör. 5) yap, işareti − seç ve \"Rasyonel yap\"a bas. Makine ne yapar?",
+   "o": [
+    "Eşlenikle çarpıp paydayı 0 yapar ve sonucu 0 bulur",
+    "Paydanın 0 olduğunu, kesrin tanımsız olduğunu söyler",
+    "Eşlenikle çarpıp paydayı 10 yapar"
+   ],
+   "a": 1,
+   "e": "<span class=\"rad\"><i>5</i></span> − <span class=\"rad\"><i>5</i></span> = 0 olduğundan kesir baştan tanımsızdır; sıfıra bölme olmaz. Eşlenikle çarpmak payı ve paydayı birlikte değiştirir, sıfır paydayı kurtaramaz; makine bunu yazar."
+  }
+ ],
+ "gozlem": [
+  "Eşitlik b = 0 (ör. a = 3, b = 0) ya da a = b (ör. a = b = 2) iken doğru çıkar. İki taraf arasındaki fark (a − b)<sup>2</sup> − (a<sup>2</sup> − b<sup>2</sup>) = 2b<sup>2</sup> − 2ab = 2b(b − a) olduğundan, bu fark yalnız b = 0 ya da a = b iken sıfırdır; bu yüzden eşitlik özdeşlik değildir.",
+  "Uzun çarpmayla en çok zaman alanlar genellikle 998 · 1002 ve 199<sup>2</sup> olur. 998 · 1002 = (1000 − 2)(1000 + 2) = 1 000 000 − 4 = 999 996 iki kare farkıyla, 199<sup>2</sup> = (200 − 1)<sup>2</sup> = 40 000 − 400 + 1 = 39 601 farkın karesiyle birkaç saniyede bulunur.",
+  "Örneğin −3x − 12 için −3(x − 4) seçildiyse geri dağıtınca −3x + 12 çıkar: hata sabit terimin işaretindedir. Negatif çarpan dışarı alınırken içerideki her işaret değişir; doğrusu −3(x + 4)'tür."
+ ],
+ "hesap": [
+  {
+   "kart": 1,
+   "s": "Kenarı 30 cm olan kare tepsinin yerine kenarı 32 cm olan tepsi alınıyor. Taban alanı kaç cm² artar? ((a + b)<sup>2</sup> = a<sup>2</sup> + 2ab + b<sup>2</sup> özdeşliğini kullan.)",
+   "cevap": 124,
+   "tol": 0,
+   "birim": "cm²"
+  },
+  {
+   "kart": 2,
+   "s": "Kenarı 40 m olan kare çimin çevresine her yerde 2 m genişliğinde yol yapılıyor. Yolun alanı kaç m²'dir? (Yol, dış kare ile çim karesi arasındaki çerçevedir; a<sup>2</sup> − b<sup>2</sup> = (a − b)(a + b).)",
+   "cevap": 336,
+   "tol": 0,
+   "birim": "m²"
+  }
+ ],
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "fen lisesi",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ]
+}

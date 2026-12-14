@@ -1,0 +1,61 @@
+{
+ "paket": "fiz-h02",
+ "kontrol": [
+  {"bolum": "3.1",
+   "s": "Aşağıdaki birim ikililerinden hangisinin iki birimi de SI temel birimidir?",
+   "o": ["Kilogram ve kelvin", "Gram ve kelvin", "Kilogram ve derece Celsius", "Gram ve derece Celsius"],
+   "a": 0,
+   "ipucu": "SI temel birimleri tablosuna bak: kütlenin ve sıcaklığın satırında hangi birim yazıyor? \"Tuzak\" kutusunu da oku.",
+   "e": "Kütlenin temel birimi kilogram, sıcaklığınki kelvindir. Gram, kilogramın askatıdır; derece Celsius günlük hayatta kullanılır ama SI temel birimi değildir."},
+  {"bolum": "3.2",
+   "s": "Bir tarayıcının \"tarama hızı\", birim zamanda taradığı alan olarak tanımlanıyor (tarama hızı = alan / zaman). Bu büyüklüğün SI birimi hangisidir?",
+   "o": ["m²/s", "m/s", "m²·s", "m/s²"],
+   "a": 0,
+   "ipucu": "Tanımdaki her büyüklüğün yerine SI birimini koy: alanın birimi ne, zamanın birimi ne? Sonra tanımdaki işlemi birimlere de uygula.",
+   "e": "Alan m², zaman s olduğundan alan / zaman → m²/s olur; bu türetilmiş bir birimdir. \"m/s\" alanı uzunluk sanma hatasıdır; m²·s ise bölme yerine çarpma yapmaktır."},
+  {"bolum": "3.3",
+   "s": "Bir sinyalin süresi 4,7 μs olarak ölçülüyor. Bu süre saniye cinsinden hangisidir?",
+   "o": ["4,7 × 10<sup>−6</sup> s", "4,7 × 10<sup>−3</sup> s", "4,7 × 10<sup>−9</sup> s", "4,7 × 10<sup>6</sup> s"],
+   "a": 0,
+   "ipucu": "Ön ekler tablosunda μ (mikro) sembolünün çarpanını bul. Mili (m) ve nano (n) ile karıştırma.",
+   "e": "Mikro 10<sup>−6</sup> demektir: 4,7 μs = 4,7 × 10<sup>−6</sup> s. 10<sup>−3</sup> mili, 10<sup>−9</sup> nano ön ekinin çarpanıdır; artı işaretli üs ise saniyeden büyük bir süre verir."},
+  {"bolum": "3.4",
+   "s": "Bir kutunun hacmi 0,02 m³ olarak verilmiş. Bu hacim kaç cm³'tür?",
+   "o": ["20 000 cm³", "2 cm³", "200 cm³", "2 000 000 cm³"],
+   "a": 0,
+   "ipucu": "Önce 1 m kaç cm, onu yaz. Hacim üç uzunluğun çarpımı olduğuna göre bu çarpanı kaç kez kullanman gerekir?",
+   "e": "1 m = 10² cm olduğundan 1 m³ = (10²)³ = 10<sup>6</sup> cm³; 0,02 × 10<sup>6</sup> = 20 000 cm³. Yalnız 100 ile çarpmak (2 cm³) alan ve hacimde üssün katlandığını unutmaktır; 10<sup>4</sup> ile çarpmak (200 cm³) alanın çarpanını kullanmaktır."},
+  {"bolum": "3.5",
+   "s": "Bir öğrencinin kronometreyle aynı düşmeyi ölçtüğü süreler 2,1 · 2,5 · 1,9 · 2,4 s gibi bazen fazla, bazen az çıkıyor. Bu hatayı azaltmanın en uygun yolu nedir?",
+   "o": ["Ölçümü çok kez tekrarlayıp ortalamasını almak", "Kronometreyi kalibre ettirip ölçümü bir kez yapmak", "Sonucu daha çok ondalık basamakla yazmak", "En büyük ölçümü doğru sonuç olarak almak"],
+   "a": 0,
+   "ipucu": "Önce hata türüne karar ver: sapmalar hep aynı yönde mi, yoksa iki yöne mi? Sistematik ve rastgele hata tablosunda \"Çare\" satırına bak.",
+   "e": "Sapmalar iki yöne dağıldığı için bu rastgele hatadır; çok ölçüm alıp ortalamak fazlaları ve eksikleri birbirine yaklaştırır. Kalibrasyon sistematik hatanın çaresidir; fazladan ondalık basamak ise aletin veremediği bir hassasiyet iddia eder."}
+ ],
+ "tahmin": [
+  {"sim": "Birim merdiveni",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: Değer 2,5, kaynak m, hedef cm iken sonuç 250 cm. Boyutu \"alan (²)\" yaparsan 2,5 m² kaç cm² çıkar?",
+   "o": ["250 cm²", "25 000 cm²", "500 cm²"],
+   "a": 1,
+   "e": "Alanda üs iki katına çıkar: 1 m² = (10²)² = 10<sup>4</sup> cm². Merdiven çarpanı 10^4 gösterir ve sonuç 2,5 × 10<sup>4</sup> = 25 000 cm² olur."},
+  {"sim": "Hassasiyet mi, doğruluk mu? Ölçüm simülatörü",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: Sistematik hatayı 0'da bırak, rastgele hatayı 0,5 cm yap ve 10 ölçüm al. Sonuç nasıl olur?",
+   "o": ["Ölçümler aynı yöne kayar ama birbirine yakın kalır", "Ölçümlerin hepsi aynı çıkar", "Ölçümler gerçek değerin iki yanına dağılır, sonuç \"hassas değil\" olur"],
+   "a": 2,
+   "e": "Rastgele hata ölçümleri iki yöne saçar; yayılım 0,3 cm'yi aştığı için simülasyon \"hassas değil\" der. Sistematik hata sıfır olduğundan ölçümler bir yöne toplu kaymaz, gerçek değerin (14,25 cm) iki yanına dağılır."}
+ ],
+ "gozlem": [
+  "Ölçümlerin hepsi 14,6 cm çıkar: yayılım 0 olduğu için ölçümler hassastır. Ama ortalama gerçek değerden (14,25 cm) yaklaşık 0,35 cm uzaktır, yani doğru değildir. Bu tipik sistematik hatadır ve kalibrasyonla düzeltilir.",
+  "Evet, yaklaşır. Rastgele hata gerçek değerin iki yanına eşit olasılıkla saptığı için çok sayıda ölçümde fazlalar ile eksikler birbirini götürür. Ancak sistematik hata da varsa ortalama o miktar kaymış kalır; tekrar ölçmek onu düzeltmez.",
+  "Örneğin adım sayar \"8 532 adım\" gibi 4 anlamlı basamak gösterir. Bu gerçekçi değildir: cihaz adımı titreşimden tahmin eder ve yüzlerce adım şaşabilir; güvenilir olan yalnızca ilk bir iki basamaktır (yaklaşık 8,5 × 10³ adım)."
+ ],
+ "hesap": [
+  {"kart": 1,
+   "s": "Önce sen hesapla: Doz kütle başına 10 mg/kg, kişi 52 kg, şurupta 5 mL'de 250 mg ilaç var. Bir kerede kaç mL şurup gerekir? (Önce toplam mg'ı bul, sonra 5 mL / 250 mg çarpanıyla mL'ye çevir.)",
+   "cevap": 10.4, "tol": 0.1, "birim": "mL"},
+  {"kart": 3,
+   "s": "Önce sen hesapla: 1 psi ≈ 6895 Pa. 45 psi'lik lastik basıncı kaç kPa'dır? (1 kPa = 1000 Pa)",
+   "cevap": 310, "tol": 5, "birim": "kPa"}
+ ],
+ "duzey": ["temel","temel","temel","temel","orta","orta","orta","orta","orta","fen lisesi","fen lisesi","fen lisesi","açık uçlu","açık uçlu"]
+}

@@ -1,0 +1,129 @@
+{
+ "paket": "kim-h04",
+ "kontrol": [
+  {
+   "bolum": "3.1",
+   "s": "n = 3 katmanında toplam kaç orbital vardır ve bu katman en çok kaç elektron alır?",
+   "o": [
+    "9 orbital, 18 elektron",
+    "3 orbital, 18 elektron",
+    "9 orbital, 8 elektron",
+    "9 orbital, 9 elektron"
+   ],
+   "a": 0,
+   "ipucu": "Katmandaki alt kabukları say (s, p, d) ve her birindeki orbital sayısını topla. Her orbitale kaç elektron sığar?",
+   "e": "3. katmanda 3s (1), 3p (3) ve 3d (5) orbitalleri vardır: toplam 9 orbital, en çok 2 × 9 = 18 elektron. \"8 elektron\" yanıtı, 2-8-8 kuralını 3. katmanın kapasitesi sanmaktan gelir."
+  },
+  {
+   "bolum": "3.2",
+   "s": "Bir orbitalin şeklini ve büyüklüğünü sırasıyla ne belirler?",
+   "o": [
+    "Şeklini alt kabuk türü (s, p, d), büyüklüğünü katman numarası",
+    "Şeklini katman numarası, büyüklüğünü alt kabuk türü (s, p, d)",
+    "Şeklini de büyüklüğünü de içindeki elektron sayısı",
+    "Şeklini elektronun spini, büyüklüğünü orbital sayısı"
+   ],
+   "a": 0,
+   "ipucu": "1s, 2s ve 3s orbitallerini düşün: üçünde hangi özellik aynı, hangisi farklı?",
+   "e": "1s, 2s ve 3s orbitallerinin hepsi küre şeklindedir ama n büyüdükçe büyür: şekli alt kabuk türü, büyüklüğü katman numarası belirler. İkisini yer değiştirmek, aynı katmandaki s ve p orbitallerinin farklı şekilli olduğunu açıklayamaz."
+  },
+  {
+   "bolum": "3.3",
+   "s": "Aufbau sırasına göre 3p ile 4s orbitallerinden hangisi önce dolar?",
+   "o": [
+    "3p, çünkü n + l eşitken n'si küçük olan önce dolar",
+    "4s, çünkü s orbitalleri her zaman p'den önce dolar",
+    "4s, çünkü n + l değeri 3p'ninkinden küçüktür",
+    "İkisi eşit enerjili olduğu için aynı anda dolar"
+   ],
+   "a": 0,
+   "ipucu": "İki orbital için n + l toplamını ayrı ayrı hesapla. Toplamlar eşitse kural ne diyor?",
+   "e": "3p için 3 + 1 = 4, 4s için 4 + 0 = 4; eşitlikte n'si küçük olan, yani 3p önce dolar. \"s her zaman önce\" kuralı yoktur; 4s, 3d'den önce dolar ama 3p'den sonra."
+  },
+  {
+   "bolum": "3.4",
+   "s": "Elektron dizilimi [Ne] 3s² 3p⁴ olan atomun atom numarası kaçtır?",
+   "o": [
+    "16",
+    "6",
+    "14",
+    "4"
+   ],
+   "a": 0,
+   "ipucu": "[Ne] kısaltması kaç elektronu temsil ediyor? Ona dış katmandaki elektronları ekle.",
+   "e": "[Ne] 10 elektron demektir; 10 + 2 + 4 = 16 (kükürt). 6 yanıtı yalnız dış katmandaki elektronları saymaktan gelir; o sayı atom numarası değil değerlik elektronu sayısıdır."
+  },
+  {
+   "bolum": "3.6",
+   "s": "₃₄Se atomunun değerlik elektronu sayısı kaçtır? (Dizilim: [Ar] 4s² 3d¹⁰ 4p⁴)",
+   "o": [
+    "6",
+    "4",
+    "16",
+    "34"
+   ],
+   "a": 0,
+   "ipucu": "Değerlik elektronları en büyük n'li katmandadır. Dolu 3d¹⁰ alt kabuğu bu katmana ait mi?",
+   "e": "En dış katman n = 4'tür: 4s² 4p⁴, yani 6 değerlik elektronu. 16 yanıtı dolu 3d¹⁰ elektronlarını da saymaktan, 4 yanıtı yalnız son alt kabuğa bakmaktan gelir."
+  },
+  {
+   "bolum": "3.7",
+   "s": "₂₂Ti atomunun dizilimi [Ar] 4s² 3d²'dir. Ti<sup>2+</sup> iyonunun dizilimi hangisidir?",
+   "o": [
+    "[Ar] 3d²",
+    "[Ar] 4s²",
+    "[Ar] 4s¹ 3d¹",
+    "[Ar] 4s² 3d²"
+   ],
+   "a": 0,
+   "ipucu": "Geçiş metali katyonlarında elektronlar en büyük n'li katmandan ayrılır. Ti'de en dış katman hangisi?",
+   "e": "Elektronlar önce en dış katmandaki 4s'den ayrılır: Ti<sup>2+</sup> = [Ar] 3d². [Ar] 4s² yanıtı \"son giren ilk çıkar\" düşüncesiyle 3d elektronlarını çıkarmaktan gelir; sık yapılan hatalar listesindeki Fe<sup>2+</sup> örneğinin aynısıdır."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "Dizilim oluşturucu",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: Z = 25 (Mn, [Ar] 4s² 3d⁵) seçiliyken yükü +2 yaparsan eşleşmemiş elektron sayısı nasıl değişir?",
+   "o": [
+    "5'ten 3'e iner",
+    "5 olarak kalır",
+    "5'ten 7'ye çıkar"
+   ],
+   "a": 1,
+   "e": "Mn<sup>2+</sup> oluşurken elektronlar 4s'den ayrılır: [Ar] 3d⁵. 4s'deki iki elektron zaten eşleşmişti; yarı dolu 3d⁵'teki beş eşleşmemiş elektron yerinde kalır. Elektronlar 3d'den çıksaydı eşleşmemiş sayı 3'e inerdi."
+  },
+  {
+   "sim": "Orbital şekilleri",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: 1s, 2s ve 3s orbitallerini sırayla seçersen ne değişir?",
+   "o": [
+    "Şekil küreden halteye döner",
+    "Şekil de büyüklük de aynı kalır",
+    "Şekil küre kalır, büyüklük artar"
+   ],
+   "a": 2,
+   "e": "Üçü de s orbitalidir, bu yüzden küre şeklindedir; katman numarası arttıkça orbital büyür. Halter (iki loblu) şekil p orbitallerine aittir."
+  }
+ ],
+ "gozlem": [
+  "19. ve 20. elektronlar 4s'ye girer; çünkü 4s için n + l = 4, 3d için 5'tir ve küçük toplamlı orbital önce dolar. 21. elektron 3d'ye girer: Sc [Ar] 4s² 3d¹.",
+  "2p<sub>x</sub> ve 3d<sub>x²−y²</sub> orbitallerinin lobları eksenler üzerindedir. 3d<sub>xy</sub> orbitalinin lobları ise eksenlerin arasında, köşegenler boyuncadır.",
+  "Oyun, elektron sayısının doğru olduğunu ama elektronların yanlış yerden çıkarıldığını söyler: geçiş metali katyonunda önce 4s elektronları ayrılır, doğrusu [Ar] 3d⁵. Sayı yine doğrudur; çünkü 18 + 2 + 3 = 23 = 26 − 3: yalnız hangi orbitalden çıkarıldığı yanlıştır."
+ ],
+ "hesap": [],
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "fen lisesi",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ]
+}
