@@ -66,6 +66,53 @@ def check(p):
     else:
         for i,(x,t) in enumerate(zip(D,T)):
             if (t=='open')!=(x=='açık uçlu'):err.append('duzey[%d]: soru %s, düzey %r'%(i,'açık uçlu' if t=='open' else 'çoktan seçmeli',x))
+    # gorsel: adım adım animasyonlu şemalar (isteğe bağlı)
+    TIP={'daire':('cx','cy','r'),'elips':('cx','cy','rx','ry'),'kutu':('x','y','w','h'),'cizgi':('x1','y1','x2','y2'),'ok':('x1','y1','x2','y2'),'yol':('d',),'yazi':('x','y','s')}
+    RENK={'navy','koyu','gold','ok','bad','ink','ink2','sky','paper','bg','line','def','warn','def2','warn2','gold2','yok'}
+    SAY={'x','y','x1','y1','x2','y2','cx','cy','r','rx','ry','w','h','o','kal','dx','dy','rot','ol','fs'}
+    DIGER={'id','t','s','d','renk','dolgu','kesik','kalin','hiza','bilgi'}
+    t3blocks=re.findall(r'<h3[^>]*>(3\.\d+)\s.*?</h3>(.*?)(?=<h3[^>]*>3\.\d+\s|</section>)',t3,re.S)
+    secblk={n:b for n,b in t3blocks}
+    def bloklar(b):  # bölümdeki üst düzey p/ol/ul/div bloklarının düz metin başları
+        return [plain(m) for m in re.findall(r'<(?:p|ol|ul|div)\b[^>]*>(.*?)</(?:p|ol|ul|div)>',b,re.S)]
+    for gi,g in enumerate(d.get('gorsel',[])):
+        w='gorsel[%d]'%gi
+        if g.get('bolum') not in nums:err.append(w+': bolum %r Konu sekmesinde yok'%g.get('bolum'));continue
+        if not g.get('baslik'):err.append(w+': baslik boş')
+        vb=g.get('vb',[])
+        if len(vb)!=2 or not all(isinstance(v,(int,float)) for v in vb) or not (300<=vb[0]<=600 and 150<=vb[1]<=500):err.append(w+': vb [genişlik 300-600, yükseklik 150-500] olmalı')
+        N=g.get('nesne',[]);ids=[o.get('id') for o in N]
+        if not N:err.append(w+': nesne yok')
+        if len(set(ids))!=len(ids) or None in ids:err.append(w+': nesne id eksik ya da tekrar ediyor')
+        for o in N:
+            ow=w+' nesne %s'%o.get('id')
+            if o.get('t') not in TIP:err.append(ow+': t %r geçersiz (%s)'%(o.get('t'),'/'.join(TIP)));continue
+            for k in TIP[o['t']]:
+                if k not in o:err.append(ow+': %s eksik'%k)
+            for k,v in o.items():
+                if k in SAY and not isinstance(v,(int,float)):err.append(ow+': %s sayı olmalı'%k)
+                elif k not in SAY and k not in DIGER:err.append(ow+': bilinmeyen alan %s'%k)
+                elif k in('renk','dolgu') and v not in RENK:err.append(ow+': renk %r yalnız %s'%(v,sorted(RENK)))
+            if o['t']=='yazi':
+                if len(plain(str(o.get('s',''))))>34:err.append(ow+': şekil yazısı 34 karakteri aşıyor (açıklamayı adım yazısına koy)')
+                if o.get('fs',14)<12:err.append(ow+': fs en az 12')
+        A=g.get('adim',[])
+        if not 2<=len(A)<=8:err.append(w+': adım sayısı %d (2-8 olmalı)'%len(A))
+        for ai,a in enumerate(A):
+            aw=w+' adim[%d]'%ai
+            if not a.get('yazi'):err.append(aw+': yazi boş')
+            elif len(plain(a['yazi']).split())>45:err.append(aw+': yazi %d kelime (en çok 45)'%len(plain(a['yazi']).split()))
+            for id_,ch in (a.get('d') or {}).items():
+                if id_ not in ids:err.append(aw+': d içinde bilinmeyen nesne %s'%id_);continue
+                for k,v in ch.items():
+                    if k in SAY and not isinstance(v,(int,float)):err.append(aw+' %s: %s sayı olmalı'%(id_,k))
+                    elif k not in SAY and k not in DIGER-{'id','t'}:err.append(aw+' %s: bilinmeyen alan %s'%(id_,k))
+                    elif k in('renk','dolgu') and v not in RENK:err.append(aw+' %s: renk %r geçersiz'%(id_,v))
+            if ai==0 and a.get('d'):warn.append(aw+': ilk adımda d gereksiz (başlangıç durumu nesne listesindedir)')
+        B=bloklar(secblk.get(g['bolum'],''))
+        if g.get('yer') not in(None,'bas') and not any(b.startswith(plain(g['yer'])) for b in B):err.append(w+': yer %r bölümde bir paragraf başlangıcı değil'%g['yer'])
+        for k in g.get('katla',[]):
+            if not any(b.startswith(plain(k)) for b in B):err.append(w+': katla %r bölümde bir blok başlangıcı değil'%k)
     return err,warn
 if __name__=='__main__':
     ps=sys.argv[1:] or sorted(os.path.basename(x)[:-5] for x in glob.glob(os.path.join(HERE,'kit_ek','*.json')))
