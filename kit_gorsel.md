@@ -32,7 +32,7 @@ Sabit renk kodu (#...) KULLANMA.
 1. Konu'daki her 3.x bölümünde en az bir görsel olsun (simülasyon, SVG, tablo ya da animasyon). Önce mevcut durumu ölç:
    `node kit_qa_tasarim.js <paket>` → "görselsiz bölüm" ve "180 kelimeden uzun görselsiz metin" uyarılarına bak. Hedef: ikisi de kalmasın
    (görselsiz akış ≤ 150-180 kelime). Görselsiz uzun akışları animasyon ekleyerek böl ya da animasyonun kapsadığı paragrafları katla.
-2. Paket başına 3-6 sahne. Önce görselsiz bölümler, sonra en uzun metin akışları, sonra kavramsal olarak en zor fikir.
+2. Paket başına 2-7 sahne (boşluk az olan pakette 2-3, çok olanda 5-7). Önce görselsiz bölümler, sonra en uzun metin akışları, sonra kavramsal olarak en zor fikir.
 3. Seçim ölçütü: hareketin anlam taşıdığı yerler (bir süreç, bir değişkenin değişince ne olduğu, karşılaştırma, adım adım çözüm/inşa, dönüşüm).
    Metni kutulara bölüp oynatmak (slayt) DEĞİL; şekil düşünceyi göstermeli. Ezber listesi yerine "neden"i gösteren sahne.
 4. Adım yazıları (≤ 45 kelime, ideal 20-35) anahtar fikri taşır: her adım tek bir fikir. Önemli kısmı <b>…</b> ile vurgula. Son adım kısa bir özet/kural olabilir.
