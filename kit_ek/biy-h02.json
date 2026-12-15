@@ -1380,5 +1380,613 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: görünüşten akrabalığa",
+  "vb": [
+   380,
+   480
+  ],
+  "nesne": [
+   {
+    "id": "n0",
+    "t": "kutu",
+    "x": 95,
+    "y": 6,
+    "w": 190,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1"
+   },
+   {
+    "id": "t0",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 28,
+    "s": "Sınıflandırma",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1"
+   },
+   {
+    "id": "s0",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 49,
+    "s": "düzen bilgi üretir",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1"
+   },
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 10,
+    "y": 90,
+    "w": 168,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 94.0,
+    "y": 112,
+    "s": "Yapay",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 94.0,
+    "y": 133,
+    "s": "görünüş, ortam",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 202,
+    "y": 90,
+    "w": 168,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 286.0,
+    "y": 112,
+    "s": "Doğal",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 286.0,
+    "y": 133,
+    "s": "akrabalık, köken",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "a1",
+    "t": "ok",
+    "x1": 160,
+    "y1": 58,
+    "x2": 110,
+    "y2": 87,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 220,
+    "y1": 58,
+    "x2": 270,
+    "y2": 87,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 10,
+    "y": 174,
+    "w": 168,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 94.0,
+    "y": 196,
+    "s": "Analog yapı",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 94.0,
+    "y": 217,
+    "s": "yalnız işlev aynı",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 202,
+    "y": 174,
+    "w": 168,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t4",
+    "t": "yazi",
+    "x": 286.0,
+    "y": 196,
+    "s": "Homolog yapı",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 286.0,
+    "y": 217,
+    "s": "köken aynı",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "b1",
+    "t": "ok",
+    "x1": 94,
+    "y1": 142,
+    "x2": 94,
+    "y2": 171,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b2",
+    "t": "ok",
+    "x1": 286,
+    "y1": 142,
+    "x2": 286,
+    "y2": 171,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 100,
+    "y": 258,
+    "w": 180,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 280,
+    "s": "Hiyerarşi",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 301,
+    "s": "Domain → … → Tür",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "c1",
+    "t": "ok",
+    "x1": 286,
+    "y1": 226,
+    "x2": 240,
+    "y2": 255,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "kutu",
+    "x": 10,
+    "y": 342,
+    "w": 168,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t6",
+    "t": "yazi",
+    "x": 94.0,
+    "y": 364,
+    "s": "Tür",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 94.0,
+    "y": 385,
+    "s": "verimli döl",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "n7",
+    "t": "kutu",
+    "x": 202,
+    "y": 342,
+    "w": 168,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "t7",
+    "t": "yazi",
+    "x": 286.0,
+    "y": 364,
+    "s": "İkili ad",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "s7",
+    "t": "yazi",
+    "x": 286.0,
+    "y": 385,
+    "s": "cins + tür belirteci",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "d1",
+    "t": "ok",
+    "x1": 150,
+    "y1": 310,
+    "x2": 110,
+    "y2": 339,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "d2",
+    "t": "ok",
+    "x1": 230,
+    "y1": 310,
+    "x2": 270,
+    "y2": 339,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n8",
+    "t": "kutu",
+    "x": 10,
+    "y": 426,
+    "w": 168,
+    "h": 48,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "kesik": true,
+    "o": 0
+   },
+   {
+    "id": "t8",
+    "t": "yazi",
+    "x": 94.0,
+    "y": 446,
+    "s": "Tanımın sınırı",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s8",
+    "t": "yazi",
+    "x": 94.0,
+    "y": 466,
+    "s": "bakteri, halka tür",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "e1",
+    "t": "ok",
+    "x1": 94,
+    "y1": 394,
+    "x2": 94,
+    "y2": 423,
+    "renk": "ink2",
+    "kal": 2,
+    "kesik": true,
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Milyonlarca türü bulmak ve karşılaştırmak için düzen gerekir. İyi bir sınıflandırma <b>bilgi üretir</b>: \"mantar\" etiketi, hücre duvarının kitinden olduğunu test etmeden söyler (3.1)."
+   },
+   {
+    "d": {
+     "n1": {
+      "o": 1
+     },
+     "t1": {
+      "o": 1
+     },
+     "s1": {
+      "o": 1
+     },
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "a1": {
+      "o": 1
+     },
+     "a2": {
+      "o": 1
+     }
+    },
+    "yazi": "Gruplamanın iki yolu var: <b>yapay</b> sınıflandırma dış görünüşe ve yaşam ortamına, <b>doğal</b> sınıflandırma evrimsel akrabalığa bakar. Biyolojide geçerli olan doğaldır (3.2)."
+   },
+   {
+    "d": {
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "n4": {
+      "o": 1
+     },
+     "t4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "b1": {
+      "o": 1
+     },
+     "b2": {
+      "o": 1
+     }
+    },
+    "yazi": "Akrabalığın kanıtı <b>homolog yapılardır</b>: insan kolu ile balina yüzgecinde kemik planı aynıdır. <b>Analog yapılar</b> yalnız işlevce benzer; görünüşe bakanı yanıltır (3.3)."
+   },
+   {
+    "d": {
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "c1": {
+      "o": 1
+     }
+    },
+    "yazi": "Kanıtlarla kurulan gruplar kutu içinde kutudur: domain, âlem, şube, sınıf, takım, familya, cins, tür. Aşağı indikçe benzerlik artar, birey sayısı azalır (3.4)."
+   },
+   {
+    "d": {
+     "n6": {
+      "o": 1
+     },
+     "t6": {
+      "o": 1
+     },
+     "s6": {
+      "o": 1
+     },
+     "n8": {
+      "o": 1
+     },
+     "t8": {
+      "o": 1
+     },
+     "s8": {
+      "o": 1
+     },
+     "d1": {
+      "o": 1
+     },
+     "e1": {
+      "o": 1
+     }
+    },
+    "yazi": "En küçük birim <b>tür</b>dür: doğal koşullarda çiftleşip verimli döl veren bireyler. Katır kısır, öyleyse at ile eşek ayrı türdür. Bakteride ve halka türlerde tanım zorlanır (3.5)."
+   },
+   {
+    "d": {
+     "n7": {
+      "o": 1
+     },
+     "t7": {
+      "o": 1
+     },
+     "s7": {
+      "o": 1
+     },
+     "d2": {
+      "o": 1
+     }
+    },
+    "yazi": "Her türün iki kelimelik adı vardır: cins + tür belirteci, italik, cins büyük harfle: <i>Homo sapiens</i>. Aynı cins adı yakın akrabalık demektir (3.6). Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "Yeni bir türü \"mantarlar âlemi\"ne koymak, test etmeden onun hakkında ne söyler?",
+   "arka": "Hücre duvarının kitinden olduğunu, klorofilinin olmadığını ve sporla ürediğini. İyi bir sınıflandırma bilgi üretir."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Yapay ve doğal sınıflandırmanın ölçütleri nedir?",
+   "arka": "Yapay: dış görünüş, yaşam ortamı, işlev. Doğal: evrimsel akrabalık (köken birliği, DNA benzerliği, embriyo gelişimi, homolog yapılar)."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Doğal sınıflandırmanın en güçlü kanıtı hangisidir?",
+   "arka": "DNA, RNA ve protein benzerliği. İnsan ile şempanze DNA'sı yaklaşık %98,8 benzerdir."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Homolog yapı ile analog yapı arasındaki fark nedir?",
+   "arka": "Homolog: köken aynı, işlev farklı olabilir (insan kolu, balina yüzgeci). Analog: işlev aynı, köken farklı (böcek kanadı, kuş kanadı)."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Yunus ile köpek balığının yüzgeçleri benzer. Bu, ikisinin yakın akraba olduğunu gösterir mi?",
+   "arka": "Hayır. Yüzgeçler analogdur, benzer çevre baskısının ürünüdür. Akrabalık için kemik planına, embriyoya ve DNA'ya bakılır."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Sınıflandırma birimlerini büyükten küçüğe sırala.",
+   "arka": "Domain, âlem, şube, sınıf, takım, familya, cins, tür."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Aynı takımdaki iki canlı aynı familyada olmak zorunda mıdır?",
+   "arka": "Hayır. Kedi (Felidae) ile kurt (Canidae) aynı takımda (etçiller), farklı familyadadır. Tersi doğrudur: aynı familyadakiler aynı takımdadır."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Biyolojik tür kavramına göre tür nedir?",
+   "arka": "Doğal koşullarda çiftleşip verimli (döl verebilen) yavrular oluşturabilen bireyler topluluğu."
+  },
+  {
+   "bolum": "3.5",
+   "on": "At ile eşek çiftleşip katır verir. Öyleyse at ile eşek aynı tür müdür?",
+   "arka": "Hayır. Katır kısırdır, yani verimli döl yoktur. At ile eşek aynı cinste (<i>Equus</i>) iki ayrı türdür."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Bakterilerde tür neden çiftleşme ölçütüyle belirlenemez? Yerine ne kullanılır?",
+   "arka": "Eşeysiz, ikiye bölünerek ürerler. Yerine DNA benzerliği kullanılır: 16S rRNA geninde %97-98 ve üzeri benzerlik."
+  },
+  {
+   "bolum": "3.6",
+   "on": "İkili adlandırmanın yazım kuralları nelerdir?",
+   "arka": "Cins + tür belirteci; cins büyük, tür belirteci küçük harfle başlar; italik ve Latince yazılır: <i>Felis catus</i>."
+  },
+  {
+   "bolum": "3.6",
+   "on": "<i>Panthera leo</i> ile <i>Panthera tigris</i> aynı tür müdür?",
+   "arka": "Hayır. Cins adı ortak, tür belirteci farklı: aynı cinste iki ayrı tür (aslan ve kaplan)."
+  }
  ]
 }

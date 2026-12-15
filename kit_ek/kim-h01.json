@@ -1095,5 +1095,426 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: kimya, dönüşüm ve güvenlik",
+  "vb": [
+   380,
+   380
+  ],
+  "nesne": [
+   {
+    "id": "n0",
+    "t": "kutu",
+    "x": 100,
+    "y": 8,
+    "w": 180,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper"
+   },
+   {
+    "id": "t0",
+    "t": "yazi",
+    "x": 190,
+    "y": 31,
+    "s": "Kimya",
+    "fs": 16,
+    "renk": "ink",
+    "kalin": true
+   },
+   {
+    "id": "s0",
+    "t": "yazi",
+    "x": 190,
+    "y": 52,
+    "s": "maddenin dönüşümü",
+    "fs": 13,
+    "renk": "ink2"
+   },
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 4,
+    "y": 108,
+    "w": 164,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 86,
+    "y": 131,
+    "s": "Hayatta kimya",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 86,
+    "y": 152,
+    "s": "evden rafineriye",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 212,
+    "y": 108,
+    "w": 164,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 294,
+    "y": 131,
+    "s": "Alt disiplinler",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 294,
+    "y": 152,
+    "s": "her biri bir soru",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "a1",
+    "t": "ok",
+    "x1": 150,
+    "y1": 64,
+    "x2": 96,
+    "y2": 105,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 230,
+    "y1": 64,
+    "x2": 284,
+    "y2": 105,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 4,
+    "y": 212,
+    "w": 164,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 86,
+    "y": 235,
+    "s": "Tehlike sembolü",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 86,
+    "y": 256,
+    "s": "9 GHS piktogramı",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 212,
+    "y": 212,
+    "w": 164,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t4",
+    "t": "yazi",
+    "x": 294,
+    "y": 235,
+    "s": "Meslekler",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 294,
+    "y": 256,
+    "s": "disiplinden işe",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "b1",
+    "t": "ok",
+    "x1": 86,
+    "y1": 164,
+    "x2": 86,
+    "y2": 209,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b2",
+    "t": "ok",
+    "x1": 294,
+    "y1": 164,
+    "x2": 294,
+    "y2": 209,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 4,
+    "y": 316,
+    "w": 164,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 86,
+    "y": 339,
+    "s": "Lab kuralları",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 86,
+    "y": 360,
+    "s": "her kuralın nedeni",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "c1",
+    "t": "ok",
+    "x1": 86,
+    "y1": 268,
+    "x2": 86,
+    "y2": 313,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Merkezde <b>kimya</b> var: maddenin yapısını, özelliklerini ve dönüşümünü inceleyen bilim. Fizik \"madde nasıl hareket eder?\" diye sorar; kimya \"madde neye dönüşür?\" diye sorar."
+   },
+   {
+    "d": {
+     "n1": {
+      "o": 1
+     },
+     "t1": {
+      "o": 1
+     },
+     "s1": {
+      "o": 1
+     },
+     "a1": {
+      "o": 1
+     }
+    },
+    "yazi": "Dönüşüm hayatın içinde: atomlar yeniden dizilir. Ham petrolün uzun zincirleri <b>kraking</b> ile kırılır, etilen <b>polimerleşme</b> ile plastik olur, ilaç küçük moleküllerden <b>sentez</b> ile kurulur (3.1)."
+   },
+   {
+    "d": {
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "a2": {
+      "o": 1
+     }
+    },
+    "yazi": "Kimya, sorduğu soruya göre <b>alt disiplinlere</b> ayrılır. Analitik kimya \"ne var, ne kadar var?\", biyokimya \"canlıdaki moleküller nasıl çalışır?\" diye sorar (3.2)."
+   },
+   {
+    "d": {
+     "n4": {
+      "o": 1
+     },
+     "t4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "b2": {
+      "o": 1
+     }
+    },
+    "yazi": "Her disiplin bir <b>meslek</b> yoluna açılır: kimya mühendisi tepkimeyi fabrikaya taşır, analist numuneyi test eder, Ar-Ge kimyacısı yeni ilaç ve malzeme geliştirir (3.3)."
+   },
+   {
+    "d": {
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "b1": {
+      "o": 1
+     }
+    },
+    "yazi": "Evdeki ürünler de tehlike taşır. Etiketteki 9 <b>GHS piktogramı</b> tehlikeyi kaynağa göre değil, özelliğe göre gösterir: yanıcı, aşındırıcı, zehirli gibi (3.4)."
+   },
+   {
+    "d": {
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "c1": {
+      "o": 1
+     }
+    },
+    "yazi": "Sembol tehlikeyi söyler, <b>kural</b> korunmayı. Her kuralın bir nedeni var: asit suya eklenir, çünkü seyrelme çok ısı verir (3.5). Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "Kraking nedir?",
+   "arka": "Ham petroldeki uzun karbon zincirlerinin ısıyla kırılmasıdır. Kısa zincirler benzin, orta zincirler mazot olur."
+  },
+  {
+   "bolum": "3.1",
+   "on": "Ham petrolün damıtma kulesinde ayrılması fiziksel mi, kimyasal mı bir işlemdir?",
+   "arka": "Fizikseldir: molekülleri değiştirmez, kaynama noktalarına göre ayırır. Kimyasal dönüşüm kraking ve polimerleşmede olur."
+  },
+  {
+   "bolum": "3.1",
+   "on": "Şekerin suda çözünmesi kimyasal bir değişim midir?",
+   "arka": "Hayır, fizikseldir. Şeker suda da şeker olarak kalır; su buharlaştırılınca geri elde edilir."
+  },
+  {
+   "bolum": "3.2",
+   "on": "\"Bu numunede ne var, ne kadar var?\" sorusu hangi alt disiplinin sorusudur?",
+   "arka": "Analitik kimya. Örnek: su analizi, doping testi, gıda denetimi."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Organik kimya ile anorganik kimyayı ayıran temel ölçüt nedir?",
+   "arka": "Organik kimya karbon temelli bileşikleri, anorganik kimya metal, mineral, tuz gibi karbon dışı bileşikleri inceler."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Laboratuvardaki bir tepkimeyi tonlarca üretime taşıyan meslek hangisidir?",
+   "arka": "Kimya mühendisi (proses mühendisi). İlgili alt disiplin: endüstriyel kimya."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Gıda, su ve ilaç numunelerini test eden kimyacı hangi işi yapar?",
+   "arka": "Analist / kalite kontrol. Her fabrikada, belediyede ve hastanede bu iş vardır."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Ünlem piktogramı ile kuru kafa piktogramı arasındaki fark nedir?",
+   "arka": "Ünlem tahriş ya da orta düzey tehlike, kuru kafa akut zehirlilik demektir: az miktarı bile öldürebilir."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Çamaşır suyu ile tuz ruhu neden karıştırılmaz?",
+   "arka": "Karışınca zehirli klor gazı (Cl₂) açığa çıkar. Kural: bir ürün, bir yüzey, açık pencere."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Derişik asit seyreltilirken hangisi hangisine eklenir?",
+   "arka": "Asit suya eklenir. Seyrelme çok ısı verir; su aside dökülürse asit kaynayıp sıçrar."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Isıtılan deney tüpünün ağzı neden kimseye çevrilmez?",
+   "arka": "Ani kaynama (bumping) içeriği dışarı fırlatabilir."
+  }
  ]
 }

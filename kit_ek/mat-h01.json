@@ -2464,5 +2464,625 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: üs ile kök aynı işin iki yönü",
+  "vb": [
+   380,
+   464
+  ],
+  "nesne": [
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 95,
+    "y": 8,
+    "w": 190,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1"
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 31,
+    "s": "Üslü ifade",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1"
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 52,
+    "s": "aⁿ: n tane a çarpanı",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1"
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 4,
+    "y": 104,
+    "w": 170,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 89.0,
+    "y": 127,
+    "s": "Üs kuralları",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 89.0,
+    "y": 148,
+    "s": "çarpanları say",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 206,
+    "y": 104,
+    "w": 170,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 291.0,
+    "y": 127,
+    "s": "Kök",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 291.0,
+    "y": 148,
+    "s": "üssün tersi",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 150,
+    "y1": 64,
+    "x2": 95,
+    "y2": 101,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a5",
+    "t": "ok",
+    "x1": 230,
+    "y1": 64,
+    "x2": 285,
+    "y2": 101,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 4,
+    "y": 204,
+    "w": 118,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 63.0,
+    "y": 227,
+    "s": "Özel üsler",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 63.0,
+    "y": 248,
+    "s": "a⁻ⁿ = 1/aⁿ",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "kutu",
+    "x": 131,
+    "y": 204,
+    "w": 118,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "t6",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 227,
+    "s": "Rasyonel üs",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 248,
+    "s": "a¹ᐟⁿ = ⁿ√a",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "n9",
+    "t": "kutu",
+    "x": 258,
+    "y": 204,
+    "w": 118,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.9",
+    "o": 0
+   },
+   {
+    "id": "t9",
+    "t": "yazi",
+    "x": 317.0,
+    "y": 227,
+    "s": "Sıkıştırma",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.9",
+    "o": 0
+   },
+   {
+    "id": "s9",
+    "t": "yazi",
+    "x": 317.0,
+    "y": 248,
+    "s": "7 &lt; √50 &lt; 8",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.9",
+    "o": 0
+   },
+   {
+    "id": "b3",
+    "t": "ok",
+    "x1": 63,
+    "y1": 160,
+    "x2": 63,
+    "y2": 201,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b62",
+    "t": "ok",
+    "x1": 140,
+    "y1": 160,
+    "x2": 175,
+    "y2": 201,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b65",
+    "t": "ok",
+    "x1": 240,
+    "y1": 160,
+    "x2": 205,
+    "y2": 201,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b9",
+    "t": "ok",
+    "x1": 317,
+    "y1": 160,
+    "x2": 317,
+    "y2": 201,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 4,
+    "y": 304,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t4",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 327,
+    "s": "Bilimsel gösterim",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 348,
+    "s": "a × 10ⁿ",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "n7",
+    "t": "kutu",
+    "x": 200,
+    "y": 304,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "t7",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 327,
+    "s": "Kök dışına çıkar",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "s7",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 348,
+    "s": "√50 = 5√2",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "c4",
+    "t": "ok",
+    "x1": 63,
+    "y1": 260,
+    "x2": 63,
+    "y2": 301,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "c7",
+    "t": "ok",
+    "x1": 215,
+    "y1": 260,
+    "x2": 270,
+    "y2": 301,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n8",
+    "t": "kutu",
+    "x": 200,
+    "y": 400,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.8",
+    "o": 0
+   },
+   {
+    "id": "t8",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 423,
+    "s": "Rasyonel payda",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.8",
+    "o": 0
+   },
+   {
+    "id": "s8",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 444,
+    "s": "eşlenikle çarp",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.8",
+    "o": 0
+   },
+   {
+    "id": "d8",
+    "t": "ok",
+    "x1": 288,
+    "y1": 360,
+    "x2": 288,
+    "y2": 397,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Bu haftanın çekirdeği tek fikir: <b>üs, tekrarlı çarpmayı sayar</b>. 2<sup>10</sup>, on tane 2 çarpanının kısa yazılışıdır ve 1024 eder (3.1)."
+   },
+   {
+    "d": {
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "a2": {
+      "o": 1
+     }
+    },
+    "yazi": "<b>Kurallar</b> ezber değil, çarpanları saymaktan çıkar: a<sup>m</sup> · a<sup>n</sup> ifadesinde m + n çarpan vardır, yani a<sup>m+n</sup> (3.2)."
+   },
+   {
+    "d": {
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "n4": {
+      "o": 1
+     },
+     "t4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "b3": {
+      "o": 1
+     },
+     "c4": {
+      "o": 1
+     }
+    },
+    "yazi": "Bölme kuralı bozulmasın diye a<sup>0</sup> = 1 ve a<sup>−n</sup> = 1/a<sup>n</sup> tanımlanır (3.3). Bu üslerle çok büyük ve çok küçük sayılar a × 10<sup>n</sup> biçiminde yazılır (3.4)."
+   },
+   {
+    "d": {
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "a5": {
+      "o": 1
+     }
+    },
+    "yazi": "Üssün tersi <b>kök</b>tür: x<sup>2</sup> = 50 denkleminin negatif olmayan çözümü √50 sayısıdır (3.5)."
+   },
+   {
+    "d": {
+     "n6": {
+      "o": 1
+     },
+     "t6": {
+      "o": 1
+     },
+     "s6": {
+      "o": 1
+     },
+     "b62": {
+      "o": 1
+     },
+     "b65": {
+      "o": 1
+     }
+    },
+    "yazi": "<b>Rasyonel üs</b> iki tarafı bağlar: a<sup>1/n</sup> = ⁿ√a. Bu köprü sayesinde kök kuralları üs kurallarından türer (3.6)."
+   },
+   {
+    "d": {
+     "n7": {
+      "o": 1
+     },
+     "t7": {
+      "o": 1
+     },
+     "s7": {
+      "o": 1
+     },
+     "n8": {
+      "o": 1
+     },
+     "t8": {
+      "o": 1
+     },
+     "s8": {
+      "o": 1
+     },
+     "n9": {
+      "o": 1
+     },
+     "t9": {
+      "o": 1
+     },
+     "s9": {
+      "o": 1
+     },
+     "c7": {
+      "o": 1
+     },
+     "d8": {
+      "o": 1
+     },
+     "b9": {
+      "o": 1
+     }
+    },
+    "yazi": "Köklerle işlem: tam kareyi kök dışına çıkar, benzer kökleri topla (3.7); paydadaki kökü eşlenikle sil (3.8); kökü iki tam kare arasına sıkıştır (3.9). Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "a<sup>n</sup> ifadesinde a ve n nedir, ifade neyi kısaltır?",
+   "arka": "a taban, n üstür. a<sup>n</sup>, n tane a çarpanının çarpımıdır: 3<sup>4</sup> = 3 · 3 · 3 · 3 = 81."
+  },
+  {
+   "bolum": "3.2",
+   "on": "a<sup>m</sup> · a<sup>n</sup> = a<sup>m+n</sup> kuralı neden doğrudur?",
+   "arka": "m çarpanın yanına n çarpan daha eklenir; toplam m + n tane a çarpanı olur."
+  },
+  {
+   "bolum": "3.3",
+   "on": "a<sup>0</sup> = 1 tanımı neden zorunludur?",
+   "arka": "a<sup>3</sup> ÷ a<sup>3</sup> hem 1 hem de bölme kuralına göre a<sup>0</sup> olur. Kural bozulmasın diye a<sup>0</sup> = 1 (a ≠ 0)."
+  },
+  {
+   "bolum": "3.3",
+   "on": "2<sup>−3</sup> kaçtır?",
+   "arka": "1/8. Negatif üs ters çevirir, sayıyı negatif yapmaz: −8 yanlıştır."
+  },
+  {
+   "bolum": "3.4",
+   "on": "a × 10<sup>n</sup> bilimsel gösteriminde a ve n hangi koşulları sağlar?",
+   "arka": "1 ≤ |a| &lt; 10 ve n bir tam sayı. Örnek: Dünya-Güneş uzaklığı 1,5 × 10<sup>8</sup> km."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Tek dereceli kök negatif sayıda tanımlı mıdır? ∛(−8) kaçtır?",
+   "arka": "Evet, n tek ise a her gerçek sayı olabilir: ∛(−8) = −2. n çift ise a ≥ 0 olmalı."
+  },
+  {
+   "bolum": "3.6",
+   "on": "a<sup>m/n</sup> rasyonel üssünde pay ve payda neyi gösterir?",
+   "arka": "Payda kökün derecesi, pay üstür: a<sup>m/n</sup> = <sup>n</sup>√(a<sup>m</sup>). Örnek: 27<sup>2/3</sup> = (∛27)<sup>2</sup> = 9."
+  },
+  {
+   "bolum": "3.6",
+   "on": "√(x<sup>2</sup>) her zaman x midir?",
+   "arka": "Hayır, √(x<sup>2</sup>) = |x|. x = −5 için √25 = 5 = |−5| olur, −5 değil."
+  },
+  {
+   "bolum": "3.7",
+   "on": "√50 nasıl sadeleştirilir?",
+   "arka": "En büyük tam kare × kalan biçiminde ayrılır: √50 = √(25 · 2) = 5√2."
+  },
+  {
+   "bolum": "3.7",
+   "on": "√(9 + 16) ile √9 + √16 eşit midir?",
+   "arka": "Hayır: √(9 + 16) = √25 = 5, ama √9 + √16 = 3 + 4 = 7. Kök, toplamın üzerine dağılmaz."
+  },
+  {
+   "bolum": "3.8",
+   "on": "Paydası √a + √b olan kesrin paydası nasıl rasyonel yapılır?",
+   "arka": "Pay ve payda eşlenik √a − √b ile çarpılır. İki kare farkı kökleri siler: payda a − b olur."
+  },
+  {
+   "bolum": "3.9",
+   "on": "√30 hangi iki ardışık tam sayı arasındadır?",
+   "arka": "25 &lt; 30 &lt; 36 olduğundan 5 &lt; √30 &lt; 6."
+  }
  ]
 }

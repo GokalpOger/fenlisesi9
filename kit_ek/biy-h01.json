@@ -2207,5 +2207,541 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: biyolojinin yöntemi ve konusu",
+  "vb": [
+   380,
+   360
+  ],
+  "nesne": [
+   {
+    "id": "n0",
+    "t": "kutu",
+    "x": 100,
+    "y": 8,
+    "w": 180,
+    "h": 48,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper"
+   },
+   {
+    "id": "t0",
+    "t": "yazi",
+    "x": 190,
+    "y": 30,
+    "s": "Biyoloji",
+    "fs": 16,
+    "renk": "ink",
+    "kalin": true
+   },
+   {
+    "id": "s0",
+    "t": "yazi",
+    "x": 190,
+    "y": 49,
+    "s": "canlıları inceler",
+    "fs": 13,
+    "renk": "ink2"
+   },
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 4,
+    "y": 100,
+    "w": 164,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 86,
+    "y": 123,
+    "s": "Bilimin doğası",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 86,
+    "y": 144,
+    "s": "kontrollü deney",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "a1",
+    "t": "ok",
+    "x1": 150,
+    "y1": 56,
+    "x2": 90,
+    "y2": 97,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "l1",
+    "t": "yazi",
+    "x": 108,
+    "y": 80,
+    "s": "yöntemi",
+    "fs": 12,
+    "renk": "ink2",
+    "hiza": "sag",
+    "o": 0
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 4,
+    "y": 196,
+    "w": 164,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 86,
+    "y": 219,
+    "s": "Dönüm noktaları",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 86,
+    "y": 240,
+    "s": "mikroskop → CRISPR",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "b1",
+    "t": "ok",
+    "x1": 86,
+    "y1": 156,
+    "x2": 86,
+    "y2": 193,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "l2",
+    "t": "yazi",
+    "x": 96,
+    "y": 180,
+    "s": "bilgi birikir",
+    "fs": 12,
+    "renk": "ink2",
+    "hiza": "sol",
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 4,
+    "y": 292,
+    "w": 164,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 86,
+    "y": 315,
+    "s": "Neden önemli?",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 86,
+    "y": 336,
+    "s": "sağlık, gıda, çevre",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "c1",
+    "t": "ok",
+    "x1": 86,
+    "y1": 252,
+    "x2": 86,
+    "y2": 289,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "l3",
+    "t": "yazi",
+    "x": 96,
+    "y": 276,
+    "s": "uygulanır",
+    "fs": 12,
+    "renk": "ink2",
+    "hiza": "sol",
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 212,
+    "y": 292,
+    "w": 164,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t4",
+    "t": "yazi",
+    "x": 294,
+    "y": 315,
+    "s": "Etik",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 294,
+    "y": 336,
+    "s": "dürüstlük, 3R, onam",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "d1",
+    "t": "ok",
+    "x1": 170,
+    "y1": 320,
+    "x2": 209,
+    "y2": 320,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 212,
+    "y": 100,
+    "w": 164,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 294,
+    "y": 123,
+    "s": "Ortak özellikler",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 294,
+    "y": 144,
+    "s": "12 özellik bir arada",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 230,
+    "y1": 56,
+    "x2": 290,
+    "y2": 97,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "l5",
+    "t": "yazi",
+    "x": 272,
+    "y": 80,
+    "s": "konusu",
+    "fs": 12,
+    "renk": "ink2",
+    "hiza": "sol",
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "kutu",
+    "x": 212,
+    "y": 196,
+    "w": 164,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t6",
+    "t": "yazi",
+    "x": 294,
+    "y": 219,
+    "s": "Virüs",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 294,
+    "y": 240,
+    "s": "sınır durum",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "e1",
+    "t": "ok",
+    "x1": 294,
+    "y1": 156,
+    "x2": 294,
+    "y2": 193,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Haftanın merkezi <b>biyoloji</b>: canlıların yapısını, işleyişini, çeşitliliğini, evrimini ve çevreyle ilişkisini inceleyen bilim. Haritanın iki kolu var: biyolojinin yöntemi ve konusu."
+   },
+   {
+    "d": {
+     "n1": {
+      "o": 1
+     },
+     "t1": {
+      "o": 1
+     },
+     "s1": {
+      "o": 1
+     },
+     "a1": {
+      "o": 1
+     },
+     "l1": {
+      "o": 1
+     }
+    },
+    "yazi": "Yöntemi bilimin yöntemidir: iddia sınanabilir, yanlışlanabilir ve tekrarlanabilir olmalı. Sonucu bir nedene bağlamak için <b>kontrollü deney</b> gerekir: tek değişken ve kontrol grubu (3.3)."
+   },
+   {
+    "d": {
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "b1": {
+      "o": 1
+     },
+     "l2": {
+      "o": 1
+     }
+    },
+    "yazi": "Deneyler birikince <b>dönüm noktaları</b> doğar: Pasteur kuğu boyunlu şişeyle kendiliğinden oluşumu yanlışladı. Mikroskoptan DNA modeline, oradan CRISPR'a bilgi adım adım büyüdü (3.2)."
+   },
+   {
+    "d": {
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "c1": {
+      "o": 1
+     },
+     "l3": {
+      "o": 1
+     },
+     "n4": {
+      "o": 1
+     },
+     "t4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "d1": {
+      "o": 1
+     }
+    },
+    "yazi": "Birikmiş bilgi hayata döner: aşı, verimli tohum, DNA parmak izi. Bu güç sorumluluk getirir: dürüstlük, bilgilendirilmiş onam ve hayvan refahı (3R) araştırmaya sınır çizer (3.1, 3.4)."
+   },
+   {
+    "d": {
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "a2": {
+      "o": 1
+     },
+     "l5": {
+      "o": 1
+     }
+    },
+    "yazi": "Biyolojinin konusu canlıdır. Canlıyı tek bir özellik ayırt etmez; hücresel yapı, metabolizma, homeostazi, üreme gibi <b>12 ortak özelliğin</b> hücre temelinde bir arada olması ayırt eder (3.5)."
+   },
+   {
+    "d": {
+     "n6": {
+      "o": 1
+     },
+     "t6": {
+      "o": 1
+     },
+     "s6": {
+      "o": 1
+     },
+     "e1": {
+      "o": 1
+     }
+    },
+    "yazi": "Bu ölçütle bakınca <b>virüs</b> hücresizdir, metabolizması yoktur ve tek başına üreyemez; yalnız konak hücrede çoğalır. Canlı ile cansız arasında bir sınır durumdur (3.5). Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "Biyoloji adalet ve güvenlik alanında nasıl kullanılır? İki örnek ver.",
+   "arka": "DNA parmak izi ve adli entomoloji. Gıda sahteciliğinin tespiti de bu alandadır."
+  },
+  {
+   "bolum": "3.2",
+   "on": "\"Hücre\" adını ilk kim, neye bakarak verdi?",
+   "arka": "Robert Hooke, 1665'te mantar kesitinde gördüğü odacıklara bakarak."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Pasteur'ün kuğu boyunlu şişe deneyi hangi fikri yanlışladı?",
+   "arka": "Kendiliğinden oluşumu. Canlı yalnız canlıdan gelir (biyogenez); sterilizasyon ve pastörizasyon buradan doğdu."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Bilimsel bir iddiayı bilim dışı bir iddiadan ayıran üç özellik nedir?",
+   "arka": "Sınanabilir, yanlışlanabilir (değişebilir) ve tekrarlanabilir olması. \"Ruh vardır\" sınanamadığı için bilimin konusu değildir."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Kontrollü deneyde bağımsız, bağımlı ve kontrol değişkeni nedir?",
+   "arka": "Bağımsız: değiştirilen tek etken. Bağımlı: ölçülen sonuç. Kontrol: sabit tutulanlar. Gübre deneyinde gübre değişir, boy ölçülür, ışık ve su sabittir."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Hipotez ile teori arasındaki fark nedir?",
+   "arka": "Hipotez sınanabilir, gerekçeli bir öneridir. Teori çok sayıda deneyle desteklenmiş kapsamlı açıklamadır (hücre teorisi); \"varsayım\" değildir."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Hayvan refahındaki 3R ilkesinin üç basamağı nedir?",
+   "arka": "Replace (yerine koy), Reduce (azalt), Refine (iyileştir)."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Beklenmeyen bir ölçümü rapordan silmek hangi etik ilkeyi çiğner?",
+   "arka": "Dürüstlüğü: veri uydurulmaz, seçilmez. Tüm veri raporlanır."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Virüs neden canlı sayılmaz?",
+   "arka": "Hücresel yapısı ve metabolizması yoktur, tek başına üreyemez; yalnız konak hücrede çoğalır. Canlı ile cansız arasında sınır durumdur."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Büyüme ile gelişme arasındaki fark nedir?",
+   "arka": "Büyüme nicel: hücre sayısı ya da hacim artar. Gelişme nitel: yapı ve işlev değişir. Tırtılın kelebeğe dönüşmesi gelişmedir."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Organizasyon basamaklarını hücreden ekosisteme sırala.",
+   "arka": "Hücre → doku → organ → sistem → organizma → popülasyon → ekosistem."
+  }
  ]
 }
