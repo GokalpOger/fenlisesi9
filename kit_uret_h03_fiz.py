@@ -117,7 +117,7 @@ SEC=r'''
   <div class="card"><h3 style="margin-top:0">1 · Bisiklet uygulaması 90 km diyor, GPS 0 m: kim haklı?</h3>
     <p><b>Durum:</b> İzmit → Sapanca 45 km, aynı yoldan dönüş 45 km. Gidiş 3 saat (yokuş), dönüş 2 saat.</p>
     <p><b>Kavramla bağ:</b> Uygulama tekerleğin döndüğü mesafeyi toplar: alınan yol, skaler, 90 km. GPS başlangıç ile bitişi karşılaştırır: yer değiştirme, vektör, 0.</p>
-    <p><b>Hesap:</b> Ortalama sürat = 90 km / 5 sa = 18 km/sa. Ortalama hız = 0 / 5 sa = 0. Gidişteki ortalama sürat 15 km/sa, dönüşte 22,5 km/sa; ikisinin ortalaması 18,75 <em>değil</em> 18'dir, çünkü yavaş bölümde daha uzun süre geçti.</p>
+    <p><b>Hesap:</b> Ortalama sürat = 90 km / 5 sa = 18 km/sa. Ortalama hız = 0 / 5 sa = 0. Gidişteki ortalama sürat 15 km/sa, dönüşte 22,5 km/sa. Ortalama sürat, bu ikisinin aritmetik ortalaması olan 18,75 <em>değil</em>, 18 km/sa'dir; çünkü yavaş bölümde daha uzun süre geçti.</p>
     <p><b>Sonuç:</b> İki cihaz iki farklı niceliği ölçüyor; antrenman için yol ve sürat, konum için yer değiştirme ve hız anlamlıdır.</p></div>
   <div class="card"><h3 style="margin-top:0">2 · 1999 depremi: "büyüklük" kelimesinin iki anlamı</h3>
     <p><b>Durum:</b> 17 Ağustos 1999'da Kuzey Anadolu Fayı'nın iki tarafı birbirine göre yaklaşık 4 m kaydı; depremin büyüklüğü 7,4 olarak ölçüldü.</p>
@@ -127,7 +127,7 @@ SEC=r'''
   <div class="card"><h3 style="margin-top:0">3 · Telefonun içindeki skalerler ve vektörler</h3>
     <p><b>Durum:</b> Telefon günde 12 000 adım saydı; harita uygulaması "evden 1,2 km kuzeydoğudasın" dedi; pusula kuzeyi gösterdi.</p>
     <p><b>Kavramla bağ:</b> Adım sayısı ve yürünen mesafe skalerdir (sayaç yön bilmez). Konum, referans noktasına (ev) göre bir yer değiştirme vektörüdür: büyüklük 1,2 km, yön kuzeydoğu. Pusula ise bir doğrultu-yön göstergesidir.</p>
-    <p><b>Analiz:</b> Telefondaki ivmeölçer üç yöndeki ivmeyi ayrı ayrı ölçer; ekran döndürme, adım sayma ve deprem uyarı uygulamaları bu vektörün bileşenlerini okur. Akşam eve dönünce adım sayacı 12 000'de kalır ama konum vektörü sıfırlanır.</p>
+    <p><b>Analiz:</b> Telefondaki ivmeölçer üç doğrultudaki ivmeyi ayrı ayrı ölçer; ekran döndürme, adım sayma ve deprem uyarı uygulamaları bu vektörün bileşenlerini okur. Akşam eve dönünce adım sayacı 12 000'de kalır ama konum vektörü sıfırlanır.</p>
     <p><b>Sonuç:</b> Aynı cihazda iki tür nicelik yan yana çalışır; hangisinin işe yaradığı soruya bağlıdır: "ne kadar yürüdüm" skaler, "neredeyim" vektör.</p></div>
   <div class="card"><h3 style="margin-top:0">4 · İzmit Körfezi'nde kano ve akıntı: aynı doğrultuda toplama</h3>
     <p><b>Durum:</b> Durgun suda 3 m/s süratle kürek çekebilen bir kano, 1 m/s hızla akan bir akıntıda 400 m'lik sahil şeridini gidip dönüyor.</p>
