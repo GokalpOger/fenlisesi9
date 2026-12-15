@@ -146,7 +146,7 @@ function neden(ipuclari, acik, Zg) {
   return { i: -1, m: g.ad + ' açılan ipuçlarının hepsine uyuyor, ama aranan o değil. Yeni bir ipucu aç.' };
 }
 function dosya(e) {
-  const r = [['Atom numarası', e.Z], ['En yaygın izotop', e.A + e.s + ' · ' + e.Z + ' p, ' + e.N + ' n, ' + e.Z + ' e⁻'], ['Elektron dizilimi', e.dz]];
+  const r = [['Atom numarası', e.Z], ['En yaygın izotop', sup(e.A) + e.s + ' · ' + e.Z + ' p, ' + e.N + ' n, ' + e.Z + ' e⁻'], ['Elektron dizilimi', e.dz]];
   if (e.Z <= 20 || e.Z >= 31) r.push(['Katmanlar', e.kat]);
   r.push(['Tablodaki yer', e.p + '. periyot, ' + e.grup + ' grubu, ' + e.blok + ' bloğu'], ['Sınıf', e.sinif + (OZ.aile.v(e) && OZ.aile.v(e) !== e.sinif ? ' · ' + OZ.aile.v(e) : '')]);
   if (e.q != null) r.push(['Kararlı iyonu', iyonYaz(e) + ' · ' + e.iyonE + ' e⁻, ' + SOYAD[e.izo] + ' ile izoelektronik']);
