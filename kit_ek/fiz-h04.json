@@ -1957,7 +1957,7 @@
       "o": 1
      }
     },
-    "yazi": "Çizimden iki sonuç çıkar. <b>Çıkarma</b> zıttını eklemektir: a⃗ − b⃗ = a⃗ + (−b⃗), paralelkenarın öteki köşegeni (3.4). Bileşke |a − b| ile a + b arasındadır; <b>açı büyüdükçe küçülür</b> (3.5)."
+    "yazi": "Çizimden iki sonuç çıkar. <b>Çıkarma</b> zıttını eklemektir: a − b = a + (−b), paralelkenarın öteki köşegeni (3.4). Bileşke |a − b| ile a + b arasındadır; <b>açı büyüdükçe küçülür</b> (3.5)."
    },
    {
     "d": {
@@ -2026,17 +2026,17 @@
   {
    "bolum": "3.3",
    "on": "Paralelkenar yönteminde iki köşegenden hangisi bileşkedir?",
-   "arka": "Ortak başlangıç noktasından çıkan köşegen. İki ucu birleştiren köşegen farkı (a⃗ − b⃗) verir."
+   "arka": "Ortak başlangıç noktasından çıkan köşegen. İki ucu birleştiren köşegen farkı (a − b) verir."
   },
   {
    "bolum": "3.4",
    "on": "Duvara doğuya 6 m/s ile çarpıp batıya 6 m/s ile dönen topun hız değişimi nedir?",
-   "arka": "12 m/s batıya. Sürat aynı kaldı ama yön değişti: Δv⃗ = (−6) − (+6) = −12 m/s."
+   "arka": "12 m/s batıya. Sürat aynı kaldı ama yön değişti: Δv = (−6) − (+6) = −12 m/s."
   },
   {
    "bolum": "3.4",
-   "on": "a⃗ − b⃗ ile b⃗ − a⃗ arasındaki ilişki nedir?",
-   "arka": "Aynı büyüklükte, zıt yönlüdür: b⃗ − a⃗ = −(a⃗ − b⃗). Çıkarmada sıra önemlidir."
+   "on": "a − b ve b − a vektörleri arasındaki ilişki nedir?",
+   "arka": "Aynı büyüklükte, zıt yönlüdür: b − a = −(a − b). Çıkarmada sıra önemlidir."
   },
   {
    "bolum": "3.5",
