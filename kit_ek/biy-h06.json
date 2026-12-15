@@ -1898,5 +1898,726 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: hücreden omurgaya hayvanlar",
+  "vb": [
+   380,
+   468
+  ],
+  "nesne": [
+   {
+    "id": "n0",
+    "t": "kutu",
+    "x": 90,
+    "y": 4,
+    "w": 200,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1"
+   },
+   {
+    "id": "t0",
+    "t": "yazi",
+    "x": 190,
+    "y": 27,
+    "s": "Hayvanlar âlemi",
+    "fs": 16,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1"
+   },
+   {
+    "id": "s0",
+    "t": "yazi",
+    "x": 190,
+    "y": 47,
+    "s": "heterotrof, duvarsız",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1"
+   },
+   {
+    "id": "a1",
+    "t": "ok",
+    "x1": 140,
+    "y1": 56,
+    "x2": 104,
+    "y2": 71,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "h1",
+    "t": "yazi",
+    "x": 92,
+    "y": 88,
+    "s": "Omurgasızlar (≈ %95)",
+    "fs": 14,
+    "renk": "ink",
+    "kalin": true,
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 240,
+    "y1": 56,
+    "x2": 276,
+    "y2": 71,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "h2",
+    "t": "yazi",
+    "x": 286,
+    "y": 88,
+    "s": "Omurgalılar",
+    "fs": 14,
+    "renk": "ink",
+    "kalin": true,
+    "o": 0
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 4,
+    "y": 100,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 123,
+    "s": "Sünger, sölenter",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 143,
+    "s": "gözenek, dokunaç",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 4,
+    "y": 178,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 201,
+    "s": "Solucanlar",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 221,
+    "s": "ağız + anüs, segment",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 4,
+    "y": 256,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t4",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 279,
+    "s": "Yumuşakça",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 299,
+    "s": "+ eklem bacaklılar",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 4,
+    "y": 334,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 357,
+    "s": "Derisi dikenli",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 377,
+    "s": "tüp ayak, iç iskelet",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "b1",
+    "t": "ok",
+    "x1": 92,
+    "y1": 152,
+    "x2": 92,
+    "y2": 175,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b2",
+    "t": "ok",
+    "x1": 92,
+    "y1": 230,
+    "x2": 92,
+    "y2": 253,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b3",
+    "t": "ok",
+    "x1": 92,
+    "y1": 308,
+    "x2": 92,
+    "y2": 331,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "kutu",
+    "x": 196,
+    "y": 100,
+    "w": 180,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "t6",
+    "t": "yazi",
+    "x": 286.0,
+    "y": 123,
+    "s": "Beş sınıf",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 286.0,
+    "y": 143,
+    "s": "örtü, solunum, kalp",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "n7",
+    "t": "kutu",
+    "x": 212,
+    "y": 178,
+    "w": 164,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "t7",
+    "t": "yazi",
+    "x": 294.0,
+    "y": 201,
+    "s": "Vücut sıcaklığı",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "s7",
+    "t": "yazi",
+    "x": 294.0,
+    "y": 221,
+    "s": "değişken ya da sabit",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "n8",
+    "t": "kutu",
+    "x": 196,
+    "y": 256,
+    "w": 164,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.8",
+    "o": 0
+   },
+   {
+    "id": "t8",
+    "t": "yazi",
+    "x": 278.0,
+    "y": 279,
+    "s": "Sudan karaya",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.8",
+    "o": 0
+   },
+   {
+    "id": "s8",
+    "t": "yazi",
+    "x": 278.0,
+    "y": 299,
+    "s": "dış → iç döllenme",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.8",
+    "o": 0
+   },
+   {
+    "id": "n9",
+    "t": "kutu",
+    "x": 196,
+    "y": 334,
+    "w": 180,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.9",
+    "o": 0
+   },
+   {
+    "id": "t9",
+    "t": "yazi",
+    "x": 286.0,
+    "y": 357,
+    "s": "İstisnalar",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.9",
+    "o": 0
+   },
+   {
+    "id": "s9",
+    "t": "yazi",
+    "x": 286.0,
+    "y": 377,
+    "s": "kıl ve süt = memeli",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.9",
+    "o": 0
+   },
+   {
+    "id": "c1",
+    "t": "ok",
+    "x1": 294,
+    "y1": 152,
+    "x2": 294,
+    "y2": 175,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "c2",
+    "t": "ok",
+    "x1": 203,
+    "y1": 152,
+    "x2": 203,
+    "y2": 253,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "c3",
+    "t": "ok",
+    "x1": 369,
+    "y1": 230,
+    "x2": 369,
+    "y2": 331,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "c4",
+    "t": "ok",
+    "x1": 278,
+    "y1": 308,
+    "x2": 278,
+    "y2": 331,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n10",
+    "t": "kutu",
+    "x": 70,
+    "y": 414,
+    "w": 240,
+    "h": 48,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.10",
+    "o": 0
+   },
+   {
+    "id": "t10",
+    "t": "yazi",
+    "x": 190,
+    "y": 436,
+    "s": "Körfezden ormana",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.10",
+    "o": 0
+   },
+   {
+    "id": "s10",
+    "t": "yazi",
+    "x": 190,
+    "y": 455,
+    "s": "Kocaeli'den örnekler",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.10",
+    "o": 0
+   },
+   {
+    "id": "e1",
+    "t": "ok",
+    "x1": 100,
+    "y1": 386,
+    "x2": 140,
+    "y2": 411,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "e2",
+    "t": "ok",
+    "x1": 280,
+    "y1": 386,
+    "x2": 240,
+    "y2": 411,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Hayvanlar çok hücreli, ökaryot ve heterotroftur; hücre duvarları yoktur ve çoğu besinini yutar. Bu ortak tabandan iki kol ayrılır: omurgasızlar ve omurgalılar (3.1)."
+   },
+   {
+    "d": {
+     "a1": {
+      "o": 1
+     },
+     "h1": {
+      "o": 1
+     },
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "b1": {
+      "o": 1
+     }
+    },
+    "yazi": "Omurgasızlarda her şube bir yenilik ekler. Süngerde doku yoktur, sölenterde yakıcı hücreli dokunaçlar vardır (3.2). Solucanlarda ağız ve anüslü tam kanal, halkalılarda segmentli vücut görülür (3.3)."
+   },
+   {
+    "d": {
+     "n4": {
+      "o": 1
+     },
+     "t4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "b2": {
+      "o": 1
+     },
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "b3": {
+      "o": 1
+     }
+    },
+    "yazi": "Yumuşakça manto ve kabuk, eklem bacaklı kitin dış iskelet taşır; dış iskelet büyümediği için deri değiştirir (3.4). Derisi dikenlinin tüp ayakları ve iç iskeleti vardır; omurgalılara yakın akrabadır (3.5)."
+   },
+   {
+    "d": {
+     "a2": {
+      "o": 1
+     },
+     "h2": {
+      "o": 1
+     },
+     "n6": {
+      "o": 1
+     },
+     "t6": {
+      "o": 1
+     },
+     "s6": {
+      "o": 1
+     }
+    },
+    "yazi": "Omurgalılarda iç iskelet ve omurga vardır. Beş sınıf vücut örtüsü, solunum ve kalple ayrılır: balıkta 2, iki yaşamlıda 3, kuş ve memelide 4 odacık (3.6)."
+   },
+   {
+    "d": {
+     "c1": {
+      "o": 1
+     },
+     "c2": {
+      "o": 1
+     },
+     "n7": {
+      "o": 1
+     },
+     "t7": {
+      "o": 1
+     },
+     "s7": {
+      "o": 1
+     },
+     "n8": {
+      "o": 1
+     },
+     "t8": {
+      "o": 1
+     },
+     "s8": {
+      "o": 1
+     }
+    },
+    "yazi": "Sınıfları iki ölçüt daha ayırır. Balık, iki yaşamlı ve sürüngen değişken, kuş ve memeli sabit vücut sıcaklıklıdır (3.7). Kurbağa suda dış döllenir; sürüngen karaya kabuklu yumurta bırakır (3.8)."
+   },
+   {
+    "d": {
+     "c3": {
+      "o": 1
+     },
+     "c4": {
+      "o": 1
+     },
+     "n9": {
+      "o": 1
+     },
+     "t9": {
+      "o": 1
+     },
+     "s9": {
+      "o": 1
+     },
+     "e1": {
+      "o": 1
+     },
+     "e2": {
+      "o": 1
+     },
+     "n10": {
+      "o": 1
+     },
+     "t10": {
+      "o": 1
+     },
+     "s10": {
+      "o": 1
+     }
+    },
+    "yazi": "Tek ölçüt yetmez: ornitorenk yumurtlar ama kıl ve süt bezi onu memeli yapar (3.9). Bütün grupları körfezde, gölde ve ormanda bulabilirsin (3.10). Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "Hayvan hücresini mantar ve bitki hücresinden ayıran duvar özelliği nedir?",
+   "arka": "Hayvan hücresinde hücre duvarı yoktur. Mantarda kitin, bitkide selüloz duvar bulunur."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Sölenterler avlarını hangi hücrelerle felç eder ve bu hücreler nerededir?",
+   "arka": "Yakıcı hücrelerle (knidosit). Ağzın çevresindeki dokunaçlarda bulunur, zehirli iplikçik fırlatır."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Yassı solucan ile yuvarlak solucan sindirim kanalı bakımından nasıl ayrılır?",
+   "arka": "Yassı solucanda kanal tek açıklıklıdır (tenyada sindirim sistemi yok); yuvarlak solucanda ağız ve anüslü tam kanal vardır."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Kene ve örümcek böcek midir? Bacak ve anten sayısıyla ayırt et.",
+   "arka": "Hayır, örümceğimsidir: 4 çift bacak, anten yok. Böcekte 3 çift bacak ve 1 çift anten bulunur. İkisi de eklem bacaklıdır."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Eklem bacaklılar büyürken neden deri değiştirmek zorundadır?",
+   "arka": "Kitinden yapılmış dış iskeletleri büyümez; hayvan eski iskeletini atar ve yenisini oluşturur."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Deniz yıldızının tutunmasını ve hareket etmesini sağlayan yapı nedir?",
+   "arka": "Su damarları sistemine bağlı yüzlerce tüp ayak. Vantuz gibi tutunur; beslenmeye ve gaz alışverişine de yardım eder."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Deniz yıldızı mı, ahtapot mu omurgalılara daha yakın akrabadır?",
+   "arka": "Deniz yıldızı. Embriyoda ilk açılan delik (blastopor) derisi dikenlilerde ve kordalılarda anüs, ahtapotta ağız olur."
+  },
+  {
+   "bolum": "3.6",
+   "on": "Balık, iki yaşamlı ve kuş kalbinde kaçar odacık vardır?",
+   "arka": "Balık 2 (1 kulakçık, 1 karıncık), iki yaşamlı 3 (karıncıkta kan karışır), kuş 4 (kan karışmaz)."
+  },
+  {
+   "bolum": "3.7",
+   "on": "\"Soğukkanlı\" denen bir hayvanın kanı her zaman soğuk mudur?",
+   "arka": "Hayır. Ektotermin vücut sıcaklığı ortamla değişir; güneşlenen bir kertenkelede 30-35 °C'ye çıkabilir."
+  },
+  {
+   "bolum": "3.8",
+   "on": "Kurbağa ile sürüngen döllenme ve yumurta bakımından nasıl ayrılır?",
+   "arka": "Kurbağa: dış döllenme, kabuksuz ve jelatinli yumurta suda. Sürüngen: iç döllenme, zarlı ve kabuklu yumurta karada."
+  },
+  {
+   "bolum": "3.9",
+   "on": "Ornitorenk yumurtladığı hâlde neden memeli sayılır?",
+   "arka": "Vücudu kıllıdır ve yavrusunu süt bezlerinden sızan sütle besler. Memeliyi kıl ve süt bezi belirler, doğurmak değil."
+  },
+  {
+   "bolum": "3.10",
+   "on": "Sapanca Gölü'ndeki sülük ile Kartepe'deki toprak solucanı hangi şubededir?",
+   "arka": "İkisi de halkalı solucandır: vücutları halkalara (segment) bölünmüştür."
+  }
  ]
 }
