@@ -2365,5 +2365,613 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: dengeyi koru, yönü izle",
+  "vb": [
+   380,
+   420
+  ],
+  "nesne": [
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 100,
+    "y": 8,
+    "w": 180,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1"
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 31,
+    "s": "Terazi ilkesi",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1"
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 52,
+    "s": "kefelere aynı işlem",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1"
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 4,
+    "y": 96,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 119,
+    "s": "Beş adım",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 140,
+    "s": "payda, parantez, böl",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 4,
+    "y": 184,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 207,
+    "s": "Kaç çözüm?",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 228,
+    "s": "(a − c)x = d − b",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 200,
+    "y": 96,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t4",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 119,
+    "s": "Eşitsizlik",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 140,
+    "s": "negatifle yön döner",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 200,
+    "y": 184,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 207,
+    "s": "Çift taraflı",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 228,
+    "s": "üç tarafa aynı işlem",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "kutu",
+    "x": 200,
+    "y": 272,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "t6",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 295,
+    "s": "Sistemler",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 316,
+    "s": "ve ∩, veya ∪",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "n7",
+    "t": "kutu",
+    "x": 4,
+    "y": 272,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "t7",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 295,
+    "s": "Her x, hiçbir x",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "s7",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 316,
+    "s": "x'ler sadeleşince",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "n8",
+    "t": "kutu",
+    "x": 4,
+    "y": 360,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.8",
+    "kesik": true,
+    "o": 0
+   },
+   {
+    "id": "t8",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 383,
+    "s": "Parametreli",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.8",
+    "o": 0
+   },
+   {
+    "id": "s8",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 404,
+    "s": "önce A = 0 durumu",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.8",
+    "o": 0
+   },
+   {
+    "id": "n9",
+    "t": "kutu",
+    "x": 200,
+    "y": 360,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.9",
+    "o": 0
+   },
+   {
+    "id": "t9",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 383,
+    "s": "Sık karışanlar",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.9",
+    "o": 0
+   },
+   {
+    "id": "s9",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 404,
+    "s": "yön, uç, 0 · x",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.9",
+    "o": 0
+   },
+   {
+    "id": "a1",
+    "t": "ok",
+    "x1": 150,
+    "y1": 60,
+    "x2": 92,
+    "y2": 93,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 230,
+    "y1": 60,
+    "x2": 288,
+    "y2": 93,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b1",
+    "t": "ok",
+    "x1": 92,
+    "y1": 148,
+    "x2": 92,
+    "y2": 181,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b2",
+    "t": "ok",
+    "x1": 288,
+    "y1": 148,
+    "x2": 288,
+    "y2": 181,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b3",
+    "t": "ok",
+    "x1": 288,
+    "y1": 236,
+    "x2": 288,
+    "y2": 269,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "c1",
+    "t": "ok",
+    "x1": 92,
+    "y1": 236,
+    "x2": 92,
+    "y2": 269,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "c2",
+    "t": "ok",
+    "x1": 92,
+    "y1": 324,
+    "x2": 92,
+    "y2": 357,
+    "renk": "ink2",
+    "kal": 2,
+    "kesik": true,
+    "o": 0
+   },
+   {
+    "id": "c3",
+    "t": "ok",
+    "x1": 288,
+    "y1": 324,
+    "x2": 288,
+    "y2": 357,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Denklem bir <b>terazidir</b>: iki kefeye aynı işlem yapılınca denge, yani çözüm değişmez. Bu yolla elde edilen denklemler denktir; yalnız 0 ile çarpılmaz (3.1)."
+   },
+   {
+    "d": {
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "a1": {
+      "o": 1
+     },
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "b1": {
+      "o": 1
+     }
+    },
+    "yazi": "İlke beş adımlık bir stratejiye dönüşür: payda, parantez, topla, böl, kontrol (3.2). Sonunda (a − c)x = d − b kalır: katsayı 0 değilse tek çözüm, 0 ise ℝ ya da ∅ (3.3)."
+   },
+   {
+    "d": {
+     "n4": {
+      "o": 1
+     },
+     "t4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "a2": {
+      "o": 1
+     }
+    },
+    "yazi": "<b>Eşitsizlik</b>, ağır basan kefeyi söyler. Ekleme, çıkarma ve pozitifle çarpma yönü korur; negatif bir sayıyla çarpınca ya da bölünce yön döner (3.4)."
+   },
+   {
+    "d": {
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "b2": {
+      "o": 1
+     },
+     "n6": {
+      "o": 1
+     },
+     "t6": {
+      "o": 1
+     },
+     "s6": {
+      "o": 1
+     },
+     "b3": {
+      "o": 1
+     }
+    },
+    "yazi": "Aynı kurallar <b>çift taraflı</b> eşitsizlikte üç tarafa birden uygulanır (3.5). Sistemde her eşitsizlik ayrı çözülür: \"ve\" kesişim, \"veya\" birleşim verir (3.6)."
+   },
+   {
+    "d": {
+     "n7": {
+      "o": 1
+     },
+     "t7": {
+      "o": 1
+     },
+     "s7": {
+      "o": 1
+     },
+     "c1": {
+      "o": 1
+     }
+    },
+    "yazi": "Denklemdeki gibi eşitsizlikte de x'ler sadeleşebilir. Kalan sayı eşitsizliği doğruysa çözüm ℝ, yanlışsa ∅: 0 ≥ 0 doğru, 0 &gt; 0 yanlış (3.7)."
+   },
+   {
+    "d": {
+     "n8": {
+      "o": 1
+     },
+     "t8": {
+      "o": 1
+     },
+     "s8": {
+      "o": 1
+     },
+     "c2": {
+      "o": 1
+     },
+     "n9": {
+      "o": 1
+     },
+     "t9": {
+      "o": 1
+     },
+     "s9": {
+      "o": 1
+     },
+     "c3": {
+      "o": 1
+     }
+    },
+    "yazi": "Parametreli soruda önce A = 0 ve A ≠ 0 durumları ayrılır; eşitsizlikte A'nın işareti yönü belirler (3.8). Tuzaklar tek yerde (3.9). Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "Eşitliğin korunumunda iki taraf hangi sayıyla çarpılamaz? Neden?",
+   "arka": "0 ile. 0 ile çarpınca her denklem 0 = 0 olur ve çözüm bilgisi kaybolur. Sıfıra bölmek ise tanımsızdır."
+  },
+  {
+   "bolum": "3.2",
+   "on": "(x + 1)/2 − (x − 2)/3 = 2 denkleminde paydaları kaldırmak için her terim kaçla çarpılır?",
+   "arka": "EKOK(2, 3) = 6 ile; sağdaki 2 de çarpılır: 3(x + 1) − 2(x − 2) = 12, buradan x = 5."
+  },
+  {
+   "bolum": "3.2",
+   "on": "5 − 2x = 3x − 10 denkleminde x'li terimler hangi tarafta toplanmalı?",
+   "arka": "Katsayısı büyük olan sağ tarafta: 15 = 5x, x = 3. Böylece negatif katsayıyla uğraşılmaz."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Düzenlenen denklem 0 · x = 0 çıkarsa çözüm kümesi nedir?",
+   "arka": "ℝ: her x çözümdür (özdeşlik). \"x = 0\" demek yanlıştır. 0 · x = 5 ise çözüm kümesi ∅ olur."
+  },
+  {
+   "bolum": "3.3",
+   "on": "3(x + 2) = 3x + 5 denkleminin çözüm kümesi nedir? Grafikte ne görülür?",
+   "arka": "∅. Düzenleyince 0 · x = −1 kalır; y = 3x + 6 ile y = 3x + 5 paralel doğrulardır."
+  },
+  {
+   "bolum": "3.4",
+   "on": "−2x &gt; 6 eşitsizliğinin çözümü nedir?",
+   "arka": "x &lt; −3. Negatif −2'ye bölünce yön döner. Kontrol: x = 0 için 0 &gt; 6 yanlıştır, 0 kümede değildir."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Negatif bir sayıyla çarpınca eşitsizliğin yönü neden değişir?",
+   "arka": "Negatifle çarpma sayı doğrusunu 0'a göre yansıtır, sıra ters döner: 2 &lt; 5 iken −2 &gt; −5."
+  },
+  {
+   "bolum": "3.5",
+   "on": "−3 ≤ 2x + 1 &lt; 7 eşitsizliğinin çözüm aralığı nedir?",
+   "arka": "[−2, 3). Üç taraftan 1 çıkar, üç tarafı 2'ye böl: −2 ≤ x &lt; 3."
+  },
+  {
+   "bolum": "3.6",
+   "on": "x &lt; 1 ve x &gt; 4 sisteminin çözüm kümesi nedir?",
+   "arka": "∅. \"ve\" kesişim ister; (−∞, 1) ile (4, ∞) aralıklarının ortak noktası yoktur."
+  },
+  {
+   "bolum": "3.7",
+   "on": "2x + 1 &gt; 2x + 1 ile 2x + 1 ≥ 2x + 1 eşitsizliklerinin çözüm kümeleri nedir?",
+   "arka": "Birincisi ∅, çünkü 0 &gt; 0 yanlıştır. İkincisi ℝ, çünkü 0 ≥ 0 doğrudur."
+  },
+  {
+   "bolum": "3.8",
+   "on": "(m − 1)x &gt; 2(m − 1) eşitsizliğinin m &lt; 1 için çözümü nedir?",
+   "arka": "x &lt; 2. m − 1 negatif olduğundan bölünce yön döner. m = 1 ise 0 &gt; 0 kalır: ∅."
+  },
+  {
+   "bolum": "3.9",
+   "on": "x &gt; 2 ve x ≤ 5 sisteminin çözüm aralığı [2, 5] midir?",
+   "arka": "Hayır: (2, 5]. Kesin eşitsizliğin ucu açıktır, 2 dahil değildir; 5 dahildir."
+  }
  ]
 }
