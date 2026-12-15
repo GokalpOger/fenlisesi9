@@ -71,6 +71,9 @@ sup{font-size:.7em;vertical-align:.5em}
 .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
 .steps li{margin:6px 0}
 .steps .why{color:var(--ink2);font-size:15px}
+.steps li.k7h{display:none}.steps li.k7in{animation:k7f .45s ease}@keyframes k7f{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.k7bar{margin:6px 0 2px;padding:10px 12px;border:1px dashed var(--line);border-radius:10px}.k7bar .k7q{margin:0 0 8px}.k7bar .k7row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+@media print{.steps li.k7h{display:list-item}.k7bar{display:none}}
 table{border-collapse:collapse;width:100%;font-size:15px;margin:10px 0}
 th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
 th{background:var(--sky);color:var(--navy)}
@@ -220,6 +223,8 @@ nav.secchips a.ok::after{content:"✓";color:var(--ok);font-weight:700}
 .k6hot{cursor:pointer}.k6hot:focus{outline:none}.k6hot:focus-visible,.k6hot.k6sel{stroke:var(--gold);stroke-width:4}
 text.k6hot{text-decoration:underline dotted}
 .k6tip{margin-top:2px}
+.k6map text:not(.k6hot){pointer-events:none}.k6git{cursor:pointer}text.k6git{text-decoration:none}
+h3.k6flash{background:var(--gold2);border-radius:8px;transition:background .4s}
 details.k6txt>summary{font-weight:600}
 </style>
 </head>
@@ -941,7 +946,9 @@ function k6draw(A,S){const svg=A.svg;svg.innerHTML='';const defs=el('defs',{});
     if(o.o!=null&&o.o<1)e.setAttribute('opacity',o.o);
     const tr=[];if(o.dx||o.dy)tr.push('translate('+(o.dx||0)+' '+(o.dy||0)+')');if(o.rot){const c=k6ctr(o);tr.push('rotate('+o.rot+' '+c[0]+' '+c[1]+')');}if(o.ol!=null&&o.ol!==1){const c=k6ctr(o);tr.push('translate('+c[0]+' '+c[1]+') scale('+o.ol+') translate('+(-c[0])+' '+(-c[1])+')');}
     if(tr.length)e.setAttribute('transform',tr.join(' '));
-    if(o.bilgi){e.setAttribute('tabindex','0');e.setAttribute('role','button');e.setAttribute('aria-label',(o.s?String(o.s).replace(/<[^>]+>/g,'')+': ':'')+'açıklamayı göster');e.classList.add('k6hot');
+    if(o.git){e.setAttribute('tabindex','0');e.setAttribute('role','link');e.setAttribute('aria-label',(o.s?String(o.s).replace(/<[^>]+>/g,'')+': ':'')+o.git+' bölümüne git');e.classList.add('k6hot','k6git');
+      e.addEventListener('click',()=>k6git(o.git));e.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();k6git(o.git);}});}
+    else if(o.bilgi){e.setAttribute('tabindex','0');e.setAttribute('role','button');e.setAttribute('aria-label',(o.s?String(o.s).replace(/<[^>]+>/g,'')+': ':'')+'açıklamayı göster');e.classList.add('k6hot');
       const sh=()=>{A.cap.innerHTML='🔎 '+o.bilgi;A.svg.querySelectorAll('.k6sel').forEach(x=>x.classList.remove('k6sel'));e.classList.add('k6sel');};e.addEventListener('click',sh);e.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();sh();}});}
     svg.appendChild(e);});}
 function k6ctr(o){if(o.cx!=null)return [o.cx,o.cy];if(o.x1!=null)return [(o.x1+o.x2)/2,(o.y1+o.y2)/2];if(o.w!=null)return [o.x+o.w/2,o.y+o.h/2];return [o.x||0,o.y||0];}
@@ -957,23 +964,34 @@ function k6hold(A){const s=A.g.adim[A.i];return (s.ms||900)+Math.max(2200,k6word
 function k6play(A){if(A.play){k6stop(A);return;}if(A.i>=A.g.adim.length-1)k6go(A,0,false);A.play=true;A.pb.textContent='⏸ Duraklat';
   const tick=()=>{if(!A.play)return;if(!motionOn()&&A.auto===1&&!A.user){k6stop(A);return;}if(A.i>=A.g.adim.length-1){k6stop(A);A.pb.textContent='↺ Yeniden oynat';return;}k6go(A,A.i+1,true);A.tm=setTimeout(tick,k6hold(A)/k5spd);};A.tm=setTimeout(tick,(A.i===0?1400:300)/k5spd);}
 function k6stop(A){A.play=false;clearTimeout(A.tm);A.pb.textContent='▶ Oynat';}
-function k6one(g,i){const t3=$('#t3');if(!t3)return;const hs=k5heads(),h=hs.find(x=>x.textContent.trim().startsWith(g.bolum+' '));if(!h)return;
-  const box=document.createElement('div');box.className='sim anim';box.id='k6a'+i;
-  box.innerHTML='<h3>🎬 '+g.baslik+'</h3><div class="svgwrap"><svg viewBox="0 0 '+g.vb[0]+' '+g.vb[1]+'" role="img" aria-label="'+g.baslik.replace(/"/g,'')+'"></svg></div><div class="k6cap" aria-live="polite"></div><div class="ctrl k6ctl"><button type="button" class="k6pb">▶ Oynat</button><button type="button" class="alt k6p" aria-label="Önceki adım">◀</button><span class="k6num sub"></span><button type="button" class="alt k6n" aria-label="Sonraki adım">▶</button><span class="k6dots">'+g.adim.map(()=>'<i></i>').join('')+'</span></div>'+(g.nesne.some(o=>o.bilgi)?'<div class="sub k6tip">Renkli işaretlere dokun: açıklaması yukarıda çıkar.</div>':'');
+function k6one(g,i,mode){const t3=$('#t3');if(!t3)return;const hs=k5heads(),h=mode?null:hs.find(x=>x.textContent.trim().startsWith(g.bolum+' '));if(!mode&&!h)return;
+  const box=document.createElement('div');box.className='sim anim'+(mode?' k6map':'');box.id='k6a'+i;
+  box.innerHTML='<h3>'+(mode?'🗺️ ':'🎬 ')+g.baslik+'</h3><div class="svgwrap"><svg viewBox="0 0 '+g.vb[0]+' '+g.vb[1]+'" role="img" aria-label="'+g.baslik.replace(/"/g,'')+'"></svg></div><div class="k6cap" aria-live="polite"></div><div class="ctrl k6ctl"><button type="button" class="k6pb">▶ Oynat</button><button type="button" class="alt k6p" aria-label="Önceki adım">◀</button><span class="k6num sub"></span><button type="button" class="alt k6n" aria-label="Sonraki adım">▶</button><span class="k6dots">'+g.adim.map(()=>'<i></i>').join('')+'</span></div>'+(g.nesne.some(o=>o.git)?'<div class="sub k6tip">Kutulara dokun: o konunun anlatıldığı bölüme gidersin.</div>':g.nesne.some(o=>o.bilgi)?'<div class="sub k6tip">Renkli işaretlere dokun: açıklaması yukarıda çıkar.</div>':'');
   /* yerleştir: bölüm başlığından hemen sonra ya da belirtilen paragraftan sonra */
-  let at=h;if(g.yer&&g.yer!=='bas'){for(let n=h.nextElementSibling;n&&!(n.tagName==='H3'&&/^3\.\d+/.test(n.textContent.trim()));n=n.nextElementSibling){if(n.classList.contains('grid2')){const cs=[...n.children],ci=cs.findIndex(c=>k5pl(c.innerHTML).startsWith(k5pl(g.yer)));if(ci>=0){at=n;if(ci<cs.length-1){const g2=document.createElement('div');g2.className=n.className;cs.slice(ci+1).forEach(c=>g2.appendChild(c));n.after(g2);}break;}continue;}if(k5pl(n.innerHTML).startsWith(k5pl(g.yer))){at=n;break;}}}
-  at.after(box);
-  if(g.katla&&g.katla.length){const blocks=[];for(let n=h.nextElementSibling;n&&!(n.tagName==='H3'&&/^3\.\d+/.test(n.textContent.trim()));n=n.nextElementSibling){if(g.katla.some(k=>k5pl(n.innerHTML).startsWith(k5pl(k))))blocks.push(n);}
+  if(mode==='harita'){if(hs[0])hs[0].before(box);else{const h2=t3.querySelector('h2');h2?h2.after(box):t3.prepend(box);}}
+  else if(mode==='ozet'){const t8=$('#t8');if(!t8)return;const h2=t8.querySelector('h2');h2?h2.after(box):t8.prepend(box);}
+  else{let at=h;if(g.yer&&g.yer!=='bas'){for(let n=h.nextElementSibling;n&&!(n.tagName==='H3'&&/^3\.\d+/.test(n.textContent.trim()));n=n.nextElementSibling){if(n.classList.contains('grid2')){const cs=[...n.children],ci=cs.findIndex(c=>k5pl(c.innerHTML).startsWith(k5pl(g.yer)));if(ci>=0){at=n;if(ci<cs.length-1){const g2=document.createElement('div');g2.className=n.className;cs.slice(ci+1).forEach(c=>g2.appendChild(c));n.after(g2);}break;}continue;}if(k5pl(n.innerHTML).startsWith(k5pl(g.yer))){at=n;break;}}}
+  at.after(box);}
+  if(!mode&&g.katla&&g.katla.length){const blocks=[];for(let n=h.nextElementSibling;n&&!(n.tagName==='H3'&&/^3\.\d+/.test(n.textContent.trim()));n=n.nextElementSibling){if(g.katla.some(k=>k5pl(n.innerHTML).startsWith(k5pl(k))))blocks.push(n);}
     if(blocks.length){const det=document.createElement('details');det.className='fold k6txt';det.innerHTML='<summary>📄 Metin olarak oku <span class="sub">animasyondaki bilginin yazılı hali</span></summary>';blocks[0].before(det);blocks.forEach(b=>det.appendChild(b));}}
-  const A={g,box,svg:box.querySelector('svg'),cap:box.querySelector('.k6cap'),pb:box.querySelector('.k6pb'),prev:box.querySelector('.k6p'),next:box.querySelector('.k6n'),num:box.querySelector('.k6num'),dots:box.querySelector('.k6dots'),mid:'k6m'+i,i:0,S:null,play:false};
+  const A={g,box,svg:box.querySelector('svg'),cap:box.querySelector('.k6cap'),pb:box.querySelector('.k6pb'),prev:box.querySelector('.k6p'),next:box.querySelector('.k6n'),num:box.querySelector('.k6num'),dots:box.querySelector('.k6dots'),mid:'k6m'+i,i:0,S:null,play:false,mode:mode,auto:mode==='ozet'?1:0};
   A.pb.onclick=()=>{A.user=1;k6play(A);};A.prev.onclick=()=>{k6stop(A);k6go(A,A.i-1,true);};A.next.onclick=()=>{k6stop(A);k6go(A,A.i+1,true);};
   A.dots.querySelectorAll('i').forEach((d,k)=>d.onclick=()=>{k6stop(A);k6go(A,k,true);});
-  k6go(A,0,false);K6.push(A);}
-function k6init(){(K5EK.gorsel||[]).forEach(k6one);if(!K6.length)return;
+  k6go(A,mode==='ozet'?g.adim.length-1:0,false);if(mode==='ozet')A.pb.textContent='↺ Yeniden oynat';K6.push(A);}
+function k6init(){(K5EK.gorsel||[]).forEach((g,i)=>k6one(g,i));if(K5EK.harita){k6one(K5EK.harita,'h','harita');k6one(K5EK.harita,'o','ozet');}if(!K6.length)return;
   /* ekrana ilk girişte kendiliğinden bir kez oynar (hareket açıksa) */
   if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{const A=K6.find(a=>a.box===e.target);if(A&&e.isIntersecting&&!A.auto&&motionOn()&&e.target.closest('section.tab.active')){A.auto=1;k6play(A);io.unobserve(e.target);}}),{threshold:0.6});K6.forEach(A=>io.observe(A.box));}
   const tb=$('#themeBtn');if(tb)tb.addEventListener('click',()=>setTimeout(()=>K6.forEach(A=>k6draw(A,A.S)),30));}
 function k6stopAll(){K6.forEach(k6stop);}
+/* Çözümlü örnekler: adımlar tek tek açılır (k7) */
+function k7init(){const t6=$('#t6');if(!t6)return;state.k7=state.k7||{};
+  t6.querySelectorAll('.card').forEach((c,ci)=>{const ol=c.querySelector('ol.steps');if(!ol||ol.dataset.k7)return;const li=[...ol.children].filter(x=>x.tagName==='LI');if(li.length<2)return;ol.dataset.k7=1;
+    let n=Math.max(1,Math.min(li.length,state.k7[ci]||1));const bar=document.createElement('div');bar.className='k7bar';
+    bar.innerHTML='<p class="k7q sub">🤔 Sonraki adımı açmadan önce düşün: sen olsan ne yapardın?</p><div class="k7row"><button type="button" class="btn alt sm k7n"></button><button type="button" class="btn link k7all">Hepsini göster</button></div>';ol.after(bar);
+    const show=(k,anim)=>{n=Math.min(li.length,k);li.forEach((x,j)=>{const vis=j<n;if(vis&&anim&&x.classList.contains('k7h')&&motionOn()){x.classList.add('k7in');setTimeout(()=>x.classList.remove('k7in'),500);}x.classList.toggle('k7h',!vis);});
+      bar.hidden=n>=li.length;if(!bar.hidden)bar.querySelector('.k7n').textContent='Sonraki adım ('+(n+1)+'/'+li.length+') ▸';state.k7[ci]=n;};
+    bar.querySelector('.k7n').onclick=()=>{show(n+1,true);save();};bar.querySelector('.k7all').onclick=()=>{show(li.length,true);save();};show(n,false);});}
+function k6git(b){if(curTab()!==3)go(3);setTimeout(()=>{const h=k5heads().find(x=>x.textContent.trim().startsWith(b+' '));if(!h)return;const tb=$('nav.tabs'),off=(tb?tb.getBoundingClientRect().height:0)+12;window.scrollTo({top:h.getBoundingClientRect().top+scrollY-off,behavior:motionOn()?'smooth':'auto'});h.classList.add('k6flash');setTimeout(()=>h.classList.remove('k6flash'),1600);},80);}
 /* başlat */
 if(!S)$('#noLogin').style.display='';setTimeout(syncProgress,1500);applyTheme();applyMotion();renderMini();renderQuiz();drawRule();drawK();drawS();rInit();drawG();flush();
 function k4enhance(){
@@ -988,7 +1006,7 @@ function k4enhance(){
     if(h3)g.before(h3);g.before(tip);g.before(mq);const d=document.createElement('details');d.className='recall';d.innerHTML='<summary>Hatırlatma notları <span class="sub">Takılırsan aç</span></summary>';g.before(d);d.appendChild(g);}
   const nav=$('nav.tabs');if(nav&&!$('#tabCnt')){const c=document.createElement('span');c.id='tabCnt';c.setAttribute('aria-hidden','true');nav.appendChild(c);}
   const qr=$('#quizReset'),nb=qr&&qr.closest('.nextbtn');if(nb){const w=document.createElement('div');w.className='resetline';nb.after(w);w.appendChild(qr);qr.className='btn link';}}
-const k4LAST=state.last;k4enhance();k6init();k5init();k4themeFix();
+const k4LAST=state.last;k4enhance();k6init();k5init();k7init();k4themeFix();
 const k4hh=+(location.hash.replace('#b',''))||0,k4st0=k4hh>=1&&k4hh<=8?k4hh:((k4LAST&&k4LAST.t>=1&&k4LAST.t<=8)?k4LAST.t:1);go(k4st0);
 if(k4LAST&&k4LAST.t===k4st0&&(k4st0>1||k4LAST.y>400)){setTimeout(()=>{if(k4LAST.y>0)window.scrollTo(0,k4LAST.y);},80);k4toast('Kaldığın yerden devam: '+k4st0+'. '+TABS[k4st0-1]);}
 let k4lastSv=0;window.addEventListener('scroll',()=>{const n=Date.now();if(n-k4lastSv<800)return;k4lastSv=n;state.last={t:curTab(),y:Math.round(scrollY)};save();},{passive:true});

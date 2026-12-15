@@ -53,6 +53,14 @@ table{width:100%;border-collapse:collapse;font-size:15px}td,th{padding:8px 6px;b
 .prog{font-size:11.5px;color:var(--ink2);margin:3px 0 2px;line-height:1.5}.chip{display:inline-block;padding:0 7px;border-radius:9px;font-size:11px;font-weight:600;border:1px solid var(--line)}.chip.ok{color:#1f7a4d;border-color:#9fd3b5}.chip.mix{color:#8a5a00;border-color:#e3c27a}.chip.up{color:#a12a1e;border-color:#eea89f}
 .spin{display:inline-block;width:16px;height:16px;border:2px solid var(--line);border-top-color:var(--acc2);border-radius:50%;animation:sp 1s linear infinite;vertical-align:middle}@keyframes sp{to{transform:rotate(360deg)}}
 @media(max-width:560px){.hero{grid-template-columns:1fr}}
+/* hızlı tekrar */
+.tk .h{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.tk .h b{font-size:18px}
+.tkc{margin-top:12px;border:1.5px solid var(--line);border-left:6px solid var(--c,var(--acc2));border-radius:12px;padding:14px 14px 12px}
+.tkc .tag{font-size:13px;color:var(--ink2);margin-bottom:6px}.tkc .on{font-size:18px;line-height:1.45;font-weight:600}
+.tkc .arka{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);font-size:17px;line-height:1.5}
+.tkc .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.tkc .row .btn{flex:1 1 140px}
+.tkc .ok{background:var(--ok)}.tkc .no{background:var(--bad)}.tkbar{height:6px;background:var(--line);border-radius:4px;margin-top:10px;overflow:hidden}.tkbar i{display:block;height:100%;background:var(--gold);width:0}
+.tk ul{margin:8px 0 0;padding-left:20px}.tk li{margin:4px 0}.tk a{color:var(--acc)}
 </style>
 </head>
 <body>
@@ -114,6 +122,8 @@ table{width:100%;border-collapse:collapse;font-size:15px}td,th{padding:8px 6px;b
     <div class="streak"><b id="sStreak">0</b>gün seri 🔥</div>
   </div>
 
+  <div class="card tk" id="tkBox" style="display:none"></div>
+
   <div class="card goal"><div><b id="goalT">Bugünün hedefi</b><div class="note" id="goalD"></div></div><a class="btn sm" id="goalBtn" href="#">Başla →</a></div>
 
   <h2>Haftalık paketler</h2>
@@ -129,6 +139,7 @@ table{width:100%;border-collapse:collapse;font-size:15px}td,th{padding:8px 6px;b
 </div>
 <p class="note" style="text-align:center;margin:26px 0 0">Gönüllü olarak hazırlanmış, ücretsiz, okul dışı bir çalışma aracıdır. Millî Eğitim Bakanlığı ya da herhangi bir okulla bağlantılı değildir. · <a href="hakkinda.html" style="color:var(--acc)">Hakkında ve gizlilik</a></p>
 </div>
+<script src="tekrar_kartlari.js"></script>
 <script>
 (function(){
 "use strict";
@@ -256,7 +267,7 @@ if(REG){showVerify();}
 /* panel */
 function show(){$('#login').style.display='none';$('#dash').style.display='';$('#logoutBtn').style.display='';render();}
 function pct(pk){const p=P.progress[pk.id];if(!p)return 0;return Math.round(100*Math.min(8,p.done.length)/8);}
-function render(){$('#hName').textContent=P.ad;$('#hLevel').textContent=P.level+(P.streak>=3?' · alev almış 🔥':'');
+function render(){tkRender();$('#hName').textContent=P.ad;$('#hLevel').textContent=P.level+(P.streak>=3?' · alev almış 🔥':'');
   const base=[0,200,600,1200].filter(x=>x<=P.xp).pop(),next=P.next;const w=next?Math.round(100*(P.xp-base)/(next-base)):100;$('#xpBar').style.width=w+'%';
   $('#xpText').textContent=next?(next-P.xp)+' puan sonra bir üst seviye':'En üst seviyedesin!';
   $('#sXp').textContent=P.xp;$('#sMin').textContent=P.totalMin;$('#sBadge').textContent=P.badges.length;$('#sStreak').textContent=P.streak;
@@ -308,6 +319,41 @@ function render(){$('#hName').textContent=P.ad;$('#hLevel').textContent=P.level+
   /* liderlik */
   $('#board').innerHTML='<tr><th>#</th><th>Öğrenci</th><th>Çalışma puanı</th><th>Seri</th></tr>'+P.board.map((b,i)=>'<tr'+((b.me||(b.id&&b.id===P.id))?' class="me"':'')+'><td><span class="top3">'+(i===0?'🥇':i===1?'🥈':i===2?'🥉':(i+1)+'.')+'</span></td><td>'+esc(b.ad)+'</td><td>'+(b.puan!=null?b.puan:'—')+'</td><td>'+(b.streak?b.streak+'🔥':'')+'</td></tr>').join('');
   $('#sync').textContent='Güncellendi '+new Date().toLocaleTimeString('tr-TR',{hour:'2-digit',minute:'2-digit'});}
+/* Hızlı tekrar: Konu'su bitmiş paketlerin kartları, Leitner kutuları (1·3·7·14·30 gün), cihazda saklanır */
+const TKG=[0,1,3,7,14,30],TKYENI=8;let TKS=null;
+function tkGun(){const d=new Date();return Math.floor((d.getTime()-d.getTimezoneOffset()*6e4)/864e5);}
+function tkYuk(){try{return JSON.parse(localStorage.getItem('ah9-tekrar-'+P.id)||'null')||{c:{},g:0,y:0};}catch(e){return {c:{},g:0,y:0};}}
+function tkKay(st){try{localStorage.setItem('ah9-tekrar-'+P.id,JSON.stringify(st));}catch(e){}}
+function tkPk(id){for(const w of CATALOG)for(const p of w.paketler)if(p.id===id)return Object.assign({h:w.hafta},p);return null;}
+function tkUygun(){const T=window.TEKRAR||{};return Object.keys(T).filter(id=>{const p=P.progress[id];return p&&p.done&&(p.done.includes(3)||p.done.length>=4);});}
+function tkListe(){const T=window.TEKRAR||{},st=tkYuk(),bug=tkGun();if(st.g!==bug){st.g=bug;st.y=0;}
+  const due=[],yeni=[];tkUygun().forEach(id=>T[id].k.forEach((k,i)=>{const key=id+':'+i,c=st.c[key];if(!c)yeni.push(key);else if(c[1]<=bug)due.push([c[1],key]);}));
+  due.sort((a,b)=>a[0]-b[0]);return {st,due:due.map(x=>x[1]),yeni:yeni.slice(0,Math.max(0,TKYENI-st.y))};}
+function tkRender(){const box=$('#tkBox');if(!box)return;const T=window.TEKRAR||{};if(!Object.keys(T).length){box.style.display='none';return;}box.style.display='';if(TKS)return;
+  const L=tkListe(),n=Math.min(12,L.due.length+L.yeni.length),uy=tkUygun();
+  let m;if(!uy.length)m='Bir paketin <b>Konu</b> sekmesini bitirince o haftanın kartları burada çıkar.';
+  else if(!n){const st=L.st;const yarin=Object.values(st.c).filter(c=>c[1]===tkGun()+1).length;m='Bugünlük tamam ✓'+(yarin?' Yarın '+yarin+' kart seni bekliyor.':'');}
+  else m='Bugün <b>'+n+' kart</b> · yaklaşık '+Math.max(1,Math.round(n*0.4))+' dk. Hatırlamaya çalışmak, yeniden okumaktan daha kalıcıdır.';
+  box.innerHTML='<div class="h"><b>⚡ Hızlı tekrar</b>'+(n?'<button class="btn sm" id="tkGo">Başla →</button>':'')+'</div><div class="note" style="margin-top:6px">'+m+'</div><div id="tkArea"></div>';
+  if(n)$('#tkGo').onclick=()=>tkBasla();}
+function tkBasla(){const L=tkListe(),q=L.due.concat(L.yeni).slice(0,12);TKS={q,i:0,st:L.st,ok:0,no:[],geri:{}};$('#tkGo').remove();tkKart();}
+function tkKart(){const a=$('#tkArea'),T=window.TEKRAR;if(TKS.i>=TKS.q.length){tkBitir();return;}
+  const key=TKS.q[TKS.i],[id,ix]=key.split(':'),k=T[id].k[+ix],pk=tkPk(id)||{ders:'',c:'',h:''};
+  a.innerHTML='<div class="tkc" style="--c:'+pk.c+'"><div class="tag">'+pk.ders+' · '+pk.h+'. hafta · '+T[id].ad+' · '+k[2]+'</div><div class="on">'+k[0]+'</div><div class="arka" style="display:none">'+k[1]+'</div>'+
+    '<div class="row" id="tkR1"><button class="btn" id="tkShow">Cevabı göster</button></div><div class="row" id="tkR2" style="display:none"><button class="btn ok" id="tkOk">✓ Bildim</button><button class="btn no" id="tkNo">✗ Bilemedim</button></div>'+
+    '<div class="tkbar"><i style="width:'+Math.round(100*TKS.i/TKS.q.length)+'%"></i></div><div class="note" style="margin-top:4px">'+(TKS.i+1)+' / '+TKS.q.length+'</div></div>';
+  $('#tkShow').onclick=()=>{a.querySelector('.arka').style.display='';$('#tkR1').style.display='none';$('#tkR2').style.display='';$('#tkOk').focus();};
+  $('#tkOk').onclick=()=>tkCevap(key,true);$('#tkNo').onclick=()=>tkCevap(key,false);}
+function tkCevap(key,ok){const st=TKS.st,bug=tkGun(),c=st.c[key];
+  if(!c)st.y=(st.y||0)+1;
+  if(TKS.geri[key]){if(ok){}}
+  else if(ok){const b=Math.min(5,(c?c[0]:0)+1);st.c[key]=[b,bug+TKG[b]];TKS.ok++;}
+  else{st.c[key]=[0,bug+1];TKS.no.push(key);TKS.geri[key]=1;TKS.q.push(key);}
+  tkKay(st);TKS.i++;tkKart();}
+function tkBitir(){const T=window.TEKRAR,ilk=TKS.q.length-TKS.no.length,no=[...new Set(TKS.no)];
+  const li=no.map(key=>{const [id,ix]=key.split(':'),pk=tkPk(id);return '<li>'+T[id].k[+ix][0]+(pk&&pk.dosya?' <a href="'+pk.dosya+'#b3">'+pk.ders+' · '+T[id].k[+ix][2]+' →</a>':'')+'</li>';}).join('');
+  $('#tkArea').innerHTML='<div class="tkc"><div class="on">Bitti: '+ilk+' karttan '+(ilk-no.length)+' tanesini bildin.</div>'+(no.length?'<div class="note" style="margin-top:6px">Bilemediklerin yarın yeniden gelecek. İstersen konuya dön:</div><ul>'+li+'</ul>':'<div class="note" style="margin-top:6px">Bildiğin kartlar giderek daha seyrek gelir: 1, 3, 7, 14, 30 gün sonra.</div>')+'</div>';
+  TKS=null;}
 function esc(x){return String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;');}
 /* otomatik giriş */
 (async()=>{if(S){$('#go').innerHTML='<span class="spin"></span>';try{const r=await api({action:'login',id:S.id,pin:S.pin});if(r.ok){P=r;show();return;}}catch(e){}$('#go').textContent='Giriş yap';}})();

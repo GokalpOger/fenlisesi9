@@ -1490,5 +1490,552 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: dizilimden tablodaki yere",
+  "vb": [
+   380,
+   430
+  ],
+  "nesne": [
+   {
+    "id": "n0",
+    "t": "kutu",
+    "x": 100,
+    "y": 8,
+    "w": 180,
+    "h": 44,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper"
+   },
+   {
+    "id": "t0",
+    "t": "yazi",
+    "x": 190,
+    "y": 36,
+    "s": "Elektron dizilimi",
+    "fs": 16,
+    "renk": "ink",
+    "kalin": true
+   },
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 4,
+    "y": 104,
+    "w": 112,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 60,
+    "y": 127,
+    "s": "Periyot",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 60,
+    "y": 148,
+    "s": "en büyük n",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 134,
+    "y": 104,
+    "w": 112,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 190,
+    "y": 127,
+    "s": "Blok",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 190,
+    "y": 148,
+    "s": "son alt kabuk",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 264,
+    "y": 104,
+    "w": 112,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 320,
+    "y": 127,
+    "s": "Grup",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 320,
+    "y": 148,
+    "s": "değerlik e⁻",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "a1",
+    "t": "ok",
+    "x1": 160,
+    "y1": 52,
+    "x2": 70,
+    "y2": 101,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 190,
+    "y1": 52,
+    "x2": 190,
+    "y2": 101,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a3",
+    "t": "ok",
+    "x1": 220,
+    "y1": 52,
+    "x2": 310,
+    "y2": 101,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 90,
+    "y": 212,
+    "w": 200,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "o": 0
+   },
+   {
+    "id": "t4",
+    "t": "yazi",
+    "x": 190,
+    "y": 235,
+    "s": "Tablodaki yer",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 190,
+    "y": 256,
+    "s": "periyot + blok + grup",
+    "fs": 13,
+    "renk": "ink2",
+    "o": 0
+   },
+   {
+    "id": "b1",
+    "t": "ok",
+    "x1": 60,
+    "y1": 160,
+    "x2": 140,
+    "y2": 209,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b2",
+    "t": "ok",
+    "x1": 190,
+    "y1": 160,
+    "x2": 190,
+    "y2": 209,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b3",
+    "t": "ok",
+    "x1": 320,
+    "y1": 160,
+    "x2": 240,
+    "y2": 209,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 4,
+    "y": 300,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 92,
+    "y": 323,
+    "s": "Tersine yol",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 92,
+    "y": 344,
+    "s": "yerden Z ve dizilim",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "kutu",
+    "x": 200,
+    "y": 300,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t6",
+    "t": "yazi",
+    "x": 288,
+    "y": 323,
+    "s": "Aynı grup",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 288,
+    "y": 344,
+    "s": "benzer dizilim",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "c1",
+    "t": "ok",
+    "x1": 160,
+    "y1": 264,
+    "x2": 110,
+    "y2": 297,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "c3",
+    "t": "ok",
+    "x1": 220,
+    "y1": 264,
+    "x2": 270,
+    "y2": 297,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n7",
+    "t": "kutu",
+    "x": 4,
+    "y": 384,
+    "w": 176,
+    "h": 40,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "kesik": true,
+    "o": 0
+   },
+   {
+    "id": "t7",
+    "t": "yazi",
+    "x": 92,
+    "y": 409,
+    "s": "Z > 36 ve f bloğu",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "c2",
+    "t": "ok",
+    "x1": 92,
+    "y1": 352,
+    "x2": 92,
+    "y2": 381,
+    "renk": "ink2",
+    "kal": 2,
+    "kesik": true,
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Bu haftanın kaynağı tek: <b>elektron dizilimi</b>. Atomun tablodaki yeri bu dizilimde yazılıdır; dizilimden üç bilgi okunur."
+   },
+   {
+    "d": {
+     "n1": {
+      "o": 1
+     },
+     "t1": {
+      "o": 1
+     },
+     "s1": {
+      "o": 1
+     },
+     "a1": {
+      "o": 1
+     }
+    },
+    "yazi": "<b>Periyot</b>: dizilimdeki en büyük n. [Ar] ile başlayan kısa yazım 4. periyot demektir (3.1)."
+   },
+   {
+    "d": {
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "a2": {
+      "o": 1
+     }
+    },
+    "yazi": "<b>Blok</b>: son elektronun girdiği alt kabuk (s, p, d, f). Tablonun şekli blokların genişliğinden gelir: 2, 6, 10, 14 sütun (3.2)."
+   },
+   {
+    "d": {
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "a3": {
+      "o": 1
+     }
+    },
+    "yazi": "<b>Grup</b>: değerlik elektronlarından hesaplanır ve 1-18 numarası A/B adına çevrilir. d bloğunda s ve d elektronları birlikte sayılır (3.3)."
+   },
+   {
+    "d": {
+     "n4": {
+      "o": 1
+     },
+     "t4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "b1": {
+      "o": 1
+     },
+     "b2": {
+      "o": 1
+     },
+     "b3": {
+      "o": 1
+     },
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "c1": {
+      "o": 1
+     }
+    },
+    "yazi": "Üçü birlikte <b>tablodaki yeri</b> verir. Yol iki yönlüdür: tablodaki yerden geriye atom numarası ve dizilim de bulunur (3.4)."
+   },
+   {
+    "d": {
+     "n6": {
+      "o": 1
+     },
+     "t6": {
+      "o": 1
+     },
+     "s6": {
+      "o": 1
+     },
+     "c3": {
+      "o": 1
+     },
+     "n7": {
+      "o": 1
+     },
+     "t7": {
+      "o": 1
+     },
+     "c2": {
+      "o": 1
+     }
+    },
+    "yazi": "Aynı gruptakiler benzer değerlik dizilimine sahiptir, bu yüzden benzer davranır (3.5). Z &gt; 36 ve f bloğu fen lisesi derinliğidir (3.6). Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "Bir elementin periyodu dizilimden nasıl okunur?",
+   "arka": "Temel hâl dizilimindeki en büyük n periyodu verir. Fe [Ar] 4s² 3d⁶ → 4. periyot."
+  },
+  {
+   "bolum": "3.1",
+   "on": "Periyotların eleman sayıları sırasıyla kaçtır?",
+   "arka": "2, 8, 8, 18, 18, 32, 32."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Bir elementin bloğu neye göre belirlenir?",
+   "arka": "Son elektronun girdiği alt kabuğa göre: s, p, d ya da f."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Helyum hangi blokta ve hangi gruptadır?",
+   "arka": "1s² ile s bloğundadır ama soy gaz olduğu için 18. grupta (8A) yer alır."
+  },
+  {
+   "bolum": "3.3",
+   "on": "d bloğundaki bir elementin grup numarası nasıl hesaplanır?",
+   "arka": "ns ve (n−1)d elektronları toplanır. Fe: 2 + 6 = 8. grup (8B)."
+  },
+  {
+   "bolum": "3.3",
+   "on": "p bloğundaki bir elementin 1-18 grup numarası nasıl bulunur?",
+   "arka": "10 + (ns + np). S: 10 + (2 + 4) = 16. grup (6A)."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Cu [Ar] 4s¹ 3d¹⁰ hangi gruptadır?",
+   "arka": "1 + 10 = 11. grup, yani 1B. 4s¹ elektronuna bakıp 1A demek yanlıştır."
+  },
+  {
+   "bolum": "3.4",
+   "on": "4. periyot, 15. gruptaki elementin atom numarası kaçtır?",
+   "arka": "Önceki soy gaz Ar (18) + periyottaki sıra (15) = 33."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Ca²⁺ iyonu [Ar] dizilimindedir. Ca atomunun yeri nasıl bulunur?",
+   "arka": "Önce Z bulunur: 18 + 2 = 20. Atom [Ar] 4s² → 4. periyot, 2. grup (2A)."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Na⁺, Mg²⁺, O²⁻ ve F⁻ iyonlarının ortak özelliği nedir?",
+   "arka": "Dördü de neonun dizilimine ([Ne]) sahiptir: A grubu iyonları soy gaz dizilimine ulaşır."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Aynı gruptaki elementler neden benzer davranır?",
+   "arka": "Değerlik dizilimleri benzerdir: Si 3s² 3p² ile Sn 5s² 5p² gibi."
+  },
+  {
+   "bolum": "3.6",
+   "on": "Kriptondan (Z = 36) sonra alt kabuklar hangi sırayla dolar?",
+   "arka": "5s, 4d, 5p. n + l eşitse n değeri küçük olan önce dolar."
+  }
  ]
 }
