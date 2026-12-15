@@ -187,7 +187,7 @@ function kapanis(tur,m){const e=G.v.e;
 async function bitir(){$('#oyun').style.display='none';$('#son').style.display='';const L=ED.SEVIYE[G.s];
   const y=yerel(),eski=Math.max(y.best[G.s]||0,SUNUCU[G.s]||0),rekor=G.puan>eski;y.best[G.s]=Math.max(y.best[G.s]||0,G.puan);y.n=(y.n||0)+1;yerelKay(y);
   $('#sSev').textContent=G.s+'. '+L.ad+' · oyun bitti';$('#sPuan').innerHTML=G.puan+' puan'+(rekor?'<span class="rekor">Yeni rekor!</span>':'');
-  const ort=G.cozulen?(G.ipucu/TUR).toFixed(1):'–';
+  const ort=(G.ipucu/TUR).toFixed(1).replace('.',',');
   let oz='<b>'+G.cozulen+'/'+TUR+'</b> vaka çözüldü · vaka başına ortalama '+ort+' ipucu · '+G.yanlis+' yanlış tahmin.';
   if(G.s<6&&!acik(G.s+1)&&G.puan<P.kilit)oz+='<br>Sıradaki dosya için '+P.kilit+' puan gerekiyor: '+(P.kilit-G.puan)+' puan kaldı.';
   else if(G.s<6&&G.puan>=P.kilit&&eski<P.kilit)oz+='<br>🔓 '+(G.s+1)+'. dosya açıldı: '+ED.SEVIYE[G.s+1].ad+'!';
@@ -199,7 +199,7 @@ async function bitir(){$('#oyun').style.display='none';$('#son').style.display='
   else{lb.innerHTML='<span class="note">Lider tablosuna kaydediliyor…</span>';
     try{const r=await api({action:'oyunskor',id:S.id,pin:S.pin,tur:G.tok,oyun:'ed',seviye:G.s,puan:G.puan,cozulen:G.cozulen,ipucu:G.ipucu,yanlis:G.yanlis});
       if(!r.ok)throw new Error(r.error);LB=r;if(r.ben&&r.ben.enIyi)SUNUCU=r.ben.enIyi;
-      const h=r.ben&&r.ben.hafta,t=r.ben&&r.ben.tum;lb.innerHTML='🏆 Bu hafta <b>'+(h&&h.sira?h.sira+'.':'–')+'</b> sıradasın ('+(h?h.puan:0)+' puan) · tüm zamanlarda <b>'+(t&&t.sira?t.sira+'.':'–')+'</b>.'+(h&&h.sira>1&&h.onunde?' Bir üstündekine <b>'+h.onunde+'</b> puan var.':'');}
+      const h=r.ben&&r.ben.hafta,t=r.ben&&r.ben.tum;lb.innerHTML='🏆 Bu hafta <b>'+(h&&h.sira?h.sira+'.':'–')+'</b> sıradasın ('+(h?h.puan:0)+' puan), tüm zamanlarda <b>'+(t&&t.sira?t.sira+'.':'–')+'</b> sıradasın.'+(h&&h.sira>1&&h.onunde?' Bir üst sıraya <b>'+h.onunde+'</b> puan kaldı.':h&&h.sira===1?' Haftanın dedektifi sensin! 🥇':'');}
     catch(e){lb.innerHTML='<p class="note">Lider tablosuna kaydedilemedi: '+esc(e.message)+' Puanın bu cihazda kaydedildi.</p>';}}
   scrollTo(0,0);}
 $('#tekrarBtn').onclick=()=>basla(G.s);
