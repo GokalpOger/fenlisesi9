@@ -1302,5 +1302,566 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: neye göre, ne kadar, ne hızla?",
+  "vb": [
+   380,
+   436
+  ],
+  "nesne": [
+   {
+    "id": "n0",
+    "t": "kutu",
+    "x": 100,
+    "y": 6,
+    "w": 180,
+    "h": 54,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1"
+   },
+   {
+    "id": "t0",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 29,
+    "s": "Referans noktası",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1"
+   },
+   {
+    "id": "s0",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 50,
+    "s": "neye göre?",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1"
+   },
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 100,
+    "y": 98,
+    "w": 180,
+    "h": 54,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 121,
+    "s": "Konum",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 142,
+    "s": "uzaklık + yön",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "a1",
+    "t": "ok",
+    "x1": 190,
+    "y1": 60,
+    "x2": 190,
+    "y2": 95,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 4,
+    "y": 190,
+    "w": 176,
+    "h": 54,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 213,
+    "s": "Alınan yol",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 234,
+    "s": "rotanın uzunluğu",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 200,
+    "y": 190,
+    "w": 176,
+    "h": 54,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 213,
+    "s": "Yer değiştirme",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 234,
+    "s": "son − ilk konum",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 150,
+    "y1": 152,
+    "x2": 95,
+    "y2": 187,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a3",
+    "t": "ok",
+    "x1": 230,
+    "y1": 152,
+    "x2": 285,
+    "y2": 187,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 4,
+    "y": 282,
+    "w": 176,
+    "h": 54,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t4",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 305,
+    "s": "Ortalama sürat",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 326,
+    "s": "yol / süre",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 200,
+    "y": 282,
+    "w": 176,
+    "h": 54,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 305,
+    "s": "Ortalama hız",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 326,
+    "s": "Δx / Δt",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "b1",
+    "t": "ok",
+    "x1": 92,
+    "y1": 244,
+    "x2": 92,
+    "y2": 279,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b2",
+    "t": "ok",
+    "x1": 288,
+    "y1": 244,
+    "x2": 288,
+    "y2": 279,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "kutu",
+    "x": 4,
+    "y": 374,
+    "w": 176,
+    "h": 54,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t6",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 397,
+    "s": "Anlık sürat, hız",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 418,
+    "s": "çok kısa süre",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "c1",
+    "t": "ok",
+    "x1": 92,
+    "y1": 336,
+    "x2": 92,
+    "y2": 371,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "c2",
+    "t": "ok",
+    "x1": 288,
+    "y1": 336,
+    "x2": 168,
+    "y2": 371,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n7",
+    "t": "kutu",
+    "x": 236,
+    "y": 374,
+    "w": 140,
+    "h": 54,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "t7",
+    "t": "yazi",
+    "x": 306.0,
+    "y": 397,
+    "s": "İvme",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "s7",
+    "t": "yazi",
+    "x": 306.0,
+    "y": 418,
+    "s": "hız değişirse",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "c3",
+    "t": "ok",
+    "x1": 180,
+    "y1": 401,
+    "x2": 233,
+    "y2": 401,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Hareketin ilk sorusu: <b>neye göre?</b> Otobüsteki yolcu otobüse göre durur, duraktaki kişiye göre ilerler. Hareket ya da durgunluk bir referans noktasına göre söylenir (3.1)."
+   },
+   {
+    "d": {
+     "n1": {
+      "o": 1
+     },
+     "t1": {
+      "o": 1
+     },
+     "s1": {
+      "o": 1
+     },
+     "a1": {
+      "o": 1
+     }
+    },
+    "yazi": "Referans noktası seçilince <b>konum</b> uzaklık ve yönle yazılır. Durak referans, doğu + ise fırın x = +300 m, eczane x = −200 m. Referans değişirse konum değerleri değişir (3.2)."
+   },
+   {
+    "d": {
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "a2": {
+      "o": 1
+     },
+     "a3": {
+      "o": 1
+     }
+    },
+    "yazi": "Cisim hareket edince iki şey ölçülür: rotanın uzunluğu <b>alınan yol</b>, ilk konumdan son konuma çizilen ok <b>yer değiştirme</b>: Δx = x<sub>son</sub> − x<sub>ilk</sub>. |Δx| hiçbir zaman yoldan büyük olmaz (3.3)."
+   },
+   {
+    "d": {
+     "n4": {
+      "o": 1
+     },
+     "t4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "b1": {
+      "o": 1
+     },
+     "b2": {
+      "o": 1
+     }
+    },
+    "yazi": "Her birini süreye böl: yol / süre <b>ortalama sürat</b>, Δx / Δt <b>ortalama hız</b> olur. 400 m doğu, 100 m batı, 100 s: 5 m/s ve 3 m/s doğuya (3.4)."
+   },
+   {
+    "d": {
+     "n6": {
+      "o": 1
+     },
+     "t6": {
+      "o": 1
+     },
+     "s6": {
+      "o": 1
+     },
+     "c1": {
+      "o": 1
+     },
+     "c2": {
+      "o": 1
+     }
+    },
+    "yazi": "Süre çok kısaltılınca <b>anlık sürat</b> ve <b>anlık hız</b> bulunur. Gösterge anlık sürati verir; anlık hız buna o andaki yönü ekler (3.5)."
+   },
+   {
+    "d": {
+     "n7": {
+      "o": 1
+     },
+     "t7": {
+      "o": 1
+     },
+     "s7": {
+      "o": 1
+     },
+     "c3": {
+      "o": 1
+     }
+    },
+    "yazi": "Anlık hız değişiyorsa hareket <b>ivmelidir</b>: hızlanma, yavaşlama ya da sabit süratle dönme. Düz yolda sabit süratle giden cismin ivmesi sıfırdır (3.6). Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "Bir cismin hareketli mi durgun mu olduğu neye bağlıdır?",
+   "arka": "Seçilen referans noktasına. Otobüsteki yolcu otobüse göre durgun, duraktaki kişiye göre hareketlidir."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Durak referans noktası, doğu + yön. Fırın 300 m doğuda, eczane 200 m batıda. Konumları nedir?",
+   "arka": "Fırın x = +300 m, eczane x = −200 m. Konum uzaklık ve yönle verilir."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Referans noktası değişirse konum değerleri mi, yer değiştirme mi değişir?",
+   "arka": "Yalnız konum değerleri değişir. Yer değiştirme (son konum − ilk konum) ve alınan yol aynı kalır."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Bir cisim x = +3 m'den x = +8 m'ye gidip x = +6 m'ye dönüyor. Alınan yol ve yer değiştirme nedir?",
+   "arka": "Alınan yol 5 + 2 = 7 m. Yer değiştirme Δx = 6 − 3 = +3 m."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Yer değiştirmenin büyüklüğü alınan yola ne zaman eşit olur?",
+   "arka": "Cisim düz bir çizgide yön değiştirmeden gidince. Öteki durumlarda |Δx| alınan yoldan küçüktür."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Ortalama sürat ile ortalama hız nasıl tanımlanır?",
+   "arka": "Ortalama sürat = alınan yol / süre (skaler). Ortalama hız = yer değiştirme / süre (vektörel, yönü Δx'in yönü)."
+  },
+  {
+   "bolum": "3.4",
+   "on": "2 km 20 km/sa ile, sonraki 2 km 60 km/sa ile gidiliyor. Ortalama sürat 40 km/sa mıdır?",
+   "arka": "Hayır. Süreler 6 dk + 2 dk = 8 dk; 4 km / 8 dk = 30 km/sa. Ortalama sürat = toplam yol / toplam süre."
+  },
+  {
+   "bolum": "3.4",
+   "on": "km/sa ile m/s arasında nasıl çeviri yapılır? 54 km/sa kaç m/s'dir?",
+   "arka": "km/sa → m/s için 3,6'ya böl, m/s → km/sa için 3,6 ile çarp. 54 / 3,6 = 15 m/s."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Anlık sürat ile anlık hız arasındaki fark nedir?",
+   "arka": "Büyüklükleri eşittir; anlık hız ayrıca o andaki hareket yönünü taşır. Otomobil göstergesi yalnız anlık sürati verir."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Anlık sürate nasıl yaklaşılır?",
+   "arka": "Ortalama sürat gittikçe kısalan bir süre için hesaplanır. 10 m'yi 0,5 s'de geçen araç: 10 / 0,5 = 20 m/s."
+  },
+  {
+   "bolum": "3.6",
+   "on": "İvme neyin değişme hızıdır?",
+   "arka": "Hızın. İvme vektöreldir: hızlanma, yavaşlama ya da yön değişimi ivmeli harekettir."
+  },
+  {
+   "bolum": "3.6",
+   "on": "Virajı sabit 50 km/sa süratle dönen aracın ivmesi var mıdır?",
+   "arka": "Evet. Sürat sabit ama yön değişiyor; hız vektörü değiştiği için hareket ivmelidir."
+  }
  ]
 }

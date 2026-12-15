@@ -1496,5 +1496,577 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: iki yol, aynı bileşke",
+  "vb": [
+   380,
+   376
+  ],
+  "nesne": [
+   {
+    "id": "n0",
+    "t": "kutu",
+    "x": 90,
+    "y": 8,
+    "w": 200,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1"
+   },
+   {
+    "id": "t0",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 31,
+    "s": "Farklı doğrultu",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1"
+   },
+   {
+    "id": "s0",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 52,
+    "s": "büyüklük toplanmaz",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1"
+   },
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 4,
+    "y": 110,
+    "w": 112,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 60.0,
+    "y": 133,
+    "s": "Uç uca",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 60.0,
+    "y": 154,
+    "s": "ilk → son uç",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 134,
+    "y": 110,
+    "w": 112,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 133,
+    "s": "Paralelkenar",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 154,
+    "s": "ortak köşegen",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 264,
+    "y": 110,
+    "w": 112,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 320.0,
+    "y": 133,
+    "s": "Bileşenler",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 320.0,
+    "y": 154,
+    "s": "işaretli x, y",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "eq",
+    "t": "yazi",
+    "x": 125,
+    "y": 143,
+    "s": "=",
+    "fs": 15,
+    "renk": "ink2",
+    "kalin": true,
+    "o": 0
+   },
+   {
+    "id": "a1",
+    "t": "ok",
+    "x1": 150,
+    "y1": 64,
+    "x2": 70,
+    "y2": 107,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 190,
+    "y1": 64,
+    "x2": 190,
+    "y2": 107,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a3",
+    "t": "ok",
+    "x1": 230,
+    "y1": 64,
+    "x2": 310,
+    "y2": 107,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 4,
+    "y": 212,
+    "w": 112,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t4",
+    "t": "yazi",
+    "x": 60.0,
+    "y": 235,
+    "s": "Çıkarma",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 60.0,
+    "y": 256,
+    "s": "zıttını ekle",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 134,
+    "y": 212,
+    "w": 112,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 235,
+    "s": "Sınırlar",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 256,
+    "s": "açı ↑ ise R ↓",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "kutu",
+    "x": 264,
+    "y": 212,
+    "w": 112,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "t6",
+    "t": "yazi",
+    "x": 320.0,
+    "y": 235,
+    "s": "Kesin bileşke",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 320.0,
+    "y": 256,
+    "s": "x, y ayrı ayrı",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "b1",
+    "t": "ok",
+    "x1": 60,
+    "y1": 166,
+    "x2": 60,
+    "y2": 209,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b2",
+    "t": "ok",
+    "x1": 165,
+    "y1": 166,
+    "x2": 100,
+    "y2": 209,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b3",
+    "t": "ok",
+    "x1": 190,
+    "y1": 166,
+    "x2": 190,
+    "y2": 209,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b4",
+    "t": "ok",
+    "x1": 320,
+    "y1": 166,
+    "x2": 320,
+    "y2": 209,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n7",
+    "t": "kutu",
+    "x": 102,
+    "y": 312,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "kesik": true,
+    "o": 0
+   },
+   {
+    "id": "t7",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 335,
+    "s": "Üç vektör",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s7",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 356,
+    "s": "kapalıysa R = 0",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "c1",
+    "t": "ok",
+    "x1": 190,
+    "y1": 268,
+    "x2": 190,
+    "y2": 309,
+    "renk": "ink2",
+    "kal": 2,
+    "kesik": true,
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Doğrultuları farklı vektörlerin <b>büyüklükleri doğrudan toplanmaz</b>: 3 km doğuya, sonra 4 km kuzeye yürüyen kişi başlangıçtan 5 km uzaktadır, 7 km değil. Toplamanın kuralı okların geometrisidir (3.1)."
+   },
+   {
+    "d": {
+     "n1": {
+      "o": 1
+     },
+     "t1": {
+      "o": 1
+     },
+     "s1": {
+      "o": 1
+     },
+     "a1": {
+      "o": 1
+     },
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "a2": {
+      "o": 1
+     },
+     "eq": {
+      "o": 1
+     }
+    },
+    "yazi": "İki çizim yolu aynı bileşkeyi verir. <b>Uç uca</b>: her vektörün başlangıcı öncekinin ucuna, bileşke ilk başlangıçtan son uca (3.2). <b>Paralelkenar</b>: aynı noktadan başlat, ortak başlangıçtan çıkan köşegeni al (3.3)."
+   },
+   {
+    "d": {
+     "n4": {
+      "o": 1
+     },
+     "t4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "b1": {
+      "o": 1
+     },
+     "b2": {
+      "o": 1
+     },
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "b3": {
+      "o": 1
+     }
+    },
+    "yazi": "Çizimden iki sonuç çıkar. <b>Çıkarma</b> zıttını eklemektir: a⃗ − b⃗ = a⃗ + (−b⃗), paralelkenarın öteki köşegeni (3.4). Bileşke |a − b| ile a + b arasındadır; <b>açı büyüdükçe küçülür</b> (3.5)."
+   },
+   {
+    "d": {
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "a3": {
+      "o": 1
+     },
+     "n6": {
+      "o": 1
+     },
+     "t6": {
+      "o": 1
+     },
+     "s6": {
+      "o": 1
+     },
+     "b4": {
+      "o": 1
+     }
+    },
+    "yazi": "Hesap yolu: vektörü işaretli <b>dik bileşenlerine</b> ayır; doğu ve kuzey +, batı ve güney − (3.6). x'leri ve y'leri ayrı topla, büyüklüğü Pisagor'la bul: (6, 8) → 10 N (3.7)."
+   },
+   {
+    "d": {
+     "n7": {
+      "o": 1
+     },
+     "t7": {
+      "o": 1
+     },
+     "s7": {
+      "o": 1
+     },
+     "c1": {
+      "o": 1
+     }
+    },
+    "yazi": "Fen lisesi derinliği: üç vektörde en büyüğü öbürlerinin toplamından büyük değilse vektörler kapalı çokgen kurabilir, en küçük bileşke 0 olur (3.5). Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "3 N doğu ve 4 N kuzey yönlü iki kuvvetin bileşkesi neden 7 N değildir?",
+   "arka": "Doğrultuları farklı vektörlerin büyüklükleri doğrudan toplanmaz. Bileşke √(3² + 4²) = 5 N; 7 N yalnız aynı yönde olur."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Uç uca ekleme yönteminde bileşke nasıl çizilir?",
+   "arka": "İlk vektörün başlangıcından son vektörün ucuna çizilen oktur. Ara noktalar önemsizdir."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Uç uca eklenen vektörler kapalı bir çokgen oluşturuyorsa bileşke nedir?",
+   "arka": "Sıfır vektörü. Kuvvetler için bu, dengedir."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Paralelkenar yönteminde iki köşegenden hangisi bileşkedir?",
+   "arka": "Ortak başlangıç noktasından çıkan köşegen. İki ucu birleştiren köşegen farkı (a⃗ − b⃗) verir."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Duvara doğuya 6 m/s ile çarpıp batıya 6 m/s ile dönen topun hız değişimi nedir?",
+   "arka": "12 m/s batıya. Sürat aynı kaldı ama yön değişti: Δv⃗ = (−6) − (+6) = −12 m/s."
+  },
+  {
+   "bolum": "3.4",
+   "on": "a⃗ − b⃗ ile b⃗ − a⃗ arasındaki ilişki nedir?",
+   "arka": "Aynı büyüklükte, zıt yönlüdür: b⃗ − a⃗ = −(a⃗ − b⃗). Çıkarmada sıra önemlidir."
+  },
+  {
+   "bolum": "3.5",
+   "on": "5 N ve 3 N büyüklüğündeki iki kuvvetin bileşkesi hangi aralıkta olabilir?",
+   "arka": "2 N ile 8 N arasında: |a − b| ≤ R ≤ a + b. Zıt yönde 2 N, aynı yönde 8 N."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Büyüklüğü F olan iki kuvvet arasındaki açı 120° ise bileşke kaçtır?",
+   "arka": "F. Paralelkenar iki eşkenar üçgene ayrılır, köşegen kenara eşittir. (60° → F√3, 90° → F√2)"
+  },
+  {
+   "bolum": "3.5",
+   "on": "4 N, 5 N ve 12 N büyüklüğündeki üç kuvvetin bileşkesi en az kaç N olabilir?",
+   "arka": "3 N. En büyük kuvvet (12 N) öbürlerinin toplamından (9 N) büyük: 12 − 9 = 3 N. Kapalı üçgen kurulamaz."
+  },
+  {
+   "bolum": "3.6",
+   "on": "Bileşenleri F<sub>x</sub> = 8 N ve F<sub>y</sub> = −6 N olan kuvvetin büyüklüğü ve yönelimi nedir?",
+   "arka": "10 N, güneydoğu tarafı (x + doğu, y − güney). √(8² + 6²) = 10."
+  },
+  {
+   "bolum": "3.6",
+   "on": "Yatayla 30° açı yapan 12 N'luk kuvvetin yatay ve düşey bileşenleri nedir?",
+   "arka": "Düşey 6 N (30°'nin karşısı, hipotenüsün yarısı), yatay 6√3 ≈ 10,4 N."
+  },
+  {
+   "bolum": "3.7",
+   "on": "5 N doğu, 2 N batı ve 4 N kuzey yönlü üç kuvvetin bileşkesi kaç N'dur?",
+   "arka": "R<sub>x</sub> = 5 − 2 = 3 N, R<sub>y</sub> = 4 N → R = 5 N (3-4-5), kuzeydoğu tarafı."
+  }
  ]
 }

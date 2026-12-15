@@ -2076,5 +2076,626 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: her doğru y = x'ten türer",
+  "vb": [
+   380,
+   452
+  ],
+  "nesne": [
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 100,
+    "y": 8,
+    "w": 180,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1"
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 31,
+    "s": "f(x) = x",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1"
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 52,
+    "s": "referans doğru",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1"
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 100,
+    "y": 96,
+    "w": 180,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 119,
+    "s": "a(x − r) + k",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 140,
+    "s": "uzat, yansıt, ötele",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "a1",
+    "t": "ok",
+    "x1": 190,
+    "y1": 60,
+    "x2": 190,
+    "y2": 93,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 4,
+    "y": 184,
+    "w": 160,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 84.0,
+    "y": 207,
+    "s": "ax + b",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 84.0,
+    "y": 228,
+    "s": "b = k − ar",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 216,
+    "y": 184,
+    "w": 160,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t4",
+    "t": "yazi",
+    "x": 296.0,
+    "y": 207,
+    "s": "a = 0",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 296.0,
+    "y": 228,
+    "s": "sabit: g(x) = k",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 130,
+    "y1": 148,
+    "x2": 84,
+    "y2": 181,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a3",
+    "t": "ok",
+    "x1": 250,
+    "y1": 148,
+    "x2": 296,
+    "y2": 181,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 4,
+    "y": 272,
+    "w": 112,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 60.0,
+    "y": 295,
+    "s": "Sıfır, işaret",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 60.0,
+    "y": 316,
+    "s": "x = −b/a",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "kutu",
+    "x": 134,
+    "y": 272,
+    "w": 112,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "t6",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 295,
+    "s": "Artanlık",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 316,
+    "s": "a'nın işareti",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "a4",
+    "t": "ok",
+    "x1": 190,
+    "y1": 148,
+    "x2": 190,
+    "y2": 269,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a5",
+    "t": "ok",
+    "x1": 60,
+    "y1": 236,
+    "x2": 60,
+    "y2": 269,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n7",
+    "t": "kutu",
+    "x": 4,
+    "y": 360,
+    "w": 172,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "t7",
+    "t": "yazi",
+    "x": 90.0,
+    "y": 383,
+    "s": "Bire birlik",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "s7",
+    "t": "yazi",
+    "x": 90.0,
+    "y": 404,
+    "s": "farklı x, farklı y",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "n8",
+    "t": "kutu",
+    "x": 204,
+    "y": 360,
+    "w": 172,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.8",
+    "o": 0
+   },
+   {
+    "id": "t8",
+    "t": "yazi",
+    "x": 290.0,
+    "y": 383,
+    "s": "En büyük-küçük",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.8",
+    "o": 0
+   },
+   {
+    "id": "s8",
+    "t": "yazi",
+    "x": 290.0,
+    "y": 404,
+    "s": "aralığın uçlarında",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.8",
+    "o": 0
+   },
+   {
+    "id": "a7",
+    "t": "ok",
+    "x1": 160,
+    "y1": 324,
+    "x2": 110,
+    "y2": 357,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a8",
+    "t": "ok",
+    "x1": 220,
+    "y1": 324,
+    "x2": 270,
+    "y2": 357,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n9",
+    "t": "kutu",
+    "x": 264,
+    "y": 272,
+    "w": 112,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.9",
+    "o": 0
+   },
+   {
+    "id": "t9",
+    "t": "yazi",
+    "x": 320.0,
+    "y": 295,
+    "s": "Parçalı",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.9",
+    "o": 0
+   },
+   {
+    "id": "s9",
+    "t": "yazi",
+    "x": 320.0,
+    "y": 316,
+    "s": "ısıtılan buz",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.9",
+    "o": 0
+   },
+   {
+    "id": "a6",
+    "t": "ok",
+    "x1": 320,
+    "y1": 236,
+    "x2": 320,
+    "y2": 269,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "t10",
+    "t": "yazi",
+    "x": 190,
+    "y": 442,
+    "s": "Sık karışanlar: 3.10 ›",
+    "fs": 13,
+    "renk": "ink2",
+    "kalin": true,
+    "git": "3.10",
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Haftanın kaynağı tek doğru: <b>f(x) = x</b>. Tanım ve görüntü kümesi ℝ, ℝ'de artan ve bire bir, tek sıfırı 0, eğimi 1 (3.1)."
+   },
+   {
+    "d": {
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "a1": {
+      "o": 1
+     }
+    },
+    "yazi": "Her doğrusal fonksiyon ondan üç işlemle türer: a ile uzat, sıkıştır ya da yansıt; r ile yatay, k ile dikey ötele. O(0, 0) noktası (r, k)'ye gider (3.2)."
+   },
+   {
+    "d": {
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "a2": {
+      "o": 1
+     },
+     "n4": {
+      "o": 1
+     },
+     "t4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "a3": {
+      "o": 1
+     }
+    },
+    "yazi": "Parantezi açınca <b>ax + b</b> çıkar: b = k − ar. Tersine giderken (r, k) grafikteki herhangi bir nokta olabilir (3.3). a = 0 ise g(x) = k: sabit fonksiyon ayrı ele alınır (3.4)."
+   },
+   {
+    "d": {
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "a5": {
+      "o": 1
+     },
+     "n6": {
+      "o": 1
+     },
+     "t6": {
+      "o": 1
+     },
+     "s6": {
+      "o": 1
+     },
+     "a4": {
+      "o": 1
+     }
+    },
+    "yazi": "a ≠ 0 iken sıfır x = −b/a'dır; işaret yalnız orada değişir (3.5). <b>a'nın işareti</b> davranışı belirler: a &gt; 0 artan, a &lt; 0 azalan. İspat keyfî x₁ &lt; x₂ ile yapılır (3.6)."
+   },
+   {
+    "d": {
+     "n7": {
+      "o": 1
+     },
+     "t7": {
+      "o": 1
+     },
+     "s7": {
+      "o": 1
+     },
+     "a7": {
+      "o": 1
+     },
+     "n8": {
+      "o": 1
+     },
+     "t8": {
+      "o": 1
+     },
+     "s8": {
+      "o": 1
+     },
+     "a8": {
+      "o": 1
+     }
+    },
+    "yazi": "Artan ya da azalan fonksiyon <b>bire birdir</b>: g(x₁) = g(x₂) ⇒ x₁ = x₂ (3.7). Tek yönde gittiği için en büyük ve en küçük değer aralığın uçlarındadır; açık uçtaki değer alınmaz (3.8)."
+   },
+   {
+    "d": {
+     "n9": {
+      "o": 1
+     },
+     "t9": {
+      "o": 1
+     },
+     "s9": {
+      "o": 1
+     },
+     "a6": {
+      "o": 1
+     },
+     "t10": {
+      "o": 1
+     }
+    },
+    "yazi": "Sabit parça doğrusal parçalarla birleşince <b>parçalı</b> fonksiyon çıkar: ısıtılan buzda T(10) = T(30) = 0 olduğundan T bire bir değildir (3.9). Tuzaklar tek yerde (3.10). Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "f(x) = x fonksiyonunun ℝ'de en büyük ya da en küçük değeri var mıdır?",
+   "arka": "Yoktur. Her değerden daha büyüğü ve daha küçüğü alınır; grafiğin iki ucu da sınırsız gider."
+  },
+  {
+   "bolum": "3.2",
+   "on": "f(x + 3) grafiği, y = x doğrusunu hangi yöne kaç birim öteler?",
+   "arka": "3 birim sola: 0 çıktısı x + 3 = 0 → x = −3'te alınır. f(x − 3) ise 3 birim sağa öteler."
+  },
+  {
+   "bolum": "3.2",
+   "on": "g(x) = a(x − r) + k'de referansın O(0, 0) noktası nereye gider?",
+   "arka": "(r, k) noktasına. g'nin grafiği (r, k)'den geçen ve eğimi a olan doğrudur."
+  },
+  {
+   "bolum": "3.3",
+   "on": "2(x − 3) + 1 ifadesini ax + b biçiminde yaz.",
+   "arka": "2x − 5. a, parantezin iki terimiyle de çarpılır: 2x − 6 + 1. 2x − 2 yazmak yanlıştır."
+  },
+  {
+   "bolum": "3.4",
+   "on": "g(x) = 4 sabit fonksiyonu bire bir midir?",
+   "arka": "Hayır. g(1) = g(7) = 4 ama 1 ≠ 7; tek karşı örnek yeter. Ayrıca artan da azalan da değildir."
+  },
+  {
+   "bolum": "3.5",
+   "on": "h(x) = −3x + 6 için işaret tablosunda işaretler soldan sağa nasıl sıralanır?",
+   "arka": "+, 0, −. Sıfır x = 2; a &lt; 0 olduğundan sıfırın solunda pozitif, sağında negatiftir."
+  },
+  {
+   "bolum": "3.6",
+   "on": "Artanlık ispatında a &gt; 0 varsayımı hangi adımda kullanılır?",
+   "arka": "İki taraf a ile çarpılırken: pozitif sayıyla çarpmak yönü korur. a &lt; 0 olsaydı yön döner, g azalan çıkardı."
+  },
+  {
+   "bolum": "3.7",
+   "on": "Bire birlik ispatında a ≠ 0 varsayımı neden gerekir?",
+   "arka": "a(x₁ − r) = a(x₂ − r) eşitliğinin iki tarafı a'ya bölünür; sıfıra bölünemez."
+  },
+  {
+   "bolum": "3.8",
+   "on": "g(x) = 2x + 1'in [0, 3) aralığındaki en büyük değeri kaçtır?",
+   "arka": "Yoktur. Değerler 7'ye yaklaşır ama 7 yalnız aralıkta olmayan x = 3'te alınır. En küçük değer g(0) = 1'dir."
+  },
+  {
+   "bolum": "3.8",
+   "on": "Azalan doğrusal bir fonksiyonun [p, q] aralığındaki en büyük değeri hangi uçtadır?",
+   "arka": "Sol uçta: g(p). En küçük değer sağ uçta, g(q)."
+  },
+  {
+   "bolum": "3.9",
+   "on": "Isıtılan buzda termometre 0 °C gösteriyorsa geçen süre kesin bulunabilir mi?",
+   "arka": "Hayır: 5 ile 45. dakika arasındaki her an olabilir. Sabit parça yüzünden T bire bir değildir."
+  },
+  {
+   "bolum": "3.10",
+   "on": "g(1) &lt; g(2) &lt; g(3) olduğunu görmek g'nin artan olduğunu kanıtlar mı?",
+   "arka": "Hayır, bunlar yalnız destekleyen örneklerdir. \"Her\" önermesinin ispatı keyfî x₁ &lt; x₂ ile yapılır."
+  }
  ]
 }

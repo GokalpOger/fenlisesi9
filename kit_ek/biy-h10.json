@@ -2271,5 +2271,574 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: ilkeden vakaya, vakadan kayda",
+  "vb": [
+   380,
+   400
+  ],
+  "nesne": [
+   {
+    "id": "n0",
+    "t": "kutu",
+    "x": 90,
+    "y": 8,
+    "w": 200,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1"
+   },
+   {
+    "id": "t0",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 31,
+    "s": "Bilim etiği",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1"
+   },
+   {
+    "id": "s0",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 52,
+    "s": "onam, 3R, dürüstlük",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1"
+   },
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 4,
+    "y": 92,
+    "w": 150,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 79.0,
+    "y": 115,
+    "s": "Franklin vakası",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 79.0,
+    "y": 136,
+    "s": "veri izni, emek",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 4,
+    "y": 172,
+    "w": 150,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 79.0,
+    "y": 195,
+    "s": "HeLa hücreleri",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 79.0,
+    "y": 216,
+    "s": "onam, gizlilik",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 226,
+    "y": 92,
+    "w": 150,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 301.0,
+    "y": 115,
+    "s": "Aşı araştırması",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 301.0,
+    "y": 136,
+    "s": "faz, onam, plasebo",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 226,
+    "y": 172,
+    "w": 150,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t4",
+    "t": "yazi",
+    "x": 301.0,
+    "y": 195,
+    "s": "Salgında etik",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 301.0,
+    "y": 216,
+    "s": "hız ve güvenlik",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 90,
+    "y": 258,
+    "w": 200,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 281,
+    "s": "Vaka çözümlemesi",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 302,
+    "s": "kural mı, ihlal mi?",
+    "fs": 13,
+    "renk": "ink2",
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "kutu",
+    "x": 4,
+    "y": 344,
+    "w": 200,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "t6",
+    "t": "yazi",
+    "x": 104.0,
+    "y": 367,
+    "s": "Bilgi toplama",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 104.0,
+    "y": 388,
+    "s": "araç, kaynak, kayıt",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "n7",
+    "t": "kutu",
+    "x": 226,
+    "y": 344,
+    "w": 150,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "kesik": true,
+    "o": 0
+   },
+   {
+    "id": "t7",
+    "t": "yazi",
+    "x": 301.0,
+    "y": 367,
+    "s": "Belmont Raporu",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s7",
+    "t": "yazi",
+    "x": 301.0,
+    "y": 388,
+    "s": "nadir yan etki",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "g1",
+    "t": "cizgi",
+    "x1": 190,
+    "y1": 60,
+    "x2": 190,
+    "y2": 120,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a1",
+    "t": "ok",
+    "x1": 190,
+    "y1": 120,
+    "x2": 157,
+    "y2": 120,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "g2",
+    "t": "cizgi",
+    "x1": 190,
+    "y1": 120,
+    "x2": 190,
+    "y2": 200,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 190,
+    "y1": 200,
+    "x2": 157,
+    "y2": 200,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a3",
+    "t": "ok",
+    "x1": 190,
+    "y1": 120,
+    "x2": 223,
+    "y2": 120,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a4",
+    "t": "ok",
+    "x1": 190,
+    "y1": 200,
+    "x2": 223,
+    "y2": 200,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a5",
+    "t": "ok",
+    "x1": 190,
+    "y1": 200,
+    "x2": 190,
+    "y2": 255,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a6",
+    "t": "ok",
+    "x1": 120,
+    "y1": 344,
+    "x2": 120,
+    "y2": 313,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a7",
+    "t": "ok",
+    "x1": 340,
+    "y1": 228,
+    "x2": 340,
+    "y2": 341,
+    "renk": "ink2",
+    "kal": 2,
+    "kesik": true,
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Bu haftanın merkezi <b>bilim etiği</b>: araştırmaya katılan insanları, deney hayvanlarını ve çevreyi, bilimsel dürüstlüğü korur. Nürnberg Kodu (1947), Helsinki Bildirgesi (1964) ve 3R ilkeleri bu korumayı yazıya döker (3.1)."
+   },
+   {
+    "d": {
+     "n1": {
+      "o": 1
+     },
+     "t1": {
+      "o": 1
+     },
+     "s1": {
+      "o": 1
+     },
+     "g1": {
+      "o": 1
+     },
+     "a1": {
+      "o": 1
+     }
+    },
+    "yazi": "İlkeler gerçek vakalarda sınanır. <b>Franklin vakasında</b> sorun Nobel değildir: Fotoğraf 51 Franklin'in izni olmadan Watson'a gösterildi ve katkısı 1953 yayınında açıkça yazılmadı (3.2)."
+   },
+   {
+    "d": {
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "g2": {
+      "o": 1
+     },
+     "a2": {
+      "o": 1
+     }
+    },
+    "yazi": "<b>HeLa hücreleri</b> (1951) tıbba büyük yarar sağladı; ama doku onam alınmadan kullanıldı, aile yıllarca bilgilendirilmedi, gizlilik korunmadı. Büyük yarar onamın yerine geçmez (3.3)."
+   },
+   {
+    "d": {
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "n4": {
+      "o": 1
+     },
+     "t4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "n7": {
+      "o": 1
+     },
+     "t7": {
+      "o": 1
+     },
+     "s7": {
+      "o": 1
+     },
+     "a3": {
+      "o": 1
+     },
+     "a4": {
+      "o": 1
+     },
+     "a7": {
+      "o": 1
+     }
+    },
+    "yazi": "<b>Aşı araştırması</b> klinik öncesinden faz 3'e aşama aşama ilerler; her aşamada onam alınır (3.4). <b>Salgında</b> süre kısalır ama aşamalar atlanmaz. Belmont Raporu ve nadir yan etki hesabı fen lisesi derinliğidir (3.5)."
+   },
+   {
+    "d": {
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "n6": {
+      "o": 1
+     },
+     "t6": {
+      "o": 1
+     },
+     "s6": {
+      "o": 1
+     },
+     "a5": {
+      "o": 1
+     },
+     "a6": {
+      "o": 1
+     }
+    },
+    "yazi": "Her vaka aynı soruyla çözümlenir: <b>kural mı, ihlal mi?</b> Araç sekiz maddelik kontrol listesidir; her olgu iki bağımsız kaynakla doğrulanıp kaydedilir (3.6). Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "Bilim etiği hangi üç alanı korur?",
+   "arka": "Araştırmaya katılan insanları, deney hayvanlarını ve çevreyi, bilimsel dürüstlüğü ve emeğin tanınmasını."
+  },
+  {
+   "bolum": "3.1",
+   "on": "3R ilkeleri nelerdir?",
+   "arka": "Yerine koyma, azaltma, iyileştirme (Russell ve Burch, 1959). Hayvan yerine hücre kültürü kullanmak yerine koymadır."
+  },
+  {
+   "bolum": "3.1",
+   "on": "Çıkar çatışması tek başına bir etik ihlal midir?",
+   "arka": "Hayır. Açıklanmaması ihlaldir: okur, araştırmayı kimin desteklediğini bilmelidir."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Franklin'e 1962 Nobel'inin verilmemesi bir etik ihlal midir?",
+   "arka": "Hayır. Franklin 1958'de ölmüştü; Nobel kural olarak ölümünden sonra verilmez. Etik sorun, Fotoğraf 51'in izinsiz gösterilmesi ve katkısının açıkça belirtilmemesidir."
+  },
+  {
+   "bolum": "3.3",
+   "on": "HeLa hücreleri tıbba çok yararlı oldu. Bu, onamsız kullanımı etik yapar mı?",
+   "arka": "Hayır. Yarar ve hak ihlali ayrı ayrı yazılır; büyük yarar onamın yerine geçmez."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Bir vakayı \"o dönem yasaldı, sorun yok\" diye değerlendirmek neden eksiktir?",
+   "arka": "Dönemin kuralları kaydedilir ama değerlendirme bugünkü ilkelere göre yapılır. 1951'de onam yasal zorunluluk değildi; HeLa vakası yine de sorunludur."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Aşı araştırmasında faz 3'ün temel sorusu nedir?",
+   "arka": "Aşı hastalığa karşı koruyor mu, daha seyrek yan etkiler var mı? Binlerce, çoğu zaman on binlerce gönüllüyle yapılır."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Etkili bir aşı zaten varken yeni aşı çoğunlukla neyle karşılaştırılır?",
+   "arka": "Onaylı aşıyla. Kontrol grubunu etkili aşıdan yoksun bırakan plasebo kullanımı tartışmalıdır."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Salgında aşı araştırması hızlandırılırken hangi konuda ödün verilmez?",
+   "arka": "Güvenlik ölçütlerinden: aşamalar atlanmaz. Süre; önceki araştırmalar, öncelikli izin, örtüşen aşamalar ve önceden başlayan üretimle kısalır."
+  },
+  {
+   "bolum": "3.5",
+   "on": "10 000 kişiden birinde görülen yan etki, 3000 gönüllüde en az bir kez hangi olasılıkla görülür?",
+   "arka": "Yaklaşık 0,26: 1 − (1 − 1/10 000)<sup>3000</sup>. 30 000 gönüllüde yaklaşık 0,95."
+  },
+  {
+   "bolum": "3.6",
+   "on": "Birincil kaynak ile ikincil kaynak arasındaki fark nedir?",
+   "arka": "Birincil kaynak olaya en yakın belgedir (özgün makale, arşiv belgesi); ikincil kaynak onu yorumlar (derleme, bilim tarihi kitabı, ansiklopedi)."
+  },
+  {
+   "bolum": "3.6",
+   "on": "Çok paylaşılan bir iddia bu yüzden güvenilir sayılır mı?",
+   "arka": "Hayır. Beğeni ve paylaşım güvenilirlik ölçütü değildir; iddia en az iki bağımsız güvenilir kaynakla sınanır. Sonuç: doğrulandı, çürütüldü ya da doğrulanamadı."
+  }
  ]
 }
