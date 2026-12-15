@@ -1575,5 +1575,689 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: konumdan hıza",
+  "vb": [
+   380,
+   470
+  ],
+  "nesne": [
+   {
+    "id": "n0",
+    "t": "kutu",
+    "x": 90,
+    "y": 8,
+    "w": 200,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1"
+   },
+   {
+    "id": "t0",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 31,
+    "s": "Referans noktası",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1"
+   },
+   {
+    "id": "s0",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 52,
+    "s": "x = 0 ve + yön",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1"
+   },
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 4,
+    "y": 108,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 131,
+    "s": "Yer değiştirme",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 152,
+    "s": "Δx = son − ilk konum",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 200,
+    "y": 108,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 131,
+    "s": "Alınan yol",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 152,
+    "s": "skaler, yol ≥ |Δx|",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "a1",
+    "t": "ok",
+    "x1": 160,
+    "y1": 64,
+    "x2": 92,
+    "y2": 105,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 220,
+    "y1": 64,
+    "x2": 288,
+    "y2": 105,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "L0",
+    "t": "yazi",
+    "x": 190,
+    "y": 94,
+    "s": "konum değişince",
+    "fs": 12,
+    "renk": "ink2",
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 4,
+    "y": 208,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 231,
+    "s": "Ortalama hız",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 252,
+    "s": "Δx / Δt, vektörel",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 200,
+    "y": 208,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t4",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 231,
+    "s": "Ortalama sürat",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 252,
+    "s": "yol / Δt, skaler",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "b1",
+    "t": "ok",
+    "x1": 92,
+    "y1": 164,
+    "x2": 92,
+    "y2": 205,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b2",
+    "t": "ok",
+    "x1": 288,
+    "y1": 164,
+    "x2": 288,
+    "y2": 205,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "L1",
+    "t": "yazi",
+    "x": 100,
+    "y": 190,
+    "s": "÷ Δt",
+    "fs": 12,
+    "renk": "ink2",
+    "hiza": "sol",
+    "o": 0
+   },
+   {
+    "id": "L2",
+    "t": "yazi",
+    "x": 296,
+    "y": 190,
+    "s": "÷ Δt",
+    "fs": 12,
+    "renk": "ink2",
+    "hiza": "sol",
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 4,
+    "y": 308,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 331,
+    "s": "Konum-zaman",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 352,
+    "s": "grafiği: eğim = hız",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "c1",
+    "t": "ok",
+    "x1": 92,
+    "y1": 308,
+    "x2": 92,
+    "y2": 267,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "L3",
+    "t": "yazi",
+    "x": 100,
+    "y": 290,
+    "s": "kiriş eğimi",
+    "fs": 12,
+    "renk": "ink2",
+    "hiza": "sol",
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "kutu",
+    "x": 200,
+    "y": 308,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "t6",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 331,
+    "s": "Eşit yol tuzağı",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 352,
+    "s": "15 km/sa, 20 değil",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "b3",
+    "t": "ok",
+    "x1": 288,
+    "y1": 264,
+    "x2": 288,
+    "y2": 305,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n7",
+    "t": "kutu",
+    "x": 4,
+    "y": 408,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t7",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 431,
+    "s": "Anlık hız",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s7",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 452,
+    "s": "teğetin eğimi",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "n8",
+    "t": "kutu",
+    "x": 200,
+    "y": 408,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "t8",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 431,
+    "s": "Karşılaşma",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "s8",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 452,
+    "s": "aynı anda aynı yer",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "d1",
+    "t": "ok",
+    "x1": 92,
+    "y1": 364,
+    "x2": 92,
+    "y2": 405,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "d2",
+    "t": "ok",
+    "x1": 150,
+    "y1": 364,
+    "x2": 250,
+    "y2": 405,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "L4",
+    "t": "yazi",
+    "x": 100,
+    "y": 390,
+    "s": "teğet",
+    "fs": 12,
+    "renk": "ink2",
+    "hiza": "sol",
+    "o": 0
+   },
+   {
+    "id": "L5",
+    "t": "yazi",
+    "x": 214,
+    "y": 380,
+    "s": "kesişim",
+    "fs": 12,
+    "renk": "ink2",
+    "hiza": "sol",
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Her şey bir soruyla başlar: <b>neye göre?</b> Hareket görelidir. Önce bir referans noktası (x = 0) ve bir pozitif yön seçilir; konum x bu seçime göre işaretli bir sayıdır (3.1)."
+   },
+   {
+    "d": {
+     "n1": {
+      "o": 1
+     },
+     "t1": {
+      "o": 1
+     },
+     "s1": {
+      "o": 1
+     },
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "a1": {
+      "o": 1
+     },
+     "a2": {
+      "o": 1
+     },
+     "L0": {
+      "o": 1
+     }
+    },
+    "yazi": "Konum değişince iki nicelik çıkar. <b>Yer değiştirme</b> Δx = x<sub>son</sub> − x<sub>ilk</sub>: vektörel, yalnız ilk ve son konuma bakar. <b>Alınan yol</b>: parçaların toplamı, skaler. Her zaman yol ≥ |Δx| (3.2)."
+   },
+   {
+    "d": {
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "n4": {
+      "o": 1
+     },
+     "t4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "b1": {
+      "o": 1
+     },
+     "b2": {
+      "o": 1
+     },
+     "L1": {
+      "o": 1
+     },
+     "L2": {
+      "o": 1
+     }
+    },
+    "yazi": "İkisi de süreye bölünür: <b>ortalama hız</b> = Δx / Δt, <b>ortalama sürat</b> = yol / Δt. Cisim yön değiştirdiyse ortalama sürat, ortalama hızın büyüklüğünden büyük çıkar (3.4)."
+   },
+   {
+    "d": {
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "c1": {
+      "o": 1
+     },
+     "L3": {
+      "o": 1
+     }
+    },
+    "yazi": "Hareketin kaydı <b>konum-zaman grafiğidir</b>: yükselen +x, alçalan −x, yatay durma demektir. Eğim hızı verir; iki noktayı birleştiren kirişin eğimi o aralıktaki ortalama hızdır (3.3)."
+   },
+   {
+    "d": {
+     "n7": {
+      "o": 1
+     },
+     "t7": {
+      "o": 1
+     },
+     "s7": {
+      "o": 1
+     },
+     "n8": {
+      "o": 1
+     },
+     "t8": {
+      "o": 1
+     },
+     "s8": {
+      "o": 1
+     },
+     "d1": {
+      "o": 1
+     },
+     "d2": {
+      "o": 1
+     },
+     "L4": {
+      "o": 1
+     },
+     "L5": {
+      "o": 1
+     }
+    },
+    "yazi": "Kiriş daraltılınca teğete döner: <b>teğetin eğimi anlık hızdır</b> (3.5). İki doğrunun kesiştiği an iki araç aynı anda aynı konumdadır; hızları eşit değildir (3.6)."
+   },
+   {
+    "d": {
+     "n6": {
+      "o": 1
+     },
+     "t6": {
+      "o": 1
+     },
+     "s6": {
+      "o": 1
+     },
+     "b3": {
+      "o": 1
+     }
+    },
+    "yazi": "Ortalama sürat hızların ortalaması değildir: 3 km'yi 10 km/sa ile çıkıp 30 km/sa ile inen bisikletli 15 km/sa yapar, 20 değil. Hep toplam yol / toplam süre (3.7). Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "Otobüste koltuğunda oturan yolcu hareketli mi, durgun mu?",
+   "arka": "Referansa bağlıdır: şoföre göre durgun, duraktaki birine göre hareketli. Hareket görelidir."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Yer değiştirme ile alınan yol arasındaki fark nedir?",
+   "arka": "Yer değiştirme Δx = x<sub>son</sub> − x<sub>ilk</sub> (vektörel, işaretli); alınan yol parçaların toplamıdır (skaler, ≥ 0). Her zaman yol ≥ |Δx|."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Referans noktası kaydırılırsa konum, yer değiştirme ve alınan yoldan hangisi değişir?",
+   "arka": "Yalnız konum değişir. Yer değiştirme ve alınan yol referansa bağlı değildir."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Konum-zaman grafiği yükselip alçalıyor. Cisim bir tepeye çıkıp inmiş midir?",
+   "arka": "Hayır. Grafik yolun resmi değildir: cisim düz yolda önce +x yönünde gidip sonra geri dönmüştür."
+  },
+  {
+   "bolum": "3.4",
+   "on": "16 s'de 60 m yol alıp +20 m yer değiştiren cismin ortalama hızı ve ortalama sürati nedir?",
+   "arka": "v<sub>ort</sub> = 20 / 16 = +1,25 m/s; ortalama sürat = 60 / 16 = 3,75 m/s."
+  },
+  {
+   "bolum": "3.4",
+   "on": "1 m/s kaç km/sa eder?",
+   "arka": "3,6 km/sa (1 km = 1000 m, 1 sa = 3600 s). Örnek: 15 m/s = 54 km/sa."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Anlık hız konum-zaman grafiğinden nasıl bulunur?",
+   "arka": "O noktadaki teğetin eğimiyle. Δt küçüldükçe kiriş teğete döner, ortalama hız anlık hıza yaklaşır."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Araçtaki hız göstergesi hızı mı, sürati mi gösterir?",
+   "arka": "Anlık sürati; yönü göstermez. −15 m/s hızla giden aracın sürati 15 m/s'dir."
+  },
+  {
+   "bolum": "3.6",
+   "on": "İki aracın konum-zaman doğrularının kesiştiği anda eşit olan nedir?",
+   "arka": "Konumları: aynı anda aynı yerdedirler. Hızları eşit değildir; hızı eğim verir."
+  },
+  {
+   "bolum": "3.7",
+   "on": "Hızların aritmetik ortalaması ne zaman ortalama sürate eşittir?",
+   "arka": "Yalnız eşit sürelerde. Eşit yollarda ortalama sürat daha küçüktür: 10 ve 30 km/sa ile 20 değil, 15 km/sa."
+  },
+  {
+   "bolum": "3.7",
+   "on": "Eşit iki yolu 20 ve 60 km/sa ile giden aracın ortalama sürati kaçtır?",
+   "arka": "30 km/sa. 60 km'lik yarılar 3 + 1 = 4 sa sürer: 120 / 4 = 30 km/sa."
+  }
  ]
 }
