@@ -2398,5 +2398,509 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: kütleden atom numarasına",
+  "vb": [
+   380,
+   444
+  ],
+  "nesne": [
+   {
+    "id": "n0",
+    "t": "kutu",
+    "x": 100,
+    "y": 8,
+    "w": 180,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1"
+   },
+   {
+    "id": "t0",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 31,
+    "s": "Düzen arayışı",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1"
+   },
+   {
+    "id": "s0",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 52,
+    "s": "üçlüler, oktavlar",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1"
+   },
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 4,
+    "y": 100,
+    "w": 164,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 86.0,
+    "y": 123,
+    "s": "Mendeleyev",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 86.0,
+    "y": 144,
+    "s": "kütle + benzerlik",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 212,
+    "y": 100,
+    "w": 164,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 294.0,
+    "y": 123,
+    "s": "Boşluklar",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 294.0,
+    "y": 144,
+    "s": "Ga, Sc, Ge öngörüsü",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "a1",
+    "t": "ok",
+    "x1": 160,
+    "y1": 60,
+    "x2": 100,
+    "y2": 97,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 168,
+    "y1": 126,
+    "x2": 209,
+    "y2": 126,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a3",
+    "t": "ok",
+    "x1": 86,
+    "y1": 152,
+    "x2": 86,
+    "y2": 197,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "l3",
+    "t": "yazi",
+    "x": 98,
+    "y": 180,
+    "s": "Te-I, Ar-K çelişkisi",
+    "fs": 12,
+    "renk": "ink2",
+    "hiza": "sol",
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 4,
+    "y": 200,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 223,
+    "s": "Atom numarası",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 244,
+    "s": "modern tablo sırası",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 4,
+    "y": 296,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 319,
+    "s": "Dört sınıf",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 340,
+    "s": "merdiven çizgisi",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "a5",
+    "t": "ok",
+    "x1": 92,
+    "y1": 252,
+    "x2": 92,
+    "y2": 293,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "kutu",
+    "x": 200,
+    "y": 296,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t6",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 319,
+    "s": "Grup aileleri",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 340,
+    "s": "aynı değerlik deseni",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "a6",
+    "t": "ok",
+    "x1": 150,
+    "y1": 252,
+    "x2": 250,
+    "y2": 293,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n7",
+    "t": "kutu",
+    "x": 200,
+    "y": 384,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "kesik": true,
+    "o": 0
+   },
+   {
+    "id": "t7",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 407,
+    "s": "Yer değiştirme",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "s7",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 428,
+    "s": "Cl₂ + 2Br⁻ · XeF₂",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "a7",
+    "t": "ok",
+    "x1": 288,
+    "y1": 348,
+    "x2": 288,
+    "y2": 381,
+    "renk": "ink2",
+    "kal": 2,
+    "kesik": true,
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Bu haftanın sorusu: elementler hangi ölçütle sıralanmalı? Döbereiner'in üçlüleri ve Newlands'in oktavları, atom kütlesine göre dizilen elementlerde benzer özelliklerin tekrar ettiğini gösterdi (3.1)."
+   },
+   {
+    "d": {
+     "n1": {
+      "o": 1
+     },
+     "t1": {
+      "o": 1
+     },
+     "s1": {
+      "o": 1
+     },
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "a1": {
+      "o": 1
+     },
+     "a2": {
+      "o": 1
+     }
+    },
+    "yazi": "<b>Mendeleyev</b> (1869) elementleri artan atom kütlesine göre dizdi, benzerleri aynı sütuna koydu. Uymayan yerlerde boşluk bıraktı; öngördüğü galyum, skandiyum ve germanyum kısa sürede bulundu (3.2)."
+   },
+   {
+    "d": {
+     "a3": {
+      "o": 1
+     },
+     "l3": {
+      "o": 1
+     },
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     }
+    },
+    "yazi": "Kütle sırası birkaç yerde özelliklerle çelişti (Te-I, Ar-K, Co-Ni). <b>Moseley</b> (1913) X-ışınlarıyla gerçek sıra numarasını, yani <b>atom numarasını</b> buldu; modern tabloda elementler artan Z'ye göre dizilir (3.3)."
+   },
+   {
+    "d": {
+     "a5": {
+      "o": 1
+     },
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     }
+    },
+    "yazi": "Modern tabloda <b>merdiven çizgisi</b> metalleri ametallerden ayırır: metaller solda, ametaller sağ üstte, yarımetaller çizginin iki yanında, soy gazlar 18. grupta. Al metaldir, H ametaldir (3.4)."
+   },
+   {
+    "d": {
+     "a6": {
+      "o": 1
+     },
+     "n6": {
+      "o": 1
+     },
+     "t6": {
+      "o": 1
+     },
+     "s6": {
+      "o": 1
+     }
+    },
+    "yazi": "Aynı gruptakiler aynı değerlik desenine sahip olduğundan benzer davranır: alkali ns¹ (X⁺), toprak alkali ns² (X²⁺), halojen ns² np⁵ (X⁻), soy gaz dolu katman (3.5)."
+   },
+   {
+    "d": {
+     "a7": {
+      "o": 1
+     },
+     "n7": {
+      "o": 1
+     },
+     "t7": {
+      "o": 1
+     },
+     "s7": {
+      "o": 1
+     }
+    },
+    "yazi": "Aile içinde etkinlik değişir: Cl₂, Br⁻ iyonundan bromu açığa çıkarır. Ksenon florürleri soy gazların da bileşik oluşturabildiğini gösterir (3.6). Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "Döbereiner üçlülerinde ortadaki elementin atom kütlesi için ne fark etti?",
+   "arka": "Uçtaki iki elementin kütlelerinin ortalamasına yakındır. Li, Na, K: (6,94 + 39,10) / 2 = 23,02; Na 22,99."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Mendeleyev elementleri hangi ölçütle sıraladı?",
+   "arka": "Artan atom kütlesiyle; özellikleri benzer olanları aynı sütuna koydu. Atom numarası o dönemde bilinmiyordu."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Eka-alüminyum, eka-bor ve eka-silisyum hangi elementler çıktı?",
+   "arka": "Galyum (1875), skandiyum (1879) ve germanyum (1886)."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Mendeleyev tellürü (127,6) iyottan (126,9) neden önce yerleştirdi?",
+   "arka": "İyot, klor ve bromla aynı sütuna düşsün diye. Özellik benzerliğini kütle sırasından önemli saydı."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Moseley'in ölçümlerine göre tablodaki sıra numarası neye karşılık gelir?",
+   "arka": "Çekirdeğin pozitif yüküne, yani proton sayısına: atom numarası (Z)."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Modern periyodik tabloda atom kütlesi her zaman artar mı?",
+   "arka": "Hayır. Ar'nin kütlesi (39,95) K'ninkinden (39,10) büyüktür; Co-Ni ve Te-I de böyledir. Sırayı atom numarası belirler."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Alüminyum merdiven çizgisine bitişiktir. Yarımetal midir?",
+   "arka": "Hayır, metaldir: parlaktır, folyo yapılır, elektriği çok iyi iletir. Yarımetaller B, Si, Ge, As, Sb, Te'dir."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Metaller ve ametaller iyon oluştururken nasıl davranır?",
+   "arka": "Metal elektron vererek katyon oluşturur; ametal metallerden elektron alarak anyon oluşturur."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Hidrojen 1. sütunda gösterilir. Alkali metal midir?",
+   "arka": "Hayır. 1s¹ dizilimi yüzünden orada durur ama iki atomlu (H₂) bir gaz ve ametaldir."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Alkali ve toprak alkali metaller hangi gruptadır, hangi iyonu oluşturur?",
+   "arka": "Alkali metaller 1A (ns¹, X⁺), toprak alkali metaller 2A (ns², X²⁺)."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Halojenlerin ortak değerlik deseni ve iyon yükü nedir?",
+   "arka": "ns² np⁵; bir elektron alarak X⁻ oluşturur: Cl⁻, Br⁻. İki atomlu moleküller (X₂) hâlinde bulunur."
+  },
+  {
+   "bolum": "3.6",
+   "on": "Br₂, Cl⁻ iyonlarından klor açığa çıkarabilir mi?",
+   "arka": "Hayır. Etkinlik F &gt; Cl &gt; Br &gt; I; yalnız daha etkin halojen ötekinin iyonunu elementel hâle getirir: Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂."
+  }
  ]
 }
