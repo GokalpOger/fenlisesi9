@@ -2358,5 +2358,741 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: iki âlem, köklerde bir ortaklık",
+  "vb": [
+   380,
+   480
+  ],
+  "nesne": [
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 4,
+    "y": 8,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1"
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 92,
+    "y": 31,
+    "s": "Mantarlar",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1"
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 92,
+    "y": 52,
+    "s": "kitin, heterotrof",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1"
+   },
+   {
+    "id": "n7",
+    "t": "kutu",
+    "x": 200,
+    "y": 8,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.7"
+   },
+   {
+    "id": "t7",
+    "t": "yazi",
+    "x": 288,
+    "y": 31,
+    "s": "Bitkiler",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.7"
+   },
+   {
+    "id": "s7",
+    "t": "yazi",
+    "x": 288,
+    "y": 52,
+    "s": "selüloz, ototrof",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.7"
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 4,
+    "y": 92,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 92,
+    "y": 115,
+    "s": "Hif ve misel",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 92,
+    "y": 136,
+    "s": "emerek beslenir",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 92,
+    "y1": 60,
+    "x2": 92,
+    "y2": 89,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 4,
+    "y": 172,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 92,
+    "y": 195,
+    "s": "Spor ile üreme",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 92,
+    "y": 216,
+    "s": "şapka = üreme yapısı",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "a3",
+    "t": "ok",
+    "x1": 92,
+    "y1": 144,
+    "x2": 92,
+    "y2": 169,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "l3",
+    "t": "yazi",
+    "x": 100,
+    "y": 161,
+    "s": "nem gelince",
+    "fs": 12,
+    "renk": "ink2",
+    "hiza": "sol",
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 4,
+    "y": 252,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t4",
+    "t": "yazi",
+    "x": 92,
+    "y": 275,
+    "s": "Maya, küf, şapka",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 92,
+    "y": 296,
+    "s": "tek hücreli / misel",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "a4",
+    "t": "ok",
+    "x1": 92,
+    "y1": 224,
+    "x2": 92,
+    "y2": 249,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 4,
+    "y": 332,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 92,
+    "y": 355,
+    "s": "Önem ve risk",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 92,
+    "y": 376,
+    "s": "ayrıştırıcı, zehir",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "a5",
+    "t": "ok",
+    "x1": 92,
+    "y1": 304,
+    "x2": 92,
+    "y2": 329,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n8",
+    "t": "kutu",
+    "x": 200,
+    "y": 92,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.8",
+    "o": 0
+   },
+   {
+    "id": "t8",
+    "t": "yazi",
+    "x": 288,
+    "y": 115,
+    "s": "Sporla üreyenler",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.8",
+    "o": 0
+   },
+   {
+    "id": "s8",
+    "t": "yazi",
+    "x": 288,
+    "y": 136,
+    "s": "yosun ve eğrelti",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.8",
+    "o": 0
+   },
+   {
+    "id": "a8",
+    "t": "ok",
+    "x1": 288,
+    "y1": 60,
+    "x2": 288,
+    "y2": 89,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "l8",
+    "t": "yazi",
+    "x": 296,
+    "y": 79,
+    "s": "sudan karaya",
+    "fs": 12,
+    "renk": "ink2",
+    "hiza": "sol",
+    "o": 0
+   },
+   {
+    "id": "n9",
+    "t": "kutu",
+    "x": 200,
+    "y": 172,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.9",
+    "o": 0
+   },
+   {
+    "id": "t9",
+    "t": "yazi",
+    "x": 288,
+    "y": 195,
+    "s": "Tohumlu bitkiler",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.9",
+    "o": 0
+   },
+   {
+    "id": "s9",
+    "t": "yazi",
+    "x": 288,
+    "y": 216,
+    "s": "açık / kapalı tohum",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.9",
+    "o": 0
+   },
+   {
+    "id": "a9",
+    "t": "ok",
+    "x1": 288,
+    "y1": 144,
+    "x2": 288,
+    "y2": 169,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "l9",
+    "t": "yazi",
+    "x": 296,
+    "y": 161,
+    "s": "+ tohum, polen",
+    "fs": 12,
+    "renk": "ink2",
+    "hiza": "sol",
+    "o": 0
+   },
+   {
+    "id": "n10",
+    "t": "kutu",
+    "x": 200,
+    "y": 252,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.10",
+    "o": 0
+   },
+   {
+    "id": "t10",
+    "t": "yazi",
+    "x": 288,
+    "y": 275,
+    "s": "Mono ve dikotil",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.10",
+    "o": 0
+   },
+   {
+    "id": "s10",
+    "t": "yazi",
+    "x": 288,
+    "y": 296,
+    "s": "1 ya da 2 çenek",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.10",
+    "o": 0
+   },
+   {
+    "id": "a10",
+    "t": "ok",
+    "x1": 288,
+    "y1": 224,
+    "x2": 288,
+    "y2": 249,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "l10",
+    "t": "yazi",
+    "x": 296,
+    "y": 241,
+    "s": "kapalı tohum",
+    "fs": 12,
+    "renk": "ink2",
+    "hiza": "sol",
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "elips",
+    "cx": 190,
+    "cy": 440,
+    "rx": 116,
+    "ry": 28,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "t6",
+    "t": "yazi",
+    "x": 190,
+    "y": 436,
+    "s": "Mikoriza",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 190,
+    "y": 456,
+    "s": "su, mineral ↔ şeker",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "m1",
+    "t": "ok",
+    "x1": 92,
+    "y1": 384,
+    "x2": 108,
+    "y2": 417,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "lm1",
+    "t": "yazi",
+    "x": 114,
+    "y": 402,
+    "s": "hif",
+    "fs": 12,
+    "renk": "ink2",
+    "hiza": "sol",
+    "o": 0
+   },
+   {
+    "id": "m2",
+    "t": "ok",
+    "x1": 288,
+    "y1": 304,
+    "x2": 272,
+    "y2": 417,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "lm2",
+    "t": "yazi",
+    "x": 286,
+    "y": 380,
+    "s": "kök",
+    "fs": 12,
+    "renk": "ink2",
+    "hiza": "sol",
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Bu hafta ökaryotların iki âlemi: <b>mantarlar</b> ve <b>bitkiler</b>. İkisinin de hücre duvarı vardır, ama mantar kitin duvarlı ve heterotroftur; bitki selüloz duvarlı ve ototroftur (3.1, 3.7)."
+   },
+   {
+    "d": {
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "a2": {
+      "o": 1
+     },
+     "a3": {
+      "o": 1
+     },
+     "l3": {
+      "o": 1
+     }
+    },
+    "yazi": "Mantarın asıl gövdesi hiflerin oluşturduğu <b>misel</b>dir: enzim salgılar, dışarıda parçalanan besini emer (3.2). Görülen şapka, miselin nem gelince çıkardığı, spor üreten üreme yapısıdır (3.3)."
+   },
+   {
+    "d": {
+     "n4": {
+      "o": 1
+     },
+     "t4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "a4": {
+      "o": 1
+     },
+     "a5": {
+      "o": 1
+     }
+    },
+    "yazi": "Aynı âlemin üç biçimi: tek hücreli maya, misel yapan küf, şapkalı mantar (3.4). Mantar hem ayrıştırıcı, ekmek ve ilaç kaynağıdır hem de küf zehri ve ölümcül zehirli mantar riskidir (3.5)."
+   },
+   {
+    "d": {
+     "n8": {
+      "o": 1
+     },
+     "t8": {
+      "o": 1
+     },
+     "s8": {
+      "o": 1
+     },
+     "n9": {
+      "o": 1
+     },
+     "t9": {
+      "o": 1
+     },
+     "s9": {
+      "o": 1
+     },
+     "a8": {
+      "o": 1
+     },
+     "l8": {
+      "o": 1
+     },
+     "a9": {
+      "o": 1
+     },
+     "l9": {
+      "o": 1
+     }
+    },
+    "yazi": "Bitkiler sudan karaya bir merdiven çıkar: önce damarsız, sonra damarlı ama tohumsuz bitkiler sporla ürer ve suya bağlıdır (3.8). Tohum ve polen üremeyi sudan bağımsız kılar (3.9)."
+   },
+   {
+    "d": {
+     "n10": {
+      "o": 1
+     },
+     "t10": {
+      "o": 1
+     },
+     "s10": {
+      "o": 1
+     },
+     "a10": {
+      "o": 1
+     },
+     "l10": {
+      "o": 1
+     }
+    },
+    "yazi": "Kapalı tohumlular çenek sayısıyla ikiye ayrılır: <b>monokotil</b> (1 çenek, paralel damar, saçak kök) ve <b>dikotil</b> (2 çenek, ağsı damar, kazık kök) (3.10)."
+   },
+   {
+    "d": {
+     "n6": {
+      "o": 1
+     },
+     "t6": {
+      "o": 1
+     },
+     "s6": {
+      "o": 1
+     },
+     "m1": {
+      "o": 1
+     },
+     "lm1": {
+      "o": 1
+     },
+     "m2": {
+      "o": 1
+     },
+     "lm2": {
+      "o": 1
+     }
+    },
+    "yazi": "İki âlem köklerde buluşur: <b>mikoriza</b>da mantar bitkiye su ve mineral, bitki mantara şeker verir (3.6). Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "Hücre duvarı, beslenme ve depo maddesi bakımından mantar bitkiden nasıl ayrılır?",
+   "arka": "Duvar kitindir (bitkide selüloz). Heterotroftur, emerek beslenir (bitki ototrof). Deposu glikojendir (bitkide nişasta)."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Mantarda besinin sindirimi hücrenin içinde mi, dışında mı olur?",
+   "arka": "Dışında. Hif ucu enzimleri besinin üzerine salgılar; parçalanan küçük moleküller emilir."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Hiflerin ince ve uzun olması emerek beslenmeyi neden verimli kılar?",
+   "arka": "Yüzey alanı çok büyük olur; parçalanan besin geniş bir yüzeyden emilir."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Ormanda görülen şapka, mantarın tamamı mıdır?",
+   "arka": "Hayır. Şapka spor üreten üreme yapısıdır; asıl canlı toprakta ya da odunda yaşayan miseldir."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Mantar sporu ile bitki tohumu arasındaki temel fark nedir?",
+   "arka": "Spor tek hücredir; embriyo ve besin deposu taşımaz. Tohum embriyo, besin deposu ve kabuğu bir arada taşır."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Mayalı hamuru kabartan nedir?",
+   "arka": "CO₂ kabarcıkları. Maya şekeri oksijensiz ortamda fermantasyonla etil alkol ve CO₂'ye çevirir."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Yabani mantar iyice pişirilirse güvenle yenebilir mi?",
+   "arka": "Hayır. Köygöçürenin zehirleri ısıya dayanıklıdır; halk testleri de güvence vermez. Toplanan yabani mantar yenmez."
+  },
+  {
+   "bolum": "3.6",
+   "on": "Mikorizada mantar ve bitki birbirine ne verir?",
+   "arka": "Mantar bitkiye su ve mineral (özellikle fosfat ve azot), bitki mantara fotosentezle ürettiği şekerin bir kısmını verir."
+  },
+  {
+   "bolum": "3.7",
+   "on": "Damarlı bitkilerde ksilem ve floem neyi taşır?",
+   "arka": "Ksilem kökten yapraklara su ve mineral, floem yapraklardan diğer organlara besin taşır."
+  },
+  {
+   "bolum": "3.8",
+   "on": "Kara yosunları neden kısa boylu kalır ve nemli yerlerde yaşar?",
+   "arka": "İletim demetleri yoktur, su hücreden hücreye yavaş geçer. Döllenmede erkek gamet su içinde yüzer."
+  },
+  {
+   "bolum": "3.9",
+   "on": "Ardıcın etli, mavi-mor yapısı gerçek bir meyve midir?",
+   "arka": "Hayır. Pulları etlenip kaynaşmış bir kozalaktır; ardıç açık tohumludur, meyve yapmaz."
+  },
+  {
+   "bolum": "3.10",
+   "on": "Monokotil ve dikotili ayıran kesin ölçüt nedir?",
+   "arka": "Tohumdaki çenek sayısı: monokotilde 1, dikotilde 2. Damar, kök ve çiçek özellikleri yalnız genel eğilimdir."
+  }
  ]
 }
