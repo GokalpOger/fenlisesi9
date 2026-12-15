@@ -838,5 +838,637 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: yön sorusundan bileşkeye",
+  "vb": [
+   380,
+   452
+  ],
+  "nesne": [
+   {
+    "id": "n0",
+    "t": "kutu",
+    "x": 100,
+    "y": 6,
+    "w": 180,
+    "h": 50,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper"
+   },
+   {
+    "id": "t0",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 27,
+    "s": "Fiziksel nicelik",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true
+   },
+   {
+    "id": "s0",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 46,
+    "s": "yön ekle ve sına",
+    "fs": 13,
+    "renk": "ink2"
+   },
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 4,
+    "y": 84,
+    "w": 120,
+    "h": 50,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 64.0,
+    "y": 105,
+    "s": "Skaler",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 64.0,
+    "y": 124,
+    "s": "yön anlamsız",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 160,
+    "y": 84,
+    "w": 196,
+    "h": 50,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 258.0,
+    "y": 105,
+    "s": "Vektörel",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 258.0,
+    "y": 124,
+    "s": "yön zorunlu",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "a1",
+    "t": "ok",
+    "x1": 150,
+    "y1": 56,
+    "x2": 84,
+    "y2": 81,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 230,
+    "y1": 56,
+    "x2": 250,
+    "y2": 81,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 160,
+    "y": 162,
+    "w": 196,
+    "h": 50,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 258.0,
+    "y": 183,
+    "s": "Vektörün ögeleri",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 258.0,
+    "y": 202,
+    "s": "uzunluk, doğru, uç",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "a3",
+    "t": "ok",
+    "x1": 258,
+    "y1": 134,
+    "x2": 258,
+    "y2": 159,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 96,
+    "y": 240,
+    "w": 136,
+    "h": 50,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t4",
+    "t": "yazi",
+    "x": 164.0,
+    "y": 261,
+    "s": "Eşit ve zıt",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 164.0,
+    "y": 280,
+    "s": "üç öge kıyaslanır",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 240,
+    "y": 240,
+    "w": 136,
+    "h": 50,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 308.0,
+    "y": 261,
+    "s": "k ile çarpma",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 308.0,
+    "y": 280,
+    "s": "k < 0: yön döner",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "b1",
+    "t": "ok",
+    "x1": 220,
+    "y1": 212,
+    "x2": 175,
+    "y2": 237,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b2",
+    "t": "ok",
+    "x1": 296,
+    "y1": 212,
+    "x2": 305,
+    "y2": 237,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "kutu",
+    "x": 150,
+    "y": 318,
+    "w": 200,
+    "h": 50,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t6",
+    "t": "yazi",
+    "x": 250.0,
+    "y": 339,
+    "s": "Aynı doğrultu",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 250.0,
+    "y": 358,
+    "s": "işaretli topla",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "c1",
+    "t": "ok",
+    "x1": 164,
+    "y1": 290,
+    "x2": 215,
+    "y2": 315,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "c2",
+    "t": "ok",
+    "x1": 308,
+    "y1": 290,
+    "x2": 285,
+    "y2": 315,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n7",
+    "t": "kutu",
+    "x": 4,
+    "y": 396,
+    "w": 160,
+    "h": 50,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "t7",
+    "t": "yazi",
+    "x": 84.0,
+    "y": 417,
+    "s": "Yol ve sürat",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "s7",
+    "t": "yazi",
+    "x": 84.0,
+    "y": 436,
+    "s": "yön yok, hep ≥ 0",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "n8",
+    "t": "kutu",
+    "x": 216,
+    "y": 396,
+    "w": 160,
+    "h": 50,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "t8",
+    "t": "yazi",
+    "x": 296.0,
+    "y": 417,
+    "s": "Yer değiştirme",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "s8",
+    "t": "yazi",
+    "x": 296.0,
+    "y": 436,
+    "s": "ve hız: yön var",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "d1",
+    "t": "ok",
+    "x1": 64,
+    "y1": 134,
+    "x2": 64,
+    "y2": 393,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "d2",
+    "t": "ok",
+    "x1": 296,
+    "y1": 368,
+    "x2": 296,
+    "y2": 393,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "d3",
+    "t": "cizgi",
+    "x1": 164,
+    "y1": 421,
+    "x2": 216,
+    "y2": 421,
+    "renk": "ink2",
+    "kal": 2,
+    "kesik": true,
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Her nicelik sayı × birim ile yazılır. Hangi dile ait olduğunu tek bir test söyler: değerin sonuna bir <b>yön</b> ekle ve sonucu sına (3.1)."
+   },
+   {
+    "d": {
+     "n1": {
+      "o": 1
+     },
+     "t1": {
+      "o": 1
+     },
+     "s1": {
+      "o": 1
+     },
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "a1": {
+      "o": 1
+     },
+     "a2": {
+      "o": 1
+     }
+    },
+    "yazi": "Yön eklemek saçmaysa nicelik <b>skaler</b>dir (kütle, sıcaklık, sürat); eksikliği gideriyorsa <b>vektörel</b>dir (kuvvet, hız). Eksi işareti tek başına yön değildir: −5 °C skalerdir (3.1)."
+   },
+   {
+    "d": {
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "a3": {
+      "o": 1
+     }
+    },
+    "yazi": "Vektör okla gösterilir: uzunluk <b>büyüklük</b>, üzerinde durduğu doğru <b>doğrultu</b>, ok ucu <b>yön</b>. Bir doğrultunun iki yönü vardır; büyüklük asla negatif olmaz (3.2)."
+   },
+   {
+    "d": {
+     "n4": {
+      "o": 1
+     },
+     "t4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "b1": {
+      "o": 1
+     },
+     "b2": {
+      "o": 1
+     }
+    },
+    "yazi": "Üç öge kıyaslanınca <b>eşit</b> (üçü de aynı) ve <b>zıt</b> (yalnız yön ters) vektörler ayrılır (3.3). Sayıyla çarpma doğrultuyu korur: büyüklük |k| katına çıkar, k &lt; 0 yönü çevirir (3.4)."
+   },
+   {
+    "d": {
+     "n6": {
+      "o": 1
+     },
+     "t6": {
+      "o": 1
+     },
+     "s6": {
+      "o": 1
+     },
+     "c1": {
+      "o": 1
+     },
+     "c2": {
+      "o": 1
+     }
+    },
+    "yazi": "Doğrultu aynı kalınca vektörler bir sayı doğrusuna dizilir: doğu +, batı − seçilir ve işaretli toplanır. 12 N doğu + 7 N batı + 3 N doğu = 8 N doğuya (3.5)."
+   },
+   {
+    "d": {
+     "n7": {
+      "o": 1
+     },
+     "t7": {
+      "o": 1
+     },
+     "s7": {
+      "o": 1
+     },
+     "n8": {
+      "o": 1
+     },
+     "t8": {
+      "o": 1
+     },
+     "s8": {
+      "o": 1
+     },
+     "d1": {
+      "o": 1
+     },
+     "d2": {
+      "o": 1
+     },
+     "d3": {
+      "o": 1
+     }
+    },
+    "yazi": "Aynı ayrım hareketi de ikiye böler: yol ve sürat skaler, yer değiştirme ve hız vektöreldir. Gidip dönen bisikletlinin yolu 90 km, yer değiştirmesi 0 (3.6). Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "Bir niceliğin skaler mi vektörel mi olduğu hangi testle anlaşılır?",
+   "arka": "Değerin sonuna yön eklenir. Saçma oluyorsa skaler (\"5 kg kuzeye\"), eksikliği gideriyorsa vektörel (\"10 N\", hangi yöne?)."
+  },
+  {
+   "bolum": "3.1",
+   "on": "−5 °C sıcaklık eksi işaretli olduğu için vektörel midir?",
+   "arka": "Hayır, skalerdir. Eksi işareti yön değil, ölçekteki sıfıra göre konumu gösterir. −200 J enerji de skalerdir."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Doğrultu ile yön arasındaki fark nedir?",
+   "arka": "Doğrultu vektörün üzerinde bulunduğu doğrudur, yön ok ucunun gösterdiği taraftır. Yatay doğrultunun iki yönü vardır: doğu ve batı."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Sayı doğrusunda −5 m yer değiştirmenin büyüklüğü kaçtır?",
+   "arka": "5 m. Büyüklük asla negatif olmaz; eksi işareti yalnız yönü (ör. batı) söyler."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Farklı noktalardan başlayan iki vektör eşit olabilir mi?",
+   "arka": "Evet. Büyüklük, doğrultu ve yön aynıysa eşittir; başlangıç noktası vektörün kimliğinin parçası değildir."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Zıt iki vektörün hangi ögeleri aynı, hangisi farklıdır?",
+   "arka": "Büyüklük ve doğrultu aynı, yön terstir: <b>b</b> = −<b>a</b>."
+  },
+  {
+   "bolum": "3.4",
+   "on": "<b>a</b> vektörü 5 N doğuya ise −3<b>a</b> vektörü nedir?",
+   "arka": "15 N batıya. Büyüklük |−3|·5 = 15 N; k negatif olduğu için yön ters döner."
+  },
+  {
+   "bolum": "3.4",
+   "on": "k = 0 için k·<b>a</b> vektörü nedir?",
+   "arka": "Sıfır vektörü: büyüklüğü 0, yönü tanımsız."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Aynı doğrultuda 30 N doğuya ve 20 N batıya etki eden kuvvetlerin bileşkesi nedir?",
+   "arka": "10 N doğuya. Doğu + alınır: +30 − 20 = +10. 50 N büyüklüklerin toplamıdır, bileşke değil."
+  },
+  {
+   "bolum": "3.6",
+   "on": "Ortalama sürat ve ortalama hız nasıl tanımlanır?",
+   "arka": "Ortalama sürat = toplam yol / toplam süre (skaler). Ortalama hız = yer değiştirme / toplam süre (vektör, yer değiştirme yönünde)."
+  },
+  {
+   "bolum": "3.6",
+   "on": "Süratlerin aritmetik ortalaması ne zaman ortalama sürate eşit olur?",
+   "arka": "Yalnız eşit sürelerde. Genel kural: ortalama sürat = toplam yol / toplam süre."
+  },
+  {
+   "bolum": "3.6",
+   "on": "Kütle ve ağırlıktan hangisi vektöreldir?",
+   "arka": "Ağırlık: kütleye etki eden yer çekimi kuvvetidir (N), yönü yerin merkezine doğrudur. Kütle (kg) skalerdir; Ay'da değişmez."
+  }
  ]
 }
