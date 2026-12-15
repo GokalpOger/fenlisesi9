@@ -3145,5 +3145,582 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: mutlak değer bir uzaklıktır",
+  "vb": [
+   380,
+   456
+  ],
+  "nesne": [
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 100,
+    "y": 8,
+    "w": 180,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1"
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 31,
+    "s": "Mutlak değer",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1"
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 52,
+    "s": "|x| = 0'a uzaklık",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1"
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 4,
+    "y": 104,
+    "w": 160,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 84.0,
+    "y": 127,
+    "s": "Parçalı tanım",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 84.0,
+    "y": 148,
+    "s": "x < 0 ise |x| = −x",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 216,
+    "y": 104,
+    "w": 160,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 296.0,
+    "y": 127,
+    "s": "İki nokta arası",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 296.0,
+    "y": 148,
+    "s": "AB = |a − b|",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "a1",
+    "t": "ok",
+    "x1": 150,
+    "y1": 64,
+    "x2": 84,
+    "y2": 101,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 230,
+    "y1": 64,
+    "x2": 296,
+    "y2": 101,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 4,
+    "y": 200,
+    "w": 160,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t4",
+    "t": "yazi",
+    "x": 84.0,
+    "y": 223,
+    "s": "f(x) = |x|",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 84.0,
+    "y": 244,
+    "s": "V, tepe (0, 0)",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "b1",
+    "t": "ok",
+    "x1": 84,
+    "y1": 160,
+    "x2": 84,
+    "y2": 197,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 100,
+    "y": 296,
+    "w": 180,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 319,
+    "s": "a|x − h| + k",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 340,
+    "s": "tepe (h, k)",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "c1",
+    "t": "ok",
+    "x1": 84,
+    "y1": 256,
+    "x2": 140,
+    "y2": 293,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "c2",
+    "t": "ok",
+    "x1": 222,
+    "y1": 160,
+    "x2": 180,
+    "y2": 293,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "kutu",
+    "x": 216,
+    "y": 200,
+    "w": 160,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "t6",
+    "t": "yazi",
+    "x": 296.0,
+    "y": 223,
+    "s": "Özellikler",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 296.0,
+    "y": 244,
+    "s": "|a + b| ≤ |a| + |b|",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "b2",
+    "t": "ok",
+    "x1": 296,
+    "y1": 160,
+    "x2": 296,
+    "y2": 197,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n7",
+    "t": "kutu",
+    "x": 4,
+    "y": 392,
+    "w": 160,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.7",
+    "kesik": true,
+    "o": 0
+   },
+   {
+    "id": "t7",
+    "t": "yazi",
+    "x": 84.0,
+    "y": 415,
+    "s": "Uzaklık toplamı",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "s7",
+    "t": "yazi",
+    "x": 84.0,
+    "y": 436,
+    "s": "|x − 1| + |x − 5|",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "n8",
+    "t": "kutu",
+    "x": 216,
+    "y": 392,
+    "w": 160,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.8",
+    "o": 0
+   },
+   {
+    "id": "t8",
+    "t": "yazi",
+    "x": 296.0,
+    "y": 415,
+    "s": "Sık karışanlar",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.8",
+    "o": 0
+   },
+   {
+    "id": "s8",
+    "t": "yazi",
+    "x": 296.0,
+    "y": 436,
+    "s": "işaret tuzakları",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.8",
+    "o": 0
+   },
+   {
+    "id": "d1",
+    "t": "ok",
+    "x1": 120,
+    "y1": 352,
+    "x2": 84,
+    "y2": 389,
+    "renk": "ink2",
+    "kal": 2,
+    "kesik": true,
+    "o": 0
+   },
+   {
+    "id": "d2",
+    "t": "ok",
+    "x1": 240,
+    "y1": 352,
+    "x2": 270,
+    "y2": 389,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "d3",
+    "t": "ok",
+    "x1": 330,
+    "y1": 256,
+    "x2": 330,
+    "y2": 389,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Haftanın kökü tek fikir: <b>mutlak değer bir uzaklıktır</b>. |x|, x'in 0'a uzaklığıdır; bu yüzden hiçbir zaman negatif olmaz: |−4| = |4| = 4 (3.1)."
+   },
+   {
+    "d": {
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "a1": {
+      "o": 1
+     },
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "a2": {
+      "o": 1
+     }
+    },
+    "yazi": "Fikir iki yöne açılır. İşlemle yazınca <b>parçalı tanım</b> çıkar: x ≥ 0 ise x, x &lt; 0 ise −x, yani yine pozitif (3.2). Genelleştirince iki nokta arasındaki uzaklık çıkar: <b>AB = |a − b|</b> (3.3)."
+   },
+   {
+    "d": {
+     "n4": {
+      "o": 1
+     },
+     "t4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "b1": {
+      "o": 1
+     }
+    },
+    "yazi": "Parçalı tanımın iki kuralı iki doğru parçasıdır: y = x ve y = −x. Birleşince <b>f(x) = |x|</b> grafiği çıkar: tepesi (0, 0) olan, y-eksenine göre simetrik bir V (3.4)."
+   },
+   {
+    "d": {
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "c1": {
+      "o": 1
+     },
+     "c2": {
+      "o": 1
+     }
+    },
+    "yazi": "V'yi taşı, gerdir, ters çevir: <b>f(x) = a|x − h| + k</b>, tepe (h, k). |x − h|, x'in h'ye uzaklığıdır; bu yüzden tepe içerinin sıfır olduğu yerdedir: |x − 2| sağa kayar (3.5)."
+   },
+   {
+    "d": {
+     "n6": {
+      "o": 1
+     },
+     "t6": {
+      "o": 1
+     },
+     "s6": {
+      "o": 1
+     },
+     "b2": {
+      "o": 1
+     }
+    },
+    "yazi": "Uzaklık fikri özellikleri de açıklar: <b>üçgen eşitsizliği</b> |a + b| ≤ |a| + |b|, yani uzaklık alınan yoldan büyük olamaz. Mutlak değer çarpma ve bölmeye dağılır, toplamaya dağılmaz (3.6)."
+   },
+   {
+    "d": {
+     "n7": {
+      "o": 1
+     },
+     "t7": {
+      "o": 1
+     },
+     "s7": {
+      "o": 1
+     },
+     "d1": {
+      "o": 1
+     },
+     "n8": {
+      "o": 1
+     },
+     "t8": {
+      "o": 1
+     },
+     "s8": {
+      "o": 1
+     },
+     "d2": {
+      "o": 1
+     },
+     "d3": {
+      "o": 1
+     }
+    },
+    "yazi": "İki uzaklığın toplamı düz tabanlı bir çanak çizer: fen lisesi derinliği (3.7). İşaret tuzakları tek yerde: |x + 2|, −2'ye uzaklıktır (3.8). Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "|3 − 8| kaçtır?",
+   "arka": "5. Önce içeri hesaplanır: |3 − 8| = |−5| = 5. \"Eksiyi silip\" 3 + 8 = 11 bulmak yanlıştır."
+  },
+  {
+   "bolum": "3.1",
+   "on": "|−a| = a eşitliği her zaman doğru mudur?",
+   "arka": "Hayır, yalnız a ≥ 0 iken. a = −2 ise |−a| = |2| = 2 = −a olur."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Parçalı tanımda x &lt; 0 iken |x| = −x yazılır. Bu sonuç negatif midir?",
+   "arka": "Hayır, pozitiftir. x negatifken −x pozitiftir: x = −5 için −x = 5."
+  },
+  {
+   "bolum": "3.2",
+   "on": "|x − 3| ifadesini parçalı (iki kurallı) yaz.",
+   "arka": "x ≥ 3 ise x − 3, x &lt; 3 ise 3 − x. Kritik nokta, içerinin sıfır olduğu x = 3."
+  },
+  {
+   "bolum": "3.3",
+   "on": "|x + 1| = 4 koşulunu sağlayan sayılar hangileridir?",
+   "arka": "−1'e uzaklığı 4 olan sayılar: x = −5 ya da x = 3. Uzaklık pozitifse iki çözüm vardır."
+  },
+  {
+   "bolum": "3.4",
+   "on": "f(x) = |x| grafiğinin tepe noktası, simetri ekseni ve görüntü kümesi nedir?",
+   "arka": "Tepe (0, 0), simetri ekseni y-ekseni, görüntü kümesi [0, ∞)."
+  },
+  {
+   "bolum": "3.5",
+   "on": "f(x) = 3|x − 2| − 6 grafiği x-eksenini hangi noktalarda keser?",
+   "arka": "3|x − 2| = 6 → |x − 2| = 2: 2'ye uzaklığı 2 olanlar. x = 0 ve x = 4."
+  },
+  {
+   "bolum": "3.5",
+   "on": "y = |x − 3| ile y = |x| − 3 grafiklerinin tepe noktaları nedir?",
+   "arka": "|x − 3|: V 3 birim sağa kayar, tepe (3, 0). |x| − 3: V 3 birim aşağı kayar, tepe (0, −3)."
+  },
+  {
+   "bolum": "3.6",
+   "on": "|a + b| = |a| + |b| eşitliği ne zaman sağlanır?",
+   "arka": "Yalnız a ile b aynı işaretliyse ya da biri 0 ise. |3 + (−5)| = 2 ama |3| + |−5| = 8."
+  },
+  {
+   "bolum": "3.7",
+   "on": "a &lt; b için |x − a| + |x − b| en küçük değerini nerede alır, bu değer kaçtır?",
+   "arka": "a ≤ x ≤ b aralığındaki her x'te; en küçük değer b − a. |x − 1| + |x − 5| için 4."
+  },
+  {
+   "bolum": "3.8",
+   "on": "|x + 2| ifadesi x'in hangi sayıya uzaklığıdır?",
+   "arka": "−2'ye: |x + 2| = |x − (−2)|. 2'ye uzaklık |x − 2| olurdu."
+  },
+  {
+   "bolum": "3.8",
+   "on": "|x − 3| ile |3 − x| farklı değerler alabilir mi?",
+   "arka": "Hayır, her x için eşittir: 3 − x = −(x − 3) ve |−u| = |u|. Uzaklık yön bilmez."
+  }
  ]
 }

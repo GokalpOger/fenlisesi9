@@ -1340,5 +1340,490 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: çekimden yarıçapa ve İE'ye",
+  "vb": [
+   380,
+   388
+  ],
+  "nesne": [
+   {
+    "id": "n0",
+    "t": "kutu",
+    "x": 4,
+    "y": 8,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2"
+   },
+   {
+    "id": "t0",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 31,
+    "s": "Çekirdek çekimi",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2"
+   },
+   {
+    "id": "s0",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 52,
+    "s": "uzaklık ve net yük",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2"
+   },
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 200,
+    "y": 8,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 31,
+    "s": "Ölçüm",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 52,
+    "s": "bağlı atomda d / 2",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 90,
+    "y": 112,
+    "w": 200,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 135,
+    "s": "Atom yarıçapı",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 156,
+    "s": "sağa ↓, aşağı ↑",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "a0",
+    "t": "ok",
+    "x1": 92,
+    "y1": 64,
+    "x2": 150,
+    "y2": 109,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a1",
+    "t": "ok",
+    "x1": 288,
+    "y1": 64,
+    "x2": 230,
+    "y2": 109,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 4,
+    "y": 216,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 239,
+    "s": "İyon yarıçapı",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 260,
+    "s": "katyon ↓, anyon ↑",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "b1",
+    "t": "ok",
+    "x1": 150,
+    "y1": 168,
+    "x2": 92,
+    "y2": 213,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 200,
+    "y": 216,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t4",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 239,
+    "s": "İyonlaşma (İE)",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 260,
+    "s": "yarıçapın tersi",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "b2",
+    "t": "ok",
+    "x1": 230,
+    "y1": 168,
+    "x2": 288,
+    "y2": 213,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 200,
+    "y": 320,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 343,
+    "s": "İstisnalar",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 364,
+    "s": "Be > B, N > O",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "c1",
+    "t": "ok",
+    "x1": 288,
+    "y1": 272,
+    "x2": 288,
+    "y2": 317,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "kutu",
+    "x": 4,
+    "y": 320,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "kesik": true,
+    "o": 0
+   },
+   {
+    "id": "t6",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 343,
+    "s": "Ardışık İE",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 364,
+    "s": "sıçrama → grup",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "c2",
+    "t": "ok",
+    "x1": 230,
+    "y1": 272,
+    "x2": 150,
+    "y2": 317,
+    "renk": "ink2",
+    "kal": 2,
+    "kesik": true,
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Bu haftanın bütün eğilimleri tek soruya bağlı: çekirdek dış elektronu ne kadar sıkı çeker? Çekim, uzaklık (katman sayısı) arttıkça zayıflar; net yük (Z<sub>etkin</sub>) arttıkça güçlenir (3.2)."
+   },
+   {
+    "d": {
+     "n1": {
+      "o": 1
+     },
+     "t1": {
+      "o": 1
+     },
+     "s1": {
+      "o": 1
+     },
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "a0": {
+      "o": 1
+     },
+     "a1": {
+      "o": 1
+     }
+    },
+    "yazi": "Atomun kenarı olmadığından yarıçap, bağlı iki özdeş atomun çekirdekleri arası uzaklığın yarısıdır (3.1). Periyotta sağa Z<sub>etkin</sub> artar, atom küçülür; grupta aşağı katman eklenir, atom büyür (3.2)."
+   },
+   {
+    "d": {
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "b1": {
+      "o": 1
+     }
+    },
+    "yazi": "Atom iyon olunca boyutu değişir: katyon dış katmanını kaybeder ve küçülür (Na 186 → Na⁺ 102 pm); anyon aynı katmana elektron alır ve büyür (Cl 99 → Cl⁻ 181 pm) (3.3)."
+   },
+   {
+    "d": {
+     "n4": {
+      "o": 1
+     },
+     "t4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "b2": {
+      "o": 1
+     }
+    },
+    "yazi": "Küçük atom elektronunu sıkı tutar: <b>iyonlaşma enerjisi</b> yarıçapın tersine değişir. Grupta aşağı azalır, periyotta sağa genel olarak artar (3.4)."
+   },
+   {
+    "d": {
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "c1": {
+      "o": 1
+     },
+     "n6": {
+      "o": 1
+     },
+     "t6": {
+      "o": 1
+     },
+     "s6": {
+      "o": 1
+     },
+     "c2": {
+      "o": 1
+     }
+    },
+    "yazi": "Eğilim iki yerde bozulur: Be&nbsp;&gt;&nbsp;B ve N&nbsp;&gt;&nbsp;O; neden koparılan elektronun orbitalidir (3.5). Ardışık İE'lerdeki büyük sıçrama grubu verir (3.6). Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "Atom yarıçapı nasıl tanımlanır?",
+   "arka": "Bağlı iki özdeş atomun çekirdekleri arası uzaklığın yarısıdır. Cl₂: 198 / 2 = 99 pm (kovalent yarıçap)."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Periyotta soldan sağa atom yarıçapı neden küçülür?",
+   "arka": "Elektronlar aynı katmana eklenir, iç elektron sayısı sabit kalır; Z<sub>etkin</sub> artar ve dış elektronlar daha çok çekilir."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Grupta yukarıdan aşağıya atom yarıçapı neden büyür?",
+   "arka": "Her adımda yeni bir katman eklenir; Z<sub>etkin</sub> hemen hemen aynı kalır. Li 152, Na 186, K 227 pm."
+  },
+  {
+   "bolum": "3.2",
+   "on": "₁₁Na mı, ₁₇Cl mi daha büyük bir atomdur?",
+   "arka": "Na (≈ 186 pm; Cl ≈ 99 pm). Aynı periyotta proton ve elektron sayısı artarken atom küçülür."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Katyon, atomundan neden küçüktür?",
+   "arka": "Dış katman tamamen boşalır ve aynı proton sayısı daha az elektronu çeker. Na 186 → Na⁺ 102 pm."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Na⁺ mı, Cl⁻ mi daha büyük bir iyondur?",
+   "arka": "Cl⁻ (≈ 181 pm; Na⁺ ≈ 102 pm). Cl⁻ 3 katmanlı, Na⁺ 2 katmanlıdır; atom sırası iyonlara taşınmaz."
+  },
+  {
+   "bolum": "3.3",
+   "on": "O²⁻, F⁻, Na⁺, Mg²⁺ ve Al³⁺ iyonlarından en büyüğü ve en küçüğü hangisidir?",
+   "arka": "En büyük O²⁻ (8 proton), en küçük Al³⁺ (13 proton). Elektron sayısı aynıysa (10) proton sayısı büyük olan küçüktür."
+  },
+  {
+   "bolum": "3.4",
+   "on": "İyonlaşma enerjisi nedir?",
+   "arka": "Gaz hâlindeki nötr atomdan en gevşek bağlı elektronu koparmak için gereken en küçük enerji. X(g) + İE₁ → X⁺(g) + e⁻"
+  },
+  {
+   "bolum": "3.4",
+   "on": "Li, Na ve K atomlarından hangisinin İE₁ değeri en küçüktür? Neden?",
+   "arka": "K (≈ 419 kJ/mol). Değerlik elektronu n = 4 katmanındadır: çekirdekten en uzakta, en zayıf tutulur."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Be'nin İE₁ değeri neden B'ninkinden büyüktür?",
+   "arka": "B'nin koparılan elektronu 2p¹'dedir: s elektronundan yüksek enerjilidir ve 2s² elektronlarınca kısmen perdelenir. Be 899 &gt; B 801 kJ/mol."
+  },
+  {
+   "bolum": "3.5",
+   "on": "N'nin İE₁ değeri neden O'nunkinden büyüktür?",
+   "arka": "O'nun 2p⁴ diziliminde aynı orbitaldeki iki elektron birbirini iter, biri kolay kopar; N'nin 2p³'ü yarı doludur. N 1402 &gt; O 1314 kJ/mol."
+  },
+  {
+   "bolum": "3.6",
+   "on": "Ardışık İE'lerde büyük sıçrama İE₃ → İE₄ arasındaysa element hangi gruptadır?",
+   "arka": "3A. Grup, sıçramadan önceki değer sayısıdır; sıçramanın geldiği İE numarası (4) değil. Örnek: Al."
+  }
  ]
 }
