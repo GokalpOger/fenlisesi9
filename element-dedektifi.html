@@ -32,6 +32,8 @@ a{color:var(--acc)}
 .pt{display:grid;grid-template-columns:repeat(18,1fr);gap:2px;margin:10px 0 4px;user-select:none}
 .pt button{aspect-ratio:1;min-width:0;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:4px;font:inherit;font-weight:700;font-size:clamp(9px,2.5vw,15px);padding:0;cursor:pointer;touch-action:manipulation;display:flex;align-items:center;justify-content:center}
 .pt button:hover{border-color:var(--kim)}
+.pt button small{display:none;font-size:9px;font-weight:400;line-height:1;opacity:.75}
+@media(min-width:600px){.pt button{flex-direction:column;gap:1px}.pt button small{display:block}}
 .pt button.sec{background:var(--kim);color:#fff;border-color:var(--kim)}[data-theme="dark"] .pt button.sec{color:#0f1526}
 .pt button.x{opacity:.35;text-decoration:line-through;cursor:default}
 .pt button.ok{background:var(--ok);color:#fff;border-color:var(--ok)}
@@ -61,7 +63,7 @@ table.lb{width:100%;border-collapse:collapse;font-size:15px}table.lb td,table.lb
   <h1>🕵️ Element Dedektifi</h1>
   <p class="lead">Tabloda bir element saklanıyor. İpuçlarını oku, suçluyu ilk 36 element arasında bul. Ne kadar az ipucu açarsan o kadar çok puan alırsın.</p>
   <div class="card note" style="font-size:15px">
-    <b>Nasıl oynanır?</b> Her oyun 10 vaka. Bir vakada en çok 5 ipucu var.<br>
+    <b>Nasıl oynanır?</b> Her oyun 10 vaka. Bir vakada en çok 5 ipucu var; son ipucu suçluyu kesin gösterir.<br>
     İlk ipucuyla bulursan <b>100</b>, her yeni ipucu <b>−20</b>, her yanlış tahmin <b>−10</b>. Üç yanlışta vaka kapanır.<br>
     Hiç yanlış yapmadan art arda çözersen <b>seri bonusu</b> kazanırsın (en çok +20).<br>
     Yanlış tahminde neden o element olamayacağını görürsün: asıl öğrenme orada.<br>
@@ -148,27 +150,30 @@ async function lbYukle(){try{const q={action:'oyuntablo',oyun:'ed'};if(S&&S.id){
 /* ===== oyun ===== */
 let G=null;
 function karistir(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
-function basla(s){const L=ED.SEVIYE[s];let hed=karistir(L.havuz);while(hed.length<TUR)hed=hed.concat(karistir(L.havuz));
-  G={s,hed:hed.slice(0,TUR),i:-1,puan:0,seri:0,cozulen:0,ipucu:0,yanlis:0,kacan:[],tok:null,t0:Date.now()};
+/* son oyunlarda çıkan elementler sona atılır: art arda oyunlarda aynı vakalar gelmesin */
+function sonGor(s){try{return JSON.parse(localStorage.getItem('ah9-ed-son-'+s)||'[]');}catch(e){return [];}}
+function basla(s){const L=ED.SEVIYE[s],son=sonGor(s);let hed=karistir(L.havuz.filter(e=>!son.includes(e.Z))).concat(karistir(L.havuz.filter(e=>son.includes(e.Z))));while(hed.length<TUR)hed=hed.concat(karistir(L.havuz));
+  hed=hed.slice(0,TUR);try{localStorage.setItem('ah9-ed-son-'+s,JSON.stringify(son.concat(hed.map(e=>e.Z)).slice(-Math.min(20,L.havuz.length-TUR))));}catch(e){}
+  G={s,hed,h:ED.hafiza(),i:-1,puan:0,seri:0,cozulen:0,ipucu:0,yanlis:0,kacan:[],tok:null,t0:Date.now()};
   if(S&&S.id)api({action:'oyunbasla',id:S.id,pin:S.pin,oyun:'ed',seviye:s}).then(r=>{if(r&&r.ok)G.tok=r.tur;}).catch(()=>{});
   $('#giris').style.display='none';$('#son').style.display='none';$('#oyun').style.display='';$('#hSev').textContent=s+'. '+L.ad;tabloKur();sonraki();scrollTo(0,0);}
 function tabloKur(){const pt=$('#pt');pt.innerHTML='';
   for(let p=1;p<=4;p++)for(let c=1;c<=18;c++){const e=ED.E.find(x=>x.p===p&&x.c===c);
     if(!e){const d=document.createElement('div');d.className='bos';pt.appendChild(d);continue;}
-    const b=document.createElement('button');b.textContent=e.s;b.dataset.z=e.Z;b.setAttribute('aria-label',e.ad);b.onclick=()=>sec(e.Z);pt.appendChild(b);}}
+    const b=document.createElement('button');b.innerHTML='<small>'+e.Z+'</small>'+e.s;b.dataset.z=e.Z;b.setAttribute('aria-label',e.ad+', atom numarası '+e.Z);b.onclick=()=>sec(e.Z);pt.appendChild(b);}}
 function hucre(z){return $('#pt button[data-z="'+z+'"]');}
 function sonraki(){G.i++;if(G.i>=TUR)return bitir();const e=G.hed[G.i];
-  G.v={e,ip:ED.vaka(G.s,e),acik:1,yanlis:0,sec:null,bitti:false};
+  G.v={e,ip:ED.vaka(G.s,e,G.h),acik:1,yanlis:0,sec:null,bitti:false};
   document.querySelectorAll('#pt button').forEach(b=>{b.className='';b.disabled=false;});
   $('#fb').innerHTML='';hud();ipCiz(true);secCiz();}
 function hud(){$('#hVaka').textContent=Math.min(G.i+1,TUR);$('#hPuan').textContent=G.puan;$('#hSeri').textContent=G.seri+(G.seri>=2?'🔥':'');}
 function ipCiz(yeni){const v=G.v;$('#ipl').innerHTML=v.ip.slice(0,v.acik).map((c,i)=>'<li'+(yeni&&i===v.acik-1?' class="yeni"':'')+'>'+esc(c.t)+'</li>').join('');
-  const kalan=5-v.acik;$('#yeniIp').disabled=v.bitti||!kalan;$('#yeniIp').textContent=kalan?'Yeni ipucu (−20)':'İpuçları bitti';
+  const kalan=v.ip.length-v.acik;$('#yeniIp').disabled=v.bitti||!kalan;$('#yeniIp').textContent=kalan?'Yeni ipucu (−20)':'İpuçları bitti';
   $('#ipNot').textContent=v.bitti?'':'Bu vaka şu an en çok '+Math.max(0,P.taban(v.acik)-P.yanlis*v.yanlis)+' puan · '+(3-v.yanlis)+' tahmin hakkı';}
-$('#yeniIp').onclick=()=>{if(!G||G.v.bitti||G.v.acik>=5)return;G.v.acik++;ipCiz(true);};
+$('#yeniIp').onclick=()=>{if(!G||G.v.bitti||G.v.acik>=G.v.ip.length)return;G.v.acik++;ipCiz(true);};
 function sec(z){const v=G.v;if(v.bitti)return;const b=hucre(z);if(b.classList.contains('x'))return;
   document.querySelectorAll('#pt button.sec').forEach(x=>x.classList.remove('sec'));b.classList.add('sec');v.sec=z;secCiz();}
-function secCiz(){const v=G.v;if(v.sec&&!v.bitti){const e=ED.BY[v.sec];$('#secAd').innerHTML='Seçtiğin: <b>'+e.s+'</b> · '+e.ad;$('#sucluBtn').style.display='';}
+function secCiz(){const v=G.v;if(v.sec&&!v.bitti){const e=ED.BY[v.sec];$('#secAd').innerHTML='Seçtiğin: <b>'+e.s+'</b> · '+e.ad+' · Z = '+e.Z;$('#sucluBtn').style.display='';}
   else{$('#secAd').innerHTML=v.bitti?'':'<span class="note">Tablodan bir element seç.</span>';$('#sucluBtn').style.display='none';}}
 $('#sucluBtn').onclick=()=>{const v=G.v;if(!v||v.bitti||!v.sec)return;const z=v.sec,e=v.e;
   if(z===e.Z){const yp=v.yanlis===0;G.seri=yp?G.seri+1:0;const bon=yp?P.seri(G.seri):0;const kaz=Math.max(0,P.taban(v.acik)-P.yanlis*v.yanlis)+bon;
