@@ -1863,5 +1863,545 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: modelden atomun kimlik kartına",
+  "vb": [
+   380,
+   384
+  ],
+  "nesne": [
+   {
+    "id": "n0",
+    "t": "kutu",
+    "x": 100,
+    "y": 8,
+    "w": 180,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper"
+   },
+   {
+    "id": "t0",
+    "t": "yazi",
+    "x": 190,
+    "y": 30,
+    "s": "Atom",
+    "fs": 16,
+    "renk": "ink",
+    "kalin": true
+   },
+   {
+    "id": "s0",
+    "t": "yazi",
+    "x": 190,
+    "y": 50,
+    "s": "çekirdek + elektron",
+    "fs": 13,
+    "renk": "ink2"
+   },
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 4,
+    "y": 104,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 127,
+    "s": "Bohr modeli",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 148,
+    "s": "enerji basamakları",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "a1",
+    "t": "ok",
+    "x1": 150,
+    "y1": 60,
+    "x2": 92,
+    "y2": 101,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "l1",
+    "t": "yazi",
+    "x": 46,
+    "y": 84,
+    "s": "e⁻ nerede?",
+    "fs": 12,
+    "renk": "ink2",
+    "o": 0
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 4,
+    "y": 212,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 235,
+    "s": "Modern model",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 256,
+    "s": "orbital: olasılık",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "b1",
+    "t": "ok",
+    "x1": 92,
+    "y1": 160,
+    "x2": 92,
+    "y2": 209,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 200,
+    "y": 104,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 127,
+    "s": "Parçacıklar",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 148,
+    "s": "p⁺, n⁰, e⁻",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 230,
+    "y1": 60,
+    "x2": 288,
+    "y2": 101,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "l2",
+    "t": "yazi",
+    "x": 326,
+    "y": 84,
+    "s": "içinde ne var?",
+    "fs": 12,
+    "renk": "ink2",
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 200,
+    "y": 212,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t4",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 235,
+    "s": "Kimlik kartı",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 256,
+    "s": "Z = p, A = p + n",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "b2",
+    "t": "ok",
+    "x1": 288,
+    "y1": 160,
+    "x2": 288,
+    "y2": 209,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "kutu",
+    "x": 4,
+    "y": 320,
+    "w": 160,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "t6",
+    "t": "yazi",
+    "x": 84.0,
+    "y": 343,
+    "s": "İyon",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 84.0,
+    "y": 364,
+    "s": "yük = p − e",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 216,
+    "y": 320,
+    "w": 160,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 296.0,
+    "y": 343,
+    "s": "İzo-kavramlar",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 296.0,
+    "y": 364,
+    "s": "hangi sayı ortak?",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "c1",
+    "t": "ok",
+    "x1": 296,
+    "y1": 268,
+    "x2": 296,
+    "y2": 317,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "c2",
+    "t": "ok",
+    "x1": 240,
+    "y1": 268,
+    "x2": 150,
+    "y2": 317,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "c3",
+    "t": "ok",
+    "x1": 84,
+    "y1": 268,
+    "x2": 84,
+    "y2": 317,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "d1",
+    "t": "ok",
+    "x1": 164,
+    "y1": 348,
+    "x2": 213,
+    "y2": 348,
+    "renk": "ink2",
+    "kal": 2,
+    "kesik": true,
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Bu haftanın iki sorusu: elektron nerede, atomun içinde ne var? Biri elektronların yerini anlatan modellere, öbürü çekirdeği sayan sayılara götürür."
+   },
+   {
+    "d": {
+     "n1": {
+      "o": 1
+     },
+     "t1": {
+      "o": 1
+     },
+     "s1": {
+      "o": 1
+     },
+     "a1": {
+      "o": 1
+     },
+     "l1": {
+      "o": 1
+     }
+    },
+    "yazi": "<b>Bohr modeli</b>: elektron yalnız belirli enerji basamaklarında bulunur. Aşağı inerken yaydığı fotonun enerjisi basamak farkına eşittir; çizgi spektrumu buradan gelir (3.1)."
+   },
+   {
+    "d": {
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "b1": {
+      "o": 1
+     }
+    },
+    "yazi": "Belirsizlik ilkesi kesin yörüngeyi kaldırır: <b>orbital</b>, elektronun bulunma olasılığının yüksek olduğu bölgedir. Enerji seviyeleri korunur; model çöpe gitmedi, genişletildi (3.2)."
+   },
+   {
+    "d": {
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "a2": {
+      "o": 1
+     },
+     "l2": {
+      "o": 1
+     }
+    },
+    "yazi": "Çekirdekte proton (+1) ve nötron (0), çevresinde çok hafif elektron (−1). Atomun kütlesinin neredeyse tamamı çekirdektedir (3.3)."
+   },
+   {
+    "d": {
+     "n4": {
+      "o": 1
+     },
+     "t4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "b2": {
+      "o": 1
+     }
+    },
+    "yazi": "Parçacıklar sayıya dönüşür: Z = proton sayısı, elementin kimliğidir; A = p + n, nötron = A − Z. Nötr atomda elektron sayısı Z'ye eşittir (3.4)."
+   },
+   {
+    "d": {
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "n6": {
+      "o": 1
+     },
+     "t6": {
+      "o": 1
+     },
+     "s6": {
+      "o": 1
+     },
+     "c1": {
+      "o": 1
+     },
+     "c2": {
+      "o": 1
+     },
+     "c3": {
+      "o": 1
+     },
+     "d1": {
+      "o": 1
+     }
+    },
+    "yazi": "Sayılar karşılaştırılınca: izotop p, izoton n, izobar A, izoelektronik e paylaşır (3.5). Elektron alıp vermek iyon yapar, çekirdek değişmez; Na⁺ ile Ne izoelektroniktir (3.6). Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "Bohr modeline göre yayılan fotonun enerjisi neye eşittir?",
+   "arka": "İki seviye arasındaki enerji farkına: E<sub>foton</sub> = E<sub>üst</sub> − E<sub>alt</sub>. Seviyeler elemente özgü olduğundan renkler de özgüdür."
+  },
+  {
+   "bolum": "3.1",
+   "on": "Elektron enerji alınca ışık mı yayar?",
+   "arka": "Hayır. Enerji alınca üst seviyeye çıkar (absorpsiyon); alt seviyeye inerken ışık yayar (emisyon)."
+  },
+  {
+   "bolum": "3.1",
+   "on": "Bohr modeli hangi taneciklerin spektrumunu açıklayabilir?",
+   "arka": "Yalnız tek elektronlu taneciklerin: H, He⁺, Li²⁺. Çok elektronlu atomlarda çizgiler tutmaz."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Orbital nedir?",
+   "arka": "Elektronun bulunma olasılığının yüksek (yaklaşık %90) olduğu uzay bölgesi. Kesin yörünge yerine elektron bulutu."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Heisenberg belirsizlik ilkesi ne söyler?",
+   "arka": "Bir elektronun konumu ve hızı aynı anda istenen kesinlikte ölçülemez. Bu yüzden kesin yörünge yerine bulunma olasılığından söz edilir."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Proton, nötron ve elektronun bağıl yükleri ve yaklaşık kütleleri (akb) nedir?",
+   "arka": "Proton +1, 1 akb; nötron 0, 1 akb; elektron −1, yaklaşık 0 (1/1836 akb)."
+  },
+  {
+   "bolum": "3.4",
+   "on": "<sup>35</sup><sub>17</sub>Cl atomunda kaç proton, nötron ve elektron vardır?",
+   "arka": "17 proton, 35 − 17 = 18 nötron, 17 elektron (nötr atomda e = p)."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Klor için tabloda yazan 35,45 bir kütle numarası mıdır?",
+   "arka": "Hayır. Kütle numarası tek atomun p + n sayısıdır, tam sayıdır. 35,45, ³⁵Cl ve ³⁷Cl izotoplarının bollukla ağırlıklı ortalama kütlesidir."
+  },
+  {
+   "bolum": "3.5",
+   "on": "<sup>23</sup><sub>11</sub>Na ile <sup>24</sup><sub>12</sub>Mg arasındaki izo-ilişki nedir?",
+   "arka": "İzoton: ikisinin de 12 nötronu var (23 − 11 = 12, 24 − 12 = 12)."
+  },
+  {
+   "bolum": "3.5",
+   "on": "İzotopların kimyasal özellikleri neden aynıdır?",
+   "arka": "Kimyasal davranışı elektronlar belirler; izotopların proton ve elektron sayıları aynıdır. Kütleye bağlı fiziksel özellikler azıcık farklıdır."
+  },
+  {
+   "bolum": "3.6",
+   "on": "<sup>27</sup><sub>13</sub>Al³⁺ iyonunun nötron ve elektron sayıları kaçtır?",
+   "arka": "Nötron 27 − 13 = 14 (yük nötronu etkilemez); elektron 13 − 3 = 10."
+  },
+  {
+   "bolum": "3.6",
+   "on": "Katyon ve anyon nasıl oluşur?",
+   "arka": "Elektron veren atom katyon (+), elektron alan atom anyon (−) olur: Na → Na⁺ + e⁻, Cl + e⁻ → Cl⁻."
+  }
  ]
 }

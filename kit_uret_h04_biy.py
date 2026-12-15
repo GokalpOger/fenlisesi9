@@ -16,7 +16,7 @@ SEC=r'''
   <h2>Hatırlatma ve aralıklı tekrar</h2>
   <div class="grid2">
     <div class="card"><b>Geçen haftadan: üç üst âlem</b><p>Karar sırası: çekirdek var → Ökarya; yok + peptidoglikan var → Bakteri; yok + peptidoglikan yok, histon var → Arke. Bu hafta tablonun "Arke" ve "Ökarya" sütunlarını açıyoruz.</p></div>
-    <div class="card"><b>Geçen haftadan: dayanma yapıları</b><p>Endospor bakterinin dayanma yapısıdır, üreme değildir; 100 °C'ye dayanır, 121 °C basınçlı buhar ister. Bu hafta protistlerin dayanma yapısı <b>kist</b> ile karşılaştıracağız: kaynatma birini öldürür, diğerini öldürmez.</p></div>
+    <div class="card"><b>Geçen haftadan: dayanma yapıları</b><p>Endospor bakterinin dayanma yapısıdır, üreme değildir; 100 °C'ye dayanır, 121 °C basınçlı buhar ister. Bu hafta onu protistlerin dayanma yapısı <b>kist</b> ile karşılaştıracağız: kaynatma birini öldürür, diğerini öldürmez.</p></div>
     <div class="card"><b>2 hafta önce: ikili adlandırma</b><p>Cins adı büyük harfle, tür adı küçük harfle, ikisi birlikte italik: <em>Plasmodium falciparum</em>, <em>Entamoeba histolytica</em>. Bu hafta bu adları sık kullanacağız.</p></div>
     <div class="card"><b>Dersler arası köprü</b><p>Fizik H2 birim çevirme: 1 mm = 1000 μm. Bakteri ≈ 1-5 μm, öglena ≈ 50 μm, paramesyum ≈ 200 μm, amip ≈ 500 μm. Protistlerin bir kısmı çıplak gözle zor da olsa seçilebilir; bakteriler asla.</p></div>
   </div>

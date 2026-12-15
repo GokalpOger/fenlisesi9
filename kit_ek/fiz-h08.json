@@ -2924,5 +2924,560 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: hız-zaman grafiğini okumak",
+  "vb": [
+   380,
+   380
+  ],
+  "nesne": [
+   {
+    "id": "n0",
+    "t": "kutu",
+    "x": 100,
+    "y": 108,
+    "w": 180,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper"
+   },
+   {
+    "id": "t0",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 131,
+    "s": "v-t grafiği",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true
+   },
+   {
+    "id": "s0",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 152,
+    "s": "hız-zaman grafiği",
+    "fs": 13,
+    "renk": "ink2"
+   },
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 4,
+    "y": 8,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 31,
+    "s": "Sabit hız",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 52,
+    "s": "a = 0, Δx = v·Δt",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 200,
+    "y": 8,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 31,
+    "s": "İvme",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 52,
+    "s": "a = Δv / Δt",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "a1",
+    "t": "ok",
+    "x1": 92,
+    "y1": 64,
+    "x2": 150,
+    "y2": 105,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 288,
+    "y1": 64,
+    "x2": 230,
+    "y2": 105,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 4,
+    "y": 212,
+    "w": 112,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 60.0,
+    "y": 235,
+    "s": "Eğim",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 60.0,
+    "y": 256,
+    "s": "eğim = ivme",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 134,
+    "y": 212,
+    "w": 112,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t4",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 235,
+    "s": "Alan",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 256,
+    "s": "alan = Δx",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 264,
+    "y": 212,
+    "w": 112,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 320.0,
+    "y": 235,
+    "s": "İşaret",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 320.0,
+    "y": 256,
+    "s": "v ve a yönü",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "b1",
+    "t": "ok",
+    "x1": 150,
+    "y1": 164,
+    "x2": 60,
+    "y2": 209,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b2",
+    "t": "ok",
+    "x1": 190,
+    "y1": 164,
+    "x2": 190,
+    "y2": 209,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b3",
+    "t": "ok",
+    "x1": 230,
+    "y1": 164,
+    "x2": 320,
+    "y2": 209,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "kutu",
+    "x": 4,
+    "y": 316,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "t6",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 339,
+    "s": "x-t ↔ v-t",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 360,
+    "s": "eğim ve alanla",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "n7",
+    "t": "kutu",
+    "x": 200,
+    "y": 316,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "kesik": true,
+    "o": 0
+   },
+   {
+    "id": "t7",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 339,
+    "s": "Alanın cebiri",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s7",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 360,
+    "s": "Δx = v₀·t + ½·a·t²",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "c1",
+    "t": "ok",
+    "x1": 60,
+    "y1": 268,
+    "x2": 60,
+    "y2": 313,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "c2",
+    "t": "ok",
+    "x1": 160,
+    "y1": 268,
+    "x2": 120,
+    "y2": 313,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "c3",
+    "t": "ok",
+    "x1": 220,
+    "y1": 268,
+    "x2": 260,
+    "y2": 313,
+    "renk": "ink2",
+    "kal": 2,
+    "kesik": true,
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Bu haftanın merkezi <b>hız-zaman (v-t) grafiği</b>: yatay eksende zaman, düşey eksende hız. Bir hareketin hızı, ivmesi ve yer değiştirmesi bu tek grafikten okunur (3.3)."
+   },
+   {
+    "d": {
+     "n1": {
+      "o": 1
+     },
+     "t1": {
+      "o": 1
+     },
+     "s1": {
+      "o": 1
+     },
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "a1": {
+      "o": 1
+     },
+     "a2": {
+      "o": 1
+     }
+    },
+    "yazi": "Hız sabitse a = 0 ve grafik t eksenine paralel bir doğrudur (3.1). Hız değişiyorsa <b>ivme</b> a = Δv/Δt, birimi m/s²; sabit ivmede v = v₀ + a·t ve grafik eğik doğrudur (3.2)."
+   },
+   {
+    "d": {
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "n4": {
+      "o": 1
+     },
+     "t4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "b1": {
+      "o": 1
+     },
+     "b2": {
+      "o": 1
+     }
+    },
+    "yazi": "Grafikten iki bilgi okunur: <b>eğim = ivme</b> (3.3) ve grafik ile t ekseni arasındaki <b>alan = yer değiştirme</b>. Eksenin altındaki alan eksi sayılır; yol, alanların büyüklükleri toplamıdır (3.4)."
+   },
+   {
+    "d": {
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "b3": {
+      "o": 1
+     }
+    },
+    "yazi": "Hızlanma ya da yavaşlama ivmenin işaretine değil, <b>v ile a'nın yönlerine</b> bağlıdır: aynı işaretliyse hızlanma, zıt işaretliyse yavaşlama. Negatif ivme her zaman yavaşlama değildir (3.5)."
+   },
+   {
+    "d": {
+     "n6": {
+      "o": 1
+     },
+     "t6": {
+      "o": 1
+     },
+     "s6": {
+      "o": 1
+     },
+     "n7": {
+      "o": 1
+     },
+     "t7": {
+      "o": 1
+     },
+     "s7": {
+      "o": 1
+     },
+     "c1": {
+      "o": 1
+     },
+     "c2": {
+      "o": 1
+     },
+     "c3": {
+      "o": 1
+     }
+    },
+    "yazi": "Eğim ve alan iki grafiği bağlar: x-t'nin eğimi v-t'nin değeri, v-t'nin alanı konum değişimidir (3.6). Δx = v₀·t + ½·a·t² fen lisesi derinliğidir (3.4). Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "Düzgün doğrusal harekette konum hangi denklemle bulunur, ivme kaçtır?",
+   "arka": "x = x₀ + v·t; hız sabit olduğu için a = 0. Yer değiştirme Δx = v·Δt."
+  },
+  {
+   "bolum": "3.1",
+   "on": "Hız-zaman grafiğinde t eksenine paralel bir doğru neyi gösterir?",
+   "arka": "Sabit hızı (a = 0); cisim durmuyor. Durmayı gösteren v-t grafiği t ekseninin kendisidir (v = 0)."
+  },
+  {
+   "bolum": "3.2",
+   "on": "“3 m/s²” ivmeyi “her saniye 3 m gider” diye okumak neden yanlıştır?",
+   "arka": "m/s² = (m/s)/s: hız her saniye 3 m/s değişir. İvme alınan yolu değil, hızın değişimini söyler."
+  },
+  {
+   "bolum": "3.2",
+   "on": "4 m/s'den 16 m/s'ye 4 s'de düzgün hızlanan aracın ivmesi kaçtır?",
+   "arka": "a = (16 − 4)/4 = 3 m/s². 16/4 = 4 m/s² demek ilk hızı unutmaktır."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Hız-zaman grafiğinin eğimi neyi verir?",
+   "arka": "İvmeyi. Yükselen doğru a &gt; 0, alçalan doğru a &lt; 0, yatay doğru a = 0."
+  },
+  {
+   "bolum": "3.3",
+   "on": "İki aracın hız-zaman doğruları bir anda kesişiyor. Bu kesişim ne anlama gelir?",
+   "arka": "O anda hızları eşittir. Karşılaştıkları anlamına gelmez; nerede olduklarını alanlar söyler."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Hız 0'dan 10 m/s'ye 6 s'de düzgün artıyor. Bu sürede yer değiştirme kaçtır?",
+   "arka": "Üçgen alanı: ½ · 6 · 10 = 30 m. ½ unutulursa 60 m bulunur."
+  },
+  {
+   "bolum": "3.4",
+   "on": "v-t grafiğinde t ekseninin altındaki alan yer değiştirmeye ve yola nasıl katılır?",
+   "arka": "Yer değiştirmeye eksi, yola artı olarak katılır. Yol, alanların büyüklüklerinin toplamıdır."
+  },
+  {
+   "bolum": "3.5",
+   "on": "−x yönünde giden bir cisim negatif ivmeyle hızlanır mı, yavaşlar mı?",
+   "arka": "Hızlanır: v ve a aynı işaretlidir. Negatif ivme her zaman yavaşlama değildir."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Yukarı atılan top tepede bir an durduğunda ivmesi kaçtır?",
+   "arka": "10 m/s², aşağı yönde (g). v = 0 iken a sıfır değildir; top bu yüzden geri döner."
+  },
+  {
+   "bolum": "3.6",
+   "on": "Konum-zaman grafiğinin tepe yaptığı anda hız-zaman grafiğinde ne görülür?",
+   "arka": "v-t grafiği t eksenini keser: hız sıfırdır ve cisim yön değiştirir."
+  },
+  {
+   "bolum": "3.6",
+   "on": "Hız-zaman grafiğinden konum-zaman grafiği çizmek için grafikten başka ne gerekir?",
+   "arka": "Başlangıç konumu x₀. x₀'dan başlanır, her bölümün alanı konuma eklenir; v-t grafiği x₀'ı söylemez."
+  }
  ]
 }

@@ -1403,5 +1403,553 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: kümeler ve parmak izleri",
+  "vb": [
+   380,
+   344
+  ],
+  "nesne": [
+   {
+    "id": "n0",
+    "t": "kutu",
+    "x": 90,
+    "y": 8,
+    "w": 200,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1"
+   },
+   {
+    "id": "t0",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 31,
+    "s": "Sayı kümeleri",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1"
+   },
+   {
+    "id": "s0",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 52,
+    "s": "ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1"
+   },
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 4,
+    "y": 100,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 123,
+    "s": "Rasyonel ℚ",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 144,
+    "s": "sonlu ya da devirli",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 200,
+    "y": 100,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 123,
+    "s": "İrrasyonel ℚ′",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 144,
+    "s": "devirsiz sonsuz",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "a1",
+    "t": "ok",
+    "x1": 150,
+    "y1": 60,
+    "x2": 92,
+    "y2": 97,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 230,
+    "y1": 60,
+    "x2": 288,
+    "y2": 97,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 4,
+    "y": 192,
+    "w": 118,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 63.0,
+    "y": 215,
+    "s": "Yoğunluk",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 63.0,
+    "y": 236,
+    "s": "arada sonsuz ℚ",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "b1",
+    "t": "ok",
+    "x1": 63,
+    "y1": 152,
+    "x2": 63,
+    "y2": 189,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 132,
+    "y": 192,
+    "w": 126,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t4",
+    "t": "yazi",
+    "x": 195.0,
+    "y": 215,
+    "s": "Kapalılık",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 195.0,
+    "y": 236,
+    "s": "ℚ evet, ℚ′ hayır",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "b2",
+    "t": "ok",
+    "x1": 150,
+    "y1": 152,
+    "x2": 176,
+    "y2": 189,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b3",
+    "t": "ok",
+    "x1": 230,
+    "y1": 152,
+    "x2": 210,
+    "y2": 189,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 268,
+    "y": 192,
+    "w": 108,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 322.0,
+    "y": 215,
+    "s": "√2 ispatı",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 322.0,
+    "y": 236,
+    "s": "çelişkiyle",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "b4",
+    "t": "ok",
+    "x1": 322,
+    "y1": 152,
+    "x2": 322,
+    "y2": 189,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "kutu",
+    "x": 200,
+    "y": 284,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "t6",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 307,
+    "s": "Kök ≠ irrasyonel",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 328,
+    "s": "√49 = 7, √16 = 4",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "c2",
+    "t": "ok",
+    "x1": 322,
+    "y1": 244,
+    "x2": 322,
+    "y2": 281,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n7",
+    "t": "kutu",
+    "x": 4,
+    "y": 284,
+    "w": 176,
+    "h": 40,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "kesik": true,
+    "o": 0
+   },
+   {
+    "id": "t7",
+    "t": "yazi",
+    "x": 92,
+    "y": 309,
+    "s": "ℚ′ de yoğundur",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "c1",
+    "t": "ok",
+    "x1": 63,
+    "y1": 244,
+    "x2": 63,
+    "y2": 281,
+    "renk": "ink2",
+    "kal": 2,
+    "kesik": true,
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Her sayı kümesi, bir öncekinde çözülemeyen bir denklemin cevabıdır: x + 5 = 2 için ℤ, 2x = 1 için ℚ, x² = 2 için irrasyoneller. Kutular iç içedir: <b>ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ</b> (3.1)."
+   },
+   {
+    "d": {
+     "n1": {
+      "o": 1
+     },
+     "t1": {
+      "o": 1
+     },
+     "s1": {
+      "o": 1
+     },
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "a1": {
+      "o": 1
+     },
+     "a2": {
+      "o": 1
+     }
+    },
+    "yazi": "ℝ iki parçaya ayrılır: ℝ = ℚ ∪ ℚ′. Ondalık açılım sayının parmak izidir: sonlu ya da devirliyse <b>rasyonel</b>, devirsiz sonsuzsa <b>irrasyonel</b>. 0,(27) = 27/99 = 3/11 (3.3)."
+   },
+   {
+    "d": {
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "b1": {
+      "o": 1
+     }
+    },
+    "yazi": "Rasyoneller <b>yoğundur</b>: a &lt; b ise (a + b)/2 yine rasyoneldir ve ikisinin arasındadır. Bu yüzden iki rasyonel arasında sonsuz rasyonel vardır; ardışık kesir yoktur (3.2)."
+   },
+   {
+    "d": {
+     "n4": {
+      "o": 1
+     },
+     "t4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "b2": {
+      "o": 1
+     },
+     "b3": {
+      "o": 1
+     }
+    },
+    "yazi": "İşlemler iki parçayı ayırır: ℚ dört işleme <b>kapalıdır</b> (bölmede b ≠ 0), ℚ′ hiçbirine kapalı değildir: √2 · √2 = 2. Kapalılığı tek bir karşı örnek bozar (3.4)."
+   },
+   {
+    "d": {
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "b4": {
+      "o": 1
+     },
+     "n6": {
+      "o": 1
+     },
+     "t6": {
+      "o": 1
+     },
+     "s6": {
+      "o": 1
+     },
+     "c2": {
+      "o": 1
+     }
+    },
+    "yazi": "Devir görünmemesi yetmez: √2 = a/b varsayımı <b>çelişkiye</b> varır, √2 kesir olamaz (3.5). Ama her kök irrasyonel değildir: √49 = 7 doğal sayıdır, kimliği değer belirler (3.6)."
+   },
+   {
+    "d": {
+     "n7": {
+      "o": 1
+     },
+     "t7": {
+      "o": 1
+     },
+     "c1": {
+      "o": 1
+     }
+    },
+    "yazi": "Fen lisesi notu: irrasyoneller de yoğundur, iki rasyonel arasında hep bir irrasyonel vardır (3.2). Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "ℤ, ℚ ve irrasyonel sayılar hangi denklemleri çözmek için gerekir? Her biri için bir örnek ver.",
+   "arka": "ℤ: x + 5 = 2. ℚ: 2x = 1. İrrasyoneller: x² = 2."
+  },
+  {
+   "bolum": "3.1",
+   "on": "√16, 12/4 ve 0,999… sayılarının en dar kümesi hangisidir?",
+   "arka": "Üçü de ℕ: √16 = 4, 12/4 = 3, 0,999… = 1. Kimliği yazılış değil değer belirler."
+  },
+  {
+   "bolum": "3.2",
+   "on": "1/3 ile 1/2 arasında kaç rasyonel sayı vardır?",
+   "arka": "Sonsuz. Ortalamaları 5/12 aralarındadır; iki rasyonel arasına hep (a + b)/2 sığar."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Rasyonel bir sayının ondalık açılımı neden ya biter ya devreder?",
+   "arka": "a/b bölmesinde kalan yalnız 0, 1, …, b − 1 olabilir. Ya kalan 0 olur ya da bir kalan tekrar eder."
+  },
+  {
+   "bolum": "3.3",
+   "on": "0,(27) sayısını kesre çevir.",
+   "arka": "27/99 = 3/11. 27/100 yanlıştır: o, sonlu 0,27 sayısıdır. Devirli için payda 99."
+  },
+  {
+   "bolum": "3.3",
+   "on": "2,1(6) devirli ondalığını kesre çevir.",
+   "arka": "100x − 10x = 216,(6) − 21,(6) = 195, x = 195/90 = 13/6."
+  },
+  {
+   "bolum": "3.4",
+   "on": "İki irrasyonel sayının çarpımı her zaman irrasyonel midir?",
+   "arka": "Hayır. √2 · √8 = √16 = 4 rasyoneldir. Toplam da rasyonel olabilir: √2 + (−√2) = 0."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Tam sayılar dört işlemden hangisine kapalı değildir? Karşı örnek ver.",
+   "arka": "Bölmeye: 3 ÷ 2 = 1,5 tam sayı değildir. Toplama, çıkarma ve çarpmaya kapalıdır."
+  },
+  {
+   "bolum": "3.5",
+   "on": "√2 = a/b (a, b aralarında asal) varsayımı nasıl çelişkiye varır?",
+   "arka": "a² = 2b² → a çift, a = 2k → b² = 2k² → b çift. İkisi birden çift olamaz; √2 kesir değildir."
+  },
+  {
+   "bolum": "3.5",
+   "on": "√2 + 1 neden irrasyoneldir?",
+   "arka": "Rasyonel olsaydı (√2 + 1) − 1 = √2 de rasyonel olurdu. Rasyonel + irrasyonel daima irrasyoneldir."
+  },
+  {
+   "bolum": "3.6",
+   "on": "0,1010010001… sayısı rasyonel midir?",
+   "arka": "Hayır, irrasyoneldir. Bir kurala göre yazılır ama aynen tekrar eden blok yoktur: örüntü devir değildir."
+  },
+  {
+   "bolum": "3.6",
+   "on": "22/7 ve 3,14 sayıları π'ye eşit midir?",
+   "arka": "Hayır, π'nin yaklaşık değerleridir. İkisi de rasyoneldir; π irrasyoneldir."
+  }
  ]
 }

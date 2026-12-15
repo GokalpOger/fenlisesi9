@@ -2604,5 +2604,875 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: küme dili ve mantık dili",
+  "vb": [
+   380,
+   458
+  ],
+  "nesne": [
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 4,
+    "y": 8,
+    "w": 148,
+    "h": 46,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1"
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 78.0,
+    "y": 28,
+    "s": "Küme",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1"
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 78.0,
+    "y": 47,
+    "s": "∈, ∉, s(A), ∅",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1"
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 4,
+    "y": 74,
+    "w": 148,
+    "h": 46,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 78.0,
+    "y": 94,
+    "s": "Alt küme",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 78.0,
+    "y": 113,
+    "s": "A ⊂ B, ∅ ⊂ A",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 4,
+    "y": 140,
+    "w": 148,
+    "h": 46,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 78.0,
+    "y": 160,
+    "s": "Küme işlemleri",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 78.0,
+    "y": 179,
+    "s": "∪, ∩, \\, ′",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 4,
+    "y": 206,
+    "w": 148,
+    "h": 46,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t4",
+    "t": "yazi",
+    "x": 78.0,
+    "y": 226,
+    "s": "Aralıklar",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 78.0,
+    "y": 245,
+    "s": "ℝ içinde kümeler",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 4,
+    "y": 272,
+    "w": 148,
+    "h": 46,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 78.0,
+    "y": 292,
+    "s": "Uzaklıkla aralık",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 78.0,
+    "y": 311,
+    "s": "|x − a| < r",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "kutu",
+    "x": 228,
+    "y": 8,
+    "w": 148,
+    "h": 46,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6"
+   },
+   {
+    "id": "t6",
+    "t": "yazi",
+    "x": 302.0,
+    "y": 28,
+    "s": "Önerme",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6"
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 302.0,
+    "y": 47,
+    "s": "kesin D ya da Y",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6"
+   },
+   {
+    "id": "n7",
+    "t": "kutu",
+    "x": 228,
+    "y": 74,
+    "w": 148,
+    "h": 46,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "t7",
+    "t": "yazi",
+    "x": 302.0,
+    "y": 94,
+    "s": "Değil",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "s7",
+    "t": "yazi",
+    "x": 302.0,
+    "y": 113,
+    "s": "p′: D ↔ Y",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "n8",
+    "t": "kutu",
+    "x": 228,
+    "y": 140,
+    "w": 148,
+    "h": 46,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.8",
+    "o": 0
+   },
+   {
+    "id": "t8",
+    "t": "yazi",
+    "x": 302.0,
+    "y": 160,
+    "s": "Bağlaçlar",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.8",
+    "o": 0
+   },
+   {
+    "id": "s8",
+    "t": "yazi",
+    "x": 302.0,
+    "y": 179,
+    "s": "∧, ∨, ⊻, ⇒, ⇔",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.8",
+    "o": 0
+   },
+   {
+    "id": "n9",
+    "t": "kutu",
+    "x": 228,
+    "y": 206,
+    "w": 148,
+    "h": 46,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.9",
+    "o": 0
+   },
+   {
+    "id": "t9",
+    "t": "yazi",
+    "x": 302.0,
+    "y": 226,
+    "s": "Niceleyiciler",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.9",
+    "o": 0
+   },
+   {
+    "id": "s9",
+    "t": "yazi",
+    "x": 302.0,
+    "y": 245,
+    "s": "∀ her, ∃ bazı",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.9",
+    "o": 0
+   },
+   {
+    "id": "n10",
+    "t": "kutu",
+    "x": 228,
+    "y": 272,
+    "w": 148,
+    "h": 46,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.10",
+    "o": 0
+   },
+   {
+    "id": "t10",
+    "t": "yazi",
+    "x": 302.0,
+    "y": 292,
+    "s": "Değilini kurmak",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.10",
+    "o": 0
+   },
+   {
+    "id": "s10",
+    "t": "yazi",
+    "x": 302.0,
+    "y": 311,
+    "s": "∧ ↔ ∨, ∀ ↔ ∃",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.10",
+    "o": 0
+   },
+   {
+    "id": "aL0",
+    "t": "ok",
+    "x1": 78,
+    "y1": 54,
+    "x2": 78,
+    "y2": 71,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "aR0",
+    "t": "ok",
+    "x1": 302,
+    "y1": 54,
+    "x2": 302,
+    "y2": 71,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "aL1",
+    "t": "ok",
+    "x1": 78,
+    "y1": 120,
+    "x2": 78,
+    "y2": 137,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "aR1",
+    "t": "ok",
+    "x1": 302,
+    "y1": 120,
+    "x2": 302,
+    "y2": 137,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "aL2",
+    "t": "ok",
+    "x1": 78,
+    "y1": 186,
+    "x2": 78,
+    "y2": 203,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "aR2",
+    "t": "ok",
+    "x1": 302,
+    "y1": 186,
+    "x2": 302,
+    "y2": 203,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "aL3",
+    "t": "ok",
+    "x1": 78,
+    "y1": 252,
+    "x2": 78,
+    "y2": 269,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "aR3",
+    "t": "ok",
+    "x1": 302,
+    "y1": 252,
+    "x2": 302,
+    "y2": 269,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "k0",
+    "t": "cizgi",
+    "x1": 152,
+    "y1": 35,
+    "x2": 228,
+    "y2": 35,
+    "renk": "gold",
+    "kal": 2
+   },
+   {
+    "id": "ku0",
+    "t": "yazi",
+    "x": 190,
+    "y": 29,
+    "s": "kesinlik",
+    "fs": 12,
+    "renk": "ink2"
+   },
+   {
+    "id": "k2",
+    "t": "cizgi",
+    "x1": 152,
+    "y1": 167,
+    "x2": 228,
+    "y2": 167,
+    "renk": "gold",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "ku2",
+    "t": "yazi",
+    "x": 190,
+    "y": 161,
+    "s": "∩ ↔ ve",
+    "fs": 12,
+    "renk": "ink2",
+    "o": 0
+   },
+   {
+    "id": "ka2",
+    "t": "yazi",
+    "x": 190,
+    "y": 183,
+    "s": "∪ ↔ veya",
+    "fs": 12,
+    "renk": "ink2",
+    "o": 0
+   },
+   {
+    "id": "k3",
+    "t": "cizgi",
+    "x1": 152,
+    "y1": 233,
+    "x2": 228,
+    "y2": 233,
+    "renk": "gold",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "ku3",
+    "t": "yazi",
+    "x": 190,
+    "y": 227,
+    "s": "⊂ ↔ her",
+    "fs": 12,
+    "renk": "ink2",
+    "o": 0
+   },
+   {
+    "id": "k4",
+    "t": "cizgi",
+    "x1": 152,
+    "y1": 299,
+    "x2": 228,
+    "y2": 299,
+    "renk": "gold",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "ku4",
+    "t": "yazi",
+    "x": 190,
+    "y": 293,
+    "s": "′ ↔ değil",
+    "fs": 12,
+    "renk": "ink2",
+    "o": 0
+   },
+   {
+    "id": "n11",
+    "t": "kutu",
+    "x": 100,
+    "y": 340,
+    "w": 180,
+    "h": 46,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.11",
+    "o": 0
+   },
+   {
+    "id": "t11",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 360,
+    "s": "Sayı önermeleri",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.11",
+    "o": 0
+   },
+   {
+    "id": "s11",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 379,
+    "s": "ispat / aksine örnek",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.11",
+    "o": 0
+   },
+   {
+    "id": "m1",
+    "t": "ok",
+    "x1": 110,
+    "y1": 318,
+    "x2": 140,
+    "y2": 337,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "m2",
+    "t": "ok",
+    "x1": 270,
+    "y1": 318,
+    "x2": 240,
+    "y2": 337,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n12",
+    "t": "kutu",
+    "x": 100,
+    "y": 404,
+    "w": 180,
+    "h": 46,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.12",
+    "o": 0
+   },
+   {
+    "id": "t12",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 424,
+    "s": "Sık karışanlar",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.12",
+    "o": 0
+   },
+   {
+    "id": "s12",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 443,
+    "s": "∈ ile ⊂, > ile ≤",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.12",
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Bu hafta iki dil kuruluyor ve ikisi de <b>kesinlik</b> ister: bir nesne kümeye ya aittir ya ait değildir (3.1); bir önerme ya doğrudur ya yanlıştır (3.6)."
+   },
+   {
+    "d": {
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "aL0": {
+      "o": 1
+     },
+     "aL1": {
+      "o": 1
+     }
+    },
+    "yazi": "Kümeler arasında ilişki ve işlem vardır: <b>alt küme</b> ve eşit küme (3.2); birleşim, kesişim, fark ve evrensel kümeye göre tümleme (3.3)."
+   },
+   {
+    "d": {
+     "n7": {
+      "o": 1
+     },
+     "t7": {
+      "o": 1
+     },
+     "s7": {
+      "o": 1
+     },
+     "n8": {
+      "o": 1
+     },
+     "t8": {
+      "o": 1
+     },
+     "s8": {
+      "o": 1
+     },
+     "aR0": {
+      "o": 1
+     },
+     "aR1": {
+      "o": 1
+     },
+     "k2": {
+      "o": 1
+     },
+     "ku2": {
+      "o": 1
+     },
+     "ka2": {
+      "o": 1
+     }
+    },
+    "yazi": "Önermelerde aynı işi <b>değil</b> (3.7) ve bağlaçlar yapar (3.8). Kesişim \"ve\", birleşim \"veya\" demektir; \"ise\" yalnız D ⇒ Y durumunda yanlıştır."
+   },
+   {
+    "d": {
+     "n4": {
+      "o": 1
+     },
+     "t4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "n9": {
+      "o": 1
+     },
+     "t9": {
+      "o": 1
+     },
+     "s9": {
+      "o": 1
+     },
+     "aL2": {
+      "o": 1
+     },
+     "aR2": {
+      "o": 1
+     },
+     "k3": {
+      "o": 1
+     },
+     "ku3": {
+      "o": 1
+     }
+    },
+    "yazi": "Aralıklar, evrensel kümesi ℝ olan kümelerdir (3.4). A ⊂ B, \"her x için x ∈ A ise x ∈ B\" demektir; \"her\" için tek aksine örnek, \"bazı\" için tek örnek yeter (3.9)."
+   },
+   {
+    "d": {
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "n10": {
+      "o": 1
+     },
+     "t10": {
+      "o": 1
+     },
+     "s10": {
+      "o": 1
+     },
+     "aL3": {
+      "o": 1
+     },
+     "aR3": {
+      "o": 1
+     },
+     "k4": {
+      "o": 1
+     },
+     "ku4": {
+      "o": 1
+     }
+    },
+    "yazi": "|x − a| &lt; r, a'ya uzaklığı r'den küçük sayılardır: (a − r, a + r) (3.5). Değilde ve ile veya, her ile bazı yer değiştirir; değil, tümlemenin karşılığıdır (3.10)."
+   },
+   {
+    "d": {
+     "n11": {
+      "o": 1
+     },
+     "t11": {
+      "o": 1
+     },
+     "s11": {
+      "o": 1
+     },
+     "n12": {
+      "o": 1
+     },
+     "t12": {
+      "o": 1
+     },
+     "s12": {
+      "o": 1
+     },
+     "m1": {
+      "o": 1
+     },
+     "m2": {
+      "o": 1
+     }
+    },
+    "yazi": "İki dil sayılarda buluşur: işlem özellikleri birer önermedir, gerekçeyle ya da aksine örnekle sınanır (3.11). Tuzaklar tek yerde (3.12). Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "s(∅), s({0}) ve s({∅}) kaçtır?",
+   "arka": "s(∅) = 0. s({0}) = 1: tek elemanı 0 sayısıdır. s({∅}) = 1: tek elemanı boş kümedir."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Boş küme neden her kümenin alt kümesidir?",
+   "arka": "∅ ⊄ A demek için ∅'de olup A'da olmayan bir eleman gerekir. ∅'nin hiç elemanı yok, böyle bir eleman bulunamaz."
+  },
+  {
+   "bolum": "3.3",
+   "on": "s(A) = 8, s(B) = 6, s(A ∩ B) = 2 ise s(A ∪ B) kaçtır?",
+   "arka": "8 + 6 − 2 = 12. Ortak elemanlar iki kez sayılmasın diye s(A ∩ B) bir kez çıkarılır."
+  },
+  {
+   "bolum": "3.4",
+   "on": "[0, 4] ∩ (2, 6] kümesi nedir?",
+   "arka": "(2, 4]. 2 ikinci kümede yok, uç açık; 4 iki kümede de var, uç kapalı."
+  },
+  {
+   "bolum": "3.5",
+   "on": "[2, 10] aralığı mutlak değerle nasıl yazılır?",
+   "arka": "Merkez (2 + 10) / 2 = 6, yarıçap (10 − 2) / 2 = 4. Uçlar dahil: |x − 6| ≤ 4."
+  },
+  {
+   "bolum": "3.6",
+   "on": "\"2 + 3 = 6\" bir önerme midir?",
+   "arka": "Evet. Kesin olarak yanlıştır (Y); yanlış olması önerme olmasına engel değildir."
+  },
+  {
+   "bolum": "3.7",
+   "on": "\"x &gt; 5\" önermesinin değili nedir?",
+   "arka": "x ≤ 5. \"x &lt; 5\" yazılırsa x = 5'te ikisi de yanlış olur; önerme ile değili her x için zıt olmalıdır."
+  },
+  {
+   "bolum": "3.8",
+   "on": "p ve q yanlışken p ⇒ q önermesinin doğruluk değeri nedir?",
+   "arka": "D. \"ise\" yalnız p doğru, q yanlışken (D ⇒ Y) yanlıştır; p yanlışsa p ⇒ q her zaman doğrudur."
+  },
+  {
+   "bolum": "3.9",
+   "on": "Bir \"her\" önermesinin yanlış olduğunu göstermek için ne yeter?",
+   "arka": "Tek bir aksine örnek. \"∀n ∈ ℕ, n &gt; 0\" yanlıştır: n = 0."
+  },
+  {
+   "bolum": "3.10",
+   "on": "\"x &gt; 0 ve x ≤ 4\" önermesinin değili nedir?",
+   "arka": "\"x ≤ 0 veya x &gt; 4\". \"ve\"nin değili, değillerin \"veya\"sıdır. Kümelerle: (0, 4]′ = (−∞, 0] ∪ (4, ∞)."
+  },
+  {
+   "bolum": "3.11",
+   "on": "\"∀a, b ∈ ℚ′, a · b ∈ ℚ′\" önermesi doğru mudur?",
+   "arka": "Yanlış: √2 · √2 = 2 rasyoneldir. Tek aksine örnek \"her\" iddiasını çürütür."
+  },
+  {
+   "bolum": "3.12",
+   "on": "|x + 2| &lt; 3 kümesinin merkezi 2 midir?",
+   "arka": "Hayır: x + 2 = x − (−2), merkez −2. Küme (−5, 1)."
+  }
  ]
 }

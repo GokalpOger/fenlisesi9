@@ -1514,5 +1514,649 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: her deney yeni bir model",
+  "vb": [
+   380,
+   466
+  ],
+  "nesne": [
+   {
+    "id": "n0",
+    "t": "kutu",
+    "x": 90,
+    "y": 4,
+    "w": 200,
+    "h": 50,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper"
+   },
+   {
+    "id": "t0",
+    "t": "yazi",
+    "x": 190,
+    "y": 26,
+    "s": "Atom modeli",
+    "fs": 16,
+    "renk": "ink",
+    "kalin": true
+   },
+   {
+    "id": "s0",
+    "t": "yazi",
+    "x": 190,
+    "y": 46,
+    "s": "görmeden, ölçerek",
+    "fs": 13,
+    "renk": "ink2"
+   },
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 104,
+    "y": 82,
+    "w": 172,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 105,
+    "s": "Demokritos",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 125,
+    "s": "atomos, deney yok",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "a1",
+    "t": "ok",
+    "x1": 190,
+    "y1": 54,
+    "x2": 190,
+    "y2": 79,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n2l",
+    "t": "kutu",
+    "x": 4,
+    "y": 162,
+    "w": 168,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t2l",
+    "t": "yazi",
+    "x": 88.0,
+    "y": 185,
+    "s": "Kütle ölçümü",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s2l",
+    "t": "yazi",
+    "x": 88.0,
+    "y": 205,
+    "s": "sabit oranlar 1 : 8",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "n2r",
+    "t": "kutu",
+    "x": 208,
+    "y": 162,
+    "w": 168,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t2r",
+    "t": "yazi",
+    "x": 292.0,
+    "y": 185,
+    "s": "Dalton 1803",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s2r",
+    "t": "yazi",
+    "x": 292.0,
+    "y": 205,
+    "s": "içi dolu küre",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 250,
+    "y1": 134,
+    "x2": 284,
+    "y2": 159,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b2",
+    "t": "ok",
+    "x1": 172,
+    "y1": 188,
+    "x2": 205,
+    "y2": 188,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n3l",
+    "t": "kutu",
+    "x": 4,
+    "y": 244,
+    "w": 168,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t3l",
+    "t": "yazi",
+    "x": 88.0,
+    "y": 267,
+    "s": "Katot ışını",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s3l",
+    "t": "yazi",
+    "x": 88.0,
+    "y": 287,
+    "s": "(+) plakaya sapar",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "n3r",
+    "t": "kutu",
+    "x": 208,
+    "y": 244,
+    "w": 168,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t3r",
+    "t": "yazi",
+    "x": 292.0,
+    "y": 267,
+    "s": "Thomson 1897",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s3r",
+    "t": "yazi",
+    "x": 292.0,
+    "y": 287,
+    "s": "üzümlü kek",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "a3",
+    "t": "ok",
+    "x1": 292,
+    "y1": 214,
+    "x2": 292,
+    "y2": 241,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b3",
+    "t": "ok",
+    "x1": 172,
+    "y1": 270,
+    "x2": 205,
+    "y2": 270,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n4l",
+    "t": "kutu",
+    "x": 4,
+    "y": 326,
+    "w": 168,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t4l",
+    "t": "yazi",
+    "x": 88.0,
+    "y": 349,
+    "s": "Altın yaprak",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s4l",
+    "t": "yazi",
+    "x": 88.0,
+    "y": 369,
+    "s": "1/8000 geri seker",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "n4r",
+    "t": "kutu",
+    "x": 208,
+    "y": 326,
+    "w": 168,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t4r",
+    "t": "yazi",
+    "x": 292.0,
+    "y": 349,
+    "s": "Rutherford 1911",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s4r",
+    "t": "yazi",
+    "x": 292.0,
+    "y": 369,
+    "s": "küçük (+) çekirdek",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "a4",
+    "t": "ok",
+    "x1": 292,
+    "y1": 296,
+    "x2": 292,
+    "y2": 323,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b4",
+    "t": "ok",
+    "x1": 172,
+    "y1": 352,
+    "x2": 205,
+    "y2": 352,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 4,
+    "y": 408,
+    "w": 196,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 102.0,
+    "y": 431,
+    "s": "Bilimin doğası",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 102.0,
+    "y": 451,
+    "s": "düzeltilir, silinmez",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "a5",
+    "t": "ok",
+    "x1": 250,
+    "y1": 378,
+    "x2": 180,
+    "y2": 405,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a6",
+    "t": "ok",
+    "x1": 318,
+    "y1": 378,
+    "x2": 318,
+    "y2": 404,
+    "renk": "ink2",
+    "kal": 2,
+    "kesik": true,
+    "o": 0
+   },
+   {
+    "id": "t6",
+    "t": "yazi",
+    "x": 318,
+    "y": 424,
+    "s": "Bohr: gelecek hafta",
+    "fs": 13,
+    "renk": "ink2",
+    "o": 0
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 318,
+    "y": 442,
+    "s": "neden düşmüyor?",
+    "fs": 12,
+    "renk": "ink2",
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Atomu kimse görmedi; içini <b>ölçerek</b> biliyoruz. Bu haftanın zinciri: her yeni deney, atom modelini değiştirir. Solda deney ya da ölçüm, sağda ondan doğan model yer alacak."
+   },
+   {
+    "d": {
+     "n1": {
+      "o": 1
+     },
+     "t1": {
+      "o": 1
+     },
+     "s1": {
+      "o": 1
+     },
+     "a1": {
+      "o": 1
+     }
+    },
+    "yazi": "<b>Demokritos</b> maddenin bölünemez atomoslardan oluştuğunu söyledi, Aristo maddeyi sürekli saydı. Deney yapılmadığı için tartışma felsefede kaldı ve Aristo 2000 yıl kazandı (3.1)."
+   },
+   {
+    "d": {
+     "n2l": {
+      "o": 1
+     },
+     "t2l": {
+      "o": 1
+     },
+     "s2l": {
+      "o": 1
+     },
+     "n2r": {
+      "o": 1
+     },
+     "t2r": {
+      "o": 1
+     },
+     "s2r": {
+      "o": 1
+     },
+     "a2": {
+      "o": 1
+     },
+     "b2": {
+      "o": 1
+     }
+    },
+    "yazi": "<b>Dalton</b> ölçülebilir sonuçlara dayandı: su hep 1 g H ile 8 g O birleşerek oluşur. Bunu tam sayılı oranlarla birleşen, içi dolu ve bölünemez kürelerle açıkladı (3.2)."
+   },
+   {
+    "d": {
+     "n3l": {
+      "o": 1
+     },
+     "t3l": {
+      "o": 1
+     },
+     "s3l": {
+      "o": 1
+     },
+     "n3r": {
+      "o": 1
+     },
+     "t3r": {
+      "o": 1
+     },
+     "s3r": {
+      "o": 1
+     },
+     "a3": {
+      "o": 1
+     },
+     "b3": {
+      "o": 1
+     }
+    },
+    "yazi": "Katot ışını (+) plakaya saptı: atomun içinde negatif <b>elektron</b> var. Atom bölünebilir çıktı ve Dalton küresinin yerini Thomson'un üzümlü keki aldı (3.3)."
+   },
+   {
+    "d": {
+     "n4l": {
+      "o": 1
+     },
+     "t4l": {
+      "o": 1
+     },
+     "s4l": {
+      "o": 1
+     },
+     "n4r": {
+      "o": 1
+     },
+     "t4r": {
+      "o": 1
+     },
+     "s4r": {
+      "o": 1
+     },
+     "a4": {
+      "o": 1
+     },
+     "b4": {
+      "o": 1
+     }
+    },
+    "yazi": "Altın yaprakta alfa parçacıklarının çoğu sapmadan geçti, 8000'de 1'i geri sekti. Sonuç: atom çoğunlukla boşluktur, merkezde küçük ve yoğun (+) <b>çekirdek</b> vardır (3.4)."
+   },
+   {
+    "d": {
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "a5": {
+      "o": 1
+     },
+     "a6": {
+      "o": 1
+     },
+     "t6": {
+      "o": 1
+     },
+     "s6": {
+      "o": 1
+     }
+    },
+    "yazi": "Her model yeni deneyle <b>düzeltildi</b>, silinmedi: Dalton'un korunum ilkesi bugün de geçerli (3.5). Elektronun neden çekirdeğe düşmediği sorusu Bohr'a kalıyor. Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "Demokritos'un atomos fikri neden yaklaşık 2000 yıl bilime dönüşmedi?",
+   "arka": "Deneye dayanmıyordu; tartışma felsefiydi ve Aristo'nun sürekli madde görüşü kazandı. Atom fikri ölçülebilir sonuç verince bilim oldu."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Dalton teorisinin hangi iki maddesi yanlış çıktı, hangi keşiflerle?",
+   "arka": "Atomun bölünemezliği elektronla, bir elementin tüm atomlarının özdeşliği izotoplarla düştü."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Dalton teorisi, suyun hep aynı kütle oranıyla oluşmasını nasıl açıklar?",
+   "arka": "Atomlar tam sayılı oranlarla birleşir. Bu yüzden su hep 1 g H ile 8 g O birleşerek oluşur (sabit oranlar)."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Katot ışınının negatif yüklü olduğunu hangi gözlem gösterdi?",
+   "arka": "Elektrik alanında (+) plakaya doğru sapması. Zıt yükler birbirini çeker."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Thomson, elektronun her atomda bulunduğunu hangi kontrol deneyiyle gösterdi?",
+   "arka": "Katot metalini değiştirdi (alüminyum, bakır, platin); e/m oranı hep aynı çıktı, yani hepsinden aynı tanecik çıkıyor."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Thomson modelinde pozitif yük nerededir? Çekirdek var mı?",
+   "arka": "Pozitif yük bütün küreye homojen yayılmıştır, elektronlar içine üzüm gibi gömülüdür. Çekirdek yoktur; onu Rutherford buldu."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Alfa parçacığı nedir? Yükü ve kütlesi hakkında ne söylenir?",
+   "arka": "Helyum çekirdeğidir: +2 yüklü, hızlı ve ağır. Elektron değildir."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Altın yaprak deneyinde \"atom çoğunlukla boşluktur\" sonucu hangi gözlemden çıkar?",
+   "arka": "Parçacıkların çoğunun sapmadan geçmesinden. Geri seken azınlık (8000'de 1) ise küçük, yoğun (+) çekirdeği gösterir."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Rutherford modeli neden eksik kaldı?",
+   "arka": "Klasik fiziğe göre dolanan elektron ışıma yapıp enerji kaybetmeli ve çekirdeğe düşmeli; oysa atomlar kararlıdır."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Katot ışını ve altın yaprak deneylerini kim yaptı, her biri ne buldu?",
+   "arka": "Katot ışını: Thomson, elektron. Altın yaprak: Rutherford, çekirdek. İkisini çaprazlamak en sık çeldiricidir."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Dalton teorisinin bugün de geçerli olan iki ilkesi hangileridir?",
+   "arka": "Atomların tam sayılı oranlarla birleşmesi ve tepkimede korunması. Yanlışlanan, teorinin belirli iddialarıdır; bütünü değil."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Bilimsel model gerçeğin fotoğrafı mıdır?",
+   "arka": "Hayır. Eldeki gözlemleri açıklayan en iyi haritadır; yeni bir deney onu düzeltir."
+  }
  ]
 }

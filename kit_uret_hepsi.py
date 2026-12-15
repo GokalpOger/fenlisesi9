@@ -7,4 +7,7 @@ hata=0
 for b in bet:
     r=subprocess.run([sys.executable,b],cwd=HERE,capture_output=True,text=True)
     if r.returncode:hata+=1;print('HATA',os.path.basename(b),r.stderr[-600:])
+r=subprocess.run([sys.executable,os.path.join(HERE,'kit_tekrar_uret.py')],cwd=HERE,capture_output=True,text=True)
+if r.returncode:hata+=1;print('HATA kit_tekrar_uret.py',r.stderr[-600:])
+else:print(r.stdout.strip())
 print('üretilen betik:',len(bet),'· hata:',hata);sys.exit(1 if hata else 0)

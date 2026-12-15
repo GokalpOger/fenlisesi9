@@ -2749,5 +2749,516 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: öngörüden kanıta, kanıttan rapora",
+  "vb": [
+   380,
+   456
+  ],
+  "nesne": [
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 90,
+    "y": 8,
+    "w": 200,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1"
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 31,
+    "s": "Dönüm noktası",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1"
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 52,
+    "s": "katkı ve yeni soru",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1"
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 4,
+    "y": 104,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 127,
+    "s": "Akşemseddin",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 148,
+    "s": "öngörü, kanıt bekler",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 200,
+    "y": 104,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 127,
+    "s": "Aşıdan CRISPR'a",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 148,
+    "s": "birikimli, ortak iş",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "a1",
+    "t": "ok",
+    "x1": 150,
+    "y1": 64,
+    "x2": 92,
+    "y2": 101,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 230,
+    "y1": 64,
+    "x2": 288,
+    "y2": 101,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 90,
+    "y": 200,
+    "w": 200,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t4",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 223,
+    "s": "Bilimin doğası",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 244,
+    "s": "kanıt ve yaratıcılık",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "b1",
+    "t": "ok",
+    "x1": 92,
+    "y1": 160,
+    "x2": 150,
+    "y2": 197,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b2",
+    "t": "ok",
+    "x1": 288,
+    "y1": 160,
+    "x2": 230,
+    "y2": 197,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 4,
+    "y": 296,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 319,
+    "s": "Bilgi toplama",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 340,
+    "s": "5 ölçütle denetle",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "kutu",
+    "x": 200,
+    "y": 296,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "t6",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 319,
+    "s": "Araştırma yolu",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 340,
+    "s": "soru, hipotez, veri",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "c1",
+    "t": "ok",
+    "x1": 150,
+    "y1": 256,
+    "x2": 92,
+    "y2": 293,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "c2",
+    "t": "ok",
+    "x1": 230,
+    "y1": 256,
+    "x2": 288,
+    "y2": 293,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n7",
+    "t": "kutu",
+    "x": 90,
+    "y": 392,
+    "w": 200,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "t7",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 415,
+    "s": "Araştırma raporu",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "s7",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 436,
+    "s": "anlamı koruyarak yaz",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "d1",
+    "t": "ok",
+    "x1": 92,
+    "y1": 352,
+    "x2": 150,
+    "y2": 389,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "d2",
+    "t": "ok",
+    "x1": 288,
+    "y1": 352,
+    "x2": 230,
+    "y2": 389,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Bir buluş büyük bir soruyu cevaplar, yeni bir araç kazandırır ya da insan hayatına geniş katkı yaparsa <b>dönüm noktası</b> sayılır. Her cevap yeni bir soru doğurur (3.1)."
+   },
+   {
+    "d": {
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "a1": {
+      "o": 1
+     },
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "a2": {
+      "o": 1
+     }
+    },
+    "yazi": "Akşemseddin görünmez canlılarla bulaşmayı <b>öngördü</b>; bilgiye dönüşmesi için gözlem ve deney gerekti (3.2). Aşıdan CRISPR-Cas'a dönüm noktaları birbirinin üzerine kurulur ve çoğu ortak iştir (3.3)."
+   },
+   {
+    "d": {
+     "n4": {
+      "o": 1
+     },
+     "t4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "b1": {
+      "o": 1
+     },
+     "b2": {
+      "o": 1
+     }
+    },
+    "yazi": "Bu öyküler <b>bilimin doğasını</b> gösterir: bilgi kanıta dayanır, yeni kanıtla değişebilir, yaratıcılık içerir ve toplumdan etkilenir. Kanun betimler, teori açıklar (3.5)."
+   },
+   {
+    "d": {
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "c1": {
+      "o": 1
+     },
+     "n6": {
+      "o": 1
+     },
+     "t6": {
+      "o": 1
+     },
+     "s6": {
+      "o": 1
+     },
+     "c2": {
+      "o": 1
+     }
+    },
+    "yazi": "Aynı ilkeler araştırma yaparken de geçerlidir: toplanan bilgi yazar, tarih, kanıt, hakem ve çıkar ölçütleriyle denetlenir (3.4); araştırılabilir soru, hipotez, değişkenler ve tekrarlı veriyle bir araştırma kurulur (3.6)."
+   },
+   {
+    "d": {
+     "n7": {
+      "o": 1
+     },
+     "t7": {
+      "o": 1
+     },
+     "s7": {
+      "o": 1
+     },
+     "d1": {
+      "o": 1
+     },
+     "d2": {
+      "o": 1
+     }
+    },
+    "yazi": "İkisi <b>araştırma raporunda</b> birleşir: bilgi bağlamından koparılmadan dönüştürülür ve anlamı değiştirilmeden kendi cümleleriyle yazılır (3.7). Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "Bir buluş hangi durumlarda biyolojide dönüm noktası sayılır?",
+   "arka": "Büyük bir soruyu cevaplarsa, yeni bir araç ya da yöntem kazandırırsa, insan hayatına geniş katkı yaparsa ve yeni sorular doğurursa."
+  },
+  {
+   "bolum": "3.1",
+   "on": "Program, dönüm noktalarının insan hayatına katkılarını hangi dört alanda toplar?",
+   "arka": "Sağlık, gıda, çevre ve enerji. Ör. aşı ve antibiyotik sağlık alanına girer."
+  },
+  {
+   "bolum": "3.2",
+   "on": "\"Akşemseddin mikrobu keşfetti.\" cümlesi neden yanlıştır?",
+   "arka": "Akşemseddin görünmez canlıları öngördü, gözlemlemedi. Gözlem Leeuwenhoek (1670'ler), kanıt Pasteur ve Koch'un deneyleriyle geldi."
+  },
+  {
+   "bolum": "3.3",
+   "on": "PZR'de ideal koşullarda 30 döngüde kopya sayısı yaklaşık kaç kat artar?",
+   "arka": "2<sup>30</sup> ≈ 1 milyar kat. Her döngüde kopya sayısı iki katına çıkar."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Rekombinant DNA tekniğinin insan hayatına ilk büyük katkılarından biri nedir?",
+   "arka": "İnsan insülininin bakterilere ürettirilmesi: 1980'lerin başından beri şeker hastaları için güvenilir ve bol insülin."
+  },
+  {
+   "bolum": "3.3",
+   "on": "CRISPR-Cas yöntemi doğadaki hangi sistemden geliştirildi?",
+   "arka": "Bakterilerin virüslere karşı kullandığı savunma sisteminden. Laboratuvarda DNA'yı istenen noktadan kesen bir \"moleküler makasa\" dönüştürüldü."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Bir kaynağın güvenilirliği hangi beş ölçütle değerlendirilir?",
+   "arka": "Yazar/kurum, tarih, kanıt, hakem/denetim ve çıkar. Bilgi en az iki bağımsız, güvenilir kaynakta karşılaştırılır."
+  },
+  {
+   "bolum": "3.5",
+   "on": "\"Balon daha çok şişti.\" ve \"Maya daha hızlı çalıştı.\" cümlelerinden hangisi gözlem, hangisi çıkarımdır?",
+   "arka": "İlki gözlemdir: doğrudan saptanır. İkincisi ölçümden yapılan bir yorumdur, yani çıkarımdır; doğru olsa da çıkarım olarak kalır."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Bilimsel bir teori yeterince kanıtlanınca kanuna dönüşür mü?",
+   "arka": "Hayır. Kanun bir düzenliliği betimler, teori nedenini açıklar; ikisi farklı türde bilgidir. Ör. Mendel'in kalıtım ilkeleri ve mikrop teorisi."
+  },
+  {
+   "bolum": "3.6",
+   "on": "Bir deneyde bağımsız, bağımlı ve kontrol değişkeni neyi ifade eder?",
+   "arka": "Bağımsız: değiştirilen; bağımlı: ölçülen; kontrol: sabit tutulan. Hamur deneyinde sıcaklık, hacim artışı ve un, maya, su."
+  },
+  {
+   "bolum": "3.6",
+   "on": "Deneyden sonra bir hipotez için \"kesin olarak kanıtlandı\" denir mi?",
+   "arka": "Hayır. Hipotez desteklenir ya da desteklenmez; sonuç yalnız ölçülen aralık ve koşullar için söylenir."
+  },
+  {
+   "bolum": "3.7",
+   "on": "\"Farelerde bir tümör daha yavaş büyüdü.\" bilgisi \"Kanseri yenen gen bulundu!\" diye aktarılırsa hangi hata yapılır?",
+   "arka": "Bilgi bağlamından koparılır: fare insana, yavaşlama yenmeye dönüşür. Anlam değişmiştir."
+  }
  ]
 }

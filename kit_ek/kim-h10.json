@@ -2398,5 +2398,606 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: her şey çekirdeğin çekimine bağlı",
+  "vb": [
+   380,
+   462
+  ],
+  "nesne": [
+   {
+    "id": "n0",
+    "t": "kutu",
+    "x": 90,
+    "y": 86,
+    "w": 200,
+    "h": 50,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5"
+   },
+   {
+    "id": "t0",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 108,
+    "s": "Çekirdek çekimi",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5"
+   },
+   {
+    "id": "s0",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 128,
+    "s": "değerlik e⁻ üzerinde",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5"
+   },
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 4,
+    "y": 6,
+    "w": 176,
+    "h": 50,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 28,
+    "s": "Katman sayısı",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 48,
+    "s": "↑ → çekim zayıflar",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 200,
+    "y": 6,
+    "w": 176,
+    "h": 50,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 28,
+    "s": "Proton sayısı",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 48,
+    "s": "↑ → çekim güçlenir",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "a1",
+    "t": "ok",
+    "x1": 92,
+    "y1": 56,
+    "x2": 150,
+    "y2": 83,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 288,
+    "y1": 56,
+    "x2": 230,
+    "y2": 83,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 4,
+    "y": 166,
+    "w": 170,
+    "h": 50,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 89.0,
+    "y": 188,
+    "s": "Atom yarıçapı",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 89.0,
+    "y": 208,
+    "s": "çekim ↑ → küçülür",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 206,
+    "y": 166,
+    "w": 170,
+    "h": 50,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t4",
+    "t": "yazi",
+    "x": 291.0,
+    "y": 188,
+    "s": "İyonlaşma (İE₁)",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 291.0,
+    "y": 208,
+    "s": "çekim ↑ → büyür",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "b1",
+    "t": "ok",
+    "x1": 140,
+    "y1": 136,
+    "x2": 89,
+    "y2": 163,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b2",
+    "t": "ok",
+    "x1": 240,
+    "y1": 136,
+    "x2": 291,
+    "y2": 163,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 90,
+    "y": 246,
+    "w": 200,
+    "h": 50,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 268,
+    "s": "Elektronegatiflik",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 288,
+    "s": "çekim ↑ → büyür",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "b3",
+    "t": "ok",
+    "x1": 190,
+    "y1": 136,
+    "x2": 190,
+    "y2": 243,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "kutu",
+    "x": 4,
+    "y": 326,
+    "w": 170,
+    "h": 50,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t6",
+    "t": "yazi",
+    "x": 89.0,
+    "y": 348,
+    "s": "İzoelektronik",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 89.0,
+    "y": 368,
+    "s": "proton ↑ → küçülür",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "n7",
+    "t": "kutu",
+    "x": 206,
+    "y": 326,
+    "w": 170,
+    "h": 50,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t7",
+    "t": "yazi",
+    "x": 291.0,
+    "y": 348,
+    "s": "Küresel simetri",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s7",
+    "t": "yazi",
+    "x": 291.0,
+    "y": 368,
+    "s": "2A > 3A, 5A > 6A",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "c1",
+    "t": "ok",
+    "x1": 40,
+    "y1": 216,
+    "x2": 40,
+    "y2": 323,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "c2",
+    "t": "ok",
+    "x1": 340,
+    "y1": 216,
+    "x2": 340,
+    "y2": 323,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n8",
+    "t": "kutu",
+    "x": 90,
+    "y": 406,
+    "w": 200,
+    "h": 50,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "t8",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 428,
+    "s": "Veriyle sınama",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "s8",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 448,
+    "s": "önerme → tahmin",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "c3",
+    "t": "ok",
+    "x1": 260,
+    "y1": 376,
+    "x2": 230,
+    "y2": 403,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Bu haftanın üç özelliği tek bir soruya bağlı: <b>değerlik elektronları çekirdek tarafından ne kadar güçlü çekiliyor?</b> Üç özellik aynı hikâyenin parçasıdır (3.5)."
+   },
+   {
+    "d": {
+     "n1": {
+      "o": 1
+     },
+     "t1": {
+      "o": 1
+     },
+     "s1": {
+      "o": 1
+     },
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "a1": {
+      "o": 1
+     },
+     "a2": {
+      "o": 1
+     }
+    },
+    "yazi": "Çekimi iki etmen belirler. Grupta aşağı <b>katman sayısı</b> artar, değerlik elektronları uzaklaşır, çekim zayıflar. Periyotta sağa <b>proton sayısı</b> artar, katman aynı kalır, çekim güçlenir (3.1)."
+   },
+   {
+    "d": {
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "n4": {
+      "o": 1
+     },
+     "t4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "b1": {
+      "o": 1
+     },
+     "b2": {
+      "o": 1
+     }
+    },
+    "yazi": "Çekim güçlüyse atom <b>küçüktür</b> ve elektron koparmak <b>zordur</b>. Yarıçap periyotta sağa küçülür, grupta aşağı büyür; İE₁ bunun tersi yönde değişir (3.2, 3.3)."
+   },
+   {
+    "d": {
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "b3": {
+      "o": 1
+     }
+    },
+    "yazi": "Aynı çekim bağdaki ortak elektronlara da etki eder: <b>elektronegatiflik</b> sağ üste doğru artar, en büyüğü F (3,98). Çapraz konumda eğilim karar veremez, veriye bakılır (3.4)."
+   },
+   {
+    "d": {
+     "n6": {
+      "o": 1
+     },
+     "t6": {
+      "o": 1
+     },
+     "s6": {
+      "o": 1
+     },
+     "c1": {
+      "o": 1
+     },
+     "n7": {
+      "o": 1
+     },
+     "t7": {
+      "o": 1
+     },
+     "s7": {
+      "o": 1
+     },
+     "c2": {
+      "o": 1
+     }
+    },
+    "yazi": "İki özel durum: <b>izoelektronik</b> taneciklerde proton sayısı arttıkça tanecik küçülür (3.2). İE₁'deki Be &gt; B ve N &gt; O düzensizliklerini <b>küresel simetri</b> açıklar (3.3)."
+   },
+   {
+    "d": {
+     "n8": {
+      "o": 1
+     },
+     "t8": {
+      "o": 1
+     },
+     "s8": {
+      "o": 1
+     },
+     "c3": {
+      "o": 1
+     }
+    },
+    "yazi": "Be &gt; B ölçümü \"2p, 2s'den yüksek enerjilidir\" önermesini destekler. Veriden önerme kur, tahmin et, ölçümle sına (3.6). Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "Periyotta soldan sağa giderken hangi etmen artar, hangisi aynı kalır?",
+   "arka": "Proton sayısı artar, katman sayısı aynı kalır. Değerlik elektronları daha güçlü çekilir."
+  },
+  {
+   "bolum": "3.1",
+   "on": "Grupta yukarıdan aşağıya inerken hangi etmen baskındır?",
+   "arka": "Katman sayısı: her adımda bir katman eklenir, değerlik elektronları çekirdekten uzaklaşır. Proton artışı bu etkiyi yenemez."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Periyotta soldan sağa elektron sayısı artıyor. Atom büyür mü?",
+   "arka": "Hayır, küçülür. Katman sayısı aynı kalır, proton sayısı artar: Li 128 pm → F 57 pm."
+  },
+  {
+   "bolum": "3.2",
+   "on": "F⁻ ile Na⁺ iyonlarından hangisi büyüktür?",
+   "arka": "F⁻ (≈ 133 pm; Na⁺ ≈ 102 pm). İkisi de 10 elektronlu; F⁻ bu elektronları 9, Na⁺ ise 11 protonla çeker."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Be ile B atomlarından hangisinin İE₁ değeri büyüktür? Neden?",
+   "arka": "Be (899 &gt; 801 kJ/mol). Be 2s² ile küresel simetriktir; B'nin elektronu daha yüksek enerjili 2p'den tek başına kopar."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Ardışık iyonlaşma enerjilerinde değerlik elektronu sayısını ne gösterir?",
+   "arka": "En büyük oran (sıçrama), en büyük değer değil. Al: İE₃ → İE₄ ×4,2 → 3 değerlik elektronu, Al³⁺."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Elektronegatiflik nedir, birimi var mı?",
+   "arka": "Bağdaki atomun ortak elektron çiftini kendine çekme yeteneğidir. Birimsizdir; en büyüğü F (3,98)."
+  },
+  {
+   "bolum": "3.4",
+   "on": "N mi daha elektronegatiftir, Cl mi?",
+   "arka": "Cl biraz büyük: 3,16 &gt; 3,04. Çapraz konumda eğilim karar veremez; ölçülmüş değere bakılır."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Aynı periyotta atom küçüldükçe İE₁ ve elektronegatiflik nasıl değişir?",
+   "arka": "İkisi de büyür: değerlik elektronları çekirdeğe yakın ve güçlü çekilir. İE₁'de yalnız küresel simetriden gelen düzensizlikler vardır."
+  },
+  {
+   "bolum": "3.6",
+   "on": "Ölçeksiz bağıl enerji diyagramından \"3d orbitali çekirdeğe 4s'den yakındır\" sonucu çıkar mı?",
+   "arka": "Hayır, dayanaksızdır. Diyagram yalnız enerji sırasını verir; uzaklık bilgisi vermez."
+  },
+  {
+   "bolum": "3.6",
+   "on": "Geçersiz önerme ile dayanaksız önerme arasındaki fark nedir?",
+   "arka": "Geçersiz önerme veriyle çelişir. Dayanaksız önermede veri bilgi vermez; önerme doğru da olabilir, yanlış da."
+  }
  ]
 }

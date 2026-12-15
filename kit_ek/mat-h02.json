@@ -1700,5 +1700,566 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: uç noktalar her şeyi belirler",
+  "vb": [
+   380,
+   346
+  ],
+  "nesne": [
+   {
+    "id": "n0",
+    "t": "kutu",
+    "x": 90,
+    "y": 8,
+    "w": 200,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1"
+   },
+   {
+    "id": "t0",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 31,
+    "s": "Aralık",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1"
+   },
+   {
+    "id": "s0",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 52,
+    "s": "kesintisiz parça",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1"
+   },
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 4,
+    "y": 100,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 123,
+    "s": "Yoğunluk",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 144,
+    "s": "arada hep bir sayı",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 200,
+    "y": 100,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 123,
+    "s": "Uç noktalar",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 144,
+    "s": "[ ] dahil, ( ) hariç",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "a1",
+    "t": "ok",
+    "x1": 150,
+    "y1": 60,
+    "x2": 92,
+    "y2": 97,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 230,
+    "y1": 60,
+    "x2": 288,
+    "y2": 97,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 4,
+    "y": 192,
+    "w": 112,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 60.0,
+    "y": 215,
+    "s": "En büyük?",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 60.0,
+    "y": 236,
+    "s": "açık uçta yok",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 134,
+    "y": 192,
+    "w": 112,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t4",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 215,
+    "s": "Üç dil",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 236,
+    "s": "≤ ⇔ [ ] ⇔ ●",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 264,
+    "y": 192,
+    "w": 112,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 320.0,
+    "y": 215,
+    "s": "∩, ∪, fark",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 320.0,
+    "y": 236,
+    "s": "uç kuralı",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "b1",
+    "t": "ok",
+    "x1": 60,
+    "y1": 152,
+    "x2": 60,
+    "y2": 189,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b2",
+    "t": "ok",
+    "x1": 214,
+    "y1": 152,
+    "x2": 100,
+    "y2": 189,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b3",
+    "t": "ok",
+    "x1": 250,
+    "y1": 152,
+    "x2": 204,
+    "y2": 189,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b4",
+    "t": "ok",
+    "x1": 320,
+    "y1": 152,
+    "x2": 320,
+    "y2": 189,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "kutu",
+    "x": 200,
+    "y": 286,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "t6",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 309,
+    "s": "Uçlar eşitse",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 330,
+    "s": "{a} ya da ∅",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "n7",
+    "t": "kutu",
+    "x": 4,
+    "y": 286,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "t7",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 309,
+    "s": "Tam sayı sayma",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "s7",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 330,
+    "s": "ayraca bak",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "c1",
+    "t": "ok",
+    "x1": 330,
+    "y1": 244,
+    "x2": 330,
+    "y2": 283,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "c2",
+    "t": "ok",
+    "x1": 290,
+    "y1": 244,
+    "x2": 150,
+    "y2": 283,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "<b>Aralık</b>, sayı doğrusunda kesintisiz bir parçadır: \"18 °C ile 21 °C arası\" gibi. Bir aralık liste olarak değil, parça olarak düşünülür (3.1)."
+   },
+   {
+    "d": {
+     "n1": {
+      "o": 1
+     },
+     "t1": {
+      "o": 1
+     },
+     "s1": {
+      "o": 1
+     },
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "a1": {
+      "o": 1
+     },
+     "a2": {
+      "o": 1
+     }
+    },
+    "yazi": "Aralığı iki fikir taşır. <b>Yoğunluk</b>: iki gerçek sayı arasında hep başka bir sayı, örneğin ortalamaları vardır (3.1). <b>Uç noktalar</b>: [ ] dahil, ( ) hariç; ∞ tarafı hep yuvarlak ayraçtır (3.2)."
+   },
+   {
+    "d": {
+     "n4": {
+      "o": 1
+     },
+     "t4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "b3": {
+      "o": 1
+     }
+    },
+    "yazi": "Uçlar ve dahil/hariç durumu belirlenince üç dil arasında geçilir: 3 ≤ x &lt; 9 ⇔ [3, 9) ⇔ 3'te dolu, 9'da boş nokta (3.3)."
+   },
+   {
+    "d": {
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "b4": {
+      "o": 1
+     }
+    },
+    "yazi": "İşlemlerde uç kuralı: kesişimde bir uç <b>her iki</b> aralıkta dahilse, birleşimde <b>en az birinde</b> dahilse dahildir. [1, 5] ∩ (1, 5) = (1, 5) (3.4)."
+   },
+   {
+    "d": {
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "b1": {
+      "o": 1
+     },
+     "b2": {
+      "o": 1
+     }
+    },
+    "yazi": "Yoğunluk ve açık uç birleşince: (2, 5) aralığının en büyük elemanı yoktur. Hangi sayıyı seçsen, onunla 5'in ortalaması aralıktadır ve daha büyüktür (3.5)."
+   },
+   {
+    "d": {
+     "n6": {
+      "o": 1
+     },
+     "t6": {
+      "o": 1
+     },
+     "s6": {
+      "o": 1
+     },
+     "n7": {
+      "o": 1
+     },
+     "t7": {
+      "o": 1
+     },
+     "s7": {
+      "o": 1
+     },
+     "c1": {
+      "o": 1
+     },
+     "c2": {
+      "o": 1
+     }
+    },
+    "yazi": "Uçlar eşitse [3, 3] = {3}, (3, 3) = ∅ olur. Tam sayı sayarken ayraca bak: (2, 6) ∩ ℤ = {3, 4, 5} (3.6). Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "7 ile 8 arasında kaç gerçek sayı vardır? Neden?",
+   "arka": "Sonsuz. İki gerçek sayı arasında hep başka bir sayı vardır, örneğin ortalamaları: 7,5; 7,25; 7,125…"
+  },
+  {
+   "bolum": "3.2",
+   "on": "[3, ∞] yazımı neden yanlıştır?",
+   "arka": "∞ bir sayı değildir, dahil edilemez. Sonsuz tarafı her zaman yuvarlak ayraçla yazılır: [3, ∞)."
+  },
+  {
+   "bolum": "3.2",
+   "on": "a ≤ x &lt; b koşulunun aralık gösterimi ve adı nedir?",
+   "arka": "[a, b): yarı açık (sağdan açık) aralık. a dahil, b hariç."
+  },
+  {
+   "bolum": "3.3",
+   "on": "\"5'ten küçük, −2 veya daha büyük\" sayıları aralık olarak yaz.",
+   "arka": "[−2, 5), yani −2 ≤ x &lt; 5. Sayı doğrusunda −2'de dolu, 5'te boş nokta."
+  },
+  {
+   "bolum": "3.3",
+   "on": "−4 &lt; x ≤ 2 sayı doğrusunda nasıl gösterilir?",
+   "arka": "−4'te boş, 2'de dolu nokta ve aradaki parça taralı. Aralık gösterimi: (−4, 2]."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Kesişimde bir uç nokta ne zaman dahil olur?",
+   "arka": "Uç <b>her iki</b> aralıkta da dahilse. [1, 5] ∩ (1, 5) = (1, 5); uç, kapalı olandan alınmaz."
+  },
+  {
+   "bolum": "3.4",
+   "on": "[1, 2] ∪ [4, 5] = [1, 5] eşitliği doğru mu?",
+   "arka": "Hayır. Aralıklar ayrıktır, birleşim iki parçadır. Örneğin 3 hiçbirinde yoktur."
+  },
+  {
+   "bolum": "3.4",
+   "on": "A − B bulunurken B'nin uç ayracına ne olur?",
+   "arka": "Tersine döner. [0, 6] − (2, 9) = [0, 2]: B'de hariç olan 2 farkta dahildir."
+  },
+  {
+   "bolum": "3.5",
+   "on": "(7, 8) aralığının en büyük elemanı neden yoktur?",
+   "arka": "Hangi x seçilirse seçilsin (x + 8)/2 aralıktadır ve x'ten büyüktür. 8 üst sınırdır ama eleman değildir."
+  },
+  {
+   "bolum": "3.5",
+   "on": "4,999… (sonsuz dokuz) sayısı (2, 5) aralığında mıdır?",
+   "arka": "Hayır. 4,999… = 5'tir ve 5 hariçtir. Sonlu 4,999 ise aralıktadır ama en büyük değildir."
+  },
+  {
+   "bolum": "3.6",
+   "on": "[3, 3], (3, 3) ve [3, 3) hangi kümelerdir?",
+   "arka": "[3, 3] = {3}; (3, 3) = ∅ ve [3, 3) = ∅. Uçlar eşitse yalnız kapalı aralık eleman içerir."
+  },
+  {
+   "bolum": "3.6",
+   "on": "(2, 6) aralığında kaç tam sayı vardır?",
+   "arka": "3 tane: 3, 4, 5. Gerçek sayı ise sonsuz tanedir. [2, 6] olsaydı 5 tam sayı olurdu."
+  }
  ]
 }

@@ -2048,5 +2048,552 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: etkileşimden dengeye",
+  "vb": [
+   380,
+   384
+  ],
+  "nesne": [
+   {
+    "id": "n0",
+    "t": "kutu",
+    "x": 100,
+    "y": 8,
+    "w": 180,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1"
+   },
+   {
+    "id": "t0",
+    "t": "yazi",
+    "x": 190,
+    "y": 31,
+    "s": "Kuvvet",
+    "fs": 16,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1"
+   },
+   {
+    "id": "s0",
+    "t": "yazi",
+    "x": 190,
+    "y": 52,
+    "s": "iki cisim etkileşimi",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1"
+   },
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 4,
+    "y": 110,
+    "w": 112,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 60.0,
+    "y": 133,
+    "s": "Etkileri",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 60.0,
+    "y": 154,
+    "s": "hareket, şekil",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 134,
+    "y": 110,
+    "w": 112,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 133,
+    "s": "Dinamometre",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 154,
+    "s": "newton (N)",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 264,
+    "y": 110,
+    "w": 112,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 320.0,
+    "y": 133,
+    "s": "Temas / alan",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 320.0,
+    "y": 154,
+    "s": "dokunuyor mu?",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "a1",
+    "t": "ok",
+    "x1": 110,
+    "y1": 64,
+    "x2": 62,
+    "y2": 107,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 190,
+    "y1": 64,
+    "x2": 190,
+    "y2": 107,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a3",
+    "t": "ok",
+    "x1": 250,
+    "y1": 64,
+    "x2": 318,
+    "y2": 107,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 200,
+    "y": 214,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t4",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 237,
+    "s": "4 temel kuvvet",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 258,
+    "s": "temas: EM kökenli",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "b1",
+    "t": "ok",
+    "x1": 320,
+    "y1": 166,
+    "x2": 320,
+    "y2": 211,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 4,
+    "y": 214,
+    "w": 170,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 89.0,
+    "y": 237,
+    "s": "Net kuvvet",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 89.0,
+    "y": 258,
+    "s": "vektörel toplam",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "a4",
+    "t": "ok",
+    "x1": 125,
+    "y1": 64,
+    "x2": 125,
+    "y2": 211,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "kutu",
+    "x": 4,
+    "y": 318,
+    "w": 170,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "t6",
+    "t": "yazi",
+    "x": 89.0,
+    "y": 341,
+    "s": "Denge",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 89.0,
+    "y": 362,
+    "s": "net kuvvet sıfır",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "n7",
+    "t": "kutu",
+    "x": 222,
+    "y": 318,
+    "w": 154,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "t7",
+    "t": "yazi",
+    "x": 299.0,
+    "y": 341,
+    "s": "Hareket durumu",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "s7",
+    "t": "yazi",
+    "x": 299.0,
+    "y": 362,
+    "s": "değişmez",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "c1",
+    "t": "ok",
+    "x1": 89,
+    "y1": 270,
+    "x2": 89,
+    "y2": 315,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "c2",
+    "t": "ok",
+    "x1": 174,
+    "y1": 346,
+    "x2": 219,
+    "y2": 346,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Haftanın merkezi <b>kuvvet</b>: iki cisim arasındaki etkileşim, yani itme ya da çekme. Her kuvvetin bir uygulayanı ve uygulandığı cisim vardır (3.1)."
+   },
+   {
+    "d": {
+     "n1": {
+      "o": 1
+     },
+     "t1": {
+      "o": 1
+     },
+     "s1": {
+      "o": 1
+     },
+     "a1": {
+      "o": 1
+     }
+    },
+    "yazi": "Kuvveti göremeyiz, <b>etkilerinden</b> tanırız: cismin hareket durumunu ya da şeklini değiştirir (3.1)."
+   },
+   {
+    "d": {
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "a2": {
+      "o": 1
+     }
+    },
+    "yazi": "Kuvvet newton (N) ile ölçülür. <b>Dinamometre</b>deki yay kuvvetle doğru orantılı uzar; ölçüm aralığı ve duyarlılığa dikkat (3.2)."
+   },
+   {
+    "d": {
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "a3": {
+      "o": 1
+     },
+     "n4": {
+      "o": 1
+     },
+     "t4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "b1": {
+      "o": 1
+     }
+    },
+    "yazi": "Cisimler dokunuyorsa <b>temas</b>, boşluk varken de etki ediyorsa <b>alan</b> kuvvetidir (3.3). Kökende yalnız <b>dört temel kuvvet</b> var; temas kuvvetlerinin hepsi elektromanyetiktir (3.4)."
+   },
+   {
+    "d": {
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "a4": {
+      "o": 1
+     }
+    },
+    "yazi": "Bir cisme birden çok kuvvet etki edince <b>net kuvvet</b>, vektörel toplamdır: büyüklükler değil bileşenler toplanır. 3 N doğu ve 4 N kuzey → 5 N (3.5)."
+   },
+   {
+    "d": {
+     "n6": {
+      "o": 1
+     },
+     "t6": {
+      "o": 1
+     },
+     "s6": {
+      "o": 1
+     },
+     "c1": {
+      "o": 1
+     },
+     "n7": {
+      "o": 1
+     },
+     "t7": {
+      "o": 1
+     },
+     "s7": {
+      "o": 1
+     },
+     "c2": {
+      "o": 1
+     }
+    },
+    "yazi": "Net kuvvet sıfırsa cisim <b>dengededir</b> ve hareket durumu değişmez: duruyorsa durur, gidiyorsa sabit hızla gider (3.6). Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "Atılan top elden çıktıktan sonra \"içinde\" bir kuvvet taşır mı?",
+   "arka": "Hayır. Kuvvet iki cisim arasındaki etkileşimdir; elden çıkan topa yalnız Dünya'nın çekimi ve hava direnci etki eder."
+  },
+  {
+   "bolum": "3.1",
+   "on": "Kuvvetin bir cisim üzerindeki iki etkisi nedir?",
+   "arka": "Hareket durumunu değiştirir (hızlandırır, yavaşlatır, yönünü çevirir) ve şeklini değiştirir (yayı uzatır, hamuru ezer)."
+  },
+  {
+   "bolum": "3.2",
+   "on": "1 N'un yayı 2 cm uzattığı dinamometrede yay 8 cm uzamışsa kuvvet kaç N'dur?",
+   "arka": "4 N. Uzama kuvvetle doğru orantılıdır: 8 / 2 = 4."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Bir kuvvet için dinamometre seçerken hangi iki kurala bakılır?",
+   "arka": "Kuvvet ölçüm aralığının içinde olmalı; aralığı uygun olanlardan en küçük bölmeli, yani en duyarlı olan seçilir."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Temas kuvvetini alan kuvvetinden ayıran ölçüt nedir?",
+   "arka": "Cisimlerin birbirine dokunması. Alan kuvvetleri (kütle çekim, elektriksel, manyetik) aralarında boşluk varken de etki eder."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Sürtünme, ip gerilmesi ve normal kuvvet hangi temel kuvvetin görünümleridir?",
+   "arka": "Elektromanyetik kuvvetin. Ayrı temel kuvvetler değildir: iki yüzeyin elektronları birbirini elektriksel olarak iter."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Dört temel kuvveti bağıl şiddetine göre büyükten küçüğe sırala.",
+   "arka": "Güçlü çekirdek &gt; elektromanyetik &gt; zayıf çekirdek &gt; kütle çekim."
+  },
+  {
+   "bolum": "3.4",
+   "on": "En zayıf temel kuvvet olan kütle çekim neden büyük ölçekte baskındır?",
+   "arka": "Yalnız çeker ve kütle hep pozitiftir; etkiler toplanır. Elektromanyetik etkiler nötr cisimlerde birbirini götürür, çekirdek kuvvetlerinin menzili çok kısadır."
+  },
+  {
+   "bolum": "3.5",
+   "on": "9 N doğuya ve 12 N kuzeye etki eden iki kuvvetin net kuvveti kaç N'dur?",
+   "arka": "15 N: √(9² + 12²) = √225. Farklı doğrultudaki büyüklükler doğrudan toplanmaz; 21 N yanlıştır."
+  },
+  {
+   "bolum": "3.5",
+   "on": "30 N ve 50 N'luk iki kuvvetin net kuvveti hangi aralıkta olabilir?",
+   "arka": "20 N ile 80 N arasında: |F₁ − F₂| ≤ F<sub>net</sub> ≤ F₁ + F₂."
+  },
+  {
+   "bolum": "3.6",
+   "on": "Net kuvvet sıfır olan bir cisim hareket ediyor olabilir mi?",
+   "arka": "Evet. Hareket durumu değişmez: duran durur, hareket eden sabit hızla gider. Düz yolda sabit hızlı bisiklet dengededir."
+  },
+  {
+   "bolum": "3.6",
+   "on": "Dengedeki bir cisimden 6 N'luk kuzey yönlü kuvvet kaldırılırsa net kuvvet ne olur?",
+   "arka": "6 N, güney yönünde. Kalan kuvvetlerin toplamı, kaldırılan kuvvetin tam zıttıdır."
+  }
  ]
 }

@@ -1093,5 +1093,568 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: adresten dizilime, dizilimden iyona",
+  "vb": [
+   380,
+   436
+  ],
+  "nesne": [
+   {
+    "id": "n0",
+    "t": "kutu",
+    "x": 4,
+    "y": 8,
+    "w": 168,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1"
+   },
+   {
+    "id": "t0",
+    "t": "yazi",
+    "x": 88,
+    "y": 31,
+    "s": "Adres sistemi",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1"
+   },
+   {
+    "id": "s0",
+    "t": "yazi",
+    "x": 88,
+    "y": 52,
+    "s": "n² orbital, 2n² e⁻",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1"
+   },
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 208,
+    "y": 8,
+    "w": 168,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 292,
+    "y": 31,
+    "s": "Orbital şekli",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 292,
+    "y": 52,
+    "s": "s küre · p halter",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "a1",
+    "t": "ok",
+    "x1": 173,
+    "y1": 34,
+    "x2": 205,
+    "y2": 34,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 100,
+    "y": 100,
+    "w": 180,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 190,
+    "y": 123,
+    "s": "Üç kural",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 190,
+    "y": 144,
+    "s": "Aufbau, Pauli, Hund",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 100,
+    "y1": 60,
+    "x2": 150,
+    "y2": 97,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a3",
+    "t": "ok",
+    "x1": 280,
+    "y1": 60,
+    "x2": 230,
+    "y2": 97,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 100,
+    "y": 192,
+    "w": 180,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 190,
+    "y": 215,
+    "s": "Dizilim (Z ≤ 36)",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 190,
+    "y": 236,
+    "s": "Fe: [Ar] 4s² 3d⁶",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "b1",
+    "t": "ok",
+    "x1": 190,
+    "y1": 152,
+    "x2": 190,
+    "y2": 189,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 4,
+    "y": 284,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t4",
+    "t": "yazi",
+    "x": 92,
+    "y": 307,
+    "s": "Küresel simetri",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 92,
+    "y": 328,
+    "s": "s¹ s² p³ p⁶ d⁵ d¹⁰",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 200,
+    "y": 284,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 288,
+    "y": 307,
+    "s": "Değerlik e⁻",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 288,
+    "y": 328,
+    "s": "en büyük n'deki e⁻",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "b2",
+    "t": "ok",
+    "x1": 150,
+    "y1": 244,
+    "x2": 100,
+    "y2": 281,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b3",
+    "t": "ok",
+    "x1": 230,
+    "y1": 244,
+    "x2": 280,
+    "y2": 281,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n7",
+    "t": "kutu",
+    "x": 4,
+    "y": 376,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "kesik": true,
+    "o": 0
+   },
+   {
+    "id": "t7",
+    "t": "yazi",
+    "x": 92,
+    "y": 399,
+    "s": "Cr, Cu istisnası",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s7",
+    "t": "yazi",
+    "x": 92,
+    "y": 420,
+    "s": "4s¹ 3d⁵ · 4s¹ 3d¹⁰",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "kutu",
+    "x": 200,
+    "y": 376,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "t6",
+    "t": "yazi",
+    "x": 288,
+    "y": 399,
+    "s": "İyonlar",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 288,
+    "y": 420,
+    "s": "önce 4s boşalır",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "c1",
+    "t": "ok",
+    "x1": 92,
+    "y1": 336,
+    "x2": 92,
+    "y2": 373,
+    "renk": "ink2",
+    "kal": 2,
+    "kesik": true,
+    "o": 0
+   },
+   {
+    "id": "c2",
+    "t": "ok",
+    "x1": 288,
+    "y1": 336,
+    "x2": 288,
+    "y2": 373,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Her elektronun bir <b>adresi</b> var: katman (n), alt kabuk (s, p, d, f) ve orbital. n. katmanda n alt kabuk, n² orbital ve en çok 2n² elektron bulunur (3.1)."
+   },
+   {
+    "d": {
+     "n1": {
+      "o": 1
+     },
+     "t1": {
+      "o": 1
+     },
+     "s1": {
+      "o": 1
+     },
+     "a1": {
+      "o": 1
+     }
+    },
+    "yazi": "Adresin son basamağı <b>orbital</b>: elektronun bulunma olasılığının yüksek olduğu bölge, yörünge değil. Şeklini alt kabuk (s küre, p halter, d yonca), büyüklüğünü katman belirler (3.2)."
+   },
+   {
+    "d": {
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "a2": {
+      "o": 1
+     },
+     "a3": {
+      "o": 1
+     }
+    },
+    "yazi": "Elektronlar bu orbitallere <b>üç kuralla</b> yerleşir: Aufbau (düşük enerjiden başla, 4s → 3d), Pauli (orbitalde en çok iki zıt spin), Hund (eş enerjili orbitallere önce tek tek). Üç p orbitali eş enerjili olduğu için Hund gerekir (3.3)."
+   },
+   {
+    "d": {
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "b1": {
+      "o": 1
+     }
+    },
+    "yazi": "Kurallar uygulanınca 1-36 arası her atomun <b>dizilimi</b> yazılır, iç kısım soy gazla kısaltılır: ₂₆Fe [Ar] 4s² 3d⁶. Üst sayıların toplamı elektron sayısını vermeli (3.4)."
+   },
+   {
+    "d": {
+     "n4": {
+      "o": 1
+     },
+     "t4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "n7": {
+      "o": 1
+     },
+     "t7": {
+      "o": 1
+     },
+     "s7": {
+      "o": 1
+     },
+     "b2": {
+      "o": 1
+     },
+     "c1": {
+      "o": 1
+     }
+    },
+    "yazi": "Tam ya da yarı dolu alt kabukla biten dizilim <b>küresel simetrik</b> ve daha kararlıdır (3.5). Bu yüzden Cr [Ar] 4s¹ 3d⁵, Cu [Ar] 4s¹ 3d¹⁰ olur: fen lisesi derinliği."
+   },
+   {
+    "d": {
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "n6": {
+      "o": 1
+     },
+     "t6": {
+      "o": 1
+     },
+     "s6": {
+      "o": 1
+     },
+     "b3": {
+      "o": 1
+     },
+     "c2": {
+      "o": 1
+     }
+    },
+    "yazi": "En dış katman <b>değerlik elektronlarını</b> verir: S için 6 (3.6). İyon oluşurken bu elektronlar alınır ya da verilir; katyonda önce 4s boşalır: Fe²⁺ [Ar] 3d⁶ (3.7). Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "n = 3 katmanında kaç orbital vardır ve bu katman en çok kaç elektron alır?",
+   "arka": "9 orbital (3s, 3p, 3d: 1 + 3 + 5) ve en çok 2n² = 18 elektron."
+  },
+  {
+   "bolum": "3.1",
+   "on": "Argonun 3. katmanında 8 elektron var. 3. katmanın kapasitesi 8 midir?",
+   "arka": "Hayır, 18 (3s² 3p⁶ 3d¹⁰). Argonda 3d henüz boştur, çünkü 3d, 4s'den sonra dolar."
+  },
+  {
+   "bolum": "3.2",
+   "on": "s ve p orbitallerinin şekli nedir? Orbitalin şeklini ve büyüklüğünü ne belirler?",
+   "arka": "s küre, p iki loblu halter. Şekli alt kabuk türü, büyüklüğü katman numarası belirler: 3s, 2s'den büyüktür."
+  },
+  {
+   "bolum": "3.3",
+   "on": "4s mi önce dolar, 3d mi? n + l kuralıyla gerekçelendir.",
+   "arka": "4s önce: 4s için n + l = 4 + 0 = 4, 3d için 3 + 2 = 5. Toplamı küçük olan önce dolar."
+  },
+  {
+   "bolum": "3.3",
+   "on": "₈O atomunun 2p⁴ alt kabuğunun kutu diyagramı nasıl çizilir?",
+   "arka": "[↑↓] [↑] [↑]. Hund: önce her kutuya bir elektron, sonra eşleşme. [↑↓] [↑↓] [ ] yanlıştır."
+  },
+  {
+   "bolum": "3.4",
+   "on": "₂₁Sc atomunun kısa (soy gazlı) dizilimi nedir?",
+   "arka": "[Ar] 4s² 3d¹. 4s, 3d'den önce dolar; [Ar] 3d³ yazmak 4s'yi atlamaktır."
+  },
+  {
+   "bolum": "3.4",
+   "on": "₁₉K atomunun kısa dizilimi ve katman dağılımı nedir?",
+   "arka": "[Ar] 4s¹; katmanlar 2 · 8 · 8 · 1. 19. elektron boş 3d'ye değil 4s'ye girer."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Hangi alt kabuk dolulukları küresel simetri verir?",
+   "arka": "Yarı dolu ya da tam dolu olanlar: s¹, s², p³, p⁶, d⁵, d¹⁰. Örnek: ₇N …2p³ ve ₃₀Zn …3d¹⁰."
+  },
+  {
+   "bolum": "3.5",
+   "on": "₂₄Cr ve ₂₉Cu atomlarının gerçek (deneysel) dizilimleri nedir?",
+   "arka": "Cr [Ar] 4s¹ 3d⁵, Cu [Ar] 4s¹ 3d¹⁰. Bir 4s elektronu 3d'ye geçer; alt kabuklar yarı ya da tam dolu olur."
+  },
+  {
+   "bolum": "3.6",
+   "on": "₁₆S atomunun değerlik elektronu sayısı kaçtır?",
+   "arka": "6: en dış katmandaki 3s² + 3p⁴. 16 toplam elektron, 4 yalnız son alt kabuktur."
+  },
+  {
+   "bolum": "3.7",
+   "on": "₂₆Fe²⁺ iyonunun elektron dizilimi nedir?",
+   "arka": "[Ar] 3d⁶. Katyonda elektronlar önce en dış katmandan, 4s'den ayrılır; [Ar] 4s² 3d⁴ yanlıştır."
+  },
+  {
+   "bolum": "3.7",
+   "on": "Anyon oluşurken alınan elektronlar nereye eklenir? ₈O²⁻ örneğiyle söyle.",
+   "arka": "Aufbau sırasıyla, kaldığı yerden eklenir: O²⁻ 1s² 2s² 2p⁶, yani [Ne]."
+  }
  ]
 }

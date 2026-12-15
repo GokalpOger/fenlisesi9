@@ -18,7 +18,7 @@ SEC=r'''
     <div class="card"><b>Geçen haftadan: hiyerarşi ve domain</b><p>Domain → Âlem → Şube → Sınıf → Takım → Familya → Cins → Tür. En tepede üç domain: Bakteri, Arke, Ökarya. Ökarya dört âlemi kapsar: protistler, mantarlar, bitkiler, hayvanlar.</p></div>
     <div class="card"><b>Geçen haftadan: doğal sınıflandırmanın kanıtı</b><p>Görünüş aldatır (yunus–köpek balığı). Akrabalık DNA, RNA ve protein benzerliğiyle ölçülür. Bu hafta tam bu ölçüt iki "aynı görünen" grubu ayıracak.</p></div>
     <div class="card"><b>2 hafta önce: ortak özellikler</b><p>Hücresel yapı, beslenme, solunum, üreme, homeostazi, uyum… Bakteri tek hücreyle bunların hepsini yapar; virüs hiçbirini kendi başına yapamaz.</p></div>
-    <div class="card"><b>Dersler arası köprü</b><p>Matematik H1 üslü sayılar: n bölünme sonra hücre sayısı 2ⁿ. 2¹⁰ = 1024, 2²⁰ ≈ 10⁶, 2⁷² ≈ 4,7 × 10²¹. Bakteri büyümesi üstel büyümenin canlı örneğidir.</p></div>
+    <div class="card"><b>Dersler arası köprü</b><p>Matematik H1 üslü sayılar: n bölünmeden sonra hücre sayısı 2ⁿ. 2¹⁰ = 1024, 2²⁰ ≈ 10⁶, 2⁷² ≈ 4,7 × 10²¹. Bakteri büyümesi üstel büyümenin canlı örneğidir.</p></div>
   </div>
   <h3>Aralıklı tekrar (3 soru, anında geri bildirim)</h3>
   <div id="miniQuiz"></div>
@@ -84,7 +84,7 @@ SEC=r'''
   <p>Yaşam alanı olarak neredeyse sınır tanımazlar: buzul, sıcak su kaynağı, derin deniz, mide (Helicobacter), cilt, telefon ekranı. Bu genişlik, hücrenin küçüklüğü ve hızlı çoğalması sayesinde "her koşula uygun bir tür" bulunmasından gelir.</p>
 
   <h3>3.6 Üreme: ikiye bölünme (fen lisesi derinliği)</h3>
-  <p>Bakteriler eşeysiz olarak <b>ikiye bölünür</b>: halkasal DNA eşlenir, hücre uzar, ortadan bölünür; iki genetik özdeş hücre oluşur. E. coli uygun koşullarda 20 dakikada bir bölünür: n bölünme sonra hücre sayısı N = N₀ · 2ⁿ (Matematik H1). Üstel büyüme laboratuvarda birkaç saat sürer; sonra besin biter, atık birikir, alan dolar ve popülasyon durur (sabit evre). Merak sorusunun cevabı budur: dünya bakteriyle kaplı değil çünkü büyüme <em>sınırlı</em>dır.</p>
+  <p>Bakteriler eşeysiz olarak <b>ikiye bölünür</b>: halkasal DNA eşlenir, hücre uzar, ortadan bölünür; iki genetik özdeş hücre oluşur. E. coli uygun koşullarda 20 dakikada bir bölünür: n bölünmeden sonra hücre sayısı N = N₀ · 2ⁿ (Matematik H1). Üstel büyüme laboratuvarda birkaç saat sürer; sonra besin biter, atık birikir, alan dolar ve popülasyon durur (sabit evre). Merak sorusunun cevabı budur: dünya bakteriyle kaplı değil çünkü büyüme <em>sınırlı</em>dır.</p>
   <div class="sim">
     <h3>Bölünme sayacı</h3>
     <div class="hint">Bölünme süresini, geçen süreyi ve başlangıç sayısını ayarla. Kesikli eğri "sınırsız" (2ⁿ) büyüme, düz eğri besinin sınırlı olduğu gerçekçi büyüme. Sayılar logaritmik eksende: her çizgi 10 kat.</div>

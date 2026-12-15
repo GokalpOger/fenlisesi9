@@ -2942,5 +2942,555 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: hücresiz virüsten biyoçeşitliliğe",
+  "vb": [
+   380,
+   446
+  ],
+  "nesne": [
+   {
+    "id": "n0",
+    "t": "kutu",
+    "x": 100,
+    "y": 8,
+    "w": 180,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1"
+   },
+   {
+    "id": "t0",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 31,
+    "s": "Virüs",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1"
+   },
+   {
+    "id": "s0",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 52,
+    "s": "hücresiz, ribozomsuz",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1"
+   },
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 4,
+    "y": 104,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 127,
+    "s": "Yapı",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 148,
+    "s": "kapsit + genom",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 200,
+    "y": 104,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 127,
+    "s": "Çoğalma",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 148,
+    "s": "konağın ribozomuyla",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "a1",
+    "t": "ok",
+    "x1": 150,
+    "y1": 64,
+    "x2": 100,
+    "y2": 101,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 230,
+    "y1": 64,
+    "x2": 280,
+    "y2": 101,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 200,
+    "y": 200,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 223,
+    "s": "Antibiyotik",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 244,
+    "s": "virüste hedef yok",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 4,
+    "y": 200,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t4",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 223,
+    "s": "Aşı",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 244,
+    "s": "bellek hücreleri",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "b1",
+    "t": "ok",
+    "x1": 92,
+    "y1": 160,
+    "x2": 92,
+    "y2": 197,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b2",
+    "t": "ok",
+    "x1": 288,
+    "y1": 160,
+    "x2": 288,
+    "y2": 197,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 4,
+    "y": 290,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "kesik": true,
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 313,
+    "s": "Salgın eşiği",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 334,
+    "s": "bağışık ≈ 1 − 1/R₀",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "b3",
+    "t": "ok",
+    "x1": 92,
+    "y1": 256,
+    "x2": 92,
+    "y2": 287,
+    "renk": "ink2",
+    "kal": 2,
+    "kesik": true,
+    "o": 0
+   },
+   {
+    "id": "ay",
+    "t": "cizgi",
+    "x1": 20,
+    "y1": 366,
+    "x2": 360,
+    "y2": 366,
+    "renk": "line",
+    "kal": 1.5,
+    "kesik": true,
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "kutu",
+    "x": 4,
+    "y": 382,
+    "w": 168,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "t6",
+    "t": "yazi",
+    "x": 88.0,
+    "y": 405,
+    "s": "Biyoçeşitlilik",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 88.0,
+    "y": 426,
+    "s": "gen · tür · ekosistem",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "n7",
+    "t": "kutu",
+    "x": 212,
+    "y": 382,
+    "w": 164,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "t7",
+    "t": "yazi",
+    "x": 294.0,
+    "y": 405,
+    "s": "Endemizm",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "s7",
+    "t": "yazi",
+    "x": 294.0,
+    "y": 426,
+    "s": "dar alan ≠ nadir",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "c1",
+    "t": "ok",
+    "x1": 172,
+    "y1": 410,
+    "x2": 209,
+    "y2": 410,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Haftanın merkezinde <b>virüs</b> var: hücresi, ribozomu ve metabolizması olmayan, yalnız konak hücrede çoğalan bir parçacık. Bakteri değildir, üç üst âlemin hiçbirine girmez (3.1)."
+   },
+   {
+    "d": {
+     "n1": {
+      "o": 1
+     },
+     "t1": {
+      "o": 1
+     },
+     "s1": {
+      "o": 1
+     },
+     "a1": {
+      "o": 1
+     },
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "a2": {
+      "o": 1
+     }
+    },
+    "yazi": "Her virüste <b>kapsit</b> ve tek tip <b>genom</b> (DNA ya da RNA) vardır; zarf yalnız bazılarında (3.2). Genom bir tariftir: virüsün parçalarını konak hücreye ürettirir (3.3)."
+   },
+   {
+    "d": {
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "b2": {
+      "o": 1
+     }
+    },
+    "yazi": "Virüs proteinleri konağın ribozomlarında yapıldığı için <b>antibiyotiğin</b> hedefleri (duvar, bakteri ribozomu, metabolizma) virüste yoktur. Antiviral ilaçlar virüse özgü basamakları hedefler (3.4)."
+   },
+   {
+    "d": {
+     "n4": {
+      "o": 1
+     },
+     "t4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "b1": {
+      "o": 1
+     },
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "b3": {
+      "o": 1
+     }
+    },
+    "yazi": "Virüsün yüzey proteinleri antijen olarak tanınır. <b>Aşı</b> bu antijeni hastalıksız tanıtır; bellek hücreleri ikincil yanıtı hızlandırır. Bağışık oran 1 − 1/R₀ eşiğini aşınca salgın söner (3.5)."
+   },
+   {
+    "d": {
+     "ay": {
+      "o": 1
+     },
+     "n6": {
+      "o": 1
+     },
+     "t6": {
+      "o": 1
+     },
+     "s6": {
+      "o": 1
+     }
+    },
+    "yazi": "Haftanın ikinci yarısı: <b>biyoçeşitlilik</b> genetik, tür ve ekosistem düzeyinde incelenir. Tür çeşitliliği yalnız tür sayısı değildir; zenginlik ile eşitlik birlikte ölçülür (3.6)."
+   },
+   {
+    "d": {
+     "n7": {
+      "o": 1
+     },
+     "t7": {
+      "o": 1
+     },
+     "s7": {
+      "o": 1
+     },
+     "c1": {
+      "o": 1
+     }
+    },
+    "yazi": "Bir bölgenin çeşitliliğinde yalnız orada yaşayan <b>endemik</b> türler de vardır. Endemik nadir demek değildir: inci kefali yalnız Van Gölü havzasında yaşar ama kalabalıktır (3.7). Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "Virüsü bakteriden ayıran temel ölçüt boyut mu, yapı mı?",
+   "arka": "Yapı. Virüsün hücresi, ribozomu ve metabolizması yoktur; ikiye bölünmez, yalnız konak hücrede çoğalır."
+  },
+  {
+   "bolum": "3.1",
+   "on": "Virüslere neden zorunlu hücre içi parazit denir?",
+   "arka": "Ribozomları, metabolizmaları ve ATP üreten sistemleri yoktur; yalnız konak hücrenin ribozom, enzim ve ATP'sini kullanarak çoğalabilirler."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Her virüste mutlaka bulunan iki yapı hangisidir?",
+   "arka": "Kapsit (protein kılıf) ve genom: DNA ya da RNA, ikisinden yalnız biri. Zarf yalnız bazı virüslerde bulunur ve konak zarından gelir."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Retrovirüslerdeki ters transkriptaz enzimi ne yapar?",
+   "arka": "Virüs RNA'sını kalıp alarak DNA üretir (RNA → DNA). Bu DNA konak hücrenin DNA'sına eklenir. Örnek: HIV."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Litik ve lizogenik döngüde bakterinin sonu nasıl farklıdır?",
+   "arka": "Litikte bakteri patlar ve ölür, çok sayıda faj çıkar. Lizogenikte faj DNA'sı profaj olur; bakteri yaşar ve bölünür."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Her hücreden 100 virüs çıkıyorsa tek virüsle başlayan 3 döngü sonunda kaç virüs olur?",
+   "arka": "100³ = 10⁶ virüs: 1 → 100 → 10⁴ → 10⁶."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Gripte antibiyotik neden işe yaramaz?",
+   "arka": "Antibiyotiğin hedefleri (peptidoglikan duvar, bakteri ribozomu, bakteri metabolizması) virüste yoktur. Antibiyotik virüsü dirençli de yapmaz; direnç bakterilerde seçilir."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Aşılı birinde aynı virüs neden çoğu zaman belirti yapmadan temizlenir?",
+   "arka": "Bellek hücreleri antijeni hemen tanır: antikor düzeyi çok daha hızlı ve çok daha yüksek çıkar (ikincil yanıt)."
+  },
+  {
+   "bolum": "3.5",
+   "on": "R₀ = 4 olan bir hastalıkta toplum bağışıklığı eşiği yaklaşık yüzde kaçtır?",
+   "arka": "1 − 1/4 = 0,75, yani yaklaşık %75."
+  },
+  {
+   "bolum": "3.6",
+   "on": "Tür sayısı aynı olan iki alandan hangisinin tür çeşitliliği daha yüksektir?",
+   "arka": "Bireyleri türlere daha dengeli dağılmış olanın. Tür çeşitliliği tür zenginliği ile eşitliği birlikte ölçer."
+  },
+  {
+   "bolum": "3.6",
+   "on": "Simpson indeksinde Σ(nᵢ / N)² neyi, D = 1 − Σ(nᵢ / N)² neyi verir?",
+   "arka": "Σ: rastgele seçilen iki bireyin aynı türden olma olasılığı. D: farklı türden olma olasılığı."
+  },
+  {
+   "bolum": "3.7",
+   "on": "İnci kefali her yıl çok sayıda avlanıyor. Yine de endemik midir?",
+   "arka": "Evet. Endemik nerede yaşadığını, nadir kaç birey olduğunu anlatır; inci kefali doğal olarak yalnız Van Gölü havzasında yaşar."
+  }
  ]
 }

@@ -1990,5 +1990,576 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: ok testinden hareket türüne",
+  "vb": [
+   380,
+   430
+  ],
+  "nesne": [
+   {
+    "id": "n0",
+    "t": "kutu",
+    "x": 90,
+    "y": 8,
+    "w": 200,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1"
+   },
+   {
+    "id": "t0",
+    "t": "yazi",
+    "x": 190,
+    "y": 30,
+    "s": "Hareketi gözle",
+    "fs": 16,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1"
+   },
+   {
+    "id": "s0",
+    "t": "yazi",
+    "x": 190,
+    "y": 51,
+    "s": "ok testi, 3 nitelik",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1"
+   },
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 4,
+    "y": 104,
+    "w": 116,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 62,
+    "y": 127,
+    "s": "Öteleme",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 62,
+    "y": 148,
+    "s": "ok aynı yönde",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 132,
+    "y": 104,
+    "w": 116,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 190,
+    "y": 127,
+    "s": "Dönme",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 190,
+    "y": 148,
+    "s": "ok döner",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 260,
+    "y": 104,
+    "w": 116,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 318,
+    "y": 127,
+    "s": "Titreşim",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 318,
+    "y": 148,
+    "s": "gidip gelme",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "a1",
+    "t": "ok",
+    "x1": 150,
+    "y1": 60,
+    "x2": 66,
+    "y2": 101,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 190,
+    "y1": 60,
+    "x2": 190,
+    "y2": 101,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a3",
+    "t": "ok",
+    "x1": 230,
+    "y1": 60,
+    "x2": 314,
+    "y2": 101,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 4,
+    "y": 212,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t4",
+    "t": "yazi",
+    "x": 92,
+    "y": 235,
+    "s": "Öteleme + dönme",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 92,
+    "y": 256,
+    "s": "yuvarlanan tekerlek",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 200,
+    "y": 212,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 288,
+    "y": 235,
+    "s": "Dönme + titreşim",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 288,
+    "y": 256,
+    "s": "sarkaç, salıncak",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "b1",
+    "t": "ok",
+    "x1": 62,
+    "y1": 160,
+    "x2": 70,
+    "y2": 209,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b2",
+    "t": "ok",
+    "x1": 170,
+    "y1": 160,
+    "x2": 130,
+    "y2": 209,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b3",
+    "t": "ok",
+    "x1": 210,
+    "y1": 160,
+    "x2": 250,
+    "y2": 209,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b4",
+    "t": "ok",
+    "x1": 318,
+    "y1": 160,
+    "x2": 310,
+    "y2": 209,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "kutu",
+    "x": 60,
+    "y": 300,
+    "w": 260,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "t6",
+    "t": "yazi",
+    "x": 190,
+    "y": 323,
+    "s": "Sınıflandırma",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 190,
+    "y": 344,
+    "s": "ölçüt söyle, grupla",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "c1",
+    "t": "ok",
+    "x1": 92,
+    "y1": 264,
+    "x2": 140,
+    "y2": 297,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "c2",
+    "t": "ok",
+    "x1": 288,
+    "y1": 264,
+    "x2": 240,
+    "y2": 297,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n7",
+    "t": "kutu",
+    "x": 60,
+    "y": 384,
+    "w": 260,
+    "h": 40,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "kesik": true,
+    "o": 0
+   },
+   {
+    "id": "t7",
+    "t": "yazi",
+    "x": 190,
+    "y": 409,
+    "s": "Molekül: üç hareket birden",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "c3",
+    "t": "ok",
+    "x1": 190,
+    "y1": 352,
+    "x2": 190,
+    "y2": 381,
+    "renk": "ink2",
+    "kal": 2,
+    "kesik": true,
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Sınıflandırma <b>gözlemle</b> başlar: cisme hayalî bir ok çizilir, noktaları izlenir ve üç nitelik sorusu sorulur. Ok yönünü koruyor mu? Noktalar bir eksen çevresinde çember çiziyor mu? Cisim denge konumu çevresinde gidip geliyor mu? (3.1)"
+   },
+   {
+    "d": {
+     "n1": {
+      "o": 1
+     },
+     "t1": {
+      "o": 1
+     },
+     "s1": {
+      "o": 1
+     },
+     "a1": {
+      "o": 1
+     },
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "a2": {
+      "o": 1
+     }
+    },
+    "yazi": "Ok testi ilk ayrımı yapar: ok hep aynı yönü gösteriyorsa <b>öteleme</b> (3.2); ok yön değiştiriyor, noktalar bir eksen çevresinde çember çiziyorsa <b>dönme</b> (3.3)."
+   },
+   {
+    "d": {
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "a3": {
+      "o": 1
+     }
+    },
+    "yazi": "Üçüncü soru hareketin düzenine bakar: cisim bir denge konumu çevresinde aynı yol üzerinde tekrar tekrar gidip geliyorsa <b>titreşim</b> vardır (3.5)."
+   },
+   {
+    "d": {
+     "n4": {
+      "o": 1
+     },
+     "t4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "b1": {
+      "o": 1
+     },
+     "b2": {
+      "o": 1
+     },
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "b3": {
+      "o": 1
+     },
+     "b4": {
+      "o": 1
+     }
+    },
+    "yazi": "Türler birleşebilir: yuvarlanan tekerlek yere göre hem ötelenir hem döner (3.4); sarkaç ve salıncak dönerek titreşir (3.5). Sürücüye göre ise tekerlek yalnız döner: gözlemci belirtilmeli."
+   },
+   {
+    "d": {
+     "n6": {
+      "o": 1
+     },
+     "t6": {
+      "o": 1
+     },
+     "s6": {
+      "o": 1
+     },
+     "c1": {
+      "o": 1
+     },
+     "c2": {
+      "o": 1
+     },
+     "n7": {
+      "o": 1
+     },
+     "t7": {
+      "o": 1
+     },
+     "c3": {
+      "o": 1
+     }
+    },
+    "yazi": "Sınıflandırmada ölçüt söylenir, hareketler gruplanır ve adlandırılır; tek etiket için önce gidip gelmeye bakılır (3.6). Moleküllerin üç hareketi fen lisesi derinliğidir. Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "\"Ok testi\" nedir, hangi iki hareketi ayırt eder?",
+   "arka": "Cisme hayalî bir ok çizilir. Ok hep aynı yönü gösteriyorsa öteleme, yön değiştiriyorsa dönme vardır."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Öteleme hareketi nedir?",
+   "arka": "Cismin bütün noktalarının aynı anda, aynı yönde ve aynı miktarda yer değiştirdiği harekettir. Örnek: açılan çekmece."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Dönme dolabın kabini yere göre hangi hareketi yapar?",
+   "arka": "Eğrisel öteleme. Kabine çizilen ok hep yukarıyı gösterir; dönen, kabinleri taşıyan çarktır."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Dönme ekseni her zaman cismin içinden mi geçer?",
+   "arka": "Hayır. Pervane ve topaçta cismin içinden, kapıda ve buzdolabının kapağında kenarından (menteşeden) geçer."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Saatin yelkovanı çok yavaş döner. Bu yavaşlık hareketin türünü değiştirir mi?",
+   "arka": "Hayır, yine dönmedir. Hareketin türü hızına ya da büyüklüğüne değil, yalnız niteliklerine bağlıdır."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Kaymadan yuvarlanan bisiklet tekerleği yerdeki gözlemciye göre hangi hareketleri yapar?",
+   "arka": "Öteleme + dönme: merkez düz bir çizgi boyunca ilerler, tekerlek bu merkezden geçen eksen çevresinde döner."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Bisiklet sürücüsüne göre tekerlek hangi hareketi yapar?",
+   "arka": "Yalnız dönme. Yerdeki gözlemciye göre ise öteleme + dönme yapar; hareket türü söylenirken gözlemci belirtilmelidir."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Titreşimde denge konumu nedir?",
+   "arka": "Cismin titreşim başlamadan önce kendi başına durduğu yerdir. Cisim bu konumdan en hızlı geçer, uç konumlarda bir an durur."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Salıncağın yavaş ve geniş gidip gelmesi titreşim midir?",
+   "arka": "Evet. Titreşim küçük ya da hızlı olmak zorunda değildir; denge konumu çevresinde tekrarlı gidip gelme yeterlidir."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Hep aynı yönde dönen bir pervane neden titreşim yapmaz?",
+   "arka": "Hareketi her turda tekrarlansa da bir denge konumu çevresinde ileri geri gidip gelmez; hep aynı yönde döner."
+  },
+  {
+   "bolum": "3.6",
+   "on": "Tek etiketli sınıflandırmada ilk bakılan nitelik hangisidir?",
+   "arka": "Denge konumu çevresinde tekrarlı gidip gelme: varsa titreşim. Yoksa ok testi: ok yönünü koruyorsa öteleme, değiştiriyorsa dönme."
+  },
+  {
+   "bolum": "3.6",
+   "on": "Hareketler gruplanırken ölçüt neden söylenmelidir?",
+   "arka": "Aynı hareketler farklı ölçütlerle farklı gruplara düşer; ölçüt söylenmeden yapılan gruplama ne doğru ne yanlış olabilir."
+  }
  ]
 }

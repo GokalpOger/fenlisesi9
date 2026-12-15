@@ -2098,5 +2098,596 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: a ve b'den doğrunun davranışına",
+  "vb": [
+   380,
+   480
+  ],
+  "nesne": [
+   {
+    "id": "n0",
+    "t": "kutu",
+    "x": 90,
+    "y": 6,
+    "w": 200,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper"
+   },
+   {
+    "id": "t0",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 29,
+    "s": "f(x) = ax + b",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true
+   },
+   {
+    "id": "s0",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 50,
+    "s": "a eğim, b = f(0)",
+    "fs": 13,
+    "renk": "ink2"
+   },
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 4,
+    "y": 92,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 115,
+    "s": "Davranış",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 136,
+    "s": "a'nın işareti",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 200,
+    "y": 92,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 115,
+    "s": "Eksen kesişimi",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 136,
+    "s": "(0, b) ve (−b/a, 0)",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "a1",
+    "t": "ok",
+    "x1": 150,
+    "y1": 58,
+    "x2": 100,
+    "y2": 89,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 230,
+    "y1": 58,
+    "x2": 280,
+    "y2": 89,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a3",
+    "t": "ok",
+    "x1": 190,
+    "y1": 58,
+    "x2": 190,
+    "y2": 175,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 90,
+    "y": 178,
+    "w": 200,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 201,
+    "s": "İki doğru",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 222,
+    "s": "eğimleri karşılaştır",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 4,
+    "y": 264,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t4",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 287,
+    "s": "Kesişim",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 308,
+    "s": "f(x) = g(x)",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 200,
+    "y": 264,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 287,
+    "s": "Paralel · Dik",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 308,
+    "s": "a₁ = a₂ · a₁a₂ = −1",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "b1",
+    "t": "ok",
+    "x1": 150,
+    "y1": 230,
+    "x2": 100,
+    "y2": 261,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b2",
+    "t": "ok",
+    "x1": 230,
+    "y1": 230,
+    "x2": 280,
+    "y2": 261,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "kutu",
+    "x": 4,
+    "y": 350,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t6",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 373,
+    "s": "Modeller",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 394,
+    "s": "başa baş, durma anı",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "n7",
+    "t": "kutu",
+    "x": 200,
+    "y": 350,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "kesik": true,
+    "o": 0
+   },
+   {
+    "id": "t7",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 373,
+    "s": "Parametreler",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "s7",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 394,
+    "s": "koşuldan k'yi bul",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "c1",
+    "t": "ok",
+    "x1": 92,
+    "y1": 316,
+    "x2": 92,
+    "y2": 347,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "c2",
+    "t": "ok",
+    "x1": 288,
+    "y1": 316,
+    "x2": 288,
+    "y2": 347,
+    "renk": "ink2",
+    "kal": 2,
+    "kesik": true,
+    "o": 0
+   },
+   {
+    "id": "n8",
+    "t": "kutu",
+    "x": 90,
+    "y": 426,
+    "w": 200,
+    "h": 48,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "t8",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 447,
+    "s": "Sık karışanlar",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "s8",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 466,
+    "s": "kesişim ≠ x-kesişimi",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.7",
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Haftanın merkezinde tek kural var: <b>f(x) = ax + b</b>. a eğim (birim değişim), b = f(0) başlangıç değeridir. Doğrunun bütün davranışı bu iki sayıdan okunur."
+   },
+   {
+    "d": {
+     "n1": {
+      "o": 1
+     },
+     "t1": {
+      "o": 1
+     },
+     "s1": {
+      "o": 1
+     },
+     "a1": {
+      "o": 1
+     }
+    },
+    "yazi": "<b>a'nın işareti</b> davranışı belirler: a &gt; 0 artan, a &lt; 0 azalan, a = 0 sabit. b ya da değerlerin işareti davranışı değiştirmez; |a| büyüdükçe doğru dikleşir (3.1)."
+   },
+   {
+    "d": {
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "a2": {
+      "o": 1
+     }
+    },
+    "yazi": "<b>Eksen kesişimleri</b>: y-ekseni (0, b); x-ekseni f(x) = 0 çözülerek (−b/a, 0). Bu sayı fonksiyonun sıfırıdır: bir yanında grafik eksenin üstünde, öbür yanında altındadır (3.2)."
+   },
+   {
+    "d": {
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "n4": {
+      "o": 1
+     },
+     "t4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "a3": {
+      "o": 1
+     },
+     "b1": {
+      "o": 1
+     }
+    },
+    "yazi": "İki doğruda önce <b>eğimler karşılaştırılır</b>. Eğimler farklıysa doğrular tek noktada kesişir: f(x) = g(x) çözülür, bu bir denklem sisteminin çözümüdür. Kesişimin sağında eğimi büyük olan üsttedir (3.3)."
+   },
+   {
+    "d": {
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "b2": {
+      "o": 1
+     }
+    },
+    "yazi": "Eğimler eşit, b'ler farklıysa doğrular <b>paraleldir</b>, hiç kesişmez. Eğimlerin çarpımı −1 ise doğrular <b>diktir</b>: 2'ye dik eğim −1/2'dir (3.4)."
+   },
+   {
+    "d": {
+     "n6": {
+      "o": 1
+     },
+     "t6": {
+      "o": 1
+     },
+     "s6": {
+      "o": 1
+     },
+     "n7": {
+      "o": 1
+     },
+     "t7": {
+      "o": 1
+     },
+     "s7": {
+      "o": 1
+     },
+     "n8": {
+      "o": 1
+     },
+     "t8": {
+      "o": 1
+     },
+     "s8": {
+      "o": 1
+     },
+     "c1": {
+      "o": 1
+     },
+     "c2": {
+      "o": 1
+     }
+    },
+    "yazi": "Kesişim tarifede eşit ücret, x-kesişimi hız-zamanda durma anıdır (3.5). k'li doğrularda koşul k'yi verir (3.6). Kesişim ile x-kesişimi ayrı şeylerdir (3.7). Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "f(x) = ax + b fonksiyonunun artan mı azalan mı olduğuna hangi sayı karar verir?",
+   "arka": "Yalnız a'nın işareti: a &gt; 0 artan, a &lt; 0 azalan, a = 0 sabit. b davranışı etkilemez."
+  },
+  {
+   "bolum": "3.1",
+   "on": "Eğimin mutlak değeri |a| doğru hakkında ne söyler?",
+   "arka": "Değişimin hızını: |a| büyüdükçe doğru dikleşir. f(x) = 5x, g(x) = 2x'ten daha hızlı artar."
+  },
+  {
+   "bolum": "3.2",
+   "on": "f(x) = 2x − 8 doğrusu eksenleri hangi noktalarda keser?",
+   "arka": "y-ekseni (0, −8); x-ekseni 2x − 8 = 0 → x = 4, yani (4, 0)."
+  },
+  {
+   "bolum": "3.2",
+   "on": "f(x) = −2x + 6 hangi x değerlerinde pozitiftir?",
+   "arka": "x &lt; 3 iken. Sıfır x = 3; f azalan olduğu için sıfırın solunda grafik eksenin üstündedir."
+  },
+  {
+   "bolum": "3.3",
+   "on": "f(x) = 3x − 2 ile g(x) = x + 4 doğruları hangi noktada kesişir?",
+   "arka": "(3, 7). 3x − 2 = x + 4 → 2x = 6 → x = 3; f(3) = g(3) = 7."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Eğimleri eşit, b'leri farklı iki doğrunun oluşturduğu denklem sisteminin kaç çözümü vardır?",
+   "arka": "Hiç yoktur: doğrular paraleldir. Eşitleyince 1 = −3 gibi bir çelişki çıkar. b'ler de eşitse sonsuz çözüm vardır."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Eğimi 2 olan doğruya dik doğrunun eğimi kaçtır?",
+   "arka": "−1/2, çünkü çarpım −1 olmalı. −2 (yalnız işaret) ya da 1/2 (yalnız ters) dik eğim değildir."
+  },
+  {
+   "bolum": "3.4",
+   "on": "(2, 1) noktasından geçen ve y = 3x + 5 doğrusuna paralel olan doğrunun denklemi nedir?",
+   "arka": "y = 3x − 5. Eğim aynı kalır (3): 1 = 3 · 2 + b → b = −5."
+  },
+  {
+   "bolum": "3.5",
+   "on": "İki aracın hız-zaman doğrularının kesiştiği an neyi gösterir?",
+   "arka": "Hızların eşit olduğu anı. Araçların yan yana geldiği an değildir: konumu hız-zaman grafiğinin noktası söylemez."
+  },
+  {
+   "bolum": "3.5",
+   "on": "v(t) = 18 − 3t (v: m/s, t: s) hızıyla yavaşlayan araç ne zaman durur?",
+   "arka": "t = 6 s'de: 18 − 3t = 0. Durma anı, grafiğin t-eksenini kestiği noktadır."
+  },
+  {
+   "bolum": "3.6",
+   "on": "f(x) = (k − 2)x + 5 artan bir fonksiyonsa k için koşul nedir?",
+   "arka": "Eğim pozitif olmalı: k − 2 &gt; 0, yani k &gt; 2."
+  },
+  {
+   "bolum": "3.7",
+   "on": "İki doğrunun kesişim noktası ile bir doğrunun x-kesişimi nasıl bulunur?",
+   "arka": "Kesişim f(x) = g(x)'ten, x-kesişimi f(x) = 0'dan bulunur. F = 1,8C + 32 ile F = C'nin kesişimi −40'tır, F'nin sıfırı değil."
+  }
  ]
 }

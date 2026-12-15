@@ -4241,5 +4241,554 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: üç üst âlemden bakteriye",
+  "vb": [
+   380,
+   416
+  ],
+  "nesne": [
+   {
+    "id": "na",
+    "t": "kutu",
+    "x": 90,
+    "y": 8,
+    "w": 200,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1"
+   },
+   {
+    "id": "ta",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 31,
+    "s": "rRNA dizileri",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1"
+   },
+   {
+    "id": "sa",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 52,
+    "s": "Woese, 1977",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1"
+   },
+   {
+    "id": "ab",
+    "t": "ok",
+    "x1": 190,
+    "y1": 60,
+    "x2": 190,
+    "y2": 89,
+    "renk": "ink2",
+    "kal": 2
+   },
+   {
+    "id": "nb",
+    "t": "kutu",
+    "x": 60,
+    "y": 92,
+    "w": 260,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2"
+   },
+   {
+    "id": "tb",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 115,
+    "s": "Üç üst âlem",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2"
+   },
+   {
+    "id": "sb",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 136,
+    "s": "Bakteri, Arke, Ökarya",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2"
+   },
+   {
+    "id": "nc",
+    "t": "kutu",
+    "x": 4,
+    "y": 180,
+    "w": 166,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "tc",
+    "t": "yazi",
+    "x": 87.0,
+    "y": 203,
+    "s": "Bakteri hücresi",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "sc",
+    "t": "yazi",
+    "x": 87.0,
+    "y": 224,
+    "s": "duvar, DNA, plazmit",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "bc",
+    "t": "ok",
+    "x1": 130,
+    "y1": 144,
+    "x2": 95,
+    "y2": 177,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "ne",
+    "t": "kutu",
+    "x": 210,
+    "y": 180,
+    "w": 166,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "te",
+    "t": "yazi",
+    "x": 293.0,
+    "y": 203,
+    "s": "Şekil ve Gram",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "se",
+    "t": "yazi",
+    "x": 293.0,
+    "y": 224,
+    "s": "kalın / ince duvar",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "ce",
+    "t": "ok",
+    "x1": 170,
+    "y1": 206,
+    "x2": 207,
+    "y2": 206,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "ng",
+    "t": "kutu",
+    "x": 4,
+    "y": 268,
+    "w": 166,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "kesik": true,
+    "o": 0
+   },
+   {
+    "id": "tg",
+    "t": "yazi",
+    "x": 87.0,
+    "y": 291,
+    "s": "İkiye bölünme",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "sg",
+    "t": "yazi",
+    "x": 87.0,
+    "y": 312,
+    "s": "N = N₀ · 2ⁿ",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "cg",
+    "t": "ok",
+    "x1": 87,
+    "y1": 232,
+    "x2": 87,
+    "y2": 265,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "nd",
+    "t": "kutu",
+    "x": 210,
+    "y": 268,
+    "w": 166,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "td",
+    "t": "yazi",
+    "x": 293.0,
+    "y": 291,
+    "s": "Her yerde yaşar",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "sd",
+    "t": "yazi",
+    "x": 293.0,
+    "y": 312,
+    "s": "ototrof, heterotrof",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "gd",
+    "t": "ok",
+    "x1": 170,
+    "y1": 294,
+    "x2": 207,
+    "y2": 294,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "nh",
+    "t": "kutu",
+    "x": 4,
+    "y": 356,
+    "w": 166,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.8",
+    "kesik": true,
+    "o": 0
+   },
+   {
+    "id": "th",
+    "t": "yazi",
+    "x": 87.0,
+    "y": 379,
+    "s": "Direnç evrimi",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.8",
+    "o": 0
+   },
+   {
+    "id": "sh",
+    "t": "yazi",
+    "x": 87.0,
+    "y": 400,
+    "s": "ilaç seçer, yaratmaz",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.8",
+    "o": 0
+   },
+   {
+    "id": "gh",
+    "t": "ok",
+    "x1": 87,
+    "y1": 320,
+    "x2": 87,
+    "y2": 353,
+    "renk": "ink2",
+    "kal": 2,
+    "kesik": true,
+    "o": 0
+   },
+   {
+    "id": "nf",
+    "t": "kutu",
+    "x": 210,
+    "y": 356,
+    "w": 166,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "tf",
+    "t": "yazi",
+    "x": 293.0,
+    "y": 379,
+    "s": "Biyolojik önem",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "sf",
+    "t": "yazi",
+    "x": 293.0,
+    "y": 400,
+    "s": "yarar ve zarar",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "df",
+    "t": "ok",
+    "x1": 293,
+    "y1": 320,
+    "x2": 293,
+    "y2": 353,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "fh",
+    "t": "ok",
+    "x1": 210,
+    "y1": 382,
+    "x2": 173,
+    "y2": 382,
+    "renk": "ink2",
+    "kal": 2,
+    "kesik": true,
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Woese 1977'de <b>rRNA dizilerini</b> karşılaştırdı; bakteri gibi görünen arkeler ayrı çıktı (3.1). Yer üç soruyla bulunur: çekirdek var mı, duvarda peptidoglikan var mı, histon var mı (3.2)."
+   },
+   {
+    "d": {
+     "nc": {
+      "o": 1
+     },
+     "tc": {
+      "o": 1
+     },
+     "sc": {
+      "o": 1
+     },
+     "bc": {
+      "o": 1
+     }
+    },
+    "yazi": "En kalabalık kutu bakterilerdir. <b>Bakteri hücresi</b> küçük ama tam donanımlıdır: peptidoglikan duvar, nükleoidde halkasal DNA, plazmit, ribozom. Zarlı organeli yoktur (3.3)."
+   },
+   {
+    "d": {
+     "ne": {
+      "o": 1
+     },
+     "te": {
+      "o": 1
+     },
+     "se": {
+      "o": 1
+     },
+     "ce": {
+      "o": 1
+     }
+    },
+    "yazi": "Duvarın kalınlığı <b>Gram boyamada</b> rengi belirler: kalın peptidoglikan mor, ince olan pembe görünür. Bakteriler şekle göre de adlandırılır: kok, basil, spiril, vibrio (3.4)."
+   },
+   {
+    "d": {
+     "ng": {
+      "o": 1
+     },
+     "tg": {
+      "o": 1
+     },
+     "sg": {
+      "o": 1
+     },
+     "cg": {
+      "o": 1
+     },
+     "nd": {
+      "o": 1
+     },
+     "td": {
+      "o": 1
+     },
+     "sd": {
+      "o": 1
+     },
+     "gd": {
+      "o": 1
+     }
+    },
+    "yazi": "DNA eşlenir, hücre <b>ikiye bölünür</b>: N = N₀ · 2ⁿ (3.6). Küçüklük ve hızlı çoğalma her ortama uyan bir tür demektir; kimi ototrof, kimi heterotroftur (3.5)."
+   },
+   {
+    "d": {
+     "nf": {
+      "o": 1
+     },
+     "tf": {
+      "o": 1
+     },
+     "sf": {
+      "o": 1
+     },
+     "df": {
+      "o": 1
+     }
+    },
+    "yazi": "Yaşam biçimi <b>önemi</b> belirler: çürükçüller ayrıştırır, mutualistler azot bağlar, parazitler hastalık yapar. Antibiyotik bakteriyi öldürür ya da durdurur, virüse etki etmez (3.7)."
+   },
+   {
+    "d": {
+     "nh": {
+      "o": 1
+     },
+     "th": {
+      "o": 1
+     },
+     "sh": {
+      "o": 1
+     },
+     "gh": {
+      "o": 1
+     },
+     "fh": {
+      "o": 1
+     }
+    },
+    "yazi": "Antibiyotik duyarlıları eler; önceden dirençli olanlar bölünerek çoğalır, plazmitle yayılır. İlaç direnci seçer, yaratmaz (3.8). Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "Arkelerin ayrı bir üst âlem olduğu neyin karşılaştırılmasıyla anlaşıldı?",
+   "arka": "Ribozomal RNA (rRNA) dizilerinin: Carl Woese, 1977. Akrabalığı görünüş değil, molekül belirler."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Çekirdeği olmayan bir hücrenin duvarında peptidoglikan var. Hangi üst âlemdedir?",
+   "arka": "Bakteri. Peptidoglikan yalnız bakterilerin hücre duvarında bulunur."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Arkeler bir tür bakteri midir?",
+   "arka": "Hayır. İkisi de prokaryottur ama arkede peptidoglikan yok, histon var. Arkeler ökaryotlara bakterilerden daha yakındır."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Bakteri hücresindeki plazmit nedir?",
+   "arka": "Ana DNA'dan ayrı küçük halkasal DNA. Antibiyotik direnci gibi ek genler taşır, hücreler arasında aktarılabilir."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Mitokondrisi olmayan bakteride solunum enzimleri nerededir?",
+   "arka": "Hücre zarında. Zar, mitokondrinin görevini üstlenir."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Gram pozitif bir bakteri boyamada neden mor görünür?",
+   "arka": "Kalın peptidoglikan duvarı boyayı tutar. Gram negatifte ince duvar ve dış zar vardır; boyayı bırakır, pembe görünür."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Streptokok ve stafilokok adları neyi anlatır?",
+   "arka": "İkisi de küre (kok) şeklindedir. Strepto- zincir, stafilo- salkım dizilişini anlatır."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Rhizobium ile baklagil arasındaki ilişki nedir?",
+   "arka": "Mutualizm, yani karşılıklı yarar. Rhizobium baklagil köklerinde azot bağlar."
+  },
+  {
+   "bolum": "3.6",
+   "on": "20 dakikada bir bölünen tek bakteri 2 saat sonra kaç hücre olur?",
+   "arka": "120 / 20 = 6 bölünme, 2⁶ = 64 hücre. Üs süre değil, bölünme sayısıdır."
+  },
+  {
+   "bolum": "3.6",
+   "on": "Endospor neden üreme sayılmaz?",
+   "arka": "Bir hücreden bir spor çıkar, sayı artmaz. Endospor olumsuz koşulda hayatta kalma yapısıdır."
+  },
+  {
+   "bolum": "3.7",
+   "on": "Grip için antibiyotik almak neden işe yaramaz?",
+   "arka": "Grip virüs hastalığıdır; virüsün duvarı, ribozomu ve metabolizması yoktur. Antibiyotik etki etmez, direnç sorununu büyütür."
+  },
+  {
+   "bolum": "3.8",
+   "on": "Antibiyotik bakteriyi dirençli yapar mı?",
+   "arka": "Hayır, seçer. Dirençli hücreler ilaçtan önce vardır; ilaç duyarlıları öldürür, dirençliler çoğalır."
+  }
  ]
 }

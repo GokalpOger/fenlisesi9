@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Element Dedektifi · Fen Lisesi 9</title><meta name="robots" content="noindex,nofollow">
+<style>
+:root{--bg:#f4f6fb;--paper:#fff;--ink:#141a2e;--ink2:#4a5472;--line:#dbe0ec;--acc:#1b2f6e;--acc2:#2f4aa8;--gold:#d9930d;--ok:#1f7a4d;--bad:#b3261e;--kim:#1f8a4c;--kim2:#e3f4ea;--r:14px;--font:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+[data-theme="dark"]{--bg:#0f1526;--paper:#182036;--ink:#e9edf7;--ink2:#b8c2dc;--line:#2b3654;--acc:#9fb3ff;--acc2:#7d95f0;--gold:#f0b642;--ok:#4cc38a;--bad:#ff8a80;--kim:#4cc38a;--kim2:#16352a}
+*{box-sizing:border-box}body{margin:0;font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.5;font-size:16px}
+.wrap{max-width:760px;margin:0 auto;padding:14px 12px 60px}
+h1{font-size:clamp(26px,6vw,34px);margin:4px 0;line-height:1.15}h2{font-size:19px;margin:22px 0 8px}
+a{color:var(--acc)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:14px;margin:12px 0}
+.btn{background:var(--kim);color:#fff;border:0;border-radius:10px;padding:10px 16px;font:inherit;font-size:16px;font-weight:600;cursor:pointer;min-height:44px}
+[data-theme="dark"] .btn{color:#0f1526}
+.btn.alt{background:var(--paper);color:var(--ink);border:1.5px solid var(--line)}.btn.sm{padding:6px 12px;min-height:36px;font-size:14px}
+.btn:disabled{opacity:.45;cursor:default}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.note{font-size:14px;color:var(--ink2)}
+.lead{font-size:17px}
+/* vaka dosyaları */
+.lv{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin-top:10px}
+.lvc{border:1.5px solid var(--line);border-left:6px solid var(--kim);border-radius:12px;padding:12px;background:var(--bg);display:flex;flex-direction:column;gap:4px}
+.lvc .t{font-weight:700}.lvc .m{font-size:13px;color:var(--ink2)}.lvc .b{font-size:14px}.lvc .btn{margin-top:6px}
+.lvc.kilit{opacity:.6;border-left-color:var(--line)}
+/* oyun */
+.hud{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.hud .p{display:flex;gap:14px;font-size:14px;color:var(--ink2)}.hud b{color:var(--ink);font-size:18px}
+.ipucu ol{margin:6px 0 0;padding-left:24px}.ipucu li{margin:5px 0;font-size:16.5px}.ipucu li.yeni{animation:gel .5s ease}
+@keyframes gel{from{background:var(--kim2)}to{background:transparent}}
+.ipucu .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.pt{display:grid;grid-template-columns:repeat(18,1fr);gap:2px;margin:10px 0 4px;user-select:none}
+.pt button{aspect-ratio:1;min-width:0;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:4px;font:inherit;font-weight:700;font-size:clamp(9px,2.5vw,15px);padding:0;cursor:pointer;touch-action:manipulation;display:flex;align-items:center;justify-content:center}
+.pt button:hover{border-color:var(--kim)}
+.pt button.sec{background:var(--kim);color:#fff;border-color:var(--kim)}[data-theme="dark"] .pt button.sec{color:#0f1526}
+.pt button.x{opacity:.35;text-decoration:line-through;cursor:default}
+.pt button.ok{background:var(--ok);color:#fff;border-color:var(--ok)}
+.pt button.cev{outline:3px solid var(--gold);outline-offset:-1px}
+.pt .bos{aspect-ratio:1}
+.secim{display:flex;gap:10px;align-items:center;flex-wrap:wrap;min-height:48px}
+.secim .ad{font-size:17px}
+.fb{border-radius:12px;padding:12px 14px;margin-top:10px;font-size:16px}
+.fb.no{background:#fdecea;border:1px solid #f3b8b2}.fb.ok{background:var(--kim2);border:1px solid var(--kim)}.fb.bilgi{background:var(--bg);border:1px dashed var(--line)}
+[data-theme="dark"] .fb.no{background:#3a1d1d;border-color:#7a3a3a}
+.dos{width:100%;border-collapse:collapse;font-size:15px;margin-top:8px}.dos td{padding:5px 6px;border-bottom:1px solid var(--line);vertical-align:top}.dos td:first-child{color:var(--ink2);width:38%}
+/* lider */
+.tabs{display:flex;gap:6px;margin:6px 0 8px}.tabs button{flex:1}.tabs button.on{background:var(--kim);color:#fff;border-color:var(--kim)}[data-theme="dark"] .tabs button.on{color:#0f1526}
+table.lb{width:100%;border-collapse:collapse;font-size:15px}table.lb td,table.lb th{padding:7px 6px;border-bottom:1px solid var(--line);text-align:left}table.lb tr.me td{background:#fff3cf;font-weight:700}[data-theme="dark"] table.lb tr.me td{background:#3a2d0f}
+.ben{font-size:15px;margin-top:8px}
+.son .big{font-size:40px;font-weight:800;color:var(--kim);line-height:1.1}
+.son ul{padding-left:20px}.son li{margin:4px 0}
+.rekor{display:inline-block;background:var(--gold);color:#3a2a00;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:700;margin-left:6px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="topbar"><a href="index.html" class="btn alt sm" style="text-decoration:none">← Ana sayfa</a><button class="btn alt sm" id="themeBtn" aria-label="Tema">☾</button></div>
+
+<section id="giris">
+  <h1>🕵️ Element Dedektifi</h1>
+  <p class="lead">Tabloda bir element saklanıyor. İpuçlarını oku, suçluyu ilk 36 element arasında bul. Ne kadar az ipucu açarsan o kadar çok puan alırsın.</p>
+  <div class="card note" style="font-size:15px">
+    <b>Nasıl oynanır?</b> Her oyun 10 vaka. Bir vakada en çok 5 ipucu var.<br>
+    İlk ipucuyla bulursan <b>100</b>, her yeni ipucu <b>−20</b>, her yanlış tahmin <b>−10</b>. Üç yanlışta vaka kapanır.<br>
+    Hiç yanlış yapmadan art arda çözersen <b>seri bonusu</b> kazanırsın (en çok +20).<br>
+    Yanlış tahminde neden o element olamayacağını görürsün: asıl öğrenme orada.<br>
+    Bir vaka dosyasında <b>400</b> puanı geçince sıradaki açılır.
+  </div>
+  <h2>Vaka dosyaları</h2>
+  <div class="lv" id="lv"></div>
+  <h2>🏆 Lider tablosu</h2>
+  <div class="card" id="lbCard">
+    <div class="tabs"><button class="btn alt sm on" data-t="hafta">Bu hafta</button><button class="btn alt sm" data-t="tum">Tüm zamanlar</button></div>
+    <div id="lb"><span class="note">Yükleniyor…</span></div>
+    <p class="note" style="margin-bottom:0">Sıralama puanı: altı vaka dosyasındaki en iyi oyunlarının toplamı. Tabloda yalnız takma adlar görünür. "Bu hafta" her pazartesi sıfırlanır.</p>
+  </div>
+</section>
+
+<section id="oyun" style="display:none">
+  <div class="hud card"><div><b id="hSev"></b></div><div class="p"><span>Vaka <b id="hVaka">1</b>/10</span><span>Puan <b id="hPuan">0</b></span><span>Seri <b id="hSeri">0</b></span></div></div>
+  <div class="card ipucu">
+    <div style="font-weight:700">🔎 İpuçları</div>
+    <ol id="ipl"></ol>
+    <div class="row"><button class="btn alt sm" id="yeniIp">Yeni ipucu (−20)</button><span class="note" id="ipNot"></span></div>
+  </div>
+  <div class="card" style="padding:10px">
+    <div class="pt" id="pt" aria-label="Periyodik tablo, ilk 36 element"></div>
+    <div class="secim"><span class="ad" id="secAd"><span class="note">Tablodan bir element seç.</span></span><button class="btn" id="sucluBtn" style="display:none">Suçlu bu!</button></div>
+    <div id="fb"></div>
+  </div>
+</section>
+
+<section id="son" class="son" style="display:none">
+  <div class="card">
+    <div class="note" id="sSev"></div>
+    <div class="big" id="sPuan"></div>
+    <div id="sOzet" style="margin-top:6px"></div>
+    <div id="sLb" class="ben"></div>
+    <div id="sKacan"></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px"><button class="btn" id="tekrarBtn">Yeniden oyna</button><button class="btn alt" id="donBtn">Vaka dosyalarına dön</button></div>
+  </div>
+</section>
+<p class="note" style="text-align:center;margin-top:24px">Element Dedektifi · Fen Lisesi Öğrenme Platformu · <a href="hakkinda.html">Hakkında ve gizlilik</a></p>
+</div>
+<script src="ed_motor.js"></script>
+<script>
+(function(){
+"use strict";
+const API='https://script.google.com/macros/s/AKfycbw8VTyagXZXHCfXm4SAO73OP6yTJWAshco_J7Yhiptx7QrNQC-NFwAMXmG-ELhO2PLpuQ/exec';
+const $=s=>document.querySelector(s),ED=window.ED,P=ED.PUAN,TUR=P.tur;
+const esc=x=>String(x==null?'':x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+/* tema */
+const th=localStorage.getItem('ah9-theme')||'light';document.body.dataset.theme=th;$('#themeBtn').textContent=th==='dark'?'☀':'☾';
+$('#themeBtn').onclick=()=>{const t=document.body.dataset.theme==='dark'?'light':'dark';document.body.dataset.theme=t;localStorage.setItem('ah9-theme',t);$('#themeBtn').textContent=t==='dark'?'☀':'☾';};
+/* öğrenci ve yerel kayıt */
+let S=null;try{S=JSON.parse(localStorage.getItem('ah9-student')||'null');}catch(e){}
+const LK='ah9-ed-'+(S&&S.id?S.id:'misafir');
+function yerel(){try{return JSON.parse(localStorage.getItem(LK)||'null')||{best:{},n:0};}catch(e){return {best:{},n:0};}}
+function yerelKay(x){try{localStorage.setItem(LK,JSON.stringify(x));}catch(e){}}
+let SUNUCU={};/* sunucudaki en iyiler */
+const enIyi=s=>Math.max(yerel().best[s]||0,SUNUCU[s]||0);
+const acik=s=>s===1||enIyi(s-1)>=P.kilit;
+/* JSONP */
+function api(obj){return new Promise((res,rej)=>{const cb='cb'+Date.now()+Math.floor(Math.random()*1e6);const sc=document.createElement('script');
+  const t=setTimeout(()=>{temiz();rej(new Error('Sunucuya ulaşılamadı.'));},20000);
+  function temiz(){clearTimeout(t);delete window[cb];sc.remove();}
+  window[cb]=r=>{temiz();res(r);};sc.onerror=()=>{temiz();rej(new Error('Sunucuya ulaşılamadı.'));};
+  sc.src=API+'?cb='+cb+'&d='+encodeURIComponent(JSON.stringify(obj));document.body.appendChild(sc);});}
+/* ===== giriş ekranı ===== */
+function seviyeler(){const b=$('#lv');b.innerHTML='';
+  for(let s=1;s<=6;s++){const L=ED.SEVIYE[s],ac=acik(s),en=enIyi(s);const d=document.createElement('div');d.className='lvc'+(ac?'':' kilit');
+    d.innerHTML='<div class="t">'+s+'. '+L.ad+'</div><div class="m">'+L.hafta+' · '+L.ozet+'</div><div class="b">'+(en?'En iyi: <b>'+en+'</b>':'Henüz oynanmadı')+'</div>'+
+      (ac?'<button class="btn sm">'+(en?'Yeniden oyna':'Başla')+' →</button>':'<div class="m">🔒 '+(s-1)+'. dosyada 400 puanı geç</div>');
+    if(ac)d.querySelector('button').onclick=()=>basla(s);b.appendChild(d);}}
+let LB=null,lbSekme='hafta';
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');lbSekme=b.dataset.t;lbCiz();});
+function lbCiz(){const el=$('#lb');if(!LB){return;}
+  const list=LB[lbSekme]||[];
+  if(!list.length){el.innerHTML='<p class="note">'+(lbSekme==='hafta'?'Bu hafta henüz kimse oynamadı. İlk sen ol!':'Henüz kayıtlı oyun yok.')+'</p>';}
+  else el.innerHTML='<table class="lb"><tr><th>#</th><th>Dedektif</th><th>Puan</th><th>Oyun</th></tr>'+list.map((r,i)=>'<tr'+(r.me?' class="me"':'')+'><td>'+(i===0?'🥇':i===1?'🥈':i===2?'🥉':(i+1)+'.')+'</td><td>'+esc(r.ad)+'</td><td>'+r.puan+'</td><td>'+(r.oyun||'')+'</td></tr>').join('')+'</table>';
+  const b=LB.ben&&LB.ben[lbSekme];
+  if(b&&b.sira&&!list.some(r=>r.me))el.innerHTML+='<p class="ben">Senin sıran: <b>'+b.sira+'.</b> · '+b.puan+' puan</p>';
+  if(!S)el.innerHTML+='<p class="note">Lider tablosuna girmek için <a href="index.html">ana sayfadan giriş yap</a>. Misafir olarak da oynayabilirsin; puanın yalnız bu cihazda kalır.</p>';}
+async function lbYukle(){try{const q={action:'oyuntablo',oyun:'ed'};if(S&&S.id){q.id=S.id;q.pin=S.pin;}const r=await api(q);
+    if(!r.ok)throw new Error(r.error);LB=r;if(r.ben&&r.ben.enIyi)SUNUCU=r.ben.enIyi;seviyeler();lbCiz();}
+  catch(e){$('#lb').innerHTML='<p class="note">Lider tablosu şu an açılamadı'+(/bilinmeyen/.test(e.message)?' (çok yakında açılıyor)':'')+'. Oynayabilirsin; puanın bu cihazda kaydedilir.</p>';}}
+/* ===== oyun ===== */
+let G=null;
+function karistir(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function basla(s){const L=ED.SEVIYE[s];let hed=karistir(L.havuz);while(hed.length<TUR)hed=hed.concat(karistir(L.havuz));
+  G={s,hed:hed.slice(0,TUR),i:-1,puan:0,seri:0,cozulen:0,ipucu:0,yanlis:0,kacan:[],tok:null,t0:Date.now()};
+  if(S&&S.id)api({action:'oyunbasla',id:S.id,pin:S.pin,oyun:'ed',seviye:s}).then(r=>{if(r&&r.ok)G.tok=r.tur;}).catch(()=>{});
+  $('#giris').style.display='none';$('#son').style.display='none';$('#oyun').style.display='';$('#hSev').textContent=s+'. '+L.ad;tabloKur();sonraki();scrollTo(0,0);}
+function tabloKur(){const pt=$('#pt');pt.innerHTML='';
+  for(let p=1;p<=4;p++)for(let c=1;c<=18;c++){const e=ED.E.find(x=>x.p===p&&x.c===c);
+    if(!e){const d=document.createElement('div');d.className='bos';pt.appendChild(d);continue;}
+    const b=document.createElement('button');b.textContent=e.s;b.dataset.z=e.Z;b.setAttribute('aria-label',e.ad);b.onclick=()=>sec(e.Z);pt.appendChild(b);}}
+function hucre(z){return $('#pt button[data-z="'+z+'"]');}
+function sonraki(){G.i++;if(G.i>=TUR)return bitir();const e=G.hed[G.i];
+  G.v={e,ip:ED.vaka(G.s,e),acik:1,yanlis:0,sec:null,bitti:false};
+  document.querySelectorAll('#pt button').forEach(b=>{b.className='';b.disabled=false;});
+  $('#fb').innerHTML='';hud();ipCiz(true);secCiz();}
+function hud(){$('#hVaka').textContent=Math.min(G.i+1,TUR);$('#hPuan').textContent=G.puan;$('#hSeri').textContent=G.seri+(G.seri>=2?'🔥':'');}
+function ipCiz(yeni){const v=G.v;$('#ipl').innerHTML=v.ip.slice(0,v.acik).map((c,i)=>'<li'+(yeni&&i===v.acik-1?' class="yeni"':'')+'>'+esc(c.t)+'</li>').join('');
+  const kalan=5-v.acik;$('#yeniIp').disabled=v.bitti||!kalan;$('#yeniIp').textContent=kalan?'Yeni ipucu (−20)':'İpuçları bitti';
+  $('#ipNot').textContent=v.bitti?'':'Bu vaka şu an en çok '+Math.max(0,P.taban(v.acik)-P.yanlis*v.yanlis)+' puan · '+(3-v.yanlis)+' tahmin hakkı';}
+$('#yeniIp').onclick=()=>{if(!G||G.v.bitti||G.v.acik>=5)return;G.v.acik++;ipCiz(true);};
+function sec(z){const v=G.v;if(v.bitti)return;const b=hucre(z);if(b.classList.contains('x'))return;
+  document.querySelectorAll('#pt button.sec').forEach(x=>x.classList.remove('sec'));b.classList.add('sec');v.sec=z;secCiz();}
+function secCiz(){const v=G.v;if(v.sec&&!v.bitti){const e=ED.BY[v.sec];$('#secAd').innerHTML='Seçtiğin: <b>'+e.s+'</b> · '+e.ad;$('#sucluBtn').style.display='';}
+  else{$('#secAd').innerHTML=v.bitti?'':'<span class="note">Tablodan bir element seç.</span>';$('#sucluBtn').style.display='none';}}
+$('#sucluBtn').onclick=()=>{const v=G.v;if(!v||v.bitti||!v.sec)return;const z=v.sec,e=v.e;
+  if(z===e.Z){const yp=v.yanlis===0;G.seri=yp?G.seri+1:0;const bon=yp?P.seri(G.seri):0;const kaz=Math.max(0,P.taban(v.acik)-P.yanlis*v.yanlis)+bon;
+    G.puan+=kaz;G.cozulen++;G.ipucu+=v.acik;G.yanlis+=v.yanlis;hucre(z).className='ok';v.bitti=true;
+    kapanis('ok','✔ Yakaladın: <b>'+e.ad+' ('+e.s+')</b> · +'+kaz+' puan'+(bon?' (seri bonusu +'+bon+')':''));}
+  else{v.yanlis++;const n=ED.neden(v.ip,v.acik,z);const b=hucre(z);b.classList.remove('sec');b.classList.add('x');b.disabled=true;v.sec=null;
+    if(v.yanlis>=P.maxYanlis){G.seri=0;G.ipucu+=v.acik;G.yanlis+=v.yanlis;v.bitti=true;G.kacan.push(e);hucre(e.Z).classList.add('cev');
+      kapanis('no','✘ '+esc(n.m)+'<br>Üç tahmin hakkın bitti. Aranan: <b>'+e.ad+' ('+e.s+')</b>.');}
+    else{$('#fb').innerHTML='<div class="fb no">✘ '+esc(n.m)+(n.i>=0?' <span class="note">('+(n.i+1)+'. ipucu)</span>':'')+' · −'+P.yanlis+'</div>';}}
+  hud();ipCiz(false);secCiz();};
+function kapanis(tur,m){const e=G.v.e;
+  $('#fb').innerHTML='<div class="fb '+tur+'">'+m+'<table class="dos">'+ED.dosya(e).map(r=>'<tr><td>'+esc(r[0])+'</td><td>'+esc(r[1])+'</td></tr>').join('')+'</table>'+
+   '<div style="margin-top:10px"><button class="btn" id="ileri">'+(G.i+1>=TUR?'Sonucu gör →':'Sonraki vaka →')+'</button></div></div>';
+  $('#ileri').onclick=()=>{sonraki();scrollTo({top:0,behavior:'smooth'});};$('#ileri').focus({preventScroll:true});
+  $('#fb').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'nearest'});}
+async function bitir(){$('#oyun').style.display='none';$('#son').style.display='';const L=ED.SEVIYE[G.s];
+  const y=yerel(),eski=Math.max(y.best[G.s]||0,SUNUCU[G.s]||0),rekor=G.puan>eski;y.best[G.s]=Math.max(y.best[G.s]||0,G.puan);y.n=(y.n||0)+1;yerelKay(y);
+  $('#sSev').textContent=G.s+'. '+L.ad+' · oyun bitti';$('#sPuan').innerHTML=G.puan+' puan'+(rekor?'<span class="rekor">Yeni rekor!</span>':'');
+  const ort=(G.ipucu/TUR).toFixed(1).replace('.',',');
+  let oz='<b>'+G.cozulen+'/'+TUR+'</b> vaka çözüldü · vaka başına ortalama '+ort+' ipucu · '+G.yanlis+' yanlış tahmin.';
+  if(G.s<6&&!acik(G.s+1)&&G.puan<P.kilit)oz+='<br>Sıradaki dosya için '+P.kilit+' puan gerekiyor: '+(P.kilit-G.puan)+' puan kaldı.';
+  else if(G.s<6&&G.puan>=P.kilit&&eski<P.kilit)oz+='<br>🔓 '+(G.s+1)+'. dosya açıldı: '+ED.SEVIYE[G.s+1].ad+'!';
+  $('#sOzet').innerHTML=oz;
+  $('#sKacan').innerHTML=G.kacan.length?'<p style="margin-bottom:0"><b>Kaçanlar</b> (tekrar et):</p><ul>'+G.kacan.map(e=>'<li><b>'+e.s+'</b> · '+e.ad+': '+esc(ED.dosya(e).slice(2).map(r=>r[1]).join(' · '))+'</li>').join('')+'</ul>':'';
+  const lb=$('#sLb');
+  if(!S||!S.id){lb.innerHTML='<p class="note">Misafir oyunu: puan bu cihazda kaldı. Lider tablosu için <a href="index.html">giriş yap</a>.</p>';}
+  else if(!G.tok){lb.innerHTML='<p class="note">Lider tablosuna şu an ulaşılamadı; puanın bu cihazda kaydedildi.</p>';}
+  else{lb.innerHTML='<span class="note">Lider tablosuna kaydediliyor…</span>';
+    try{const r=await api({action:'oyunskor',id:S.id,pin:S.pin,tur:G.tok,oyun:'ed',seviye:G.s,puan:G.puan,cozulen:G.cozulen,ipucu:G.ipucu,yanlis:G.yanlis});
+      if(!r.ok)throw new Error(r.error);LB=r;if(r.ben&&r.ben.enIyi)SUNUCU=r.ben.enIyi;
+      const h=r.ben&&r.ben.hafta,t=r.ben&&r.ben.tum;lb.innerHTML='🏆 Bu hafta <b>'+(h&&h.sira?h.sira+'.':'–')+'</b> sıradasın ('+(h?h.puan:0)+' puan), tüm zamanlarda <b>'+(t&&t.sira?t.sira+'.':'–')+'</b> sıradasın.'+(h&&h.sira>1&&h.onunde?' Bir üst sıraya <b>'+h.onunde+'</b> puan kaldı.':h&&h.sira===1?' Haftanın dedektifi sensin! 🥇':'');}
+    catch(e){lb.innerHTML='<p class="note">Lider tablosuna kaydedilemedi: '+esc(e.message)+' Puanın bu cihazda kaydedildi.</p>';}}
+  scrollTo(0,0);}
+$('#tekrarBtn').onclick=()=>basla(G.s);
+$('#donBtn').onclick=()=>{$('#son').style.display='none';$('#giris').style.display='';seviyeler();lbCiz();lbYukle();scrollTo(0,0);};
+seviyeler();lbYukle();
+const q=new URLSearchParams(location.search).get('dosya');if(q&&acik(+q))basla(+q);
+})();
+</script>
+</body>
+</html>

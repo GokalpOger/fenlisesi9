@@ -70,14 +70,21 @@ def check(p):
     TIP={'daire':('cx','cy','r'),'elips':('cx','cy','rx','ry'),'kutu':('x','y','w','h'),'cizgi':('x1','y1','x2','y2'),'ok':('x1','y1','x2','y2'),'yol':('d',),'yazi':('x','y','s')}
     RENK={'navy','koyu','gold','ok','bad','ink','ink2','sky','paper','bg','line','def','warn','def2','warn2','gold2','yok'}
     SAY={'x','y','x1','y1','x2','y2','cx','cy','r','rx','ry','w','h','o','kal','dx','dy','rot','ol','fs'}
-    DIGER={'id','t','s','d','renk','dolgu','kesik','kalin','hiza','bilgi'}
+    DIGER={'id','t','s','d','renk','dolgu','kesik','kalin','hiza','bilgi','git'}
     t3blocks=re.findall(r'<h3[^>]*>(3\.\d+)\s.*?</h3>(.*?)(?=<h3[^>]*>3\.\d+\s|</section>)',t3,re.S)
     secblk={n:b for n,b in t3blocks}
     def bloklar(b):  # bölümdeki üst düzey p/ol/ul/div bloklarının düz metin başları
         return [plain(m) for m in re.findall(r'<(?:p|ol|ul|div)\b[^>]*>(.*?)</(?:p|ol|ul|div)>',b,re.S)]
-    for gi,g in enumerate(d.get('gorsel',[])):
-        w='gorsel[%d]'%gi
-        if g.get('bolum') not in nums:err.append(w+': bolum %r Konu sekmesinde yok'%g.get('bolum'));continue
+    SAHNE=[('gorsel[%d]'%gi,g,False) for gi,g in enumerate(d.get('gorsel',[]))]
+    if 'harita' in d:SAHNE.append(('harita',d['harita'],True))
+    for w,g,har in SAHNE:
+        if har:
+            if 'bolum' in g or 'yer' in g or 'katla' in g:err.append(w+': haritada bolum/yer/katla olmaz (Konu başına yerleşir)')
+            gits={o.get('git') for o in g.get('nesne',[]) if o.get('git')}
+            for b in gits:
+                if b not in nums:err.append(w+': git %r Konu sekmesinde yok'%b)
+            if len(gits)<max(2,len(nums)-1):warn.append(w+': %d/%d bölüme bağlantı var (her 3.x bölümü bir düğümle bağlanmalı)'%(len(gits),len(nums)))
+        elif g.get('bolum') not in nums:err.append(w+': bolum %r Konu sekmesinde yok'%g.get('bolum'));continue
         if not g.get('baslik'):err.append(w+': baslik boş')
         vb=g.get('vb',[])
         if len(vb)!=2 or not all(isinstance(v,(int,float)) for v in vb) or not (300<=vb[0]<=600 and 150<=vb[1]<=500):err.append(w+': vb [genişlik 300-600, yükseklik 150-500] olmalı')
@@ -89,6 +96,7 @@ def check(p):
             if o.get('t') not in TIP:err.append(ow+': t %r geçersiz (%s)'%(o.get('t'),'/'.join(TIP)));continue
             for k in TIP[o['t']]:
                 if k not in o:err.append(ow+': %s eksik'%k)
+            if o.get('git') and not har:err.append(ow+': git yalnız haritada kullanılır')
             for k,v in o.items():
                 if k in SAY and not isinstance(v,(int,float)):err.append(ow+': %s sayı olmalı'%k)
                 elif k not in SAY and k not in DIGER:err.append(ow+': bilinmeyen alan %s'%k)
@@ -109,10 +117,29 @@ def check(p):
                     elif k not in SAY and k not in DIGER-{'id','t'}:err.append(aw+' %s: bilinmeyen alan %s'%(id_,k))
                     elif k in('renk','dolgu') and v not in RENK:err.append(aw+' %s: renk %r geçersiz'%(id_,v))
             if ai==0 and a.get('d'):warn.append(aw+': ilk adımda d gereksiz (başlangıç durumu nesne listesindedir)')
+        if har:continue
         B=bloklar(secblk.get(g['bolum'],''))
         if g.get('yer') not in(None,'bas') and not any(b.startswith(plain(g['yer'])) for b in B):err.append(w+': yer %r bölümde bir paragraf başlangıcı değil'%g['yer'])
         for k in g.get('katla',[]):
             if not any(b.startswith(plain(k)) for b in B):err.append(w+': katla %r bölümde bir blok başlangıcı değil'%k)
+    # tekrar: ana sayfadaki hızlı tekrar kartları
+    TK=d.get('tekrar')
+    if TK is not None:
+        if not 6<=len(TK)<=12:err.append('tekrar: 6-12 kart olmalı (%d)'%len(TK))
+        ons=set()
+        for ti,k in enumerate(TK):
+            w='tekrar[%d]'%ti
+            if set(k)-{'on','arka','bolum'}:err.append(w+': bilinmeyen alan %s'%sorted(set(k)-{'on','arka','bolum'}))
+            if k.get('bolum') not in nums:err.append(w+': bolum %r Konu sekmesinde yok'%k.get('bolum'))
+            on,ar=plain(k.get('on','')),plain(k.get('arka',''))
+            if not on or not ar:err.append(w+': on ve arka dolu olmalı')
+            if len(on.split())>25:err.append(w+': ön yüz %d kelime (en çok 25)'%len(on.split()))
+            if len(ar.split())>35:err.append(w+': arka yüz %d kelime (en çok 35)'%len(ar.split()))
+            if on in ons:err.append(w+': aynı ön yüz iki kez')
+            ons.add(on)
+            if ' — ' in on+ar:err.append(w+': uzun tire kullanma')
+        miss=[n for n in nums if n not in {k.get('bolum') for k in TK}]
+        if miss:warn.append('tekrar: kartı olmayan bölüm %s'%' '.join(miss))
     return err,warn
 if __name__=='__main__':
     ps=sys.argv[1:] or sorted(os.path.basename(x)[:-5] for x in glob.glob(os.path.join(HERE,'kit_ek','*.json')))
