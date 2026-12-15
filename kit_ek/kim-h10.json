@@ -2981,8 +2981,8 @@
   },
   {
    "bolum": "3.4",
-   "on": "N mi daha elektronegatiftir, Cl mi?",
-   "arka": "Cl biraz büyük: 3,16 &gt; 3,04. Çapraz konumda eğilim karar veremez; ölçülmüş değere bakılır."
+   "on": "Çapraz konumdaki N ile Cl'nin elektronegatifliği yalnız periyodik eğilimle karşılaştırılabilir mi?",
+   "arka": "Hayır. Cl, N'ye göre hem sağda hem bir periyot aşağıdadır; biri elektronegatifliği artırır, öbürü azaltır. Ölçülmüş değere bakılır: Cl 3,16 &gt; N 3,04."
   },
   {
    "bolum": "3.5",

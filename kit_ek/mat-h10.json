@@ -68,16 +68,16 @@
   },
   {
    "bolum": "3.9",
-   "s": "Buz örneğinde (güç P) sıcaklık T(t) = 4t − 20 (0 ≤ t ≤ 5), T(t) = 0 (5 &lt; t ≤ 45), T(t) = 2(t − 45) (45 &lt; t ≤ 75) ile veriliyor. Termometre hangi anda 10 °C gösterir?",
+   "s": "Buz örneğinde (güç P) sıcaklık T(t) = 4t − 20 (0 ≤ t ≤ 5), T(t) = 0 (5 &lt; t ≤ 45), T(t) = 2(t − 45) (45 &lt; t ≤ 75) ile veriliyor. Sıcaklık hangi parçada en hızlı artar?",
    "o": [
-    "50. dakikada",
-    "7,5. dakikada",
-    "55. dakikada",
-    "5. dakikada"
+    "1. parçada; eğimi 4, yani dakikada 4 °C",
+    "3. parçada; orada sıcaklık 60 °C, 1. parçada yalnız 20 °C artar",
+    "2. parçada; ısıtma en uzun o parçada sürer",
+    "Üç parçada da eşit; ateş sabit olduğu için ısınma hızı değişmez"
    ],
    "a": 0,
-   "ipucu": "10 °C değeri hangi parçanın görüntüsünde var? Her parçanın değer aralığına bak; denklemi yalnız o parçada çöz ve bulduğun t'nin o parçanın aralığında olduğunu kontrol et.",
-   "e": "1. parçanın değerleri −20 ile 0 arasındadır; 10 °C yalnız 3. parçada alınır: 2(t − 45) = 10 → t = 50, ve 50 ∈ (45, 75] ✓. 4t − 20 = 10'dan çıkan 7,5 ise 1. parçanın tanım aralığının dışındadır; o formül orada geçerli değildir."
+   "ipucu": "Bir parçada sıcaklığın dakikada ne kadar değiştiğini fonksiyonun hangi katsayısı gösterir? Toplam artışı o parçanın süresine bölerek kontrol et.",
+   "e": "Artış hızı parçanın eğimidir: 1. parçada a = 4 (dakikada 4 °C), 3. parçada a = 2 (dakikada 2 °C), 2. parçada a = 0 (sıcaklık değişmez). Toplam artış hızı göstermez, süreye bölmek gerekir: 20/5 = 4, 60/30 = 2. Ateş sabit olsa da buz ve su farklı hızlarla ısınır; erime sırasında sıcaklık hiç artmaz."
   }
  ],
  "tahmin": [

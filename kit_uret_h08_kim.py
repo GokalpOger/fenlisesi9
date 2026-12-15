@@ -264,7 +264,7 @@ SEC=r'''
   <div class="box def"><div class="t">Bu simülasyon neyi gösteriyor?</div>Elektronegatiflik, iyonlaşma enerjisi ve (istisnalarıyla) elektron ilgisinin sağ üste doğru, atom yarıçapı ve metalik özelliğin sol alta doğru büyüdüğünü: beş harita aynı iki etkenin (katman sayısı ve Z<sub>etkin</sub>) iki farklı yüzüdür. Haritalar arasındaki farklar da görünür: soy gaz sütunu iyonlaşma enerjisinde en koyu, elektronegatiflik ve elektron ilgisinde ise boştur; elektron ilgisinde en koyu hücre F değil Cl'dir.</div>
   <div class="sim">
     <h3>Özellik eşleştirme oyunu</h3>
-    <div class="hint">Her turda dört element ve dört özellik kartı var. Önce bir özellik kartına dokun, sonra o özelliğe uyan elemente dokun. Doğru eşleşmeler kilitlenir; yanlışta neden yanlış olduğu yazılır. Dört eşleşmeyi tamamlayınca "Sonraki tur" ile yeni dört elemente geç. Dört turun hepsinde aynı tuzaklar var: en elektronegatif element ile elektron ilgisi en büyük olan aynı element olmak zorunda değil.</div>
+    <div class="hint">Her turda dört element ve dört özellik kartı var. Önce bir özellik kartına dokun, sonra o özelliğe uyan elemente dokun. Doğru eşleşmeler kilitlenir ve sıradaki kart kendiliğinden seçilir; yanlışta neden yanlış olduğu yazılır. Dört eşleşmeyi tamamlayınca "Sonraki tur" ile yeni dört elemente geç. Dört turun hepsinde aynı tuzaklar var: en elektronegatif element ile elektron ilgisi en büyük olan aynı element olmak zorunda değil.</div>
     <div class="ctrl" id="mgProps"></div>
     <div class="ctrl" id="mgEls"></div>
     <div class="ctrl"><button class="alt" id="mgNext">Sonraki tur</button><button class="alt" id="mgReset">Turu yeniden başlat</button></div>
@@ -359,7 +359,7 @@ QUIZ_L=[
   "e":"Periyotta sağa Z<sub>etkin</sub> artar, atom küçülür: elektron vermek zorlaşır (metalik özellik azalır), elektron çekmek kolaylaşır. Elektronegatiflik, 1. iyonlaşma enerjisi (istisnalarıyla) ve ametalik özellik periyotta sağa artar."},
  {"s":"Soy gazlar ve elektronegatiflik ile ilgili aşağıdakilerden hangisi doğrudur?","o":["Bileşik oluşturmayan He, Ne ve Ar atomlarına elektronegatiflik değeri verilmez","Soy gazlar bulundukları periyodun en elektronegatif elementleridir","Ne'nin İE₁'i daha büyük olduğu için elektronegatifliği F'ninkinden büyüktür","Elektron ilgileri olmadığı için soy gazların elektronegatifliği sıfırdır"],"a":0,
   "e":"Elektronegatiflik bağdaki atomun özelliğidir; bağ yapmayan He, Ne ve Ar için değer verilmez. Bu, değerin sıfır olduğu anlamına gelmez; tanımsızdır. Her periyotta en elektronegatif element halojendir (2. periyotta F, 4,0). Büyük İE₁ büyük elektronegatiflik demek değildir."},
- {"s":"<b>Bilgi:</b> Kükürdün elektron ilgisi ≈ 200 kJ/mol'dür (bu pakette elektron ilgisi, açığa çıkan enerji olarak pozitif verilir). S = 32 g/mol.<br>3,2 g gaz hâlindeki S atomunun her biri birer elektron alarak S⁻(g) iyonuna dönüşürse aşağıdakilerden hangisi gerçekleşir?","o":["20 kJ enerji açığa çıkar","20 kJ enerji harcanır","200 kJ enerji açığa çıkar","640 kJ enerji açığa çıkar"],"a":0,
+ {"s":"<b>Bilgi:</b> Kükürdün elektron ilgisi ≈ 200 kJ/mol'dür (bu pakette elektron ilgisi, açığa çıkan enerji olarak pozitif verilir). S = 32 g/mol; mol sayısı = kütle / mol kütlesi.<br>3,2 g gaz hâlindeki S atomunun her biri birer elektron alarak S⁻(g) iyonuna dönüşürse aşağıdakilerden hangisi gerçekleşir?","o":["20 kJ enerji açığa çıkar","20 kJ enerji harcanır","200 kJ enerji açığa çıkar","640 kJ enerji açığa çıkar"],"a":0,
   "e":"n = 3,2 / 32 = 0,1 mol. S(g) + e⁻ → S⁻(g) + 200 kJ/mol → 0,1 × 200 = 20 kJ açığa çıkar. \"Harcanır\" işaret kuralını ters okumaktır; 200 kJ mol sayısını hesaba katmamaktır; 640 kJ gramı mol yerine kullanmaktır (3,2 × 200)."},
  # --- orta (5) ---
  {"s":"₇N, ₈O, ₁₅P ve ₁₆S elementlerinden elektronegatifliği en büyük olan ile en küçük olan sırasıyla hangileridir?","o":["O ve P","S ve N","P ve O","N ve S"],"a":0,
@@ -696,7 +696,7 @@ function drawMG(){const R=MGD[MG.r];const pb=$('#mgProps'),eb=$('#mgEls');pb.inn
   $('#mgOut').innerHTML=m;}
 function mgPick(s){const R=MGD[MG.r];if(MG.p<0){MG.msg='Önce bir özellik kartı seç.';drawMG();return;}
   const p=R.props[MG.p];
-  if(s===p.a){MG.done.push(MG.p);MG.msg='✔ <b>'+p.t+' → '+s+'</b>. Değerler: '+R.els.map(x=>mgVal(p.k,x)).join(' · ')+'.';MG.p=-1;}
+  if(s===p.a){MG.done.push(MG.p);MG.msg='✔ <b>'+p.t+' → '+s+'</b>. Değerler: '+R.els.map(x=>mgVal(p.k,x)).join(' · ')+'.';MG.p=R.props.findIndex((q,j)=>!MG.done.includes(j));if(MG.p>=0)MG.msg+='<br>Sıradaki kart seçildi: <b>'+R.props[MG.p].t+'</b>. İstersen başka bir kart seç.';}
   else{MG.miss++;let why='';
     if(p.k==='noen')why=ELS[s].en!=null?s+' bağ yapar; elektronegatifliği ≈ '+tr(ELS[s].en,1)+'. Değeri verilmeyen, bileşik oluşturmayan soy gazdır.':'';
     else if(p.k==='noea')why=s+(ELS[s].ea!=null?' elektron alırken ≈ '+ELS[s].ea+' kJ/mol açığa çıkarır.':' için de elektron ilgisi yok.')+' 2A\'nın dolu ns² dizilimine bak.';

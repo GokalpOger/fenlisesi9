@@ -2827,8 +2827,8 @@
   },
   {
    "bolum": "3.5",
-   "on": "10 000 kişiden birinde görülen yan etki, 3000 gönüllüde en az bir kez hangi olasılıkla görülür?",
-   "arka": "Yaklaşık 0,26: 1 − (1 − 1/10 000)<sup>3000</sup>. 30 000 gönüllüde yaklaşık 0,95."
+   "on": "Acil kullanım onayı nedir; onaydan sonra güvenlik izlemesi biter mi?",
+   "arka": "Ruhsat süreci bitmeden, eldeki verilerle yararın riskten büyük görüldüğü durumda bağımsız düzenleyici kurumun verdiği geçici izindir. İzleme bitmez: çok nadir yan etkiler ancak aşı geniş kullanıma girince (faz 4) görülebilir."
   },
   {
    "bolum": "3.6",

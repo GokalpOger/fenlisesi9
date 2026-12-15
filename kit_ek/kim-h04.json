@@ -3,16 +3,16 @@
  "kontrol": [
   {
    "bolum": "3.1",
-   "s": "n = 3 katmanında toplam kaç orbital vardır ve bu katman en çok kaç elektron alır?",
+   "s": "Aşağıdaki alt kabuklardan hangisi bulunamaz?",
    "o": [
-    "9 orbital, 18 elektron",
-    "3 orbital, 18 elektron",
-    "9 orbital, 8 elektron",
-    "9 orbital, 9 elektron"
+    "2d",
+    "3d",
+    "4f",
+    "1s"
    ],
    "a": 0,
-   "ipucu": "Katmandaki alt kabukları say (s, p, d) ve her birindeki orbital sayısını topla. Her orbitale kaç elektron sığar?",
-   "e": "3. katmanda 3s (1), 3p (3) ve 3d (5) orbitalleri vardır: toplam 9 orbital, en çok 2 × 9 = 18 elektron. \"8 elektron\" yanıtı, 2-8-8 kuralını 3. katmanın kapasitesi sanmaktan gelir."
+   "ipucu": "n. katmanda kaç alt kabuk vardır? Alt kabuklar s, p, d, f sırasıyla adlandırılır; 2. katmanda bunlardan kaçı olabilir?",
+   "e": "n. katmanda n tane alt kabuk vardır: 2. katmanda yalnız 2s ve 2p bulunur. d alt kabuğu ilk kez 3. katmanda (3d), f alt kabuğu ilk kez 4. katmanda (4f) görülür; 1s, 1. katmanın tek alt kabuğudur. Bir alt kabuğun boş olması (argonda 3d) bulunmadığı anlamına gelmez."
   },
   {
    "bolum": "3.2",

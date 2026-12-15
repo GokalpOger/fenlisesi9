@@ -62,6 +62,11 @@
 - [ ] Çözümlü örnekler adım adım açılıyor (k7) ve `k7test` → "tamam"
 - [ ] Haritanın son adımı açık ve koyu temada 390 px'te kontrol edildi; `python3 kit_tekrar_uret.py` çalıştırıldı (`tekrar_kartlari.js` güncel)
 
+## Öğrenci geri bildirimi dersleri (s4.17'den itibaren)
+- [ ] **Tekrar yok:** Test sorusu aynı paketin tekrar kartı, "Dur ve dene", "Önce tahmin et", "Önce sen hesapla" ya da çözümlü örneğiyle aynı sayıları ve aynı soru kalıbını taşımıyor; aynı beceri gerekiyorsa ters yönden (veriden bilinmeyene, sonuçtan veriye) ya da yeni bir bağlamda soruluyor. Önceki haftaların test sorularıyla da karşılaştırıldı.
+- [ ] **Ek bilgi yok:** Soru yalnız konu anlatımındaki ana içerikle çözülebiliyor; "Fen lisesi derinliği" kutusu, simülasyon notu ya da başka haftanın bilgisi gerekiyorsa gereken bilgi soru kökünde `<b>Bilgi:</b>` ile veriliyor.
+- [ ] **Uğraştırmayan etkileşim:** Etkinlik doğru çözümü 60'tan az dokunuşla tamamlatıyor; tekrarlı işler için toplu doldurma/kısayol var (ör. alt kabuk etiketine dokununca hepsini doldur, sütun boyama, sayısal tuş takımı).
+
 ---
 
 # Ara değerlendirme (AD) kalite listesi
