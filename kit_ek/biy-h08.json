@@ -2880,5 +2880,556 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: değer, tehdit ve koruma",
+  "vb": [
+   380,
+   376
+  ],
+  "nesne": [
+   {
+    "id": "n0",
+    "t": "kutu",
+    "x": 100,
+    "y": 112,
+    "w": 180,
+    "h": 44,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper"
+   },
+   {
+    "id": "t0",
+    "t": "yazi",
+    "x": 190,
+    "y": 140,
+    "s": "Biyoçeşitlilik",
+    "fs": 16,
+    "renk": "ink",
+    "kalin": true
+   },
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 4,
+    "y": 8,
+    "w": 170,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "tn1",
+    "t": "yazi",
+    "x": 89,
+    "y": 31,
+    "s": "Türkiye",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "sn1",
+    "t": "yazi",
+    "x": 89,
+    "y": 52,
+    "s": "3 sıcak nokta",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 206,
+    "y": 8,
+    "w": 170,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "tn2",
+    "t": "yazi",
+    "x": 291,
+    "y": 31,
+    "s": "Kocaeli",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "sn2",
+    "t": "yazi",
+    "x": 291,
+    "y": 52,
+    "s": "körfez, göl, orman",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "a01",
+    "t": "ok",
+    "x1": 160,
+    "y1": 112,
+    "x2": 105,
+    "y2": 67,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a12",
+    "t": "ok",
+    "x1": 176,
+    "y1": 36,
+    "x2": 203,
+    "y2": 36,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 4,
+    "y": 208,
+    "w": 112,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "tn3",
+    "t": "yazi",
+    "x": 60,
+    "y": 231,
+    "s": "Değeri",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "sn3",
+    "t": "yazi",
+    "x": 60,
+    "y": 252,
+    "s": "4 tür hizmet",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 134,
+    "y": 208,
+    "w": 112,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "tn4",
+    "t": "yazi",
+    "x": 190,
+    "y": 231,
+    "s": "Tehditler",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "sn4",
+    "t": "yazi",
+    "x": 190,
+    "y": 252,
+    "s": "5 etken",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 264,
+    "y": 208,
+    "w": 112,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "tn5",
+    "t": "yazi",
+    "x": 320,
+    "y": 231,
+    "s": "Koruma",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "sn5",
+    "t": "yazi",
+    "x": 320,
+    "y": 252,
+    "s": "2 yaklaşım",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "a03",
+    "t": "ok",
+    "x1": 150,
+    "y1": 156,
+    "x2": 70,
+    "y2": 205,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a40",
+    "t": "ok",
+    "x1": 190,
+    "y1": 208,
+    "x2": 190,
+    "y2": 159,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a50",
+    "t": "ok",
+    "x1": 310,
+    "y1": 208,
+    "x2": 232,
+    "y2": 159,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "kutu",
+    "x": 134,
+    "y": 310,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "tn6",
+    "t": "yazi",
+    "x": 222,
+    "y": 333,
+    "s": "İstilacı türler",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "sn6",
+    "t": "yazi",
+    "x": 222,
+    "y": 354,
+    "s": "doğal düşmanı yok",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "n7",
+    "t": "kutu",
+    "x": 4,
+    "y": 310,
+    "w": 112,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "kesik": true,
+    "o": 0
+   },
+   {
+    "id": "tn7",
+    "t": "yazi",
+    "x": 60,
+    "y": 333,
+    "s": "Tür-alan",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "sn7",
+    "t": "yazi",
+    "x": 60,
+    "y": 354,
+    "s": "S = c·Aᶻ",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "a46",
+    "t": "ok",
+    "x1": 190,
+    "y1": 264,
+    "x2": 190,
+    "y2": 307,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a47",
+    "t": "ok",
+    "x1": 150,
+    "y1": 264,
+    "x2": 80,
+    "y2": 307,
+    "renk": "ink2",
+    "kal": 2,
+    "kesik": true,
+    "o": 0
+   },
+   {
+    "id": "a56",
+    "t": "ok",
+    "x1": 330,
+    "y1": 264,
+    "x2": 300,
+    "y2": 307,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Haftanın sorusu: <b>biyoçeşitlilik</b> bize ne kazandırır, neden azalıyor ve nasıl korunur? Geçen hafta ölçtüğümüz çeşitlilik bu haftanın merkezinde."
+   },
+   {
+    "d": {
+     "n3": {
+      "o": 1
+     },
+     "tn3": {
+      "o": 1
+     },
+     "sn3": {
+      "o": 1
+     },
+     "a03": {
+      "o": 1
+     }
+    },
+    "yazi": "Biyoçeşitlilik <b>ekosistem hizmetleri</b> sağlar: sağlayıcı, düzenleyici, kültürel, destekleyici. Ormanın seli azaltması da bir hizmettir; hizmet yalnız ürün değildir (3.1)."
+   },
+   {
+    "d": {
+     "n1": {
+      "o": 1
+     },
+     "tn1": {
+      "o": 1
+     },
+     "sn1": {
+      "o": 1
+     },
+     "n2": {
+      "o": 1
+     },
+     "tn2": {
+      "o": 1
+     },
+     "sn2": {
+      "o": 1
+     },
+     "a01": {
+      "o": 1
+     },
+     "a12": {
+      "o": 1
+     }
+    },
+    "yazi": "Türkiye zengindir: üç <b>sıcak nokta</b> burada kesişir. Sıcak nokta = endemik zenginlik + büyük habitat kaybı (3.2). Kocaeli bu zenginliğin yakın örneğidir: körfez, göl, orman (3.3)."
+   },
+   {
+    "d": {
+     "n4": {
+      "o": 1
+     },
+     "tn4": {
+      "o": 1
+     },
+     "sn4": {
+      "o": 1
+     },
+     "n7": {
+      "o": 1
+     },
+     "tn7": {
+      "o": 1
+     },
+     "sn7": {
+      "o": 1
+     },
+     "a40": {
+      "o": 1
+     },
+     "a47": {
+      "o": 1
+     }
+    },
+    "yazi": "Beş <b>tehdit</b> biyoçeşitliliği azaltır; karada en büyüğü habitat kaybı ve parçalanmadır. Dar bir yol kenar etkisiyle iç habitatı çok küçültür; tür-alan ilişkisi doğrusal değildir (3.4)."
+   },
+   {
+    "d": {
+     "n6": {
+      "o": 1
+     },
+     "tn6": {
+      "o": 1
+     },
+     "sn6": {
+      "o": 1
+     },
+     "a46": {
+      "o": 1
+     }
+    },
+    "yazi": "<b>İstilacı türler</b> tehditlerden biridir: yeni ortamda doğal düşmanı yoktur ve hızlı çoğalır. Taraklı medüza Karadeniz'de hamsinin besinini ve yavrularını tüketti (3.5)."
+   },
+   {
+    "d": {
+     "n5": {
+      "o": 1
+     },
+     "tn5": {
+      "o": 1
+     },
+     "sn5": {
+      "o": 1
+     },
+     "a50": {
+      "o": 1
+     },
+     "a56": {
+      "o": 1
+     }
+    },
+    "yazi": "<b>Koruma</b> iki yolla yapılır: yerinde (milli park, av yasağı) ve yer dışı (tohum bankası). İkisi birbirini tamamlar; istilacılarda erken müdahale en ucuz yoldur (3.6). Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "Ekosistem hizmetlerinin dört türü nedir?",
+   "arka": "Sağlayıcı, düzenleyici, kültürel ve destekleyici. Destekleyici: birincil üretim, toprak oluşumu, madde döngüsü."
+  },
+  {
+   "bolum": "3.1",
+   "on": "Ormanın yağmur suyunu tutup seli azaltması hangi tür ekosistem hizmetidir?",
+   "arka": "Düzenleyici hizmet. Ürün alınmaz ama ekosistem süreci çevreyi düzenler. Yalnız ürünler (su, balık, odun) sağlayıcı hizmettir."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Bir bölgenin biyoçeşitlilik sıcak noktası sayılması için hangi iki ölçüt birlikte aranır?",
+   "arka": "En az 1500 endemik damarlı bitki türü ve özgün bitki örtüsünün en az %70'inin kaybı: zenginlik + tehdit."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Türkiye'de kesişen üç biyoçeşitlilik sıcak noktası hangileridir?",
+   "arka": "Akdeniz Havzası, Kafkasya ve İran-Anadolu."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Marmara Denizi'nin iki su katmanı nereden gelir?",
+   "arka": "Üstte Karadeniz'den gelen daha az tuzlu su, altta Akdeniz'den gelen daha tuzlu su. Alt katmanda oksijen azdır."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Ötrofikasyonda fazla azot ve fosfordan balık ölümüne giden zincir nedir?",
+   "arka": "Alg patlaması → ölen algleri ayrıştıran bakteriler oksijeni tüketir → dipte oksijensizlik → balık ve dip canlıları ölür."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Ormanı ortadan bölen dar bir yol, kapladığı alana göre neden iç habitatı çok küçültür?",
+   "arka": "İki yeni kenar oluşturur, kenar etkisi içeri uzanır. Simülasyonda yol alanın %5'ini alır, iç habitat 81 ha'dan 67,5 ha'ya iner."
+  },
+  {
+   "bolum": "3.4",
+   "on": "S = c·A<sup>z</sup> ve z = 0,25 ise türlerin yarısını kaybetmek için alan kaçta birine inmelidir?",
+   "arka": "16'da birine, çünkü (1/16)<sup>0,25</sup> = 1/2. Alan yarıya inince türlerin yalnız yaklaşık %16'sı gider."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Dışarıdan gelen bir türü istilacı yapan iki özellik nedir?",
+   "arka": "Yeni ortamında doğal düşmanının olmaması ve hızlı çoğalması. Yabancı türlerin çoğu istilacı olmaz: domates, patates ve mısır gibi."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Taraklı medüza Karadeniz'de hamsiyi nasıl etkiledi?",
+   "arka": "Hamsinin besini olan zooplanktonu ve hamsinin yumurta ve larvalarını yedi. Zehirli değildir, sokucu hücresi yoktur."
+  },
+  {
+   "bolum": "3.6",
+   "on": "Tohum gen bankası yerinde mi, yer dışı koruma mıdır? Tek başına neden yetmez?",
+   "arka": "Yer dışı korumadır. Ekosistem hizmetlerini sağlayamaz ve yapay koşullarda uyum sürmez; temel yaklaşım yerinde korumadır."
+  },
+  {
+   "bolum": "3.6",
+   "on": "Birecik'teki kelaynak örneği iki koruma yaklaşımı hakkında ne gösterir?",
+   "arka": "Birbirlerini tamamladıklarını: istasyonda çoğaltılan kuşlar ancak doğada korunan bir yaşam alanıyla geleceğe taşınabilir."
+  }
  ]
 }

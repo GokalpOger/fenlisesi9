@@ -2386,7 +2386,7 @@
   ],
   "adim": [
    {
-    "yazi": "Sınıflandırma <b>gözlemle</b> başlar: cisme hayalî bir ok çizilir, noktaları izlenir ve üç nitelik sorusu sorulur (3.1)."
+    "yazi": "Sınıflandırma <b>gözlemle</b> başlar: cisme hayalî bir ok çizilir, noktaları izlenir ve üç nitelik sorusu sorulur. Ok yönünü koruyor mu? Noktalar bir eksen çevresinde çember çiziyor mu? Cisim denge konumu çevresinde gidip geliyor mu? (3.1)"
    },
    {
     "d": {
@@ -2496,7 +2496,7 @@
       "o": 1
      }
     },
-    "yazi": "Sınıflandırmada ölçüt söylenir, hareketler gruplanır ve adlandırılır; tek etiket istenirse önce gidip gelmeye bakılır (3.6). Moleküllerin üç hareketi fen lisesi derinliğidir. Bir kutuya dokun, o bölüme git."
+    "yazi": "Sınıflandırmada ölçüt söylenir, hareketler gruplanır ve adlandırılır; tek etiket için önce gidip gelmeye bakılır (3.6). Moleküllerin üç hareketi fen lisesi derinliğidir. Bir kutuya dokun, o bölüme git."
    }
   ]
  },
