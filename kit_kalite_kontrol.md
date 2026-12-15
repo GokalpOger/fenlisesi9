@@ -56,6 +56,12 @@
 - [ ] `katla` yalnız animasyonun bütünüyle kapsadığı paragraflarda ("📄 Metin olarak oku" altında); tanım kutuları ve çözümlü örnekler katlanmaz
 - [ ] Her sahnenin her adımı açık ve koyu temada 390 px'te kontrol edildi
 
+## Kavram haritası, hızlı tekrar, çözümlü örnek adımları (s4.16'dan itibaren; kurallar `kit_gorsel.md`)
+- [ ] `kit_ek/<paket>.json` içinde `harita`: 5-9 kutu, her 3.x bölümü `git` ile bağlı, 4-7 adım, son adım "Bir kutuya dokun, o bölüme git." ile bitiyor; ilişki gösteriyor (bölüm listesi kopyası değil)
+- [ ] `tekrar`: 8-12 kart, her 3.x bölümünden en az biri, 2-3'ü "Sık yapılan hatalar"dan; ön ≤ 25, arka ≤ 35 kelime; sayılar doğrulandı
+- [ ] Çözümlü örnekler adım adım açılıyor (k7) ve `k7test` → "tamam"
+- [ ] Haritanın son adımı açık ve koyu temada 390 px'te kontrol edildi; `python3 kit_tekrar_uret.py` çalıştırıldı (`tekrar_kartlari.js` güncel)
+
 ---
 
 # Ara değerlendirme (AD) kalite listesi

@@ -59,3 +59,33 @@ node kit_qa_tasarim.js <paket>         # "görselsiz bölüm" ve "180 kelimeden 
 ```
 Her sahnenin her adımını 390 px genişlikte, açık ve koyu temada gözle kontrol et (çakışan ya da taşan yazı yok).
 Sahne kimlikleri sayfada `k6a0`, `k6a1`, … (gorsel dizisindeki sıra).
+
+# Haftanın kavram haritası (`harita`, s4.16'dan itibaren)
+Konu sekmesinin başında (ilk 3.x başlığından önce) adım adım kurulan bir kavram haritası; Özet sekmesinin başında tamamlanmış hâli çıkar.
+Kutulara dokununca öğrenci ilgili 3.x bölümüne gider (`git`). Örnek: `kit_ek/kim-h05.json` → `harita`.
+```
+"harita": {"baslik": "Haftanın haritası: <kısa ana fikir>", "vb": [380, H], "nesne": [...], "adim": [...]}
+```
+Şema `gorsel` sahnesiyle aynıdır; `bolum`/`yer`/`katla` yoktur, nesnelerde ek olarak `git` ("3.2") vardır (kutu ve üstündeki yazılara aynı `git`).
+- Düzen dikey ve dar: vb genişliği 380 (360-400), yükseklik 300-480; yan yana en çok 3 kutu.
+- Kutu başlığı fs 15 kalın (≤ 16 karakter), alt satır fs 13 ink2 (≤ 20 karakter).
+- 5-9 kutu (10+ bölümlü pakette bölüm sayısı kadar). Her 3.x bölümü en az bir kutuyla `git` alır. "Fen lisesi derinliği" bölümü kesik kenarlı kutu.
+- Oklar ilişkiyi gösterir (neden-sonuç, parça-bütün, girdi-çıktı, genel-özel); kutuların içinden geçmez, kesişmez. Harita bölüm listesinin kopyası değildir.
+- 4-7 adım; her adım 1-3 kutu açar (o:0 → o:1). Adım yazısı ≤ 40 kelime, ilişkiyi cümleyle söyler, sonunda "(3.2)". Son adım "Bir kutuya dokun, o bölüme git." ile biter.
+- Vektör oku için U+20D7 birleşik karakterini kullanma (bazı yazı tiplerinde kutu çıkar); vektörü <b>a</b> ile yaz.
+
+# Hızlı tekrar kartları (`tekrar`, s4.16'dan itibaren)
+Ana sayfadaki "⚡ Hızlı tekrar" kutusunda aralıklı tekrarla (Leitner: 1 · 3 · 7 · 14 · 30 gün; cihazda `ah9-tekrar-<id>`) sorulan ön/arka kartlar.
+```
+"tekrar": [ {"bolum": "3.1", "on": "Soru ya da istem", "arka": "Kısa, kesin cevap"}, ... ]
+```
+- 8-12 kart; her 3.x bölümünden en az biri. Paketteki "Sık yapılan hatalar"dan 2-3 kart.
+- Ön yüz ≤ 25 kelime, tek şey sorar; arka yüz ≤ 35 kelime (ideal 8-20), önce doğrudan cevap. Çoktan seçmeli değil; Dur ve dene / test kopyası değil.
+- HTML yalnız <b>, <sub>, <sup>, <i>. `python3 kit_tekrar_uret.py` (ya da `kit_uret_hepsi.py`) kartları `tekrar_kartlari.js` dosyasına toplar.
+
+## Doğrulama (harita + tekrar)
+```
+python3 kit_ek_dogrula.py <paket>                 # "tamam"; "bağlantı" uyarısı kalmasın
+node <k7test> <paket>                              # harita yeri, bölüme gitme, Özet kopyası, çözümlü örnek adımları
+```
+Son adımı 390 px'te açık ve koyu temada gözle kontrol et (taşan yazı, çakışma, kutudan geçen ok, "⤢ Büyüt" düğmesi yok).
