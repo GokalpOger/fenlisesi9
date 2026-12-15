@@ -55,16 +55,16 @@
   },
   {
    "bolum": "3.5",
-   "s": "Bir halkaya 12 N doğuya, 7 N batıya ve 12 N kuzeye üç kuvvet etki ediyor. Net kuvvetin büyüklüğü kaç N'dur?",
+   "s": "Bir halkaya 20 N doğuya, 15 N kuzeye ve büyüklüğü bilinmeyen bir F kuvveti batıya etki ediyor. Net kuvvet 17 N ve kuzeydoğu tarafına yönelmiş ise F kaç N'dur?",
    "o": [
-    "13 N",
-    "31 N",
-    "17 N",
-    "≈ 22,5 N"
+    "12 N",
+    "2 N",
+    "28 N",
+    "37 N"
    ],
    "a": 0,
-   "ipucu": "Önce aynı doğrultudaki kuvvetleri işaretleriyle birleştir, sonra kalan iki dik kuvveti hangi bağıntıyla toplayacağını düşün.",
-   "e": "x: 12 − 7 = 5 N, y: 12 N; net √(5² + 12²) = 13 N. 31 N büyüklükleri doğrudan toplamak, 17 N dik kuvvetleri düz toplamak, 22,5 N ise batıya olan kuvvetin işaretini unutmaktır."
+   "ipucu": "Net kuvvetin kuzey bileşeni hangi kuvvetten gelir? Bileşkeyi ve bir dik bileşeni biliyorsan öbür bileşeni hangi bağıntıyla bulursun?",
+   "e": "Kuzey bileşeni yalnız 15 N'luk kuvvetten gelir. Net kuvvet 17 N olduğuna göre doğu bileşeni √(17² − 15²) = √64 = 8 N olmalıdır. Net doğuya yöneldiği için 20 − F = 8 → F = 12 N. 28 N net kuvveti kuzeybatıya çevirirdi (20 − 28 = −8); 2 N büyüklükleri düz çıkarmak (17 − 15), 37 N ise 20 ile 17'yi toplamaktır."
   },
   {
    "bolum": "3.6",

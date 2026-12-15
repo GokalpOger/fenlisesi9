@@ -29,16 +29,16 @@
   },
   {
    "bolum": "3.3",
-   "s": "|x + 1| = 4 koşulunu sağlayan x değerleri hangileridir?",
+   "s": "Çözüm kümesi {−2, 6} olan mutlak değerli denklem hangisidir?",
    "o": [
-    "−5 ve 3",
-    "−3 ve 5",
-    "Yalnız 3",
-    "−4 ve 4"
+    "|x − 2| = 4",
+    "|x + 2| = 4",
+    "|x − 4| = 2",
+    "|x − 6| = 2"
    ],
    "a": 0,
-   "ipucu": "|x + 1| ifadesini \"x'in hangi sayıya uzaklığı\" diye oku; sonra o merkezden 4 birim sağa ve sola git.",
-   "e": "|x + 1| = |x − (−1)|: x'in −1'e uzaklığı. −1'den 4 birim sola −5, sağa 3. \"−3 ve 5\" diyen merkezi 1 almış, artı işaretini yanlış okumuştur; \"yalnız 3\" ise ikinci noktayı unutmaktır."
+   "ipucu": "|x − m| = d denklemi, m merkezine uzaklığı d olan iki noktayı verir. Verilen iki çözümün tam ortası neresidir, ona uzaklıkları kaçtır?",
+   "e": "İki çözümün orta noktası merkezdir: (−2 + 6)/2 = 2; merkezden uzaklık 6 − 2 = 4. Denklem |x − 2| = 4. |x + 2| = 4 merkezi −2 almaktır (çözümleri −6 ve 2); |x − 4| = 2 merkez ile uzaklığı karıştırmaktır (çözümleri 2 ve 6); |x − 6| = 2 bir çözümü merkez sanmaktır (çözümleri 4 ve 8)."
   },
   {
    "bolum": "3.4",

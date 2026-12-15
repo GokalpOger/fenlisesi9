@@ -42,16 +42,16 @@
   },
   {
    "bolum": "3.4",
-   "s": "Bir bisikletli 6 km'lik bir yolun ilk 3 km'sini 10 km/sa, kalan 3 km'sini 30 km/sa sabit süratle alıyor. Bütün yoldaki ortalama sürati kaç km/sa'tir?",
+   "s": "Bir bisikletli 8 km'lik bir yolun ilk 4 km'sini 12 km/sa sabit süratle alıyor. Bütün yoldaki ortalama süratinin 16 km/sa olması için kalan 4 km'yi kaç km/sa sabit süratle gitmelidir?",
    "o": [
-    "15 km/sa",
+    "24 km/sa",
     "20 km/sa",
-    "25 km/sa",
-    "10 km/sa"
+    "16 km/sa",
+    "8 km/sa"
    ],
    "a": 0,
-   "ipucu": "İki süratin ortalamasını almak yerine her bölümün kaç saat sürdüğünü bul; sonra toplam yolu toplam süreye böl.",
-   "e": "Süreler 3/10 = 0,3 sa ve 3/30 = 0,1 sa; toplam 0,4 sa. Ortalama sürat 6 km / 0,4 sa = 15 km/sa olur. 20 km/sa, iki süratin ortalamasıdır; bisikletli yavaş bölümde daha uzun kaldığı için ortalama 10 km/sa'e daha yakındır."
+   "ipucu": "Hedef ortalama süratle bütün yolun kaç saat sürmesi gerektiğini bul. İlk bölümde harcanan süreyi çıkar; kalan yolu kalan süreye böl.",
+   "e": "Hedef: 8 km'yi 8/16 = 0,5 sa'te almak. İlk 4 km 4/12 = 1/3 sa (20 dk) sürdü; kalan süre 0,5 − 1/3 = 1/6 sa (10 dk). Gerekli sürat 4 ÷ (1/6) = 24 km/sa. 20 km/sa, (12 + v)/2 = 16 diye süratlerin ortalamasını almaktır; yavaş bölümde daha uzun kalındığı için ikinci bölüm hedeften çok daha hızlı olmalıdır. 8 km/sa kalan 4 km'yi bütün süreye (0,5 sa) bölmektir."
   },
   {
    "bolum": "3.5",
