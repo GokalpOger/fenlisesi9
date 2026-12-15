@@ -2277,5 +2277,662 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: arkeler ve protistler",
+  "vb": [
+   380,
+   448
+  ],
+  "nesne": [
+   {
+    "id": "n0",
+    "t": "kutu",
+    "x": 100,
+    "y": 8,
+    "w": 180,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper"
+   },
+   {
+    "id": "t0",
+    "t": "yazi",
+    "x": 190,
+    "y": 30,
+    "s": "Çekirdek var mı?",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true
+   },
+   {
+    "id": "s0",
+    "t": "yazi",
+    "x": 190,
+    "y": 50,
+    "s": "tek hücreli canlı",
+    "fs": 13,
+    "renk": "ink2"
+   },
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 4,
+    "y": 96,
+    "w": 150,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 79.0,
+    "y": 119,
+    "s": "Arkeler",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 79.0,
+    "y": 140,
+    "s": "peptidoglikan yok",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "a1",
+    "t": "ok",
+    "x1": 140,
+    "y1": 60,
+    "x2": 82,
+    "y2": 93,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "l1",
+    "t": "yazi",
+    "x": 96,
+    "y": 76,
+    "s": "yok",
+    "fs": 12,
+    "renk": "ink2",
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 226,
+    "y": 96,
+    "w": 150,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t4",
+    "t": "yazi",
+    "x": 301.0,
+    "y": 119,
+    "s": "Protistler",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 301.0,
+    "y": 140,
+    "s": "ökaryotların kalanı",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "a4",
+    "t": "ok",
+    "x1": 240,
+    "y1": 60,
+    "x2": 298,
+    "y2": 93,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "l4",
+    "t": "yazi",
+    "x": 284,
+    "y": 76,
+    "s": "var",
+    "fs": 12,
+    "renk": "ink2",
+    "o": 0
+   },
+   {
+    "id": "e1",
+    "t": "ok",
+    "x1": 157,
+    "y1": 128,
+    "x2": 222,
+    "y2": 128,
+    "renk": "ink2",
+    "kal": 2,
+    "kesik": true,
+    "o": 0
+   },
+   {
+    "id": "le",
+    "t": "yazi",
+    "x": 190,
+    "y": 119,
+    "s": "akraba",
+    "fs": 12,
+    "renk": "ink2",
+    "o": 0
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 4,
+    "y": 192,
+    "w": 150,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 79.0,
+    "y": 215,
+    "s": "Aşırı ortamlar",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 79.0,
+    "y": 236,
+    "s": "sıcak, tuz, asit",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 79,
+    "y1": 152,
+    "x2": 79,
+    "y2": 189,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 4,
+    "y": 288,
+    "w": 150,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 79.0,
+    "y": 311,
+    "s": "Biyoteknoloji",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 79.0,
+    "y": 332,
+    "s": "Pfu enzimi, biyogaz",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "a3",
+    "t": "ok",
+    "x1": 79,
+    "y1": 248,
+    "x2": 79,
+    "y2": 285,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 226,
+    "y": 192,
+    "w": 150,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 301.0,
+    "y": 215,
+    "s": "Altı grup",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 301.0,
+    "y": 236,
+    "s": "hareket, beslenme",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "a5",
+    "t": "ok",
+    "x1": 301,
+    "y1": 152,
+    "x2": 301,
+    "y2": 189,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "kutu",
+    "x": 264,
+    "y": 288,
+    "w": 112,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "t6",
+    "t": "yazi",
+    "x": 320.0,
+    "y": 311,
+    "s": "Öglena",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 320.0,
+    "y": 332,
+    "s": "miksotrof",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "a6",
+    "t": "ok",
+    "x1": 320,
+    "y1": 248,
+    "x2": 320,
+    "y2": 285,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n7",
+    "t": "kutu",
+    "x": 4,
+    "y": 384,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "t7",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 407,
+    "s": "Sıtma",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "s7",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 428,
+    "s": "sporlu Plasmodium",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.7",
+    "o": 0
+   },
+   {
+    "id": "a7",
+    "t": "ok",
+    "x1": 234,
+    "y1": 248,
+    "x2": 150,
+    "y2": 381,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n8",
+    "t": "kutu",
+    "x": 200,
+    "y": 384,
+    "w": 176,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.8",
+    "o": 0
+   },
+   {
+    "id": "t8",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 407,
+    "s": "Amipli dizanteri",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.8",
+    "o": 0
+   },
+   {
+    "id": "s8",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 428,
+    "s": "kök ayaklı, kist",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.8",
+    "o": 0
+   },
+   {
+    "id": "a8",
+    "t": "ok",
+    "x1": 248,
+    "y1": 248,
+    "x2": 248,
+    "y2": 381,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Bu haftanın iki dünyası tek soruyla ayrılır: <b>çekirdek var mı?</b> Geçen haftanın karar sırası burada da işler."
+   },
+   {
+    "d": {
+     "n1": {
+      "o": 1
+     },
+     "t1": {
+      "o": 1
+     },
+     "s1": {
+      "o": 1
+     },
+     "a1": {
+      "o": 1
+     },
+     "l1": {
+      "o": 1
+     }
+    },
+    "yazi": "Çekirdek yok, peptidoglikan da yok, histon var: <b>arkeler</b>. Bakteriye benzer görünür ama moleküler özellikleriyle ökaryota daha yakındır (3.1)."
+   },
+   {
+    "d": {
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "a2": {
+      "o": 1
+     },
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "a3": {
+      "o": 1
+     }
+    },
+    "yazi": "Bir kısmı sıcak, tuzlu, asidik ya da oksijensiz ortamlarda yaşar; metanı yalnız arkeler üretir (3.2). Bu uyum işe yarar: ısıya dayanıklı Pfu enzimi PCR yönteminde, metanojenler biyogaz üretiminde kullanılır (3.3)."
+   },
+   {
+    "d": {
+     "n4": {
+      "o": 1
+     },
+     "t4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "a4": {
+      "o": 1
+     },
+     "l4": {
+      "o": 1
+     },
+     "e1": {
+      "o": 1
+     },
+     "le": {
+      "o": 1
+     }
+    },
+    "yazi": "Çekirdek var ve canlı hayvan, bitki ya da mantar değilse <b>protisttir</b> (3.4). Kesik ok fen lisesi derinliği: ilk ökaryot, arke benzeri bir hücrenin bir bakteriyle ortaklığından doğdu (3.3)."
+   },
+   {
+    "d": {
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "a5": {
+      "o": 1
+     },
+     "n6": {
+      "o": 1
+     },
+     "t6": {
+      "o": 1
+     },
+     "s6": {
+      "o": 1
+     },
+     "a6": {
+      "o": 1
+     }
+    },
+    "yazi": "Protistler hareket yapısı ve beslenmeye göre <b>altı gruba</b> ayrılır (3.5). Öglena hem kamçılı hem alg sayılabilir: ışıkta ototrof, karanlıkta heterotrof, yani miksotrof (3.6)."
+   },
+   {
+    "d": {
+     "n7": {
+      "o": 1
+     },
+     "t7": {
+      "o": 1
+     },
+     "s7": {
+      "o": 1
+     },
+     "a7": {
+      "o": 1
+     },
+     "n8": {
+      "o": 1
+     },
+     "t8": {
+      "o": 1
+     },
+     "s8": {
+      "o": 1
+     },
+     "a8": {
+      "o": 1
+     }
+    },
+    "yazi": "İki grup halk sağlığı konusudur: sporlu <i>Plasmodium</i> sivrisinekle taşınan sıtmayı (3.7), kök ayaklı <i>Entamoeba</i> kirli suyla bulaşan amipli dizanteriyi yapar (3.8). Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "Arkeleri bakterilerden ayıran üç moleküler özellik nedir?",
+   "arka": "Peptidoglikan yok, DNA'ya bağlı histon var, zar lipitleri eter bağlı. Ayrıca streptomisine duyarsızdırlar."
+  },
+  {
+   "bolum": "3.1",
+   "on": "Arkeler hangi özellikleriyle ökaryotlara bakterilerden daha çok benzer?",
+   "arka": "DNA'ya bağlı histonları ve ökaryotlarınkine benzeyen, daha karmaşık RNA polimeraz ile ribozomları vardır."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Bir prokaryot metan üretiyor. Hangi üst âlemdedir?",
+   "arka": "Kesin olarak arkedir: metanı yalnız metanojen arkeler üretir (H₂ ve CO₂'den CH₄)."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Arkeler yalnız aşırı ortamlarda mı yaşar?",
+   "arka": "Hayır. Okyanusta, toprakta ve insan bağırsağında da boldurlar. \"Aşırı ortam\" bir ipucudur, kanıt değil."
+  },
+  {
+   "bolum": "3.3",
+   "on": "PCR'de neden sıcak kaynak canlılarının DNA polimerazı kullanılır?",
+   "arka": "Karışım her döngüde yaklaşık 95 °C'ye ısıtılır ve sıradan enzimler bozulur. Pfu (arke) ve Taq (bakteri) bu sıcaklığa dayanır."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Protistler âlemi hangi ölçütle tanımlanır?",
+   "arka": "Bir dışlamayla: ökaryot olup hayvan, bitki ya da mantar olmayan canlılar."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Sporlular hangi yapıyla hareket eder?",
+   "arka": "Hiçbiriyle: yetişkin evrede hareket organeli yoktur. Adları çok sayıda bulaştırıcı hücre (sporozoit) üretmelerinden gelir."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Tatlı sudaki bir protistte kontraktil koful ne işe yarar?",
+   "arka": "Ozmozla sürekli giren fazla suyu dışarı pompalar, hücre patlamaz. Koful tuz değil su atar."
+  },
+  {
+   "bolum": "3.6",
+   "on": "Öglena neden ne bitki ne hayvan âlemine konabilir?",
+   "arka": "Işıkta kloroplastıyla ototrof, karanlıkta organik madde emerek heterotrof beslenir (miksotrof). Hücre duvarı yoktur, kamçıyla yüzer."
+  },
+  {
+   "bolum": "3.7",
+   "on": "Sıtmanın etkeni nedir, sivrisineğin rolü nedir?",
+   "arka": "Etken sporlu protist <i>Plasmodium</i>. Dişi <i>Anopheles</i> sivrisineği hastalığı yapmaz, taşır (vektör)."
+  },
+  {
+   "bolum": "3.7",
+   "on": "<i>Plasmodium</i>'un eşeyli üremesi hangi konakta olur?",
+   "arka": "Sivrisinekte: döllenme midesinde gerçekleşir. İnsanda yalnız eşeysiz çoğalma olur, önce karaciğerde sonra alyuvarlarda."
+  },
+  {
+   "bolum": "3.8",
+   "on": "Amip kisti ile bakteri endosporu kaynatmaya nasıl dayanır?",
+   "arka": "Amip kisti kaynatmayla ölür. Endospor 100 °C'ye saatlerce dayanır; öldürmek için 121 °C basınçlı buhar gerekir."
+  }
  ]
 }
