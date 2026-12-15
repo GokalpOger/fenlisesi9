@@ -2161,5 +2161,647 @@
     }
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: atomdan soy gaz dizilimli iyona",
+  "vb": [
+   380,
+   436
+  ],
+  "nesne": [
+   {
+    "id": "n0",
+    "t": "kutu",
+    "x": 100,
+    "y": 8,
+    "w": 180,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1"
+   },
+   {
+    "id": "t0",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 31,
+    "s": "Atom → iyon",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1"
+   },
+   {
+    "id": "s0",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 52,
+    "s": "proton sayısı sabit",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1"
+   },
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 14,
+    "y": 100,
+    "w": 168,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 98.0,
+    "y": 123,
+    "s": "Katyon",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 98.0,
+    "y": 144,
+    "s": "metal: + değerlik e⁻",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 198,
+    "y": 100,
+    "w": 168,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 282.0,
+    "y": 123,
+    "s": "Anyon",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 282.0,
+    "y": 144,
+    "s": "ametal: 8'e tamamlar",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "a1",
+    "t": "ok",
+    "x1": 140,
+    "y1": 60,
+    "x2": 98,
+    "y2": 97,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 240,
+    "y1": 60,
+    "x2": 282,
+    "y2": 97,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "l1",
+    "t": "yazi",
+    "x": 72,
+    "y": 84,
+    "s": "e⁻ verir",
+    "fs": 13,
+    "renk": "ink2",
+    "o": 0
+   },
+   {
+    "id": "l2",
+    "t": "yazi",
+    "x": 308,
+    "y": 84,
+    "s": "e⁻ alır",
+    "fs": 13,
+    "renk": "ink2",
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 14,
+    "y": 190,
+    "w": 168,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 98.0,
+    "y": 213,
+    "s": "Dış katmandan",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 98.0,
+    "y": 234,
+    "s": "katman sayısı azalır",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 198,
+    "y": 190,
+    "w": 168,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t4",
+    "t": "yazi",
+    "x": 282.0,
+    "y": 213,
+    "s": "Aynı katmana",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 282.0,
+    "y": 234,
+    "s": "Pauli ve Hund ile",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "b1",
+    "t": "ok",
+    "x1": 98,
+    "y1": 156,
+    "x2": 98,
+    "y2": 187,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b2",
+    "t": "ok",
+    "x1": 282,
+    "y1": 156,
+    "x2": 282,
+    "y2": 187,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 154,
+    "y": 282,
+    "w": 212,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 260.0,
+    "y": 305,
+    "s": "Soy gaz dizilimi",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 260.0,
+    "y": 326,
+    "s": "ns² np⁶ (He: 1s²)",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "n8",
+    "t": "kutu",
+    "x": 4,
+    "y": 282,
+    "w": 130,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "kesik": true,
+    "o": 0
+   },
+   {
+    "id": "t8",
+    "t": "yazi",
+    "x": 69,
+    "y": 304,
+    "s": "Fe²⁺, Zn²⁺",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s8",
+    "t": "yazi",
+    "x": 69,
+    "y": 325,
+    "s": "önce 4s çıkar",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "c1",
+    "t": "ok",
+    "x1": 130,
+    "y1": 246,
+    "x2": 200,
+    "y2": 279,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "c2",
+    "t": "ok",
+    "x1": 282,
+    "y1": 246,
+    "x2": 282,
+    "y2": 279,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "c3",
+    "t": "ok",
+    "x1": 60,
+    "y1": 246,
+    "x2": 60,
+    "y2": 279,
+    "renk": "ink2",
+    "kal": 2,
+    "kesik": true,
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "kutu",
+    "x": 14,
+    "y": 372,
+    "w": 168,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t6",
+    "t": "yazi",
+    "x": 98.0,
+    "y": 395,
+    "s": "İzoelektronik",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 98.0,
+    "y": 416,
+    "s": "aynı e⁻, farklı p",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "n7",
+    "t": "kutu",
+    "x": 198,
+    "y": 372,
+    "w": 168,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t7",
+    "t": "yazi",
+    "x": 282.0,
+    "y": 395,
+    "s": "Grup ve yük",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s7",
+    "t": "yazi",
+    "x": 282.0,
+    "y": 416,
+    "s": "1A +1, 2A +2, 7A −1",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "d1",
+    "t": "ok",
+    "x1": 215,
+    "y1": 334,
+    "x2": 130,
+    "y2": 369,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "d2",
+    "t": "ok",
+    "x1": 305,
+    "y1": 334,
+    "x2": 290,
+    "y2": 369,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Haftanın sorusu: atom nasıl iyon olur? İyon oluşurken çekirdek değişmez; proton sayısı aynı kalır, yalnız elektron sayısı değişir: elektron = proton − yük (3.1)."
+   },
+   {
+    "d": {
+     "n1": {
+      "o": 1
+     },
+     "t1": {
+      "o": 1
+     },
+     "s1": {
+      "o": 1
+     },
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "a1": {
+      "o": 1
+     },
+     "a2": {
+      "o": 1
+     },
+     "l1": {
+      "o": 1
+     },
+     "l2": {
+      "o": 1
+     }
+    },
+    "yazi": "Metal atomu değerlik elektronlarının hepsini verip <b>katyon</b>, ametal atomu 8'e tamamlayacak kadar elektron alıp <b>anyon</b> olur: Mg → Mg²⁺, N → N³⁻ (3.2)."
+   },
+   {
+    "d": {
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "n4": {
+      "o": 1
+     },
+     "t4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "b1": {
+      "o": 1
+     },
+     "b2": {
+      "o": 1
+     }
+    },
+    "yazi": "Elektronun yolu: katyonda elektronlar en dış katmandan ayrılır ve katman sayısı bir azalır; anyonda aynı katmanın yarı dolu ya da boş orbitallerine girer, yeni katman açılmaz (3.3)."
+   },
+   {
+    "d": {
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "c1": {
+      "o": 1
+     },
+     "c2": {
+      "o": 1
+     },
+     "n8": {
+      "o": 1
+     },
+     "t8": {
+      "o": 1
+     },
+     "s8": {
+      "o": 1
+     },
+     "c3": {
+      "o": 1
+     }
+    },
+    "yazi": "İki yol aynı yere çıkar: <b>soy gaz dizilimi</b>. Na⁺ ve F⁻ Ne, K⁺ ve Cl⁻ Ar dizilimindedir (3.2). Fe ve Zn gibi ağır elementlerde önce 4s boşalır; bu fen lisesi derinliğidir (3.5)."
+   },
+   {
+    "d": {
+     "n6": {
+      "o": 1
+     },
+     "t6": {
+      "o": 1
+     },
+     "s6": {
+      "o": 1
+     },
+     "n7": {
+      "o": 1
+     },
+     "t7": {
+      "o": 1
+     },
+     "s7": {
+      "o": 1
+     },
+     "d1": {
+      "o": 1
+     },
+     "d2": {
+      "o": 1
+     }
+    },
+    "yazi": "Aynı dizilime ulaşan tanecikler <b>izoelektroniktir</b>: elektron sayısı aynı, proton sayısı farklı (3.4). Aynı gruptakiler aynı yükü alır (3.5). Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "İyon oluşurken atomun proton sayısı mı, elektron sayısı mı değişir?",
+   "arka": "Yalnız elektron sayısı değişir; çekirdek aynı kalır. Na⁺: 11 proton, 10 elektron."
+  },
+  {
+   "bolum": "3.1",
+   "on": "Cl⁻ iyonunda kaç elektron vardır?",
+   "arka": "Elektron = proton − yük = 17 − (−1) = 18. 17 − 1 = 16 demek yanlıştır."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Bir metal atomunun iyon yükü değerlik elektronu sayısından nasıl bulunur?",
+   "arka": "Metal değerlik elektronlarının hepsini verir: yük = + değerlik e⁻. Mg (2 değerlik e⁻) → Mg²⁺."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Oksijenin 6 değerlik elektronu vardır. Tipik iyonu nedir?",
+   "arka": "O²⁻. Ametal 8 − 6 = 2 elektron alır. O⁶⁺ ya da O⁶⁻ yazmak yanlıştır."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Metal ve ametal iyonları hangi soy gazın dizilimine ulaşır?",
+   "arka": "Metal bir önceki soy gazın, ametal aynı periyodun sonundaki soy gazın dizilimine ulaşır. Mg²⁺ → Ne, S²⁻ → Ar."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Al atomu Al³⁺ olurken elektronlar hangi orbitallerden ayrılır?",
+   "arka": "Önce 3p'den 1, sonra 3s'den 2 elektron. Katman dağılımı 2-8-3'ten 2-8'e iner."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Cl⁻ oluşurken alınan elektron hangi orbitale girer?",
+   "arka": "3p'deki tek yarı dolu orbitale, zıt spinle. 4s'ye gitmez; katman sayısı değişmez (2-8-8)."
+  },
+  {
+   "bolum": "3.3",
+   "on": "N atomu N³⁻ olunca eşleşmemiş elektron sayısı kaçtan kaça iner?",
+   "arka": "3'ten 0'a. Gelen üç elektron 2p'deki üç yarı dolu orbitale zıt spinle girer: 2p⁶."
+  },
+  {
+   "bolum": "3.4",
+   "on": "İzoelektronik taneciklerde ne aynıdır, ne farklıdır?",
+   "arka": "Elektron sayısı ve dizilimi aynı, proton sayısı farklıdır. O²⁻, F⁻, Na⁺: 10 elektron; 8, 9, 11 proton."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Na ile Na⁺ izoelektronik midir?",
+   "arka": "Hayır. Na 11, Na⁺ 10 elektronludur. Na⁺ ise Ne ile izoelektroniktir."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Halojenlerin (7A) tipik iyon yükü kaçtır, neden?",
+   "arka": "−1. Değerlik dizilimi ns² np⁵; bir elektron alınca soy gaz dizilimine ulaşır: F⁻, Cl⁻."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Fe atomu ([Ar] 4s² 3d⁶) Fe²⁺ olurken hangi elektronlar ayrılır?",
+   "arka": "4s'deki iki elektron: Fe²⁺ [Ar] 3d⁶. Önce en dış katman (n = 4) boşalır."
+  }
  ]
 }

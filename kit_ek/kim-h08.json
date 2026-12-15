@@ -2833,5 +2833,521 @@
     "Elektron hangi yöne geçer?"
    ]
   }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: elektronu kim alır, kim verir?",
+  "vb": [
+   380,
+   356
+  ],
+  "nesne": [
+   {
+    "id": "n0",
+    "t": "kutu",
+    "x": 100,
+    "y": 8,
+    "w": 180,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper"
+   },
+   {
+    "id": "t0",
+    "t": "yazi",
+    "x": 190,
+    "y": 31,
+    "s": "Çekirdek çekimi",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true
+   },
+   {
+    "id": "s0",
+    "t": "yazi",
+    "x": 190,
+    "y": 52,
+    "s": "Zetkin ve katman",
+    "fs": 13,
+    "renk": "ink2"
+   },
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 4,
+    "y": 100,
+    "w": 168,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 88,
+    "y": 123,
+    "s": "Elektron ilgisi",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 88,
+    "y": 144,
+    "s": "gaz atomu, kJ/mol",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 208,
+    "y": 100,
+    "w": 168,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t4",
+    "t": "yazi",
+    "x": 292,
+    "y": 123,
+    "s": "Metalik özellik",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 292,
+    "y": 144,
+    "s": "elektron verme",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 4,
+    "y": 196,
+    "w": 168,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 88,
+    "y": 219,
+    "s": "Elektronegatiflik",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 88,
+    "y": 240,
+    "s": "bağda, birimsiz",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 208,
+    "y": 196,
+    "w": 168,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 292,
+    "y": 219,
+    "s": "İki köşe",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 292,
+    "y": 240,
+    "s": "sağ üst ↔ sol alt",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 4,
+    "y": 292,
+    "w": 168,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 88,
+    "y": 315,
+    "s": "Bağa etkisi",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 88,
+    "y": 336,
+    "s": "ΔEN → elektron kayar",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "kutu",
+    "x": 208,
+    "y": 292,
+    "w": 168,
+    "h": 56,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.6",
+    "kesik": true,
+    "o": 0
+   },
+   {
+    "id": "t6",
+    "t": "yazi",
+    "x": 292,
+    "y": 315,
+    "s": "Elektron yönü",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 292,
+    "y": 336,
+    "s": "metalden ametale",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "a1",
+    "t": "ok",
+    "x1": 150,
+    "y1": 64,
+    "x2": 100,
+    "y2": 97,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 230,
+    "y1": 64,
+    "x2": 280,
+    "y2": 97,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b1",
+    "t": "ok",
+    "x1": 88,
+    "y1": 156,
+    "x2": 88,
+    "y2": 193,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b2",
+    "t": "ok",
+    "x1": 88,
+    "y1": 252,
+    "x2": 88,
+    "y2": 289,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "c2",
+    "t": "ok",
+    "x1": 292,
+    "y1": 156,
+    "x2": 292,
+    "y2": 193,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "c1",
+    "t": "ok",
+    "x1": 173,
+    "y1": 224,
+    "x2": 205,
+    "y2": 224,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "d1",
+    "t": "ok",
+    "x1": 292,
+    "y1": 252,
+    "x2": 292,
+    "y2": 289,
+    "renk": "ink2",
+    "kal": 2,
+    "kesik": true,
+    "o": 0
+   },
+   {
+    "id": "d2",
+    "t": "ok",
+    "x1": 173,
+    "y1": 320,
+    "x2": 205,
+    "y2": 320,
+    "renk": "ink2",
+    "kal": 2,
+    "kesik": true,
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Bu haftanın bütün eğilimlerinin kökü tek: <b>çekirdeğin değerlik elektronlarını çekmesi</b>. Zetkin büyüdükçe çekim artar, katman sayısı arttıkça azalır (3.5)."
+   },
+   {
+    "d": {
+     "n1": {
+      "o": 1
+     },
+     "t1": {
+      "o": 1
+     },
+     "s1": {
+      "o": 1
+     },
+     "a1": {
+      "o": 1
+     }
+    },
+    "yazi": "Güçlü çekim elektron almayı kolaylaştırır. <b>Elektron ilgisi</b>, gaz atomu bir elektron alırken açığa çıkan enerjidir; en büyük değer F'nin değil, Cl'nin (≈ 349 kJ/mol) (3.1)."
+   },
+   {
+    "d": {
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "b1": {
+      "o": 1
+     },
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "b2": {
+      "o": 1
+     }
+    },
+    "yazi": "Aynı çekim bağda da iş görür: <b>elektronegatiflik</b> bağdaki atomun ortak elektronları çekme ölçüsüdür, birimsizdir (3.2). ΔEN büyüdükçe ortak elektronlar elektronegatif atoma daha çok kayar (3.3)."
+   },
+   {
+    "d": {
+     "n4": {
+      "o": 1
+     },
+     "t4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "a2": {
+      "o": 1
+     }
+    },
+    "yazi": "Zayıf çekim ise elektron vermeyi kolaylaştırır: <b>metalik özellik</b> periyotta sağa azalır, grupta aşağı artar. Elektronegatifliğin tersi yönde değişir (3.4)."
+   },
+   {
+    "d": {
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "c1": {
+      "o": 1
+     },
+     "c2": {
+      "o": 1
+     }
+    },
+    "yazi": "Eğilimler <b>iki köşede</b> toplanır: sağ üstte (F) büyük iyonlaşma enerjisi, elektronegatiflik ve elektron ilgisi; sol altta (Cs) büyük yarıçap ve metalik özellik. Soy gazlar ayrı durur (3.5)."
+   },
+   {
+    "d": {
+     "n6": {
+      "o": 1
+     },
+     "t6": {
+      "o": 1
+     },
+     "s6": {
+      "o": 1
+     },
+     "d1": {
+      "o": 1
+     },
+     "d2": {
+      "o": 1
+     }
+    },
+    "yazi": "Bu yüzden elektron <b>metalden ametale</b> geçer: Na'dan Cl'ye 496 − 349 = 147 kJ/mol, ters yönde 1198 kJ/mol gerekir (3.6). Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "Bu pakette elektron ilgisi nasıl tanımlanır ve hangi işaretle yazılır?",
+   "arka": "Gaz hâlindeki nötr atom bir elektron alırken açığa çıkan enerjidir; pozitif sayıyla yazılır. Cl(g) + e⁻ → Cl⁻(g) + 349 kJ/mol."
+  },
+  {
+   "bolum": "3.1",
+   "on": "En büyük elektron ilgisi hangi elementindir: F mi, Cl mi?",
+   "arka": "Cl (≈ 349 kJ/mol). F (328) çok küçüktür; gelen elektron sıkışık 2. katmandaki elektronlarca itilir. O (141) &lt; S (200) de aynı nedenle."
+  },
+  {
+   "bolum": "3.1",
+   "on": "2. ve 3. periyotta elektron ilgisi hangi atomlarda \"yok\"tur?",
+   "arka": "2A (Be, Mg), 8A (Ne, Ar) ve N. Dolu ns², yarı dolu np³ ve dolu katman gelen elektronu istemez."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Elektronegatiflik ile elektron ilgisinin farkı nedir?",
+   "arka": "Elektron ilgisi tek gaz atomu için ölçülen enerjidir (kJ/mol). Elektronegatiflik bağdaki atomun ortak elektronları çekme ölçüsüdür, birimsizdir."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Elektronegatiflik periyotta ve grupta nasıl değişir? En büyük ve en küçük değer hangi elementin?",
+   "arka": "Periyotta sağa artar, grupta aşağı azalır. En büyük F (4,0), en küçük Cs (0,7)."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Soy gazların elektronegatifliği en büyük mü, sıfır mı?",
+   "arka": "İkisi de değil: He, Ne ve Ar bileşik oluşturmaz, bu yüzden elektronegatiflik değeri verilmez."
+  },
+  {
+   "bolum": "3.3",
+   "on": "H–Cl bağında ortak elektron çifti hangi atoma kayar? ΔEN kaçtır?",
+   "arka": "Cl'ye kayar; Cl δ−, H δ+ olur. ΔEN = 3,0 − 2,1 = 0,9."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Metalik özellik ile elektronegatiflik aynı yönde mi artar?",
+   "arka": "Hayır, ters yönde. Elektronegatiflik sağ üste (F), metalik özellik sol alta (Cs) doğru artar."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Tablonun sağ üst köşesindeki F ve O hangi özellikleri taşır?",
+   "arka": "Küçük atom, büyük iyonlaşma enerjisi, büyük elektronegatiflik, büyük elektron ilgisi; ametaliktir."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Bütün periyodik eğilimlerin iki ortak kök nedeni nedir?",
+   "arka": "Değerlik elektronlarının çekirdeğe uzaklığı (katman sayısı) ve hissettikleri net çekim (Zetkin)."
+  },
+  {
+   "bolum": "3.6",
+   "on": "Gaz hâlinde Na'dan Cl'ye bir elektron aktarmak net kaç kJ/mol ister?",
+   "arka": "496 − 349 = 147 kJ/mol. Ters yön 1251 − 53 = 1198 kJ/mol ister; bu yüzden elektron metalden ametale geçer."
+  },
+  {
+   "bolum": "3.6",
+   "on": "O⁻(g) iyonuna ikinci elektron eklenirken neden enerji gerekir?",
+   "arka": "Gelen elektron nötr atoma değil, eksi yüklü iyona yaklaşır ve itilir. Oysa O(g) + e⁻ → O⁻(g) olayında ≈ 141 kJ/mol açığa çıkar."
+  }
  ]
 }
