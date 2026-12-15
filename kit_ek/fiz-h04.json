@@ -2030,8 +2030,8 @@
   },
   {
    "bolum": "3.4",
-   "on": "Duvara doğuya 6 m/s ile çarpıp batıya 6 m/s ile dönen topun hız değişimi nedir?",
-   "arka": "12 m/s batıya. Sürat aynı kaldı ama yön değişti: Δv = (−6) − (+6) = −12 m/s."
+   "on": "Doğuya 10 m/s ile giden bir araç, yine doğuya giderken 4 m/s'ye yavaşlıyor. Hız değişimi nedir?",
+   "arka": "6 m/s batıya: Δv = (+4) − (+10) = −6 m/s. Yavaşlarken Δv hareket yönünün tersinedir."
   },
   {
    "bolum": "3.4",
@@ -2065,8 +2065,8 @@
   },
   {
    "bolum": "3.7",
-   "on": "5 N doğu, 2 N batı ve 4 N kuzey yönlü üç kuvvetin bileşkesi kaç N'dur?",
-   "arka": "R<sub>x</sub> = 5 − 2 = 3 N, R<sub>y</sub> = 4 N → R = 5 N (3-4-5), kuzeydoğu tarafı."
+   "on": "Bileşenlerle toplama yönteminin üç adımı nedir?",
+   "arka": "1) Kuvvetleri x ve y bileşenlerine ayır (doğu, kuzey +). 2) Bileşenleri işaretleriyle ayrı topla: R<sub>x</sub> = ΣF<sub>x</sub>, R<sub>y</sub> = ΣF<sub>y</sub>. 3) Büyüklüğü R = √(R<sub>x</sub>² + R<sub>y</sub>²) ile bul; yönelimi işaretlerden oku."
   }
  ]
 }

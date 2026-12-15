@@ -1623,8 +1623,8 @@
   },
   {
    "bolum": "3.4",
-   "on": "₂₁Sc atomunun kısa (soy gazlı) dizilimi nedir?",
-   "arka": "[Ar] 4s² 3d¹. 4s, 3d'den önce dolar; [Ar] 3d³ yazmak 4s'yi atlamaktır."
+   "on": "₂₃V atomunun kısa (soy gazlı) dizilimi nedir?",
+   "arka": "[Ar] 4s² 3d³. 4s (n + l = 4), 3d'den (n + l = 5) önce dolar: 18 + 2 + 3 = 23. [Ar] 3d⁵ yazmak 4s'yi atlamaktır."
   },
   {
    "bolum": "3.4",
@@ -1648,8 +1648,8 @@
   },
   {
    "bolum": "3.7",
-   "on": "₂₆Fe²⁺ iyonunun elektron dizilimi nedir?",
-   "arka": "[Ar] 3d⁶. Katyonda elektronlar önce en dış katmandan, 4s'den ayrılır; [Ar] 4s² 3d⁴ yanlıştır."
+   "on": "Katyon oluşurken elektronlar hangi alt kabuktan ayrılır? ₂₀Ca²⁺ örneğiyle söyle.",
+   "arka": "En dış katmandaki alt kabuktan: Ca [Ar] 4s² → Ca²⁺ [Ar]. İki 4s elektronu ayrılır, katman sayısı 4'ten 3'e iner."
   },
   {
    "bolum": "3.7",
