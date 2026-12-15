@@ -188,10 +188,10 @@ SEC=r'''
   <h2>Etkileşimli materyal</h2>
   <div class="sim">
     <h3>Aufbau doldurma oyunu</h3>
-    <div class="hint">Hedef tanecik için kutulara tıklayarak elektron yerleştir. Bir kutuya her tıklayış sırayla ↑, ↓, ↑↓ ve boş yapar. Kutular enerji sırasıyla aşağıdan yukarıya dizilidir. "Kontrol et" dediğinde oyun hatanı adıyla söyler: eksik/fazla elektron, Aufbau, Hund, iyon ya da istisna hatası. 8 tur; çözümü göstermeden doğru yaptığın turlar puan kazandırır.</div>
+    <div class="hint">Hedef tanecik için kutulara dokunarak elektron yerleştir. Bir kutuya her dokunuş sırayla ↑, ↑↓, ↓ ve boş yapar. Satır başındaki alt kabuk adına (1s, 2p, …) dokunursan o alt kabuğun bütün kutuları ↑↓ ile dolar, bir daha dokunursan boşalır. "Soy gaz kısaltmasını yerleştir" düğmesi [He], [Ne] ya da [Ar] kısmını hazır kurar; böylece yalnız son elektronları yerleştirirsin. Kutular enerji sırasıyla aşağıdan yukarıya dizilidir. "Kontrol et" dediğinde oyun hatanı adıyla söyler: eksik/fazla elektron, Aufbau, Hund, iyon ya da istisna hatası. 8 tur; çözümü göstermeden doğru yaptığın turlar puan kazandırır.</div>
     <div class="readout" id="agHead" style="display:block"></div>
     <div class="obwrap" id="agBoard"></div>
-    <div class="ctrl"><button id="agCheck">Kontrol et</button><button class="alt" id="agClear">Temizle</button><button class="alt" id="agShow">Çözümü göster</button><button class="alt" id="agNext">Sonraki →</button><button class="alt" id="agReset">Yeniden başla</button></div>
+    <div class="ctrl"><button id="agCheck">Kontrol et</button><button class="alt" id="agCore">Soy gaz kısaltmasını yerleştir</button><button class="alt" id="agClear">Temizle</button><button class="alt" id="agShow">Çözümü göster</button><button class="alt" id="agNext">Sonraki →</button><button class="alt" id="agReset">Yeniden başla</button></div>
     <div class="readout" id="agOut" style="display:block">Kutulara tıklayarak başla.</div>
   </div>
   <div class="box def"><div class="t">Bu simülasyon neyi gösteriyor?</div>Üç kuralın her birinin ayrı bir hata türünü yakaladığını: Aufbau "hangi alt kabuk önce", Pauli "bir kutuda en çok iki zıt ok", Hund "eş enerjili kutulara önce tek tek, aynı yönde". Toplam elektron sayısı doğru olduğu hâlde dizilim yanlış olabilir; özellikle Fe³⁺ ve Cr turlarında sayının tutması yetmez, elektronların <em>hangi</em> alt kabukta olduğu sorgulanır.</div>
@@ -298,7 +298,7 @@ SIM=r"""
 /* --- yardımcılar --- */
 let TIMERS=[];function later(fn,ms){const t=setTimeout(fn,ms);TIMERS.push(t);return t;}
 function stopAll(){TIMERS.forEach(clearTimeout);TIMERS=[];}
-(function(){const st=document.createElement('style');st.textContent='.obwrap{display:flex;flex-direction:column-reverse;gap:4px;padding:10px;background:var(--bg);border-radius:8px;margin:8px 0}.obrow{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.obrow b{width:34px;font-variant-numeric:tabular-nums;color:var(--navy)}.obx{width:40px;height:40px;border:2px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink);font:inherit;font-size:19px;line-height:1;cursor:pointer;padding:0}.obx.f{border-color:var(--navy2);background:var(--sky)}.obx:disabled{cursor:default}.obrow .cap{font-size:12px;color:var(--ink2);margin-left:4px}';document.head.appendChild(st);})();
+(function(){const st=document.createElement('style');st.textContent='.obwrap{display:flex;flex-direction:column-reverse;gap:4px;padding:10px;background:var(--bg);border-radius:8px;margin:8px 0}.obrow{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.obrow b{width:34px;font-variant-numeric:tabular-nums;color:var(--navy)}.obx{width:40px;height:40px;border:2px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink);font:inherit;font-size:19px;line-height:1;cursor:pointer;padding:0}.obx.f{border-color:var(--navy2);background:var(--sky)}.obx:disabled{cursor:default}.obrow .cap{font-size:12px;color:var(--ink2);margin-left:4px}.obl{width:44px;height:40px;border:2px dashed var(--navy2);border-radius:6px;background:var(--bg);color:var(--navy);font:inherit;font-weight:700;cursor:pointer;padding:0}.obl:disabled{cursor:default;border-style:solid;border-color:var(--line)}';document.head.appendChild(st);})();
 const SUP={'0':'⁰','1':'¹','2':'²','3':'³','4':'⁴','5':'⁵','6':'⁶','7':'⁷','8':'⁸','9':'⁹','+':'⁺','-':'⁻'};
 const sup=s=>String(s).split('').map(c=>SUP[c]||c).join('');
 const SUB={'0':'₀','1':'₁','2':'₂','3':'₃','4':'₄','5':'₅','6':'₆','7':'₇','8':'₈','9':'₉'};
@@ -396,14 +396,14 @@ $('#dzPrev').onclick=()=>{const z=$('#dzZ');z.value=Math.max(1,+z.value-1);drawD
 /* --- Aufbau doldurma oyunu --- */
 const AGT=[{z:6,q:0},{z:8,q:0},{z:11,q:0},{z:15,q:0},{z:19,q:0},{z:26,q:0},{z:26,q:3},{z:24,q:0}];
 let AG={i:0,s:0,shown:false,solved:false,tries:0,b:null};
-const CYC={'':'↑','↑':'↓','↓':'↑↓','↑↓':''};
+const CYC={'':'↑','↑':'↑↓','↑↓':'↓','↓':''};
 const nE=v=>v==='↑↓'?2:v?1:0;
 function agEmpty(){return SUBS.map(s=>new Array(ORB[s[2]]).fill(''));}
 function agLabel(t){return sub(t.z)+SYM[t.z]+(t.q?sup((t.q>1?t.q:'')+'+'):'');}
 function drawAG(){const head=$('#agHead'),board=$('#agBoard');if(AG.i>=AGT.length){head.innerHTML='Oyun bitti. Puan: <b>'+AG.s+' / '+AGT.length+'</b>';board.innerHTML='';$('#agOut').textContent='"Yeniden başla" ile tekrar oyna.';return;}
   if(!AG.b)AG.b=agEmpty();const t=AGT[AG.i];const E=t.z-t.q;
   head.innerHTML='Tur '+(AG.i+1)+' / '+AGT.length+' · Puan '+AG.s+' · Hedef: <b style="font-size:22px">'+agLabel(t)+'</b> ('+ADI[t.z]+(t.q?' iyonu':'')+') → <b>'+E+'</b> elektron yerleştir'+(t.z===24?' <span style="color:var(--gold)">(fen lisesi)</span>':'')+' · yerleştirilen: '+AG.b.reduce((a,r)=>a+r.reduce((x,v)=>x+nE(v),0),0);
-  board.innerHTML='';SUBS.forEach((s,i)=>{const row=document.createElement('div');row.className='obrow';row.innerHTML='<b>'+s[0]+'</b>';AG.b[i].forEach((v,j)=>{const bt=document.createElement('button');bt.className='obx'+(v?' f':'');bt.textContent=v||' ';bt.setAttribute('aria-label',s[0]+' orbital '+(j+1)+': '+(v||'boş'));bt.disabled=AG.solved;bt.onclick=()=>{AG.b[i][j]=CYC[AG.b[i][j]];drawAG();};row.appendChild(bt);});const cp=document.createElement('span');cp.className='cap';cp.textContent='≤ '+CAPL[s[2]];row.appendChild(cp);board.appendChild(row);});}
+  board.innerHTML='';SUBS.forEach((s,i)=>{const row=document.createElement('div');row.className='obrow';row.innerHTML='<button type="button" class="obl" aria-label="'+s[0]+' alt kabuğunu doldur ya da boşalt">'+s[0]+'</button>';const lb=row.firstChild;lb.disabled=AG.solved;lb.onclick=()=>{const full=AG.b[i].every(v=>v==='↑↓');AG.b[i]=AG.b[i].map(()=>full?'':'↑↓');drawAG();};AG.b[i].forEach((v,j)=>{const bt=document.createElement('button');bt.className='obx'+(v?' f':'');bt.textContent=v||' ';bt.setAttribute('aria-label',s[0]+' orbital '+(j+1)+': '+(v||'boş'));bt.disabled=AG.solved;bt.onclick=()=>{AG.b[i][j]=CYC[AG.b[i][j]];drawAG();};row.appendChild(bt);});const cp=document.createElement('span');cp.className='cap';cp.textContent='≤ '+CAPL[s[2]];row.appendChild(cp);board.appendChild(row);});}
 function agCheck(){if(AG.solved||AG.i>=AGT.length)return;const t=AGT[AG.i],E=t.z-t.q,tgt=ionConf(t.z,t.q);const cnt=AG.b.map(r=>r.reduce((a,v)=>a+nE(v),0));const tot=total(cnt);AG.tries++;let m='';
   const eq=(a,b)=>a.every((v,i)=>v===b[i]);
   if(tot!==E){m='✘ '+tot+' elektron yerleştirdin; '+agLabel(t)+' için <b>'+E+'</b> gerekir.'+(t.q>0?' Katyon: nötr atomun '+t.z+' elektronundan '+t.q+' tanesi eksik.':'');}
@@ -417,7 +417,9 @@ function agCheck(){if(AG.solved||AG.i>=AGT.length)return;const t=AGT[AG.i],E=t.z
   $('#agOut').innerHTML=m;drawAG();}
 function agShow(){if(AG.i>=AGT.length)return;const t=AGT[AG.i],tgt=ionConf(t.z,t.q);AG.shown=true;AG.b=SUBS.map((s,i)=>boxFill(s[2],tgt[i]));drawAG();$('#agOut').innerHTML='Çözüm: <b>'+shortConf(tgt,true)+'</b>. İncele, sonra "Sonraki →" ile devam et (bu tur puan getirmez).';}
 $('#agCheck').onclick=agCheck;$('#agClear').onclick=()=>{if(AG.solved)return;AG.b=agEmpty();drawAG();$('#agOut').textContent='Temizlendi.';};
-$('#agShow').onclick=agShow;$('#agNext').onclick=()=>{if(AG.i>=AGT.length)return;AG.i++;AG.b=null;AG.shown=false;AG.solved=false;AG.tries=0;drawAG();$('#agOut').textContent='Yeni hedef. Kutulara tıklayarak yerleştir.';};
+$('#agShow').onclick=agShow;
+$('#agCore').onclick=()=>{if(AG.solved||AG.i>=AGT.length)return;const t=AGT[AG.i],E=t.z-t.q;const c=[[5,'[Ar]',18],[3,'[Ne]',10],[1,'[He]',2]].find(x=>E>x[2]);if(!c){$('#agOut').textContent='Bu taneciğin soy gaz kısaltması yok; kutuları kendin doldur.';return;}
+  if(!AG.b)AG.b=agEmpty();for(let i=0;i<c[0];i++)AG.b[i]=AG.b[i].map(()=>'↑↓');drawAG();$('#agOut').innerHTML='<b>'+c[1]+'</b> kısmı yerleşti: '+fmtConf(aufbau(c[2]),true)+' ('+c[2]+' elektron). Kalan <b>'+(E-c[2])+'</b> elektronu sen yerleştir.';};$('#agNext').onclick=()=>{if(AG.i>=AGT.length)return;AG.i++;AG.b=null;AG.shown=false;AG.solved=false;AG.tries=0;drawAG();$('#agOut').textContent='Yeni hedef. Kutulara tıklayarak yerleştir.';};
 $('#agReset').onclick=()=>{AG={i:0,s:0,shown:false,solved:false,tries:0,b:null};drawAG();$('#agOut').textContent='Kutulara tıklayarak başla.';};
 /* --- Değerlik ve iyon dedektifi --- */
 const DV=[

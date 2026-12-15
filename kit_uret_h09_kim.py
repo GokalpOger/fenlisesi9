@@ -204,7 +204,7 @@ SEC=r'''
   <p>Aşağıdaki veri seti ilk 20 elementten seçilmiş 12 atomu içeriyor. İyon sütunları kapalı. Her atom için önce iyonun yükünü <b>tahmin et</b>, sonra <b>göster</b>. Bir kural vermiyoruz: kuralı verilerden sen çıkaracaksın.</p>
   <div class="sim">
     <h3>Örüntü avcısı: tahmin et, sonra göster</h3>
-    <div class="hint">Bir atom seç (₃Li … ₂₀Ca). Tablodaki satırında atomun dizilimi ve değerlik elektronu sayısı görünür. "Tahminin" satırından bir yük seç (+3 … −3) ve "Göster"e bas: iyonun dizilimi, hangi orbitalden kaç elektron çıktığı ya da girdiği ve ulaşılan soy gaz açılır. Tahminlerin puanlanır. Altı satırı açınca örüntü ipucu, on iki satırın hepsini açınca genelleme soruları belirir. Önce metallerle (Li, Na, K, Mg, Ca, Al), sonra ametallerle (N, O, F, P, S, Cl) dene.</div>
+    <div class="hint">Bir atom seç (₃Li … ₂₀Ca). Tablodaki satırında atomun dizilimi ve değerlik elektronu sayısı görünür. "Tahminin" satırından bir yük seç (+3 … −3) ve "Göster"e bas: iyonun dizilimi, hangi orbitalden kaç elektron çıktığı ya da girdiği ve ulaşılan soy gaz açılır. Tahminlerin puanlanır; "Göster"den sonra sıradaki atom kendiliğinden seçilir. Altı satırı açınca örüntü ipucu, on iki satırın hepsini açınca genelleme soruları belirir. Önce metallerle (Li, Na, K, Mg, Ca, Al), sonra ametallerle (N, O, F, P, S, Cl) dene.</div>
     <div class="ctrl" id="ptEls"></div>
     <div class="ctrl" id="ptGuess"></div>
     <div class="ctrl"><button id="ptShow">Göster</button><button class="alt" id="ptAll">Hepsini göster</button><button class="alt" id="ptReset">Sıfırla</button></div>
@@ -589,7 +589,7 @@ function ptDraw(){const r=PT[PTq.i];
 $('#ptShow').onclick=()=>{const r=PT[PTq.i];if(PTq.rev[r.s]){PTq.msg='Bu satır zaten açık. Başka bir atom seç.';ptDraw();return;}
   if(PTq.g==null){PTq.msg='Önce bir tahmin seç (ya da "Hepsini göster"e bas).';ptDraw();return;}
   const ok=PTq.g===r.q;PTq.n++;if(ok)PTq.ok++;PTq.rev[r.s]={g:PTq.g};
-  PTq.msg=(ok?'✔ <b>Doğru.</b> ':'✘ Tahminin '+ionLab(r.s,PTq.g)+'; doğrusu <b>'+r.il+'</b>. ')+r.s+' '+(r.q>0?r.ch+': ':r.ch+': ')+r.ic+' → '+r.nob+' ile izoelektronik. Katmanlar '+r.sh+' → '+r.ish+'.';PTq.g=null;ptDraw();};
+  PTq.msg=(ok?'✔ <b>Doğru.</b> ':'✘ Tahminin '+ionLab(r.s,PTq.g)+'; doğrusu <b>'+r.il+'</b>. ')+r.s+' '+(r.q>0?r.ch+': ':r.ch+': ')+r.ic+' → '+r.nob+' ile izoelektronik. Katmanlar '+r.sh+' → '+r.ish+'.';PTq.g=null;const ORD=['Li','Na','K','Mg','Ca','Al','N','O','F','P','S','Cl'].map(s=>PT.findIndex(d=>d.s===s)).filter(j=>j>=0),k0=ORD.indexOf(PTq.i);const nj=ORD.slice(k0+1).concat(ORD.slice(0,k0+1)).find(j=>!PTq.rev[PT[j].s]);if(nj!==undefined){PTq.i=nj;PTq.msg+='<br>Sıradaki atom seçildi: <b>'+PT[nj].zs+'</b>. Yükünü tahmin et ve "Göster"e bas.';}ptDraw();};
 $('#ptAll').onclick=()=>{PT.forEach(d=>{if(!PTq.rev[d.s])PTq.rev[d.s]={g:null};});PTq.msg='Bütün satırlar açıldı (tahminsiz satırlar puanlanmadı).';ptDraw();};
 $('#ptReset').onclick=()=>{PTq={i:4,g:null,rev:{},ok:0,n:0,msg:''};ptDraw();};
 

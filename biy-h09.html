@@ -409,7 +409,7 @@ details.k6txt>summary{font-weight:600}
   <h2>Etkileşimli materyal</h2>
   <div class="sim">
     <h3>Araştırılabilir soru atölyesi</h3>
-    <div class="hint">Bir senaryo seç. Önce araştırılamayan merak sorusunu, araştırılabilir hâle getiren seçeneği bul. Sonra değişken kartlarına dokunarak her birine rol ver: her dokunuş rolü değiştirir (— → bağımsız → bağımlı → kontrol → —). Deneyle ilgisi olmayan kartları "—" bırak. "Değişkenleri kontrol et" düğmesi her kartı değerlendirir ve iyi bir hipotez örneği gösterir.</div>
+    <div class="hint">Bir senaryo seç. Önce araştırılamayan merak sorusunu, araştırılabilir hâle getiren seçeneği bul. Sonra bir rol düğmesi seç (bağımsız, bağımlı ya da kontrol) ve o role uyan değişken kartlarına dokun; aynı rolle yeniden dokunduğun kartın rolü kalkar. Deneyle ilgisi olmayan kartları "—" bırak. "Değişkenleri kontrol et" düğmesi her kartı değerlendirir ve iyi bir hipotez örneği gösterir.</div>
     <div class="ctrl" id="sqSc"></div>
     <div id="sqBox"></div>
     <div class="readout" id="sqOut" style="display:block;font-size:15px"></div>
@@ -710,13 +710,14 @@ function drawSQ(){const S0=SQ[SQS.s];
   h+='</div>';
   if(SQS.pick>=0)h+='<p style="font-size:15px">'+(S0.o[SQS.pick][1]?'✔ ':'✘ ')+S0.o[SQS.pick][2]+'</p>';
   const good=SQS.pick>=0&&S0.o[SQS.pick][1];
-  if(good){h+='<p><b>Değişken kartları</b> (dokunarak rolü değiştir):</p><div class="ctrl">';
+  if(good){h+='<p><b>Değişken kartları:</b> önce bir rol seç, sonra o role uyan kartlara dokun. Aynı rolle yeniden dokunduğun kartın rolü kalkar.</p><div class="ctrl" id="sqRole"></div><div class="ctrl">';
     S0.c.forEach((c,k)=>{let st='';if(SQS.chk)st=SQS.r[k]===c[1]?'border-color:var(--ok);background:var(--ok2)':'border-color:var(--bad);background:var(--bad2)';
       h+='<button class="btn alt" style="'+st+'" data-c="'+k+'">'+c[0]+': <b>'+SQR[SQS.r[k]]+'</b></button>';});
     h+='</div><div class="ctrl"><button id="sqChk">Değişkenleri kontrol et</button></div>';}
   $('#sqBox').innerHTML=h;
+  if(good)k5seg($('#sqRole'),['Bağımsız','Bağımlı','Kontrol'],(SQS.rp||1)-1,i=>{SQS.rp=i+1;});
   $('#sqBox').querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{SQS.pick=+b.dataset.o;SQS.chk=false;drawSQ();});
-  $('#sqBox').querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{const k=+b.dataset.c;SQS.r[k]=(SQS.r[k]+1)%4;SQS.chk=false;drawSQ();});
+  $('#sqBox').querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{const k=+b.dataset.c,rp=SQS.rp||1;SQS.r[k]=SQS.r[k]===rp?0:rp;SQS.chk=false;drawSQ();});
   if(good)$('#sqChk').onclick=()=>{SQS.chk=true;drawSQ();};
   let o='';
   if(!good)o='Önce araştırılabilir soruyu seç.';

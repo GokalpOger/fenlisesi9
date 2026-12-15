@@ -264,7 +264,7 @@ SEC=r'''
   <div class="box def"><div class="t">Bu simülasyon neyi gösteriyor?</div>Elektronegatiflik, iyonlaşma enerjisi ve (istisnalarıyla) elektron ilgisinin sağ üste doğru, atom yarıçapı ve metalik özelliğin sol alta doğru büyüdüğünü: beş harita aynı iki etkenin (katman sayısı ve Z<sub>etkin</sub>) iki farklı yüzüdür. Haritalar arasındaki farklar da görünür: soy gaz sütunu iyonlaşma enerjisinde en koyu, elektronegatiflik ve elektron ilgisinde ise boştur; elektron ilgisinde en koyu hücre F değil Cl'dir.</div>
   <div class="sim">
     <h3>Özellik eşleştirme oyunu</h3>
-    <div class="hint">Her turda dört element ve dört özellik kartı var. Önce bir özellik kartına dokun, sonra o özelliğe uyan elemente dokun. Doğru eşleşmeler kilitlenir; yanlışta neden yanlış olduğu yazılır. Dört eşleşmeyi tamamlayınca "Sonraki tur" ile yeni dört elemente geç. Dört turun hepsinde aynı tuzaklar var: en elektronegatif element ile elektron ilgisi en büyük olan aynı element olmak zorunda değil.</div>
+    <div class="hint">Her turda dört element ve dört özellik kartı var. Önce bir özellik kartına dokun, sonra o özelliğe uyan elemente dokun. Doğru eşleşmeler kilitlenir ve sıradaki kart kendiliğinden seçilir; yanlışta neden yanlış olduğu yazılır. Dört eşleşmeyi tamamlayınca "Sonraki tur" ile yeni dört elemente geç. Dört turun hepsinde aynı tuzaklar var: en elektronegatif element ile elektron ilgisi en büyük olan aynı element olmak zorunda değil.</div>
     <div class="ctrl" id="mgProps"></div>
     <div class="ctrl" id="mgEls"></div>
     <div class="ctrl"><button class="alt" id="mgNext">Sonraki tur</button><button class="alt" id="mgReset">Turu yeniden başlat</button></div>
@@ -696,7 +696,7 @@ function drawMG(){const R=MGD[MG.r];const pb=$('#mgProps'),eb=$('#mgEls');pb.inn
   $('#mgOut').innerHTML=m;}
 function mgPick(s){const R=MGD[MG.r];if(MG.p<0){MG.msg='Önce bir özellik kartı seç.';drawMG();return;}
   const p=R.props[MG.p];
-  if(s===p.a){MG.done.push(MG.p);MG.msg='✔ <b>'+p.t+' → '+s+'</b>. Değerler: '+R.els.map(x=>mgVal(p.k,x)).join(' · ')+'.';MG.p=-1;}
+  if(s===p.a){MG.done.push(MG.p);MG.msg='✔ <b>'+p.t+' → '+s+'</b>. Değerler: '+R.els.map(x=>mgVal(p.k,x)).join(' · ')+'.';MG.p=R.props.findIndex((q,j)=>!MG.done.includes(j));if(MG.p>=0)MG.msg+='<br>Sıradaki kart seçildi: <b>'+R.props[MG.p].t+'</b>. İstersen başka bir kart seç.';}
   else{MG.miss++;let why='';
     if(p.k==='noen')why=ELS[s].en!=null?s+' bağ yapar; elektronegatifliği ≈ '+tr(ELS[s].en,1)+'. Değeri verilmeyen, bileşik oluşturmayan soy gazdır.':'';
     else if(p.k==='noea')why=s+(ELS[s].ea!=null?' elektron alırken ≈ '+ELS[s].ea+' kJ/mol açığa çıkarır.':' için de elektron ilgisi yok.')+' 2A\'nın dolu ns² dizilimine bak.';

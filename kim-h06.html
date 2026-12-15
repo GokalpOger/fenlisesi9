@@ -392,9 +392,9 @@ details.k6txt>summary{font-weight:600}
   <h2>Etkileşimli materyal</h2>
   <div class="sim">
     <h3>Mendeleyev boşluk tahmini oyunu</h3>
-    <div class="hint">Bir boşluk seç: eka-alüminyum ya da eka-silisyum. Ortadaki "?" hücresinin dört komşusunun atom kütleleri verilmiştir (oyunda bugünkü değerler kullanılır; Mendeleyev'in elindeki değerler biraz farklıydı). Kaydırıcıyla atom kütlesi tahminini yap; istersen "üst-alt" ve "sol-sağ" ortalamalarını ipucu olarak aç. Sonra "Tahmini kontrol et"e bas. Son adım: grup arkadaşının oksit formülüne bakarak boşluktaki elementin oksit formülünü seç.</div>
+    <div class="hint">Bir boşluk seç: eka-alüminyum ya da eka-silisyum. Ortadaki "?" hücresinin dört komşusunun atom kütleleri verilmiştir (oyunda bugünkü değerler kullanılır; Mendeleyev'in elindeki değerler biraz farklıydı). Kaydırıcıyla (ince ayar için −0,5 ve +0,5 düğmeleriyle) atom kütlesi tahminini yap; istersen "üst-alt" ve "sol-sağ" ortalamalarını ipucu olarak aç. Sonra "Tahmini kontrol et"e bas. Son adım: grup arkadaşının oksit formülüne bakarak boşluktaki elementin oksit formülünü seç.</div>
     <div class="ctrl" id="ekaBtns"></div>
-    <div class="ctrl"><label>Tahminin <input type="range" id="ekaM" min="20" max="130" step="0.5" value="70"><output id="ekaMo">70,0</output></label></div>
+    <div class="ctrl"><label>Tahminin <input type="range" id="ekaM" min="20" max="130" step="0.5" value="70"><output id="ekaMo">70,0</output></label><button class="alt" id="ekaMm" aria-label="Tahmini 0,5 azalt">−0,5</button><button class="alt" id="ekaMp" aria-label="Tahmini 0,5 artır">+0,5</button></div>
     <div class="ctrl"><button class="alt" id="ekaV">İpucu: üst-alt ortalaması</button><button class="alt" id="ekaH">İpucu: sol-sağ ortalaması</button><button id="ekaChk">Tahmini kontrol et</button></div>
     <div class="svgwrap"><svg id="ekaSvg" viewBox="0 0 640 250" role="img" aria-label="Boşluk ve dört komşusu, sayı doğrusunda tahmin"></svg></div>
     <div class="readout" id="ekaOut" style="display:block"></div>
@@ -404,7 +404,7 @@ details.k6txt>summary{font-weight:600}
   <div class="box def"><div class="t">Bu simülasyon neyi gösteriyor?</div>Mendeleyev'in öngörü yönteminin özünü: tabloda bir elementin özellikleri, komşularının özellikleri arasında yer alır. Dört komşunun ortalaması ölçülen değere %1'den daha yakın sonuç verir. Oksit formülü ise grup arkadaşından okunur (Al₂O₃ → Ga₂O₃, SiO₂ → GeO₂): aynı gruptaki elementler aynı tür bileşikler oluşturur. Öngörünün değeri, sonradan yapılan ölçümlerle sınanabilir olmasındadır.</div>
   <div class="sim">
     <h3>Metal mi, ametal mi, yarımetal mi?</h3>
-    <div class="hint">Önce bir sınıf seç, sonra tablodaki hücrelere dokunarak boya. Dokunduğun elementin gözlenebilir özellikleri (görünüş, iletkenlik, işlenebilirlik, hâl) altta yazılır: sınıfı bu özelliklerden çıkar. "Kontrol et" kaç hücrenin doğru olduğunu ve ilk hatanın nedenini söyler; "Merdiven çizgisi" metal-ametal sınırını çizer. Hidrojene, alüminyuma ve germanyuma dikkat!</div>
+    <div class="hint">Önce bir sınıf seç, sonra tablodaki hücrelere dokunarak boya; üstteki sütun numarasına dokunursan o sütunun tamamı boyanır. Dokunduğun elementin gözlenebilir özellikleri (görünüş, iletkenlik, işlenebilirlik, hâl) altta yazılır: sınıfı bu özelliklerden çıkar. "Kontrol et" kaç hücrenin doğru olduğunu ve ilk hatanın nedenini söyler; "Merdiven çizgisi" metal-ametal sınırını çizer. Hidrojene, alüminyuma ve germanyuma dikkat!</div>
     <div class="ctrl" id="mamPal"></div>
     <div class="svgwrap"><svg id="mamSvg" viewBox="0 0 640 214" role="img" aria-label="Sınıflandırılacak ilk 36 element"></svg></div>
     <div class="ctrl"><button id="mamChk">Kontrol et</button><button class="alt" id="mamStair">Merdiven çizgisi</button><button class="alt" id="mamShow">Çözümü göster</button><button class="alt" id="mamClr">Temizle</button></div>
@@ -705,6 +705,7 @@ function drawEKA(){const g=EK.g,q=EKA[g];const svg=$('#ekaSvg');svg.innerHTML=''
   /* öngörü-ölçüm tablosu */
   $('#ekaTbl').innerHTML=EK.chk[g]?'<table><tr><th>Özellik</th><th>'+q.ad+' (Mendeleyev\'in öngörüsü, 1871)</th><th>'+q.elad[0].toUpperCase()+q.elad.slice(1)+' (ölçülen)</th></tr>'+q.tbl.map(r=>'<tr><td>'+r[0]+'</td><td>'+r[1]+'</td><td>'+r[2]+'</td></tr>').join('')+'</table>':'';}
 $('#ekaM').addEventListener('input',e=>{EK.est[EK.g]=+e.target.value;drawEKA();});
+[['#ekaMm',-0.5],['#ekaMp',0.5]].forEach(([s,d])=>{$(s).onclick=()=>{EK.est[EK.g]=Math.min(130,Math.max(20,EK.est[EK.g]+d));drawEKA();};});
 $('#ekaV').onclick=()=>{EK.hv[EK.g]=true;drawEKA();};$('#ekaH').onclick=()=>{EK.hh[EK.g]=true;drawEKA();};
 $('#ekaChk').onclick=()=>{EK.chk[EK.g]=true;drawEKAbtns();drawEKA();};
 function initEKA(){drawEKAbtns();drawEKA();}
@@ -716,7 +717,8 @@ let MM={pick:'m',paint:Array(37).fill(''),stair:false};
 const mamXY=z=>({x:26+(MPOS[z][1]-1)*33,y:24+(MPOS[z][0]-1)*38});
 function drawMAMpal(){const pal=$('#mamPal');pal.innerHTML='';[['m','Metal'],['a','Ametal'],['y','Yarımetal'],['s','Soy gaz'],['','Silgi']].forEach(([k,t])=>{const b=document.createElement('button');b.className=MM.pick===k?'':'alt';b.textContent=t;b.dataset.mam=k;if(k)b.style.borderLeft='6px solid '+MCOL[k];b.onclick=()=>{MM.pick=k;drawMAMpal();};pal.appendChild(b);});}
 function drawMAM(){const svg=$('#mamSvg');svg.innerHTML='';const ink=css('--ink'),ink2=css('--ink2'),ln=css('--line'),pp=css('--paper'),gd=css('--gold');
-  for(let g=1;g<=18;g++)svg.appendChild(el('text',{x:26+(g-1)*33+16.5,y:16,'text-anchor':'middle','font-size':'11','font-weight':'700',fill:ink2},String(g)));
+  for(let g=1;g<=18;g++){const x=26+(g-1)*33;const h=el('rect',{x:x+1,y:2,width:31,height:20,rx:4,fill:css('--sky'),stroke:ln,style:'cursor:pointer'});h.addEventListener('click',()=>{for(let z=1;z<=36;z++)if(MPOS[z][1]===g)MM.paint[z]=MM.pick;drawMAM();$('#mamInfo').innerHTML=g+'. sütundaki bütün hücreler '+(MM.pick?'<b>'+MNAME[MM.pick]+'</b> olarak boyandı':'silindi')+'. Gerekirse tek tek hücrelere dokunarak düzelt.';});svg.appendChild(h);
+    svg.appendChild(el('text',{x:x+16.5,y:16,'text-anchor':'middle','font-size':'11','font-weight':'700',fill:ink,'pointer-events':'none'},String(g)));}
   for(let p=1;p<=4;p++)svg.appendChild(el('text',{x:14,y:24+(p-1)*38+23,'text-anchor':'middle','font-size':'12','font-weight':'700',fill:ink2},String(p)));
   for(let z=1;z<=36;z++){const {x,y}=mamXY(z);const v=MM.paint[z];
     const r=el('rect',{x:x+1,y:y+1,width:31,height:36,rx:4,fill:v?MCOL[v]:pp,'fill-opacity':v?.6:1,stroke:ln,'stroke-width':1,style:'cursor:pointer'});
