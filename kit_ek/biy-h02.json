@@ -16,16 +16,16 @@
   },
   {
    "bolum": "3.3",
-   "s": "Penguenin yüzmeye yarayan kanadı ile insan kolu için hangisi doğrudur?",
+   "s": "Aşağıdaki çiftlerin hangisinde iki yapı homologdur?",
    "o": [
-    "Homologdur; işlevleri farklı olsa da kemik planları ortak atadan gelir",
-    "Analogdur; biri yüzmeye, öbürü tutmaya yaradığı için ortak kökenleri yoktur",
-    "Analogdur; penguen kanadı işlevce balık yüzgecine benzer",
-    "Karşılaştırılamaz; biri kanat, öbürü koldur"
+    "Yarasa kanadı ve kedi ön bacağı",
+    "Böcek kanadı ve kuş kanadı",
+    "Yunus yüzgeci ve köpek balığı yüzgeci",
+    "Köpek balığı yüzgeci ve böcek kanadı"
    ],
    "a": 0,
-   "ipucu": "Homolog ile analogu ayıran ölçüt işlev mi, köken ve kemik planı mı? İki yapının iskeletini düşün.",
-   "e": "Penguen kanadı da insan kolu da omurgalı ön üyesidir: üst kol, iki ön kol kemiği, bilek ve parmak kemikleri ortak atadan gelir, bu yüzden homologdur. Penguen kanadının balık yüzgeciyle işlev benzerliği ise ayrı bir çifttir ve analogdur."
+   "ipucu": "Homolog ile analogu ayıran ölçüt işlev mi, köken ve kemik planı mı? Her çiftte iki yapının iskeletini düşün.",
+   "e": "Yarasa kanadı ile kedi ön bacağı aynı kemik düzenini taşır (bir üst kol kemiği, iki ön kol kemiği, bilek, parmaklar): işlevleri farklı olsa da ortak atadan gelir, homologdur. Böcek kanadı (deri kıvrımı) ile kuş kanadı, yunus ile köpek balığının yüzgeçleri aynı işi görür ama kökenleri farklıdır: analogdur. Köpek balığı yüzgeci ile böcek kanadının ne kökeni ne işlevi ortaktır."
   },
   {
    "bolum": "3.4",
@@ -1970,8 +1970,8 @@
   },
   {
    "bolum": "3.5",
-   "on": "At ile eşek çiftleşip katır verir. Öyleyse at ile eşek aynı tür müdür?",
-   "arka": "Hayır. Katır kısırdır, yani verimli döl yoktur. At ile eşek aynı cinste (<i>Equus</i>) iki ayrı türdür."
+   "on": "Farklı ırklardan iki köpek çiftleşip verimli yavrular veriyor. Bu iki köpek aynı tür müdür?",
+   "arka": "Evet. Biyolojik tür ölçütü dış görünüş değil, çiftleşip verimli (üreyebilen) döl vermektir. Görünüşleri çok farklı olsa da aynı türdendirler."
   },
   {
    "bolum": "3.5",
@@ -1985,8 +1985,8 @@
   },
   {
    "bolum": "3.6",
-   "on": "<i>Panthera leo</i> ile <i>Panthera tigris</i> aynı tür müdür?",
-   "arka": "Hayır. Cins adı ortak, tür belirteci farklı: aynı cinste iki ayrı tür (aslan ve kaplan)."
+   "on": "<i>Canis lupus</i> (kurt) ile <i>Vulpes vulpes</i> (tilki) adlarından ne söylenebilir?",
+   "arka": "Cins adları farklı (<i>Canis</i>, <i>Vulpes</i>): farklı cinslerde, dolayısıyla farklı türlerdir. İkili ad yalnız cinsi ve tür belirtecini verir; aynı familyada olup olmadıkları addan anlaşılmaz."
   }
  ]
 }

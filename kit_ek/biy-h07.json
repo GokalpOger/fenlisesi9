@@ -3464,8 +3464,8 @@
   },
   {
    "bolum": "3.4",
-   "on": "Gripte antibiyotik neden işe yaramaz?",
-   "arka": "Antibiyotiğin hedefleri (peptidoglikan duvar, bakteri ribozomu, bakteri metabolizması) virüste yoktur. Antibiyotik virüsü dirençli de yapmaz; direnç bakterilerde seçilir."
+   "on": "Bir virüs hastalığından sonra hekim neden bazen antibiyotik önerebilir?",
+   "arka": "Virüs hastalığının ardından bakteriyel bir enfeksiyon da gelişebilir (ör. orta kulak iltihabı, zatürre). Antibiyotik virüsü değil bu bakterileri hedefler; ayırt etmek ve gerekirse önermek hekimin kararıdır."
   },
   {
    "bolum": "3.5",

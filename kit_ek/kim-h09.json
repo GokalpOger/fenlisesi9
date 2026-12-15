@@ -42,16 +42,16 @@
   },
   {
    "bolum": "3.4",
-   "s": "N<sup>3−</sup>, Ne ve Al<sup>3+</sup> taneciklerinin üçünde de 10 elektron vardır (₇N, ₁₀Ne, ₁₃Al). Bu üç tanecikten proton sayısı en büyük olan hangisidir?",
+   "s": "Li<sup>+</sup> iyonu ile izoelektronik olan tanecik hangisidir? (₁H, ₂He, ₃Li, ₁₁Na)",
    "o": [
-    "Al<sup>3+</sup>",
-    "N<sup>3−</sup>",
-    "Ne",
-    "Üçünün proton sayısı eşittir"
+    "He",
+    "Na<sup>+</sup>",
+    "Li",
+    "H<sup>+</sup>"
    ],
    "a": 0,
-   "ipucu": "İzoelektronik tanecikler aynı element midir? Proton sayısını bulmak için elektron sayısına yükü nasıl eklersin?",
-   "e": "Proton sayısı = elektron sayısı + yük: N<sup>3−</sup> 10 − 3 = 7, Ne 10, Al<sup>3+</sup> 10 + 3 = 13. İzoelektronik tanecikleri aynı tanecik sanmak (\"proton sayıları da eşittir\") sık yapılan bir hatadır: yalnız elektron sayıları aynıdır."
+   "ipucu": "Önce Li<sup>+</sup> iyonundaki elektron sayısını bul: elektron sayısı = proton sayısı − yük. Aynı grupta olmak aynı elektron sayısı demek midir?",
+   "e": "Li<sup>+</sup>: 3 − 1 = 2 elektron (1s²). He atomunda da 2 elektron vardır: ikisi izoelektroniktir. Na<sup>+</sup> 11 − 1 = 10 elektronludur; aynı grupta olmak ve aynı yükü taşımak aynı elektron sayısı demek değildir. Li atomunda 3, H<sup>+</sup> iyonunda 0 elektron vardır."
   }
  ],
  "tahmin": [
@@ -2780,8 +2780,8 @@
   },
   {
    "bolum": "3.3",
-   "on": "N atomu N³⁻ olunca eşleşmemiş elektron sayısı kaçtan kaça iner?",
-   "arka": "3'ten 0'a. Gelen üç elektron 2p'deki üç yarı dolu orbitale zıt spinle girer: 2p⁶."
+   "on": "₁₁Na atomu Na⁺ iyonuna dönüşünce eşleşmemiş elektron sayısı kaçtan kaça iner?",
+   "arka": "1'den 0'a. Ayrılan elektron tek 3s elektronudur; kalan 1s² 2s² 2p⁶ dizilimindeki bütün elektronlar eşleşmiştir."
   },
   {
    "bolum": "3.4",

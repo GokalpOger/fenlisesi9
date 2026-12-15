@@ -55,16 +55,16 @@
   },
   {
    "bolum": "3.5",
-   "s": "f(x) = 3|x − 2| − 6 fonksiyonunun grafiği x-eksenini hangi noktalarda keser?",
+   "s": "f(x) = 2|x + 1| − 4 fonksiyonunun grafiğinin tepe noktası ve y-eksenini kestiği nokta hangisidir?",
    "o": [
-    "x = 0 ve x = 4",
-    "x = −4 ve x = 8",
-    "Yalnız x = 4",
-    "x = −2 ve x = 2"
+    "Tepe (−1, −4); y-ekseni (0, −2)",
+    "Tepe (1, −4); y-ekseni (0, −2)",
+    "Tepe (−1, −4); y-ekseni (0, −4)",
+    "Tepe (−1, 4); y-ekseni (0, 6)"
    ],
    "a": 0,
-   "ipucu": "f(x) = 0 yaz, mutlak değerli ifadeyi yalnız bırak; sonra sonucu \"2'ye uzaklığı kaç olan sayılar?\" diye oku.",
-   "e": "3|x − 2| = 6 → |x − 2| = 2: 2'ye uzaklığı 2 olan sayılar 0 ve 4. \"−4 ve 8\" diyen 3'e bölmeyi unutup |x − 2| = 6 almıştır; \"yalnız 4\" ise ikinci noktayı kaçırmaktır."
+   "ipucu": "f(x) = a|x − h| + k biçiminde h ile k'yi oku: |x + 1| = |x − (−1)|. y-eksenini kestiği nokta için x = 0 koy.",
+   "e": "|x + 1| = |x − (−1)| olduğundan h = −1, k = −4: tepe (−1, −4). f(0) = 2 · |1| − 4 = −2: y-eksenini (0, −2)'de keser. (1, −4) parantezdeki işareti olduğu gibi almaktır; (0, −4) y-kesişimini tepenin y'si sanmaktır; (−1, 4) ve (0, 6) ise −4'ün işaretini değiştirmektir (2 · 1 + 4 = 6)."
   },
   {
    "bolum": "3.6",
@@ -120,8 +120,8 @@
   },
   {
    "kart": 4,
-   "s": "Duraklar 1. km ve 5. km'de. Buluşma noktası x ise toplam yürüme T(x) = |x − 1| + |x − 5| km. Toplam yürüme en az kaç km olabilir?",
-   "cevap": 4,
+   "s": "Duraklar 1. km ve 5. km'de; buluşma noktası x için toplam yürüme T(x) = |x − 1| + |x − 5| km. Buluşma noktası 5. km'nin ötesinde seçilir ve toplam yürüme 10 km olursa x kaç km'dir?",
+   "cevap": 8,
    "tol": 0,
    "birim": "km"
   }

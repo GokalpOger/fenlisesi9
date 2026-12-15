@@ -2543,8 +2543,8 @@
   },
   {
    "bolum": "3.3",
-   "on": "t = 0, 1, 2, 3 için V = 5, 8, 11, 14. Cebirsel kural nedir?",
-   "arka": "V(t) = 3t + 5. Sabit fark 3 a'yı, t = 0'daki değer 5 b'yi verir."
+   "on": "t = 0, 1, 2, 3 için V = 20, 17, 14, 11. Cebirsel kural nedir?",
+   "arka": "V(t) = −3t + 20. Farklar hep −3 olduğu için a = −3; t = 0'daki değer 20, b'yi verir."
   },
   {
    "bolum": "3.4",
@@ -2553,8 +2553,8 @@
   },
   {
    "bolum": "3.4",
-   "on": "(1, 4) ve (4, 13) noktalarından geçen doğrusal fonksiyonda a kaçtır?",
-   "arka": "a = Δy/Δx = 9/3 = 3. 1/3 oranı ters kurmak, 9 ise x farkına bölmeyi unutmaktır."
+   "on": "(1, 4) ve (4, 13) noktalarıyla a hesaplanırken noktaların sırası değiştirilirse sonuç değişir mi?",
+   "arka": "Hayır: (13 − 4)/(4 − 1) = 9/3 = 3 ve (4 − 13)/(1 − 4) = (−9)/(−3) = 3. Yalnız payda ve paydada aynı sıra korunmalıdır; (13 − 4)/(1 − 4) = −3 yanlıştır."
   },
   {
    "bolum": "3.5",

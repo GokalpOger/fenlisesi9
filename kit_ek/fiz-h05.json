@@ -2577,8 +2577,8 @@
   },
   {
    "bolum": "3.5",
-   "on": "9 N doğuya ve 12 N kuzeye etki eden iki kuvvetin net kuvveti kaç N'dur?",
-   "arka": "15 N: √(9² + 12²) = √225. Farklı doğrultudaki büyüklükler doğrudan toplanmaz; 21 N yanlıştır."
+   "on": "Aralarında 60° açı bulunan, büyüklükleri 10'ar N olan iki kuvvetin net kuvveti kaç N'dur?",
+   "arka": "10√3 ≈ 17,3 N. Eşit iki kuvvet arasındaki açı büyüdükçe net kuvvet küçülür: 0°'de 20 N, 60°'de ≈ 17,3 N, 120°'de 10 N, 180°'de 0."
   },
   {
    "bolum": "3.5",
