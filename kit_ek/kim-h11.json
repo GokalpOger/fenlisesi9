@@ -1,0 +1,1705 @@
+{
+ "paket": "kim-h11",
+ "kontrol": [
+  {
+   "bolum": "3.1",
+   "s": "Kimyasal madde kaynaklı bir problemi çözerken izlenen beş adımın doğru sırası hangisidir?",
+   "o": [
+    "Yapılandır, özetle, tahmin et, güvenlikle akıl yürüt, değerlendir",
+    "Özetle, yapılandır, değerlendir, tahmin et, güvenlikle akıl yürüt",
+    "Tahmin et, yapılandır, özetle, değerlendir, güvenlikle akıl yürüt",
+    "Yapılandır, değerlendir, özetle, güvenlikle akıl yürüt, tahmin et"
+   ],
+   "a": 0,
+   "ipucu": "Önce durumu anlamak, en son sonucu yoklamak gerekir. Tahmin, çözümü seçmeden önce mi gelir, sonra mı?",
+   "e": "Önce durum yapılandırılır ve tek cümleye indirilir; sonra tahmin yapılır, güvenlik temelinde çözüm seçilir; en son çözüm değerlendirilir."
+  },
+  {
+   "bolum": "3.2",
+   "s": "Renkli bulaşık makinesi kapsüllerini lavabonun altındaki kapaksız dolapta saklamanın asıl riski hangisidir?",
+   "o": [
+    "Küçük bir çocuk kapsülü şeker sanıp ağzına alabilir",
+    "Kapsüller karanlıkta kendiliğinden patlayıp gaz çıkarır",
+    "Dolabın ahşabı kapsülleri eritip etkisiz hâle getirir",
+    "Kapsüller nemli havada temizleme gücünü artırır"
+   ],
+   "a": 0,
+   "ipucu": "Tablodaki \"çocukların erişimi\" satırına bak: renkli ambalajlar neye benzetilebilir?",
+   "e": "Renkli kapsül ve şişeler çocuklara şeker ya da içecek gibi görünür. Bu yüzden ev kimyasalları yüksek ya da kilitli dolapta saklanır."
+  },
+  {
+   "bolum": "3.3",
+   "s": "Laboratuvarda bir maddenin hangi maddelerden uzak saklanacağını öğrenmek için en güvenilir kaynak hangisidir?",
+   "o": [
+    "Maddenin güvenlik bilgi formu",
+    "Şişedeki sıvının rengi ve kokusu",
+    "Rafta en yakında bulunan boş yer",
+    "Maddenin adının alfabedeki sırası"
+   ],
+   "a": 0,
+   "ipucu": "Her kimyasal madde için hazırlanan; tehlikeleri, depolamayı ve ilk yardımı anlatan belge hangisiydi?",
+   "e": "Güvenlik bilgi formu (GBF) maddenin tehlikelerini, depolanmasını ve hangi maddelerle uyumsuz olduğunu yazar. Renk, koku ya da alfabe uyumluluk hakkında bilgi vermez."
+  },
+  {
+   "bolum": "3.4",
+   "s": "Kaynak → yol → alıcı modelinde, tarladaki fazla gübrenin kuyu suyuna ulaşmasında \"yol\" hangisidir?",
+   "o": [
+    "Yağmur ve sulama suyuyla toprağa sızma",
+    "Tarlaya serpilen fazla gübre",
+    "Kuyu suyunu içen aile",
+    "Gübreyi satan ve tarlaya taşıyan tarım bayisi"
+   ],
+   "a": 0,
+   "ipucu": "Kaynak kirleticinin çıktığı yer, alıcı etkilenen canlıdır. Kirleticiyi ikisi arasında ne taşır?",
+   "e": "Yol, kirleticiyi kaynaktan alıcıya taşıyan ortamdır: yağmur ve sulama suyu gübreyi topraktan yeraltı suyuna taşır. Fazla gübre kaynak, aile alıcıdır."
+  },
+  {
+   "bolum": "3.5",
+   "s": "Evdeki ürünleri inceleyen bir öğrencinin notlarından hangisi bir <b>gözlemdir</b>?",
+   "o": [
+    "El dezenfektanının etiketinde alev simgesi var",
+    "El dezenfektanı evdeki temizlik ürünlerinin en iyisidir",
+    "Sirke hiçbir koşulda zarar vermez",
+    "Çamaşır suyu her evde kullanılmalıdır"
+   ],
+   "a": 0,
+   "ipucu": "Gözlem duyularla ya da ölçümle elde edilir; yargı ve öneri içermez.",
+   "e": "Etiketteki simgeyi görmek bir gözlemdir. \"En iyisi\", \"hiçbir koşulda\", \"kullanılmalı\" ifadeleri yorum, genelleme ya da öneridir."
+  },
+  {
+   "bolum": "3.6",
+   "s": "₁₉K atomunun kimlik zinciriyle ilgili hangisi doğrudur?",
+   "o": [
+    "4. periyot 1A grubunda; K⁺ iyonu argonla izoelektroniktir",
+    "3. periyot 1A grubunda; K⁺ iyonu neonla izoelektroniktir",
+    "4. periyot 2A grubunda; K²⁺ iyonu argonla izoelektroniktir",
+    "4. periyot 1A grubunda; K⁻ iyonu kriptonla izoelektroniktir"
+   ],
+   "a": 0,
+   "ipucu": "Dizilimi yaz: en yüksek katman periyodu, değerlik elektronu sayısı grubu verir. Metal elektron verir mi, alır mı?",
+   "e": "K: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹ → 4. periyot, 1 değerlik elektronu → 1A. Metal olduğu için 1 elektron verir: K⁺ (18 e⁻), argonla izoelektronik."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "Depo rafı: uyumsuzları ayır",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: derişik hidrojen peroksit (bir oksitleyici) aşağıdaki şişelerden hangisiyle aynı rafta durursa yangın riski en büyük olur?",
+   "o": [
+    "Aseton",
+    "Tuz ruhu",
+    "Sud kostik"
+   ],
+   "a": 0,
+   "e": "Aseton yanıcı bir çözücüdür; oksitleyici yanmayı besler, küçük bir kıvılcımı büyük bir yangına çevirir. Tuz ruhu ve sud kostik de ayrı dolaplarda durur ama yangın riski asıl yanıcı ile oksitleyici arasındadır."
+  },
+  {
+   "sim": "Tema 1 zinciri: atomdan davranışa",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: zincirin son halkasında ₁₂Mg ile sağındaki ₁₃Al karşılaştırılacak. Hangisinin İE₁'i büyüktür?",
+   "o": [
+    "₁₂Mg",
+    "₁₃Al",
+    "İkisi eşit"
+   ],
+   "a": 0,
+   "e": "İE₁ Mg 738, Al 578 kJ/mol. Al sağda olsa da koparılan elektronu 3p'de tek başınadır ve daha kolay kopar; Mg'nin 3s² dizilimi küresel simetriktir. Genel eğilimin istisnası."
+  }
+ ],
+ "hesap": [
+  {
+   "kart": 1,
+   "s": "Önce sen hesapla: Etikette \"5 L suya 1 kapak (50 mL)\" yazıyor. 2 litrelik kova için kaç mL ürün gerekir?",
+   "cevap": 20,
+   "tol": 0.5,
+   "birim": "mL"
+  },
+  {
+   "kart": 2,
+   "s": "Önce sen hesapla: Domatesler 3 Haziran'da ilaçlandı; etikette \"son uygulama ile hasat arasında en az 7 gün\" yazıyor. Ürün en erken Haziran'ın kaçında hasat edilebilir?",
+   "cevap": 10,
+   "tol": 0,
+   "birim": "Haziran"
+  }
+ ],
+ "gozlem": [
+  "Uyarı: yanıcı ile oksitleyici yan yana durursa küçük bir kıvılcım büyük bir yangına dönüşebilir. Oksitleyici yanmayı besler, yanıcı madde tutuşur; bu yüzden ikisi ayrı dolaplarda, birbirinden uzakta saklanır.",
+  "Mg'nin İE₁'i (738 kJ/mol) sağındaki Al'ninkinden (578 kJ/mol) büyük; genel eğilim tersini beklerdi. Neden küresel simetri: Mg'nin 3s² dizilimi küresel simetriktir, Al'de koparılan elektron 3p'de tek başınadır ve daha kolay kopar.",
+  "Doğru seçenek: ölümler atık su çıkışının aşağısında yoğunsa atık su olası nedendir ve su ölçümüyle sınanmalıdır. Kanıta dayalı tahmin gözleme dayanır ve sınanmayı bekler; kanıtsız suçlama ölçüm yapmadan kesin hüküm verir."
+ ],
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "fen lisesi",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ],
+ "gorsel": [
+  {
+   "bolum": "3.1",
+   "yer": "bas",
+   "baslik": "Beş adım: problemden değerlendirmeye",
+   "vb": [
+    400,
+    300
+   ],
+   "nesne": [
+    {
+     "id": "b0",
+     "t": "kutu",
+     "x": 138,
+     "y": 21,
+     "w": 124,
+     "h": 38,
+     "rx": 10,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2,
+     "o": 0.25
+    },
+    {
+     "id": "t0",
+     "t": "yazi",
+     "x": 200,
+     "y": 45,
+     "s": "1. Yapılandır",
+     "fs": 14,
+     "renk": "ink",
+     "kalin": true,
+     "o": 0.25
+    },
+    {
+     "id": "b1",
+     "t": "kutu",
+     "x": 268,
+     "y": 101,
+     "w": 124,
+     "h": 38,
+     "rx": 10,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2,
+     "o": 0.25
+    },
+    {
+     "id": "t1",
+     "t": "yazi",
+     "x": 330,
+     "y": 125,
+     "s": "2. Özetle",
+     "fs": 14,
+     "renk": "ink",
+     "kalin": true,
+     "o": 0.25
+    },
+    {
+     "id": "b2",
+     "t": "kutu",
+     "x": 218,
+     "y": 231,
+     "w": 124,
+     "h": 38,
+     "rx": 10,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2,
+     "o": 0.25
+    },
+    {
+     "id": "t2",
+     "t": "yazi",
+     "x": 280,
+     "y": 255,
+     "s": "3. Tahmin et",
+     "fs": 14,
+     "renk": "ink",
+     "kalin": true,
+     "o": 0.25
+    },
+    {
+     "id": "b3",
+     "t": "kutu",
+     "x": 58,
+     "y": 231,
+     "w": 124,
+     "h": 38,
+     "rx": 10,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2,
+     "o": 0.25
+    },
+    {
+     "id": "t3",
+     "t": "yazi",
+     "x": 120,
+     "y": 255,
+     "s": "4. Güvenlik",
+     "fs": 14,
+     "renk": "ink",
+     "kalin": true,
+     "o": 0.25
+    },
+    {
+     "id": "b4",
+     "t": "kutu",
+     "x": 8,
+     "y": 101,
+     "w": 124,
+     "h": 38,
+     "rx": 10,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2,
+     "o": 0.25
+    },
+    {
+     "id": "t4",
+     "t": "yazi",
+     "x": 70,
+     "y": 125,
+     "s": "5. Değerlendir",
+     "fs": 14,
+     "renk": "ink",
+     "kalin": true,
+     "o": 0.25
+    },
+    {
+     "id": "a0",
+     "t": "ok",
+     "x1": 250,
+     "y1": 58,
+     "x2": 300,
+     "y2": 100,
+     "renk": "ink2",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "a1",
+     "t": "ok",
+     "x1": 322,
+     "y1": 140,
+     "x2": 296,
+     "y2": 230,
+     "renk": "ink2",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "a2",
+     "t": "ok",
+     "x1": 216,
+     "y1": 250,
+     "x2": 186,
+     "y2": 250,
+     "renk": "ink2",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "a3",
+     "t": "ok",
+     "x1": 104,
+     "y1": 230,
+     "x2": 76,
+     "y2": 140,
+     "renk": "ink2",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "a4",
+     "t": "ok",
+     "x1": 96,
+     "y1": 100,
+     "x2": 146,
+     "y2": 58,
+     "renk": "ink2",
+     "kal": 2,
+     "o": 0,
+     "kesik": true
+    },
+    {
+     "id": "c1",
+     "t": "yazi",
+     "x": 200,
+     "y": 145,
+     "s": "Problem:",
+     "fs": 14,
+     "renk": "ink2",
+     "kalin": true
+    },
+    {
+     "id": "c2",
+     "t": "yazi",
+     "x": 200,
+     "y": 167,
+     "s": "tıkalı lavabo",
+     "fs": 14,
+     "renk": "ink2"
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Bir problem: tıkalı lavaboya lavabo açıcı döküldü ama su hâlâ birikiyor. Hemen ikinci bir ürün dökmek yerine beş adımı izleyelim."
+    },
+    {
+     "d": {
+      "b0": {
+       "o": 1,
+       "renk": "gold",
+       "kal": 3
+      },
+      "t0": {
+       "o": 1
+      }
+     },
+     "yazi": "1. <b>Yapılandır</b>: Ne oldu, hangi maddeyle? Etikette aşındırıcı simgesi var; eklenmek istenen ikinci ürünün içeriği bilinmiyor."
+    },
+    {
+     "d": {
+      "b0": {
+       "renk": "navy",
+       "kal": 2
+      },
+      "b1": {
+       "o": 1,
+       "renk": "gold",
+       "kal": 3
+      },
+      "t1": {
+       "o": 1
+      },
+      "a0": {
+       "o": 1
+      }
+     },
+     "yazi": "2. <b>Özetle</b>: Aşındırıcı bir ürün boruda dururken üzerine ikinci bir kimyasal eklemek güvenli mi?"
+    },
+    {
+     "d": {
+      "b1": {
+       "renk": "navy",
+       "kal": 2
+      },
+      "b2": {
+       "o": 1,
+       "renk": "gold",
+       "kal": 3
+      },
+      "t2": {
+       "o": 1
+      },
+      "a1": {
+       "o": 1
+      }
+     },
+     "yazi": "3. <b>Tahmin et</b>: Etiket \"başka ürünlerle karıştırmayın\" diyor; iki ürün tepkimeye girip ısınabilir, sıçrayabilir."
+    },
+    {
+     "d": {
+      "b2": {
+       "renk": "navy",
+       "kal": 2
+      },
+      "b3": {
+       "o": 1,
+       "renk": "gold",
+       "kal": 3
+      },
+      "t3": {
+       "o": 1
+      },
+      "a2": {
+       "o": 1
+      }
+     },
+     "yazi": "4. <b>Güvenlik temelinde akıl yürüt</b>: İkinci ürün eklenmez; lavaboya eğilinmez, eldiven ve gözlük takılır, ortam havalandırılır."
+    },
+    {
+     "d": {
+      "b3": {
+       "renk": "navy",
+       "kal": 2
+      },
+      "b4": {
+       "o": 1,
+       "renk": "gold",
+       "kal": 3
+      },
+      "t4": {
+       "o": 1
+      },
+      "a3": {
+       "o": 1
+      },
+      "a4": {
+       "o": 1
+      },
+      "c1": {
+       "s": "Değerlendir:"
+      },
+      "c2": {
+       "s": "gerekirse yeni döngü"
+      }
+     },
+     "yazi": "5. <b>Değerlendir</b>: Tıkanıklık sürüyorsa kimyasal yerine pompa ya da usta. Değerlendirme gerekirse yeni bir döngü başlatır."
+    }
+   ]
+  },
+  {
+   "bolum": "3.3",
+   "yer": "Her kimyasal maddenin",
+   "baslik": "Uyumsuz iki şişe aynı rafta",
+   "vb": [
+    400,
+    250
+   ],
+   "nesne": [
+    {
+     "id": "raf",
+     "t": "cizgi",
+     "x1": 20,
+     "y1": 132,
+     "x2": 380,
+     "y2": 132,
+     "renk": "ink2",
+     "kal": 3
+    },
+    {
+     "id": "dL",
+     "t": "kutu",
+     "x": 16,
+     "y": 150,
+     "w": 160,
+     "h": 94,
+     "rx": 10,
+     "renk": "line",
+     "dolgu": "paper",
+     "kal": 2,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "dLt",
+     "t": "yazi",
+     "x": 96,
+     "y": 238,
+     "s": "Oksitleyici dolabı",
+     "fs": 13,
+     "renk": "ink2",
+     "o": 0
+    },
+    {
+     "id": "dR",
+     "t": "kutu",
+     "x": 224,
+     "y": 150,
+     "w": 160,
+     "h": 94,
+     "rx": 10,
+     "renk": "line",
+     "dolgu": "paper",
+     "kal": 2,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "dRt",
+     "t": "yazi",
+     "x": 304,
+     "y": 238,
+     "s": "Yanıcı dolabı",
+     "fs": 13,
+     "renk": "ink2",
+     "o": 0
+    },
+    {
+     "id": "lk",
+     "t": "elips",
+     "cx": 200,
+     "cy": 134,
+     "rx": 20,
+     "ry": 6,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 1,
+     "o": 0
+    },
+    {
+     "id": "bA",
+     "t": "kutu",
+     "x": 72,
+     "y": 58,
+     "w": 124,
+     "h": 72,
+     "rx": 10,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "bAt",
+     "t": "yazi",
+     "x": 134,
+     "y": 88,
+     "s": "Oksitleyici",
+     "fs": 14,
+     "renk": "ink",
+     "kalin": true
+    },
+    {
+     "id": "bAs",
+     "t": "yazi",
+     "x": 134,
+     "y": 110,
+     "s": "alevli daire",
+     "fs": 13,
+     "renk": "ink2"
+    },
+    {
+     "id": "bB",
+     "t": "kutu",
+     "x": 204,
+     "y": 58,
+     "w": 124,
+     "h": 72,
+     "rx": 10,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2
+    },
+    {
+     "id": "bBt",
+     "t": "yazi",
+     "x": 266,
+     "y": 88,
+     "s": "Yanıcı",
+     "fs": 14,
+     "renk": "ink",
+     "kalin": true
+    },
+    {
+     "id": "bBs",
+     "t": "yazi",
+     "x": 266,
+     "y": 110,
+     "s": "alev simgesi",
+     "fs": 13,
+     "renk": "ink2"
+    },
+    {
+     "id": "fi",
+     "t": "daire",
+     "cx": 300,
+     "cy": 34,
+     "r": 18,
+     "renk": "bad",
+     "dolgu": "warn2",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "fit",
+     "t": "yazi",
+     "x": 300,
+     "y": 40,
+     "s": "!",
+     "fs": 18,
+     "renk": "bad",
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "fiT",
+     "t": "yazi",
+     "x": 200,
+     "y": 26,
+     "s": "yangın riski",
+     "fs": 14,
+     "renk": "bad",
+     "kalin": true,
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Bir rafta bir oksitleyici ile yanıcı bir çözücü yan yana duruyor. Etiketlerdeki simgeler (Hafta 1) ikisinin uyumsuz olduğunu söylüyor."
+    },
+    {
+     "d": {
+      "lk": {
+       "o": 0.85,
+       "rx": 110
+      }
+     },
+     "yazi": "Oksitleyicinin şişesi çatlıyor; sızan sıvı rafa yayılıp yanıcı şişenin dibine ulaşıyor."
+    },
+    {
+     "d": {
+      "fi": {
+       "o": 1
+      },
+      "fit": {
+       "o": 1
+      },
+      "fiT": {
+       "o": 1
+      },
+      "bB": {
+       "renk": "bad",
+       "kal": 3
+      }
+     },
+     "yazi": "Küçük bir kıvılcım yeterli: yanıcı madde tutuşur, oksitleyici yanmayı besler ve yangın hızla büyür."
+    },
+    {
+     "d": {
+      "lk": {
+       "o": 0
+      },
+      "fi": {
+       "o": 0
+      },
+      "fit": {
+       "o": 0
+      },
+      "fiT": {
+       "o": 0
+      },
+      "bB": {
+       "renk": "navy",
+       "kal": 2,
+       "dx": 38,
+       "dy": 96
+      },
+      "dL": {
+       "o": 1
+      },
+      "dLt": {
+       "o": 1
+      },
+      "dR": {
+       "o": 1
+      },
+      "dRt": {
+       "o": 1
+      },
+      "bA": {
+       "dx": -38,
+       "dy": 96
+      },
+      "bAt": {
+       "dx": -38,
+       "dy": 96
+      },
+      "bAs": {
+       "dx": -38,
+       "dy": 96
+      },
+      "bBt": {
+       "dx": 38,
+       "dy": 96
+      },
+      "bBs": {
+       "dx": 38,
+       "dy": 96
+      },
+      "raf": {
+       "o": 0.3
+      }
+     },
+     "yazi": "Çözüm: uyumsuz maddeler ayrı dolaplara, sıvı şişeler sızıntı tepsisine konur. Hangi maddenin neyle uyumsuz olduğu GBF'de yazar."
+    }
+   ]
+  },
+  {
+   "bolum": "3.4",
+   "yer": "Bilgi: Sanayide",
+   "baslik": "Kaynak → yol → alıcı",
+   "vb": [
+    400,
+    250
+   ],
+   "nesne": [
+    {
+     "id": "ka",
+     "t": "kutu",
+     "x": 8,
+     "y": 16,
+     "w": 140,
+     "h": 58,
+     "rx": 10,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 2
+    },
+    {
+     "id": "kaT",
+     "t": "yazi",
+     "x": 78,
+     "y": 40,
+     "s": "Kaynak",
+     "fs": 14,
+     "renk": "ink",
+     "kalin": true
+    },
+    {
+     "id": "kaS",
+     "t": "yazi",
+     "x": 78,
+     "y": 62,
+     "s": "fazla gübre",
+     "fs": 13,
+     "renk": "ink2"
+    },
+    {
+     "id": "zem",
+     "t": "kutu",
+     "x": 0,
+     "y": 120,
+     "w": 400,
+     "h": 52,
+     "rx": 0,
+     "renk": "line",
+     "dolgu": "bg",
+     "kal": 1
+    },
+    {
+     "id": "zemT",
+     "t": "yazi",
+     "x": 200,
+     "y": 166,
+     "s": "toprak ve yeraltı suyu",
+     "fs": 13,
+     "renk": "ink2"
+    },
+    {
+     "id": "y1",
+     "t": "ok",
+     "x1": 78,
+     "y1": 76,
+     "x2": 78,
+     "y2": 140,
+     "renk": "navy",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "y2",
+     "t": "ok",
+     "x1": 90,
+     "y1": 146,
+     "x2": 300,
+     "y2": 146,
+     "renk": "navy",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "y3",
+     "t": "ok",
+     "x1": 320,
+     "y1": 140,
+     "x2": 320,
+     "y2": 78,
+     "renk": "navy",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "yT",
+     "t": "yazi",
+     "x": 196,
+     "y": 136,
+     "s": "Yol: yağmur, sulama",
+     "fs": 13,
+     "renk": "navy",
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "al",
+     "t": "kutu",
+     "x": 252,
+     "y": 16,
+     "w": 140,
+     "h": 58,
+     "rx": 10,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "alT",
+     "t": "yazi",
+     "x": 322,
+     "y": 40,
+     "s": "Alıcı",
+     "fs": 14,
+     "renk": "ink",
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "alS",
+     "t": "yazi",
+     "x": 322,
+     "y": 62,
+     "s": "kuyu suyu, aile",
+     "fs": 13,
+     "renk": "ink2",
+     "o": 0
+    },
+    {
+     "id": "s1",
+     "t": "yazi",
+     "x": 78,
+     "y": 206,
+     "s": "✓ doğru doz",
+     "fs": 13,
+     "renk": "ok",
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "s2",
+     "t": "yazi",
+     "x": 200,
+     "y": 232,
+     "s": "✓ gübresiz şerit",
+     "fs": 13,
+     "renk": "ok",
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "s3",
+     "t": "yazi",
+     "x": 322,
+     "y": 206,
+     "s": "✓ su ölçümü",
+     "fs": 13,
+     "renk": "ok",
+     "kalin": true,
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Kirliliği üç halkalı bir zincirle düşünebiliriz: <b>kaynak</b>, <b>yol</b>, <b>alıcı</b>. Kaynak: tarlaya bitkinin ihtiyacından fazla verilen gübre."
+    },
+    {
+     "d": {
+      "y1": {
+       "o": 1
+      },
+      "y2": {
+       "o": 1
+      },
+      "yT": {
+       "o": 1
+      }
+     },
+     "yazi": "<b>Yol</b>: yağmur ve sulama suyu, fazla gübreyi topraktan yeraltı suyuna taşır."
+    },
+    {
+     "d": {
+      "y3": {
+       "o": 1
+      },
+      "al": {
+       "o": 1
+      },
+      "alT": {
+       "o": 1
+      },
+      "alS": {
+       "o": 1
+      }
+     },
+     "yazi": "<b>Alıcı</b>: kuyu suyunu içen aile ve hayvanlar. Aynı model fabrikanın atık suyu ile dere için de kurulabilir."
+    },
+    {
+     "d": {
+      "s1": {
+       "o": 1
+      },
+      "s2": {
+       "o": 1
+      },
+      "s3": {
+       "o": 1
+      }
+     },
+     "yazi": "Çözüm zinciri bir halkadan keser: kaynakta doğru doz, yolda kuyu çevresinde gübresiz şerit, alıcıda düzenli su ölçümü."
+    }
+   ]
+  },
+  {
+   "bolum": "3.6",
+   "yer": "bas",
+   "baslik": "Sodyumun kimlik zinciri",
+   "vb": [
+    400,
+    350
+   ],
+   "nesne": [
+    {
+     "id": "z0",
+     "t": "kutu",
+     "x": 30,
+     "y": 6,
+     "w": 340,
+     "h": 46,
+     "rx": 10,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2,
+     "o": 1
+    },
+    {
+     "id": "zt0",
+     "t": "yazi",
+     "x": 200,
+     "y": 35,
+     "s": "Na: 11 proton, 11 elektron",
+     "fs": 15,
+     "renk": "ink",
+     "kalin": true,
+     "o": 1
+    },
+    {
+     "id": "z1",
+     "t": "kutu",
+     "x": 30,
+     "y": 63,
+     "w": 340,
+     "h": 46,
+     "rx": 10,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "zt1",
+     "t": "yazi",
+     "x": 200,
+     "y": 92,
+     "s": "1s² 2s² 2p⁶ 3s¹",
+     "fs": 15,
+     "renk": "ink",
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "za1",
+     "t": "ok",
+     "x1": 200,
+     "y1": 52,
+     "x2": 200,
+     "y2": 62,
+     "renk": "ink2",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "z2",
+     "t": "kutu",
+     "x": 30,
+     "y": 120,
+     "w": 340,
+     "h": 46,
+     "rx": 10,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "zt2",
+     "t": "yazi",
+     "x": 200,
+     "y": 149,
+     "s": "3. periyot, 1A: alkali metal",
+     "fs": 15,
+     "renk": "ink",
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "za2",
+     "t": "ok",
+     "x1": 200,
+     "y1": 109,
+     "x2": 200,
+     "y2": 119,
+     "renk": "ink2",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "z3",
+     "t": "kutu",
+     "x": 30,
+     "y": 177,
+     "w": 340,
+     "h": 46,
+     "rx": 10,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "zt3",
+     "t": "yazi",
+     "x": 200,
+     "y": 206,
+     "s": "Yarıçap 166 pm, İE₁ 496 kJ/mol",
+     "fs": 15,
+     "renk": "ink",
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "za3",
+     "t": "ok",
+     "x1": 200,
+     "y1": 166,
+     "x2": 200,
+     "y2": 176,
+     "renk": "ink2",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "z4",
+     "t": "kutu",
+     "x": 30,
+     "y": 234,
+     "w": 340,
+     "h": 46,
+     "rx": 10,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "zt4",
+     "t": "yazi",
+     "x": 200,
+     "y": 263,
+     "s": "Na⁺: 10 e⁻, neonla izoelektronik",
+     "fs": 15,
+     "renk": "ink",
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "za4",
+     "t": "ok",
+     "x1": 200,
+     "y1": 223,
+     "x2": 200,
+     "y2": 233,
+     "renk": "ink2",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "z5",
+     "t": "kutu",
+     "x": 30,
+     "y": 291,
+     "w": 340,
+     "h": 46,
+     "rx": 10,
+     "renk": "navy",
+     "dolgu": "paper",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "zt5",
+     "t": "yazi",
+     "x": 200,
+     "y": 320,
+     "s": "Davranış: metal Na ≠ tuzdaki Na⁺",
+     "fs": 15,
+     "renk": "ink",
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "za5",
+     "t": "ok",
+     "x1": 200,
+     "y1": 280,
+     "x2": 200,
+     "y2": 290,
+     "renk": "ink2",
+     "kal": 2,
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Zincirin ilk halkası atomun yapısıdır: sodyumun çekirdeğinde 11 proton var; nötr atomda 11 elektron bulunur (Hafta 2–3)."
+    },
+    {
+     "d": {
+      "z1": {
+       "o": 1
+      },
+      "zt1": {
+       "o": 1
+      },
+      "za1": {
+       "o": 1
+      }
+     },
+     "yazi": "Elektronlar orbitallere enerji sırasıyla yerleşir: 1s² 2s² 2p⁶ 3s¹. Tek değerlik elektronu 3s orbitalindedir (Hafta 4)."
+    },
+    {
+     "d": {
+      "z2": {
+       "o": 1
+      },
+      "zt2": {
+       "o": 1
+      },
+      "za2": {
+       "o": 1
+      }
+     },
+     "yazi": "En yüksek katman 3, değerlik elektronu 1: 3. periyot, 1A grubu. Sodyum bir alkali metaldir (Hafta 5–6)."
+    },
+    {
+     "d": {
+      "z3": {
+       "o": 1
+      },
+      "zt3": {
+       "o": 1
+      },
+      "za3": {
+       "o": 1
+      }
+     },
+     "yazi": "3s elektronu çekirdekten uzakta ve zayıf çekilir: atom büyük (166 pm), İE₁ küçük (496 kJ/mol) (Hafta 7 ve 10)."
+    },
+    {
+     "d": {
+      "z4": {
+       "o": 1
+      },
+      "zt4": {
+       "o": 1
+      },
+      "za4": {
+       "o": 1
+      }
+     },
+     "yazi": "Sodyum bu elektronu kolayca verir: Na⁺ iyonu 10 elektronlu, neonla izoelektroniktir (Hafta 9)."
+    },
+    {
+     "d": {
+      "z5": {
+       "o": 1
+      },
+      "zt5": {
+       "o": 1
+      },
+      "za5": {
+       "o": 1
+      }
+     },
+     "yazi": "Son halka davranıştır: metal sodyum suyla şiddetli tepkime verir; sofra tuzundaki Na⁺ iyonu yemekte kullanılır. Güvenli kullanım taneciği bilmekle başlar."
+    }
+   ]
+  }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: problemden güvenli kullanıma",
+  "vb": [
+   380,
+   360
+  ],
+  "nesne": [
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 80,
+    "y": 6,
+    "w": 220,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "kal": 2,
+    "git": "3.1"
+   },
+   {
+    "id": "h1",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 29,
+    "s": "Kimyasal problem",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1"
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 49,
+    "s": "beş adımla çöz",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1"
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 4,
+    "y": 104,
+    "w": 118,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "kal": 2,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "h2",
+    "t": "yazi",
+    "x": 63.0,
+    "y": 127,
+    "s": "Ev",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 63.0,
+    "y": 147,
+    "s": "kap, etiket, doz",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 131,
+    "y": 104,
+    "w": 118,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "kal": 2,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "h3",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 127,
+    "s": "Laboratuvar",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 147,
+    "s": "uyumsuzluk, GBF",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 258,
+    "y": 104,
+    "w": 118,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "kal": 2,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "h4",
+    "t": "yazi",
+    "x": 317.0,
+    "y": 127,
+    "s": "Sanayi, tarım",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 317.0,
+    "y": 147,
+    "s": "atık, KKD, doz",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 170,
+    "y1": 58,
+    "x2": 70,
+    "y2": 101,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a3",
+    "t": "ok",
+    "x1": 190,
+    "y1": 58,
+    "x2": 190,
+    "y2": 101,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a4",
+    "t": "ok",
+    "x1": 210,
+    "y1": 58,
+    "x2": 310,
+    "y2": 101,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 4,
+    "y": 204,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "kal": 2,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "h5",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 227,
+    "s": "Kimyanın katkısı",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 92.0,
+    "y": 247,
+    "s": "gözlem, veri, kariyer",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "kutu",
+    "x": 200,
+    "y": 204,
+    "w": 176,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "kal": 2,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "h6",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 227,
+    "s": "Tema 1 zinciri",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 288.0,
+    "y": 247,
+    "s": "atomdan davranışa",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "n7",
+    "t": "kutu",
+    "x": 80,
+    "y": 304,
+    "w": 220,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "kal": 2,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "h7",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 327,
+    "s": "Güvenli kullanım",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "s7",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 347,
+    "s": "bilgi, veri, etiket",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.6",
+    "o": 0
+   },
+   {
+    "id": "b5",
+    "t": "ok",
+    "x1": 92,
+    "y1": 256,
+    "x2": 160,
+    "y2": 301,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "b6",
+    "t": "ok",
+    "x1": 288,
+    "y1": 256,
+    "x2": 220,
+    "y2": 301,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Bu haftanın sorusu: kimyasal madde kaynaklı bir problemi nasıl çözeriz? Cevap <b>beş adımdır</b>: yapılandır, özetle, tahmin et, güvenlikle akıl yürüt, değerlendir (3.1)."
+   },
+   {
+    "d": {
+     "n2": {
+      "o": 1
+     },
+     "h2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "n3": {
+      "o": 1
+     },
+     "h3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "n4": {
+      "o": 1
+     },
+     "h4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "a2": {
+      "o": 1
+     },
+     "a3": {
+      "o": 1
+     },
+     "a4": {
+      "o": 1
+     }
+    },
+    "yazi": "Aynı yol dört ortamda işler: <b>evde</b> kap ve etiket, <b>laboratuvarda</b> uyumsuz maddeler, <b>sanayi ve tarımda</b> atık, KKD ve doz (3.2–3.4)."
+   },
+   {
+    "d": {
+     "n5": {
+      "o": 1
+     },
+     "h5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     }
+    },
+    "yazi": "Kimya yalnız risk değil, <b>katkıdır</b>: ürünleri gözlemleyip veriyi kaydeder ve yorumlarız; kariyer örnekleri de bunu gösterir (3.5)."
+   },
+   {
+    "d": {
+     "n6": {
+      "o": 1
+     },
+     "h6": {
+      "o": 1
+     },
+     "s6": {
+      "o": 1
+     }
+    },
+    "yazi": "<b>Tema 1 zinciri</b>: dizilim → yer → periyodik özellik → kararlı iyon → davranış. Aynı element atom ve iyon hâlinde farklı davranır (3.6)."
+   },
+   {
+    "d": {
+     "n7": {
+      "o": 1
+     },
+     "h7": {
+      "o": 1
+     },
+     "s7": {
+      "o": 1
+     },
+     "b5": {
+      "o": 1
+     },
+     "b6": {
+      "o": 1
+     }
+    },
+    "yazi": "Hepsi tek hedefe bağlanır: <b>güvenli ve bilinçli kullanım</b>. Bir kutuya dokun, o bölüme git."
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "Kimyasal problem çözmenin beş adımı hangileridir?",
+   "arka": "Yapılandır, özetle, tahmin et, güvenlik temelinde akıl yürüt, değerlendir. Tahmin çözümden önce, değerlendirme çözümden sonra gelir."
+  },
+  {
+   "bolum": "3.1",
+   "on": "Değerlendirme adımında hangi sorular sorulur?",
+   "arka": "Çözüm problemi gerçekten çözdü mü? Yeni bir risk doğdu mu? Problemin tekrarlanmaması için ne değişti?"
+  },
+  {
+   "bolum": "3.2",
+   "on": "Zehirlenme şüphesinde hangi numaralar aranır?",
+   "arka": "114 Ulusal Zehir Danışma Merkezi (UZEM); hayati tehlikede 112. Ürünün kabı ya da etiketi yanında olsun."
+  },
+  {
+   "bolum": "3.2",
+   "on": "\"Daha çok ürün, daha temiz\" doğru mu?",
+   "arka": "Hayır. Etiketteki miktar yeterlidir; fazlası kalıntı, buhar ve atık sudaki kirlilik demektir."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Uyumsuz maddeler nedir? Üç örnek çift ver.",
+   "arka": "Birbiriyle tehlikeli tepkimeye girebilen maddeler: asit ile baz, oksitleyici ile yanıcı, hipoklorit ile asit."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Güvenlik bilgi formunda (GBF) neler yazar?",
+   "arka": "Maddenin tehlikeleri, nasıl depolanacağı, hangi maddelerle uyumsuz olduğu, sızıntıda ve ilk yardımda ne yapılacağı."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Kaynak → yol → alıcı modeli nedir?",
+   "arka": "Kirletici kaynaktan çıkar, su, hava ya da toprak yoluyla taşınır, bir canlıya ya da ortama ulaşır. Çözüm zincirin bir halkasını keser."
+  },
+  {
+   "bolum": "3.4",
+   "on": "KKD nedir? İlaçlama yapan kişi neden KKD kullanır?",
+   "arka": "Kişisel koruyucu donanım: gözlük, eldiven, maske, iş elbisesi. İlacın deriye, göze ve solunum yoluna ulaşmasını önler."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Gözlem ile yorum arasındaki fark nedir?",
+   "arka": "Gözlem duyu ya da ölçümle elde edilen veridir: \"Sıvı renksiz ve keskin kokulu.\" Yorum veriden çıkan sonuçtur: \"Bu ürün dikkatli kullanılmalı.\""
+  },
+  {
+   "bolum": "3.5",
+   "on": "Câbir bin Hayyân, er-Râzî ve Bîrûnî hangi becerilerin öncüleridir?",
+   "arka": "Deneye dayalı çalışma, maddeleri sınıflandırma ve ölçme (özgül ağırlık): bugünkü gözlem ve veri kaydının temelleri."
+  },
+  {
+   "bolum": "3.6",
+   "on": "Tema 1 zincirinin halkaları nelerdir?",
+   "arka": "Atomun yapısı → elektron dizilimi → periyodik yer → periyodik özellikler → kararlı iyon → davranış ve güvenli kullanım."
+  }
+ ]
+}
