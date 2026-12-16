@@ -68,16 +68,16 @@
   },
   {
    "bolum": "3.7",
-   "s": "₂₂Ti atomunun dizilimi [Ar] 4s² 3d²'dir. Ti<sup>2+</sup> iyonunun dizilimi hangisidir?",
+   "s": "₃₁Ga atomunun dizilimi [Ar] 4s² 3d¹⁰ 4p¹'dir. Ga<sup>3+</sup> iyonu oluşurken elektronlar hangi alt kabuklardan ayrılır?",
    "o": [
-    "[Ar] 3d²",
-    "[Ar] 4s²",
-    "[Ar] 4s¹ 3d¹",
-    "[Ar] 4s² 3d²"
+    "4p'den 1, 4s'den 2 elektron",
+    "3d'den 3 elektron",
+    "4p'den 1, 3d'den 2 elektron",
+    "4s'den 2, 3d'den 1 elektron"
    ],
    "a": 0,
-   "ipucu": "Geçiş metali katyonlarında elektronlar en büyük n'li katmandan ayrılır. Ti'de en dış katman hangisi?",
-   "e": "Elektronlar önce en dış katmandaki 4s'den ayrılır: Ti<sup>2+</sup> = [Ar] 3d². [Ar] 4s² yanıtı \"son giren ilk çıkar\" düşüncesiyle 3d elektronlarını çıkarmaktan gelir; sık yapılan hatalar listesindeki Fe<sup>2+</sup> örneğinin aynısıdır."
+   "ipucu": "Katyonda elektronlar en büyük n'li katmandan ayrılır; aynı katmanda önce hangi alt kabuk boşalır?",
+   "e": "En dış katman n = 4'tür: önce 4p'deki 1 elektron, sonra 4s'deki 2 elektron ayrılır. Ga<sup>3+</sup> = [Ar] 3d¹⁰ (28 elektron ✓). 3d, n = 3 katmanındadır, ondan önce n = 4'teki elektronlar gider; \"son giren ilk çıkar\" düşüncesi 3d'den koparmaya götürür."
   }
  ],
  "tahmin": [
