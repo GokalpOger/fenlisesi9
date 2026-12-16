@@ -202,11 +202,16 @@ const CATALOG=[
    {id:'fiz-h10',prog:'FİZ.9.2.6',durum:'programda',ders:'Fizik',c:'var(--fiz)',konu:'Hareketin temel kavramları (grafiksiz)',dosya:'fiz-h10.html',dk:80},
    {id:'kim-h10',prog:'KİM.9.1.8, KİM.9.1.4',durum:'programda',ders:'Kimya',c:'var(--kim)',konu:'Periyodik özellikler: yarıçap, iyonlaşma enerjisi, elektronegatiflik',dosya:'kim-h10.html',dk:80},
    {id:'biy-h10',prog:'BİY.9.1.3',durum:'programda',ders:'Biyoloji',c:'var(--biy)',konu:'Bilim etiği: vaka çözümlemeleri',dosya:'biy-h10.html',dk:80}]},
- {hafta:11,baslik:'11. Hafta · Yakında',paketler:[
-   {id:'mat-h11',prog:'MAT.9.2.3, MAT.9.2.2',ders:'Matematik',c:'var(--mat)',konu:'Mutlak değerli denklem ve eşitsizlikler',dosya:'',dk:240},
-   {id:'fiz-h11',prog:'FİZ.9.2.4, FİZ.9.2.5',ders:'Fizik',c:'var(--fiz)',konu:'Kuvvet ve vektör pekiştirme: trigonometrisiz bileşke',dosya:'',dk:80},
-   {id:'kim-h11',prog:'KİM.9.1.2, KİM.9.1.1',ders:'Kimya',c:'var(--kim)',konu:'Kimya Hayattır II: kimyasal madde kullanımı ve Tema 1 bütünleştirme',dosya:'',dk:80},
-   {id:'biy-h11',prog:'BİY.9.1.4',ders:'Biyoloji',c:'var(--biy)',konu:'Canlıların ortak özellikleri',dosya:'',dk:80}]}];
+ {hafta:11,baslik:'11. Hafta · Mutlak değerli denklemler, trigonometrisiz bileşke, Kimya Hayattır II, canlıların ortak özellikleri',paketler:[
+   {id:'mat-h11',prog:'MAT.9.2.3, MAT.9.2.2',durum:'programda',ders:'Matematik',c:'var(--mat)',konu:'Mutlak değerli denklem ve eşitsizlikler',dosya:'mat-h11.html',dk:240},
+   {id:'fiz-h11',prog:'FİZ.9.2.4, FİZ.9.2.5',durum:'programda',ders:'Fizik',c:'var(--fiz)',konu:'Kuvvet ve vektör pekiştirme: trigonometrisiz bileşke',dosya:'fiz-h11.html',dk:80},
+   {id:'kim-h11',prog:'KİM.9.1.2, KİM.9.1.1',durum:'programda',ders:'Kimya',c:'var(--kim)',konu:'Kimya Hayattır II: kimyasal madde kullanımı ve Tema 1 bütünleştirme',dosya:'kim-h11.html',dk:80},
+   {id:'biy-h11',prog:'BİY.9.1.4',durum:'programda',ders:'Biyoloji',c:'var(--biy)',konu:'Canlıların ortak özellikleri',dosya:'biy-h11.html',dk:80}]},
+ {hafta:12,baslik:'12. Hafta · Yakında',paketler:[
+   {id:'mat-h12',prog:'MAT.9.2.3, MAT.9.2.1',ders:'Matematik',c:'var(--mat)',konu:'Doğrusal modelleme ve problem çözme',dosya:'',dk:240},
+   {id:'fiz-h12',prog:'FİZ.9.2.1–FİZ.9.2.7',ders:'Fizik',c:'var(--fiz)',konu:'Ünite 2 sentezi: nicelikler, vektörler, kuvvet, hareket',dosya:'',dk:80},
+   {id:'kim-h12',prog:'KİM.9.2.1',ders:'Kimya',c:'var(--kim)',konu:'Bağ oluşumuna giriş ve metalik bağ',dosya:'',dk:80},
+   {id:'biy-h12',prog:'BİY.9.1.4',ders:'Biyoloji',c:'var(--biy)',konu:'Virüsler canlı mı?',dosya:'',dk:80}]}];
 const DURUM={'programda':['Programda','ok'],'kısmen':['Programda + ek içerik','mix'],'üst sınıf':['Üst sınıf konusu','up'],'program dışı':['Program dışı','up']};
 function progLine(pk){if(!pk.prog)return '';const d=DURUM[pk.durum];return '<div class="prog">'+(d?'<span class="chip '+d[1]+'" title="Resmî 2026 programına göre">'+d[0]+'</span> ':'')+'<span>'+pk.prog+'</span></div>';}
 const ALLBADGES=[['ilk-adim','İlk Adım'],['tuzak-avcisi','Tuzak Avcısı'],['dort-dortluk','Dört Dörtlük'],['seri','Seri Çalışan'],['maratoncu','Maratoncu'],['sinav-kurdu','Sınav Kurdu'],['unite-ustasi','Ünite Ustası']];

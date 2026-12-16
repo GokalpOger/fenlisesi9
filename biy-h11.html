@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biyoloji 9 · Hafta 11 · Canlıların Ortak Özellikleri: Gözlem ve Veri Kaydı</title>
+<style>
+:root{
+  --bg:#f5f7fb; --paper:#ffffff; --ink:#14213d; --ink2:#3d4a6b; --line:#d5dbe8;
+  --navy:#1b2f6e; --navy2:#2f4aa8; --sky:#dfe7ff; --gold:#c98a12; --gold2:#fff3d6;
+  --ok:#1f7a4d; --ok2:#dff5e9; --bad:#b3261e; --bad2:#fde4e2; --tip:#7a4d00;
+  --r:10px; --font:system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,sans-serif;
+}
+[data-theme="dark"]{
+  --bg:#0f1526; --paper:#182036; --ink:#e9edf7; --ink2:#b8c2dc; --line:#2b3654;
+  --navy:#9fb3ff; --navy2:#7d95f0; --sky:#1f2c55; --gold:#f0b642; --gold2:#3a2d0f;
+  --ok:#5ed39a; --ok2:#123524; --bad:#ff8a80; --bad2:#3d1613; --tip:#f0c98a;
+}
+[data-theme="light"]{--navy:#0f4c5c;--navy2:#0b7480;--sky:#d6f1f4;--gold:#b5541d;--gold2:#ffe9dc}
+[data-theme="dark"]{--navy:#8fdde8;--navy2:#2fb8c9;--sky:#0f3238;--gold:#f0a06a;--gold2:#3d2214}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.55;font-size:17px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+[data-motion="off"] *{animation:none!important;transition:none!important}
+
+/* üst şerit */
+.top{position:static;z-index:20;background:var(--navy);color:#fff;padding:10px 14px}
+[data-theme="dark"] .top{background:#101a3d}
+.top .row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;max-width:1040px;margin:0 auto}
+.top .crumb{font-size:14px;opacity:.9;flex:1;min-width:200px}
+.top .crumb b{font-size:16px;display:block;opacity:1}
+.top button{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:20px;padding:5px 11px;font:inherit;font-size:13px;cursor:pointer}
+.top button:focus-visible,button:focus-visible,[tabindex]:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.prog{height:6px;background:rgba(255,255,255,.25);border-radius:3px;margin-top:8px;max-width:1040px;margin-left:auto;margin-right:auto;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--gold);transition:width .4s}
+
+/* sekmeler */
+nav.tabs{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:19}
+nav.tabs .in{display:flex;gap:4px;overflow-x:auto;padding:8px 10px;max-width:1040px;margin:0 auto;scrollbar-width:thin}
+nav.tabs button{flex:0 0 auto;border:1px solid transparent;background:none;color:var(--ink2);padding:7px 12px;border-radius:20px;font:inherit;font-size:14px;cursor:pointer;white-space:nowrap;display:flex;gap:6px;align-items:center}
+nav.tabs button[aria-selected="true"]{background:var(--sky);color:var(--navy);border-color:var(--navy2);font-weight:600}
+nav.tabs button .n{width:20px;height:20px;border-radius:50%;background:var(--line);color:var(--ink);font-size:12px;display:inline-flex;align-items:center;justify-content:center;font-weight:600}
+nav.tabs button.done .n{background:var(--ok);color:#fff}
+
+main{max-width:1040px;margin:0 auto;padding:18px 14px 60px}
+section.tab{display:none}
+section.tab.active{display:block}
+h1{font-size:clamp(26px,5vw,38px);line-height:1.15;margin:8px 0 6px;color:var(--navy)}
+h2{font-size:clamp(22px,4vw,28px);margin:0 0 12px;color:var(--navy)}
+h3{font-size:19px;margin:26px 0 8px}
+p{margin:8px 0;max-width:72ch}
+.lead{font-size:19px;color:var(--ink2)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin:14px 0}
+.box{border-left:5px solid var(--navy2);background:var(--sky);padding:12px 14px;border-radius:0 var(--r) var(--r) 0;margin:14px 0}
+.box.def{border-color:var(--navy2)}
+.box.warn{border-color:var(--gold);background:var(--gold2)}
+.box.life{border-color:var(--ok);background:var(--ok2)}
+.box .t{font-weight:700;margin-bottom:4px}
+.formula{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;margin:10px 0;display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center}
+.formula .m{font-size:21px;font-variant-numeric:tabular-nums}
+.formula .why{font-size:14px;color:var(--ink2);max-width:36ch}
+@media(max-width:560px){.formula{grid-template-columns:1fr}}
+sup{font-size:.7em;vertical-align:.5em}
+.rad{white-space:nowrap}
+.rad::before{content:"√";font-size:1.05em}
+.rad>i{font-style:normal;border-top:1.5px solid currentColor;padding:0 2px}
+.rad.n3::before{content:"∛"} .rad.n4::before{content:"∜"}
+.rad.nx{position:relative} .rad.nx::before{content:"√"} .rad.nx>small{position:absolute;left:-2px;top:-8px;font-size:.55em}
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:.9em;margin:0 2px}
+.frac>span:first-child{border-bottom:1.5px solid currentColor;padding:0 3px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.steps li{margin:6px 0}
+.steps .why{color:var(--ink2);font-size:15px}
+.steps li.k7h{display:none}.steps li.k7in{animation:k7f .45s ease}@keyframes k7f{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.k7bar{margin:6px 0 2px;padding:10px 12px;border:1px dashed var(--line);border-radius:10px}.k7bar .k7q{margin:0 0 8px}.k7bar .k7row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+@media print{.steps li.k7h{display:list-item}.k7bar{display:none}}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:10px 0}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:var(--sky);color:var(--navy)}
+kbd{background:var(--line);padding:1px 6px;border-radius:4px;font-size:.85em}
+
+/* etkileşim */
+.sim{background:var(--paper);border:2px solid var(--navy2);border-radius:var(--r);padding:14px;margin:16px 0}
+.sim h3{margin-top:0}
+.sim .hint{font-size:14px;color:var(--ink2);background:var(--bg);padding:8px 10px;border-radius:6px;margin-bottom:10px}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.ctrl button,.btn{background:var(--navy2);color:#fff;border:0;border-radius:8px;padding:8px 14px;font:inherit;font-size:15px;cursor:pointer;min-height:40px}
+.ctrl button.alt,.btn.alt{background:var(--paper);color:var(--navy);border:1.5px solid var(--navy2)}
+.ctrl label{display:flex;align-items:center;gap:6px;font-size:14px}
+input[type=range]{width:260px;max-width:100%;height:32px;accent-color:var(--navy2)}
+input[type=number],input[type=text]{font:inherit;padding:7px 9px;border:1.5px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);width:110px}
+.readout{font-size:18px;font-variant-numeric:tabular-nums;margin:8px 0;padding:8px 10px;background:var(--sky);border-radius:8px;display:inline-block}
+svg{max-width:100%;height:auto;display:block}
+.svgwrap{background:var(--bg);border-radius:8px;padding:6px}
+
+/* test */
+.q{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:14px;margin:12px 0}
+.q .stem{font-weight:600;margin-bottom:8px}
+.q .tag{font-size:12px;color:var(--navy);background:var(--sky);padding:2px 8px;border-radius:10px;margin-left:6px;font-weight:600}
+.opts{display:grid;gap:6px}
+.opts label{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border:1.5px solid var(--line);border-radius:8px;cursor:pointer}
+.opts label:has(input:checked){border-color:var(--navy2);background:var(--sky)}
+.q.right .opts label:has(input:checked){border-color:var(--ok);background:var(--ok2)}
+.q.wrong .opts label:has(input:checked){border-color:var(--bad);background:var(--bad2)}
+.fb{display:none;margin-top:10px;padding:10px;border-radius:8px;font-size:15px}
+.q.right .fb{display:block;background:var(--ok2);border-left:4px solid var(--ok)}
+.q.wrong .fb{display:block;background:var(--bad2);border-left:4px solid var(--bad)}
+.q.shown .fb{display:block;background:var(--sky);border-left:4px solid var(--navy2)}
+.q .qn{display:inline-block;font-size:12px;font-weight:700;color:var(--ink2);border:1px solid var(--line);border-radius:10px;padding:1px 8px;margin-right:6px;vertical-align:1px}
+.q.empty .fb{display:block;background:var(--paper);border:1px dashed var(--line);color:var(--ink2)}
+.opts label.key{border-color:var(--ok);box-shadow:inset 4px 0 0 var(--ok)}
+.res{border:1.5px solid var(--line);border-radius:var(--r);padding:12px 14px;margin:12px 0;background:var(--paper);font-size:16px;font-weight:400}
+.res .big{font-size:21px;font-weight:700;line-height:1.3}
+.res .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.res .chips a{font-size:14px;padding:4px 12px;border-radius:999px;border:1.5px solid var(--bad);color:var(--bad);text-decoration:none;min-height:36px;display:inline-flex;align-items:center}
+.res .chips a.e{border-color:var(--line);color:var(--ink2)}
+.res .note{font-size:14.5px;color:var(--ink2);margin-top:8px}
+#quizRes{scroll-margin-top:72px}
+.score{font-size:20px;font-weight:700;margin:14px 0}
+.nextbtn{margin:24px 0 0;display:flex;gap:10px;flex-wrap:wrap}
+.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.summary .card{margin:0}
+.summary .card b{display:block;color:var(--navy);margin-bottom:4px}
+@media(max-width:600px){.top{position:static;padding:8px 12px}.top .crumb{font-size:12px}.top .crumb b{font-size:14px}.top button{padding:4px 9px;font-size:12px}nav.tabs{top:0}}
+footer{max-width:1040px;margin:0 auto;padding:10px 14px 40px;font-size:13px;color:var(--ink2);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.sr{position:absolute;left:-9999px}
+section table{display:block;max-width:100%;overflow-x:auto}
+/* s4.12: erişilebilirlik ve kullanım düzeltmeleri */
+:root{color-scheme:light}[data-theme="dark"]{color-scheme:dark}
+[data-theme="dark"] .ctrl button:not(.alt):not(.link),[data-theme="dark"] .btn:not(.alt):not(.link),[data-theme="dark"] nav.tabs button.done .n{color:#0f1526}
+.ctrl button,.btn{min-height:44px}
+.ctrl label{flex-wrap:wrap}
+select{font:inherit;font-size:16px;min-height:44px;max-width:100%;padding:6px 10px;border:1.5px solid var(--ink2);border-radius:8px;background:var(--paper);color:var(--ink)}
+input[type=radio],input[type=checkbox]{width:20px;height:20px;accent-color:var(--navy2);flex:0 0 auto}
+.sim label:has(input[type=checkbox]),.sim label:has(input[type=radio]){min-height:40px;padding:6px 0}
+textarea{font:inherit;font-size:16px;padding:8px 10px;border:1.5px solid var(--ink2);border-radius:8px;background:var(--paper);color:var(--ink);resize:vertical;min-height:110px;line-height:1.45}
+nav.tabs{background-image:linear-gradient(var(--gold),var(--gold));background-repeat:no-repeat;background-position:left bottom;background-size:var(--p,0%) 3px}
+nav.tabs button{min-height:40px}
+#tabCnt{display:none}
+@media(max-width:600px){
+ #tabCnt{position:absolute;right:0;top:0;bottom:3px;display:flex;align-items:center;padding:0 10px 0 22px;font-size:13px;font-weight:700;color:var(--ink2);background:linear-gradient(90deg,transparent,var(--paper) 18px);pointer-events:none;font-variant-numeric:tabular-nums}
+ nav.tabs .in{padding-right:58px}
+ .top .crumb{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.top .crumb b{white-space:normal}}
+@media(min-width:700px){.sim svg,.svgwrap svg{max-width:min(100%,640px);max-height:72vh;margin-inline:auto}}
+.box,.sim .hint,.q .stem,.fb,section>ul,section>ol{max-width:78ch}
+details.fold>summary,details.recall>summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center;gap:6px 10px;flex-wrap:wrap;list-style:none}
+details.fold>summary::-webkit-details-marker,details.recall>summary::-webkit-details-marker{display:none}
+details.fold>summary::before,details.recall>summary::before{content:"▸";color:var(--navy2)}
+details.fold[open]>summary::before,details.recall[open]>summary::before{content:"▾"}
+details.fold[open]>summary{margin-bottom:6px}
+summary .sub{font-weight:400;font-size:14px;color:var(--ink2)}
+details.recall{margin:18px 0;border:1px solid var(--line);border-radius:var(--r);padding:4px 14px;background:var(--paper)}
+.tblhint{font-size:13px;color:var(--ink2);margin:10px 0 -4px}
+table.scrollx{box-shadow:inset -12px 0 10px -10px rgba(0,0,0,.35)}
+.resetline{margin-top:6px}
+.btn.link{background:none;border:0;color:var(--ink2);text-decoration:underline;padding:0 4px;font-size:14px}
+#toast{position:fixed;left:50%;bottom:18px;transform:translate(-50%,16px);background:var(--ink);color:var(--paper);padding:10px 18px;border-radius:999px;font-size:15px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:50;max-width:92vw;text-align:center}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+/* s5: sabit anlamsal renkler (ders paleti yalnız marka renklerini değiştirir) */
+:root{--def:#2f4aa8;--def2:#e3eaff;--warn:#a85b00;--warn2:#fff1d6}
+[data-theme="dark"]{--def:#8ea6ff;--def2:#1c2850;--warn:#f0b642;--warn2:#3a2d0f}
+.box,.box.def{border-left-color:var(--def);background:var(--def2)}
+.box.warn{border-left-color:var(--warn);background:var(--warn2)}
+.box.life{border-left-color:var(--ok);background:var(--ok2)}
+.opts label:has(input:checked){border-color:var(--ink2);background:var(--bg);box-shadow:inset 0 0 0 1px var(--ink2)}
+h3{scroll-margin-top:64px}
+.sub{font-weight:400;font-size:14px;color:var(--ink2)}
+/* s5: iki deneme */
+.q.try .fb{display:block;background:var(--warn2);border-left:4px solid var(--warn)}
+.opts label.off{opacity:.55;text-decoration:line-through}
+.opts input:disabled+span{cursor:default}
+/* s5: Dur ve dene */
+.dvd{margin:18px 0;border:2px dashed var(--def);border-radius:var(--r);padding:10px 12px 4px;background:var(--paper)}
+.dvdh{font-weight:700;color:var(--def);display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.dvd .q{border:0;padding:6px 0;margin:6px 0}
+nav.secchips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 14px;align-items:center}
+nav.secchips a{font-size:14px;border:1.5px solid var(--line);border-radius:999px;padding:6px 12px;text-decoration:none;color:var(--ink);background:var(--paper);min-height:36px;display:inline-flex;align-items:center;gap:4px}
+nav.secchips a.ok{border-color:var(--ok)}
+nav.secchips a.ok::after{content:"✓";color:var(--ok);font-weight:700}
+/* s5: tahmin, gözlem, hesap */
+.pred{border:1.5px solid var(--def);background:var(--def2);border-radius:8px;padding:10px 12px;margin:10px 0}
+.predh,.calch{font-weight:700;margin-bottom:4px}
+.pred .ctrl button{text-align:left}
+.predr{margin-top:8px;padding:8px 10px;border-radius:6px;background:var(--paper)}
+.predr.ok{border-left:4px solid var(--ok)}.predr.no{border-left:4px solid var(--warn)}
+.goz{margin:10px 0;padding-top:8px;border-top:1px solid var(--line)}
+.goz textarea{width:100%;min-height:70px;margin-top:6px}
+.goz .ans{background:var(--paper);border-left:4px solid var(--ok);padding:8px 10px;border-radius:0 6px 6px 0}
+.calc{border:1.5px solid var(--def);background:var(--def2);border-radius:8px;padding:10px 12px;margin:10px 0}
+.calc input{width:140px;font-size:16px;min-height:44px}
+.calcfb{font-size:15px;min-height:1.2em}
+.okc{color:var(--ok);font-weight:700}.noc{color:var(--bad);font-weight:700}
+/* s5: süre, düzey, hafta özeti */
+.dk{display:inline-block;font-size:13px;font-weight:600;color:var(--ink2);border:1px solid var(--line);border-radius:999px;padding:1px 9px;margin-left:8px;vertical-align:4px;white-space:nowrap}
+.plan{font-size:15px;color:var(--ink2);margin:6px 0 12px}
+.q .lv{display:inline-block;font-size:12px;font-weight:600;border-radius:10px;padding:1px 8px;margin-right:6px;vertical-align:1px;border:1px solid var(--line);color:var(--ink2)}
+.q .lv.l1{border-color:var(--ok);color:var(--ok)}.q .lv.l2{border-color:var(--def);color:var(--def)}.q .lv.l3{border-color:var(--warn);color:var(--warn)}
+.wk .wkg{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:8px 0}
+.wk .wkg div{background:var(--bg);border-radius:8px;padding:8px 10px;font-size:14px;color:var(--ink2)}
+.wk .wkg b{display:block;font-size:19px;color:var(--ink)}
+/* s5: bileşen kiti */
+.spd{margin:4px 0 8px}.spd button{min-width:56px}
+.zrow{display:flex;justify-content:flex-end;margin-top:4px}
+.zbtn{background:var(--paper);color:var(--ink);border:1.5px solid var(--line);border-radius:8px;font:inherit;font-size:14px;padding:6px 12px;min-height:40px;cursor:pointer}
+#k5zoom{position:fixed;inset:0;z-index:60;background:var(--bg);display:flex;flex-direction:column}
+#k5zoom .zbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 12px;background:var(--paper);border-bottom:1px solid var(--line);font-size:14px;color:var(--ink2)}
+#k5zoom .zin{flex:1;overflow:auto;padding:10px;-webkit-overflow-scrolling:touch}
+#k5zoom .zin svg{max-height:none;margin:0}
+.stickyfig{position:sticky;top:56px;z-index:5;background:var(--paper)}
+@media(max-width:600px){
+ table.tcards,table.tcards tbody{display:block;border:0;box-shadow:none;overflow:visible}
+ table.tcards thead,table.tcards tr.k5hr{display:none}
+ table.tcards tr{display:block;border:1px solid var(--line);border-radius:8px;margin:8px 0;padding:6px 10px;background:var(--paper)}
+ table.tcards td,table.tcards th{display:block;border:0;padding:3px 0;background:none;color:inherit;text-align:left}
+ table.tcards [data-th]::before{content:attr(data-th);display:block;font-size:12px;font-weight:700;color:var(--ink2)}
+}
+/* k6 adım adım animasyon */
+.sim.anim{border-left:5px solid var(--gold)}
+.sim.anim .svgwrap svg{max-width:560px;display:block;margin:auto}
+.k6cap{min-height:3.2em;margin:8px 0 4px;padding:10px 12px;background:var(--gold2);border-radius:10px;font-size:16px;line-height:1.5}
+.k6ctl{align-items:center}.k6ctl .k6num{min-width:3.2em;text-align:center}
+.k6dots{display:inline-flex;gap:6px;margin-left:4px}.k6dots i{width:10px;height:10px;border-radius:50%;background:var(--line);cursor:pointer;display:inline-block}.k6dots i.on{background:var(--gold)}
+.k6hot{cursor:pointer}.k6hot:focus{outline:none}.k6hot:focus-visible,.k6hot.k6sel{stroke:var(--gold);stroke-width:4}
+text.k6hot{text-decoration:underline dotted}
+.k6tip{margin-top:2px}
+.k6map text:not(.k6hot){pointer-events:none}.k6git{cursor:pointer}text.k6git{text-decoration:none}
+h3.k6flash{background:var(--gold2);border-radius:8px;transition:background .4s}
+details.k6txt>summary{font-weight:600}
+</style>
+</head>
+<body data-theme="light" data-motion="on">
+
+<header class="top">
+  <div class="row">
+    <div class="crumb">Biyoloji · Tema 1 Yaşam · Hafta 11 · BİY.9.1.4<b>Doğrudan ve dolaylı gözlemlenebilen canlılık özellikleri, gözlem formu ve veri kaydı, prokaryot ve ökaryot, beslenme çeşitleri; üç günlük gözlem görevi</b></div>
+    <a href="index.html" style="color:#fff;font-size:13px;text-decoration:none;border:1px solid rgba(255,255,255,.35);border-radius:20px;padding:5px 11px">← Ana sayfa</a><button id="themeBtn" aria-label="Koyu/açık tema">☾ Koyu tema</button>
+    <button id="motionBtn" aria-label="Animasyonları durdur/başlat">⏸ Animasyonları durdur</button>
+  </div>
+  <div class="prog" aria-hidden="true"><i id="progBar"></i></div>
+  <span class="sr" id="progText" aria-live="polite"></span>
+</header>
+
+<nav class="tabs" aria-label="Bölümler"><div class="in" role="tablist" id="tabbar"></div></nav>
+
+<main>
+
+<div id="noLogin" class="box warn" style="display:none;margin-top:0"><div class="t">Giriş yapılmadı</div>İlerlemen yalnızca bu cihazda kalır ve puan kazanmazsın. <a href="index.html">Ana sayfadan giriş yap</a>, sonra bu sayfaya dön.</div>
+
+<section class="tab" id="t1" role="tabpanel" aria-labelledby="tab1">
+  <style>.ddq{padding:10px;margin:8px 0}.ddfb{font-size:14px;margin-top:4px}.ddfb.ok,.okc{color:var(--ok)}.ddfb.no{color:var(--bad)}.ftab td,.ftab th{font-size:14px;padding:4px 6px}.gcf{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;margin:4px 0;font-size:15px}.gcf b{min-width:12em}.rout{display:block;font-size:15px}</style>
+  <h1>Bir şeyin canlı olduğunu nereden anlarız?</h1>
+  <p class="lead">Saksıya ekilen tere tohumu iki gün kıpırdamıyor gibi görünür, üçüncü gün toprağı yarıp çıkar. Bahçedeki salyangoz dokununca kabuğuna çekilir, marulda delik bırakır. Canlılığın bazı belirtilerini gözünle, cetvelle, kronometreyle görürsün; bazılarını ise ancak ölçülebilir bir etkisinden çıkarırsın. Tere solunum yapıyor mu? Salyangozun hücreleri nasıl? Bu hafta canlıları bir bilim insanı gibi gözlemleyip veriyi kaydetmeyi öğreniyoruz.</p>
+  <div class="card"><b>Program çıktıları</b>
+    <p><b>BİY.9.1.4</b> Çevresindeki canlıların özelliklerini bilimsel olarak gözlemleyebilme<br>a) Çevresindeki canlıların ortak özelliklerini gözlemleyerek tanımlar · b) Ortak özellikleri belirlemek üzere yaptığı gözlemlerden yararlanarak veri toplar ve topladığı verileri kaydeder. (c, virüsler: Hafta 12.)</p>
+    <p class="sub">Anahtar kavramlar: prokaryot, ökaryot, beslenme çeşitleri. Programın önerdiği üç günlük gözlem performans görevinin şablonu 5. sekmede.</p>
+  </div>
+  <div class="card"><p><b>Plan (yaklaşık 80 dk, 2 ders saati):</b> Neden ve hatırlatma (10 dk) → konu (30 dk) → etkileşim: BTB tüpleri ve üç günlük gözlem (20 dk) → çözümlü örnekler (10 dk) → kendini sına (10 dk). Performans görevi okul dışında üç gün sürer.</p></div>
+  <div class="box life"><div class="t">Merak sorusu</div>Kapalı bir tüpteki su bitkisinin solunum yaptığını, ona hiç dokunmadan nasıl gösterirsin? Cevap 3.5'te ve 5. sekmede.</div>
+  <div class="box def"><div class="t">Bu haftanın hedefleri</div>Canlılığın ortak özelliklerini gruplamak · doğrudan ve dolaylı gözlemlenebilen özellikleri ayırmak · gözlem formu hazırlayıp veriyi düzenli kaydetmek · prokaryot ve ökaryot hücreyi, beslenme çeşitlerini gözlem kanıtıyla ilişkilendirmek.</div>
+  <div class="nextbtn"><button class="btn" data-done="1" data-go="2">Anladım, hatırlatmaya geç →</button></div>
+</section>
+<section class="tab" id="t2" role="tabpanel" aria-labelledby="tab2">
+  <h2>Hatırlatma ve aralıklı tekrar</h2>
+  <div class="grid2">
+    <div class="card"><b>Geçen hafta: doğrula ve kaydet</b><p>Bir bilgi en az iki bağımsız güvenilir kaynakla sınanır; sonuç "doğrulandı", "çürütüldü" ya da "doğrulanamadı" diye kaydedilir. Bu hafta gözlemden yaptığın tahminleri aynı yolla doğrulayacaksın.</p></div>
+    <div class="card"><b>2 hafta önce: bilimsel süreç</b><p>Gözlem, duyularla ya da araçla elde edilen veridir; hipotez sınanabilir bir açıklamadır; teori yeni kanıtla gözden geçirilebilir. Bu hafta gözlemin iki yüzünü ayırıyoruz: doğrudan görülen ve etkisinden çıkarılan.</p></div>
+    <div class="card"><b>Hafta 1 ve 3-6'dan: hücre ve beslenme</b><p>Hafta 1'de ortak özellikleri tablo olarak gördük; Hafta 3-6'da bakteri, arke, protist, mantar, bitki ve hayvanları hücre tipi ve beslenmeyle tanıdık. Bu hafta hepsini "gözlemle nasıl anlarım?" sorusuyla birleştiriyoruz.</p></div>
+    <div class="card"><b>Dersler arası köprü</b><p>Matematik (Hafta 10): eşit aralıklarla eşit artan bir büyüklük doğrusal bir fonksiyonla gösterilir. Fide boyu tablonu grafiğe dökerken kullanacaksın.</p></div>
+  </div>
+  <h3>Aralıklı tekrar (3 soru, anında geri bildirim)</h3>
+  <div id="miniQuiz"></div>
+  <div class="nextbtn"><button class="btn" data-done="2" data-go="3">Konu anlatımına geç →</button></div>
+</section>
+<section class="tab" id="t3" role="tabpanel" aria-labelledby="tab3">
+  <h2>Konu anlatımı</h2>
+  <h3>3.1 Canlılığın ortak özellikleri</h3>
+  <p>Programın saydığı ortak özellikler on birdir. Hiçbiri tek başına canlılık kanıtı değildir (tuz kristali de büyür); canlıda hepsi bir aradadır ve hücre temelinde yürür.</p>
+  <table>
+    <tr><th>Grup</th><th>Özellikler</th><th>Kısa anlam</th></tr>
+    <tr><td><b>Yapı</b></td><td>Hücresel yapı, organizasyon</td><td>En az bir hücre; hücre → doku → organ → sistem → organizma</td></tr>
+    <tr><td><b>Madde ve enerji</b></td><td>Beslenme, enerji üretimi ve tüketimi, metabolizma, boşaltım</td><td>Madde alma; besinden enerji elde etme (solunum) ve kullanma; yapım ve yıkım tepkimelerinin bütünü; atıkları uzaklaştırma</td></tr>
+    <tr><td><b>Denge ve yanıt</b></td><td>Uyarılara tepki, homeostazi</td><td>Değişimi algılayıp yanıtlama; iç ortamı (sıcaklık, su, pH) dengede tutma</td></tr>
+    <tr><td><b>Süreklilik</b></td><td>Büyüme ve gelişme, üreme, varyasyon ve adaptasyon</td><td>Kütle ya da hücre sayısının artması, yapının değişmesi; kendine benzer birey oluşturma; aynı türün bireyleri arasındaki kalıtsal farklar ve ortama uyum</td></tr>
+  </table>
+
+  <h3>3.2 Doğrudan ve dolaylı gözlemlenebilen özellikler</h3>
+  <div class="box def"><div class="t">Tanımlar</div><b>Doğrudan gözlemlenebilen</b> özellik, duyularla ya da basit araçlarla (büyüteç, cetvel, terazi, termometre, kronometre) belirlenir. <b>Dolaylı gözlemlenebilen</b> özellik doğrudan görülemez; ölçülebilir bir etkisinden bilimsel çıkarımla tanımlanır ve güvenilir kaynaklarla doğrulanır.</div>
+  <table>
+    <tr><th>Özellik</th><th>Doğrudan: ne görürüm, ne ölçerim?</th><th>Dolaylı: hangi etkiden çıkarırım?</th></tr>
+    <tr><td>Büyüme ve gelişme</td><td>Boy, kütle, yaprak sayısı; tırtılın pupaya dönüşmesi</td><td>Hücre sayısının arttığı</td></tr>
+    <tr><td>Uyarılara tepki</td><td>Dokununca çekilme, ışığa doğru eğilme</td><td>Nasıl algılandığı</td></tr>
+    <tr><td>Beslenme</td><td>Yeme, yaprakta yeme izi</td><td>Bitkinin besin üretmesi: ışıkta CO₂ tüketimi</td></tr>
+    <tr><td>Boşaltım</td><td>Dışkı, idrar</td><td>Hücrede oluşan atıkların uzaklaştırılması</td></tr>
+    <tr><td>Enerji üretimi, metabolizma</td><td>Hayvanda soluk alıp verme hareketleri</td><td>CO₂ çıkışı (kireç suyu bulanıklaşır), açığa çıkan ısı</td></tr>
+    <tr><td>Homeostazi</td><td>Terleme, titreme</td><td>Ortam sıcaklığı değişirken vücut sıcaklığının sabit kalması</td></tr>
+    <tr><td>Hücresel yapı, organizasyon</td><td>Yaprak, kök, bacak gibi organlar</td><td>Hücreler: mikroskop ya da güvenilir kaynak</td></tr>
+    <tr><td>Üreme</td><td>Yumurta, yavru, tohum, tomurcuk</td><td>Gözlem süresinde görülmezse kaynaktan</td></tr>
+    <tr><td>Varyasyon ve adaptasyon</td><td>Bireyler arasındaki boy, renk farkları</td><td>Farkın kalıtsal olduğu; uyumun nesiller boyu oluştuğu</td></tr>
+  </table>
+  <div class="box warn"><div class="t">Gözlem mi, bildiğin bilgi mi?</div>"Salyangoz hücrelerden oluşur" doğru bir bilgidir ama üç günlük formda doğrudan gözlem değildir. Formda "gördüm, ölçtüm" ile "buradan çıkarıyorum" ayrı yazılır; dolaylı bilgiye kaynağı eklenir.</div>
+  <div class="sim">
+    <h3>Doğrudan mı, dolaylı mı? Gözlem notlarını ayıkla</h3>
+    <div class="hint">Bir öğrencinin tere ve salyangoz gözleminden sekiz not. Her not için seç: <b>Doğrudan</b> (duyu ya da basit araçla), <b>Dolaylı</b> (ölçülebilir etkiden çıkarım) ya da <b>Gözlem değil</b> (yorum, tahmin). <b>Bilgi:</b> Kireç suyu CO₂ ile bulanıklaşır.</div>
+    <div id="ddList"></div>
+    <div class="ctrl"><button id="ddReset" class="alt">↺ Sıfırla</button></div>
+    <div class="readout rout" id="ddOut"></div>
+  </div>
+  <div class="box def"><div class="t">Bu simülasyon neyi gösteriyor?</div>Aynı canlıda bazı özelliklerin (büyüme, tepki, yeme, dışkı) doğrudan, bazılarının (solunum) yalnız ölçülebilir etkisiyle gözlendiğini. Duygu yükleyen yorum ve gelecek tahmini gözlem değildir.</div>
+
+  <h3>3.3 Gözlem formu ve veri kaydı</h3>
+  <p>Gözlem formu, her gözlemin aynı biçimde yapılıp kaydedilmesini sağlayan araçtır. İyi bir formda şunlar bulunur:</p>
+  <ul>
+    <li><b>Kimlik:</b> canlının adı ve yeri, kullanılan araçlar ve birimler.</li>
+    <li><b>Zaman:</b> tarih ve saat; üç gün boyunca aynı saatler (ör. 08.00, 14.00, 20.00).</li>
+    <li><b>Ortam:</b> sıcaklık, ışık gibi koşullar.</li>
+    <li><b>Veri:</b> nicel (ölçüm ve birim) ve nitel (renk, davranış); gerekirse ölçekli çizim ya da fotoğraf.</li>
+    <li><b>Ayrı sütunlar:</b> gözlem bir sütunda, çıkarım ya da soru başka sütunda.</li>
+    <li><b>Etik:</b> canlıya zarar verme, koparma; yerinde gözle, aldıysan geri bırak. Ölçemediğin saati boş bırakıp nedenini yaz.</li>
+  </ul>
+  <table>
+    <tr><th>Gün, saat</th><th>Oda (°C)</th><th>Boy (mm)</th><th>Yaprak</th><th>Nitel gözlem</th></tr>
+    <tr><td>1. gün 08.00</td><td>19</td><td>52</td><td>2</td><td>Gövde dik</td></tr>
+    <tr><td>1. gün 20.00</td><td>21</td><td>58</td><td>2</td><td>Gövde pencereye eğik</td></tr>
+    <tr><td>2. gün 08.00</td><td>19</td><td>63</td><td>2</td><td>Yapraklar koyu yeşil</td></tr>
+    <tr><td>2. gün 20.00</td><td>22</td><td>70</td><td>3</td><td>Üçüncü yaprak açılıyor</td></tr>
+    <tr><td>3. gün 08.00</td><td>18</td><td>75</td><td>3</td><td>Değişiklik yok</td></tr>
+    <tr><td>3. gün 20.00</td><td>21</td><td>82</td><td>3</td><td>Gövde pencereye eğik</td></tr>
+  </table>
+  <p>Fasulye fidesi 60 saatte 52 mm'den 82 mm'ye uzamış: 30 mm ÷ 60 saat = <b>0,5 mm/saat</b>, yani günde yaklaşık 12 mm. Veriyi grafiğe dökmek eğilimi gösterir.</p>
+
+  <h3>3.4 Hücresel yapı: prokaryot ve ökaryot</h3>
+  <p>Bütün canlılar hücrelidir; hücre iki temel tiptedir. Grupları Hafta 3-6'da tanıdık; burada gözlem açısından toparlıyoruz.</p>
+  <table>
+    <tr><th>Özellik</th><th>Prokaryot</th><th>Ökaryot</th></tr>
+    <tr><td>Zarla çevrili çekirdek</td><td>Yok; DNA sitoplazmada</td><td>Var</td></tr>
+    <tr><td>Zarlı organeller</td><td>Yok</td><td>Var (ör. mitokondri; bitki ve alglerde kloroplast)</td></tr>
+    <tr><td>Ribozom, hücre zarı, DNA</td><td>Var</td><td>Var</td></tr>
+    <tr><td>Tipik boyut</td><td>Yaklaşık 1-5 μm</td><td>Yaklaşık 10-100 μm</td></tr>
+    <tr><td>Gruplar</td><td>Bakteriler, arkeler</td><td>Protistler, mantarlar, bitkiler, hayvanlar</td></tr>
+  </table>
+  <p>Gözün ayırt edebildiği en küçük ayrıntı yaklaşık 0,1 mm (100 μm), 1 μm ise 0,001 mm'dir. Hücre tipini çıplak gözle göremezsin: mikroskopla incelersin ya da güvenilir kaynaktan doğrularsın.</p>
+  <div class="box warn"><div class="t">Tuzak: tek hücreli = prokaryot değil</div>Amip ve öglena tek hücrelidir ama zarla çevrili çekirdekleri vardır: ökaryottur. Ölçüt hücre sayısı değil, çekirdek zarıdır.</div>
+  <div class="box warn"><div class="t">Fen lisesi derinliği (program dışı)</div>2022'de tanımlanan dev bakteri <i>Thiomargarita magnifica</i>, Karayipler'deki Guadeloupe mangrovlarında yaşar; hücresi ortalama 1 cm, en uzunları yaklaşık 2 cm'dir ve çıplak gözle görülür. DNA'sı "pepin" adı verilen zarlı keseciklerdedir. Yine de prokaryottur: çekirdek zarıyla çevrili bir çekirdeği yoktur. Bu bulgu, "prokaryot her zaman mikroskobiktir" genellemesinin sınırını gösterir.</div>
+
+  <h3>3.5 Beslenme çeşitleri</h3>
+  <p>Bütün canlılar beslenir; fark, organik besinin kaynağındadır.</p>
+  <table>
+    <tr><th>Beslenme çeşidi</th><th>Besin nereden?</th><th>Örnek</th></tr>
+    <tr><td><b>Ototrof: fotosentetik</b></td><td>Işık enerjisiyle CO₂ ve sudan kendisi üretir</td><td>Bitkiler, algler, siyanobakteriler</td></tr>
+    <tr><td><b>Ototrof: kemosentetik</b></td><td>Işık olmadan, inorganik maddelerin tepkimelerinden aldığı enerjiyle CO₂'den üretir</td><td>Nitrifikasyon bakterileri, bazı arkeler</td></tr>
+    <tr><td><b>Heterotrof</b></td><td>Hazır organik besin alır: yiyerek (hayvanlar), çürükçül olarak ölü maddeyi dışarıda sindirip emerek (mantarlar, birçok bakteri) ya da parazit olarak canlı bir konaktan</td><td>Kedi, ekmek küfü, bit</td></tr>
+    <tr><td><b>Miksotrof</b></td><td>Hem fotosentez yapar hem hazır besin alır</td><td>Öglena</td></tr>
+  </table>
+  <p><b>Bilgi:</b> Bromtimol mavisi (BTB) çözeltisi suda CO₂ arttıkça yeşilden sarıya, azaldıkça maviye döner. Kapalı bir tüpteki canlının CO₂ alışverişini, ona dokunmadan gösterir.</p>
+  <div class="box warn"><div class="t">Bitkiler de solunum yapar</div>Ototroflar da gece gündüz solunum yapar. Işıkta fotosentezle tükettikleri CO₂ ürettiklerinden fazla olduğu için net CO₂ alırlar; karanlıkta yalnız solunum sürer ve CO₂ verirler.</div>
+  <div class="nextbtn"><button class="btn" data-done="3" data-go="4">Günlük yaşama geç →</button></div>
+</section>
+<section class="tab" id="t4" role="tabpanel" aria-labelledby="tab4">
+  <h2>Günlük yaşamda canlılık gözlemi</h2>
+  <div class="card"><h3>1 · Akvaryum balığının solungaç kapağı</h3>
+    <p><b>Durum:</b> Bir öğrenci evdeki akvaryum balığının solungaç kapağının açılıp kapanmasını 15 saniye boyunca üç kez sayıyor: 20, 22, 21. Kışın ısıtıcı arızalanıp su soğuduğunda sayımlar 14, 16, 15.</p>
+    <p><b>Kavramla bağ:</b> Sayım doğrudan gözlemdir; solunumun (enerji üretimi) hızı ise bu sayımdan dolaylı çıkarılır. Balık değişken vücut sıcaklıklıdır.</p>
+    <p><b>Analiz:</b> Ilık suda ortalama 21; dakikada 21 × 4 = 84. Soğuk suda 15 × 4 = 60, yani yaklaşık %29 az. Üç sayımın ortalaması tek sayımın hatasını azaltır.</p>
+    <p><b>Sonuç:</b> Soğuk suda solunum hareketleri yavaşlar. Su sıcaklığı bilerek değiştirilmez; ani değişim balığa zarar verir.</p></div>
+  <div class="card"><h3>2 · Balkondaki fesleğen ışığa dönüyor</h3>
+    <p><b>Durum:</b> Pencere önündeki fesleğen üç günde ışığa doğru eğiliyor. Bir öğrenci her sabah 08.00'de telefonla aynı yerden, aynı açıdan fotoğraf çekiyor.</p>
+    <p><b>Kavramla bağ:</b> Uyarılara tepki doğrudan gözlemlenir; telefon kamerası ve açıölçer basit araçlardır.</p>
+    <p><b>Analiz:</b> Aynı yer, aynı saat ve aynı açı fotoğrafları karşılaştırılabilir kılar; eğilme açısı fotoğraf üzerinde açıölçerle ölçülür. Saksı ters çevrilirse birkaç gün içinde yeniden ışığa yönelir. Tepkinin nasıl oluştuğu doğrudan görülmez; kaynaktan araştırılır.</p>
+    <p><b>Sonuç:</b> Düzenli fotoğraf, ölçülebilir bir veri kaydıdır.</p></div>
+  <div class="card"><h3>3 · Buzdolabındaki marul hâlâ canlı mı?</h3>
+    <p><b>Durum:</b> Pazardan alınan marul yapraklarının bir kısmı buzdolabında, bir kısmı mutfak tezgâhında bekletiliyor. Tezgâhtakiler çok daha çabuk soluyor.</p>
+    <p><b>Kavramla bağ:</b> Koparılmış yaprağın hücreleri bir süre canlı kalır: solunum ve metabolizma sürer. Bu, hücre düzeyinde dolaylı gözlenen bir canlılıktır.</p>
+    <p><b>Analiz:</b> Hücreler solunumla depo besinlerini harcar ve su kaybeder. Soğukta metabolizma yavaşladığı için besin ve su daha yavaş tükenir. Kapalı bir kapta BTB ile CO₂ çıkışı ölçülebilir.</p>
+    <p><b>Sonuç:</b> Canlılık organizma ve hücre düzeyinde ayrı düşünülür; soğuk saklama metabolizmayı yavaşlatır.</p></div>
+  <div class="nextbtn"><button class="btn" data-done="4" data-go="5">Etkileşimli materyale geç →</button></div>
+</section>
+<section class="tab" id="t5" role="tabpanel" aria-labelledby="tab5">
+  <h2>Etkileşimli materyal</h2>
+  <div class="sim">
+    <h3>BTB tüpleri: CO₂ kim veriyor, kim alıyor?</h3>
+    <div class="hint">Tüpe ne konacağını ve ışığı seç, "▶ Başlat"a dokun ya da süreyi kaydır. Model: salyangoz solunumu +2, su veba otu solunumu +1, fotosentez (yalnız ışıkta) −3 birim/saat.</div>
+    <div class="ctrl" id="btTup"></div>
+    <div class="ctrl" id="btIs"></div>
+    <div class="ctrl"><label>Süre <input type="range" id="btT" min="0" max="6" step="0.5" value="0"> <output id="btTo">0 saat</output></label></div>
+    <div class="ctrl"><button id="btGo">▶ Başlat</button><button id="btRs" class="alt">↺ Sıfırla</button></div>
+    <div class="svgwrap"><svg id="btSvg" viewBox="0 0 380 220" role="img" aria-label="BTB tüpü ve renk ölçeği"></svg></div>
+    <div class="readout rout" id="btOut"></div>
+  </div>
+  <div class="box def"><div class="t">Bu simülasyon neyi gösteriyor?</div>Solunumun ve fotosentezin doğrudan görülmeyip CO₂'nin ölçülebilir etkisiyle (renk) gözlendiğini. Renk net değişimi gösterir: değişmemesi solunum olmadığı anlamına gelmez. Hızlar temsilîdir.</div>
+  <div class="sim">
+    <h3>Üç günlük gözlem: tere ve salyangoz</h3>
+    <div class="hint">"▶ Sonraki gözlem" zamanı bir sonraki gözlem saatine ilerletir; orada "📋 Kaydet" ile satırı forma yaz. Kısayol: "⏩ Hepsini kaydet". Sonra iki canlıda doğrudan gözlenen özellikleri işaretle ve "Değerlendir"e dokun.</div>
+    <div class="ctrl"><button id="gcNext">▶ Sonraki gözlem</button><button id="gcRec">📋 Kaydet</button><button id="gcTouch" class="alt">👆 Salyangoza dokun</button><button id="gcAll" class="alt">⏩ Hepsini kaydet</button><button id="gcRs" class="alt">↺ Sıfırla</button></div>
+    <div class="svgwrap"><svg id="gcSvg" viewBox="0 0 380 210" role="img" aria-label="Tere saksısı ve salyangoz kutusu"></svg></div>
+    <div class="readout rout" id="gcOut"></div>
+    <table class="ftab" id="gcTab"></table>
+    <div id="gcFeat"></div>
+    <div class="ctrl"><button id="gcEv">Değerlendir</button></div>
+    <div class="readout rout" id="gcFb"></div>
+  </div>
+  <div class="box def"><div class="t">Bu simülasyon neyi gösteriyor?</div>Düzenli saatlerde, birimleriyle tutulan kaydın iki canlıyı karşılaştırmayı sağladığını. Üç günde her özellik görülmez: görülmeyeni uydurma, "gözlenmedi" ya da "dolaylı, kaynakla doğrulanır" diye yaz.</div>
+  <div class="box life"><div class="t">Performans görevi şablonu · Üç günlük gözlem</div>
+    <p><b>Görev:</b> Çevrende en çok merak ettiğin iki farklı canlıyı seç. Üç gün boyunca her gün aynı üç saatte gözle, veriyi forma kaydet; sonra iki canlının ortak özelliklerini tanımlayan bir araştırma raporu yaz. Sabırlı ve kararlı ol: eksik kaydı uydurma, "ölçülemedi" diye not et.</p>
+    <table>
+      <tr><th>Gün, saat</th><th>Ortam (°C, ışık)</th><th>Ölçüm (araç, birim)</th><th>Doğrudan gözlem</th><th>Çıkarım ya da soru</th></tr>
+      <tr><td>1. gün 08.00</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>…</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>3. gün 20.00</td><td></td><td></td><td></td><td></td></tr>
+    </table>
+    <ol class="steps">
+      <li>Araştırma sorusu ve seçilen iki canlı</li>
+      <li>Yöntem: gözlem saatleri, araçlar, ortam</li>
+      <li>Veri tablosu ve bir grafik</li>
+      <li>Ortak ve farklı özellikler (doğrudan gözlenenler, verisiyle)</li>
+      <li>Dolaylı özellikler: tahmin, ölçülebilir etki, iki güvenilir kaynakla doğrulama</li>
+      <li>Sonuç, sınırlılıklar ve kaynakça</li>
+    </ol>
+    <table>
+      <tr><th>Ölçüt</th><th>4 puan</th><th>1 puan</th></tr>
+      <tr><td>Veri toplama</td><td>Dokuz kaydın hepsi aynı saatlerde ve birimli</td><td>Kayıtlar eksik, birimsiz</td></tr>
+      <tr><td>Gözlem ve çıkarım</td><td>Ayrı sütunlarda, doğru ayrılmış</td><td>Karışık</td></tr>
+      <tr><td>Ortak özellikler</td><td>En az üç ortak özellik, veriyle gerekçeli</td><td>Veriye dayanmayan liste</td></tr>
+      <tr><td>Dolaylı özellik</td><td>Tahmin, ölçülebilir etki ve iki kaynakla doğrulama</td><td>Kaynaksız iddia</td></tr>
+      <tr><td>Etik ve güvenlik</td><td>Canlıya zarar yok, yerinde gözlem</td><td>Canlı rahatsız edildi</td></tr>
+      <tr><td>Rapor</td><td>Düzenli, kaynakça eksiksiz</td><td>Kaynakça yok</td></tr>
+    </table>
+    <p class="sub">2 ve 3 puan ara düzeylerdir. Isırabilen, sokabilen ya da zehirli canlılara dokunma; gözlemden sonra ellerini yıka.</p>
+  </div>
+  <div class="box def"><div class="t">Gözlem soruları</div>1) BTB tüplerinde "İkisi" ve "☀ Işık" seç, 6 saat çalıştır. Renk neden değişmiyor? Bu sonuç tüpte solunum olmadığını mı gösterir? &nbsp; 2) Üç günlük gözlemde dokuz kaydı al. Tere 60 saatte kaç mm uzadı; ortalama uzama hızı kaç mm/saat? &nbsp; 3) Kayıtlara göre salyangoz marulu çoğunlukla hangi saatler arasında yedi? Bu, gözlem saatlerini seçerken neden önemlidir? &nbsp; 4) Hangi ortak özellik iki canlıda da doğrudan gözlendi? Enerji üretimini ikisinde nasıl gösterirdin?</div>
+  <div class="nextbtn"><button class="btn" data-done="5" data-go="6">Çözümlü örneklere geç →</button></div>
+</section>
+<section class="tab" id="t6" role="tabpanel" aria-labelledby="tab6">
+  <h2>Çözümlü örnekler</h2>
+  <div class="card"><h3>Temel · Bir gözlem formunda şu satır var: "Salı: fasulye büyümüş, yaprakları güzel, sanırım çok sulandığı için." Bu kaydı bilimsel bir kayda dönüştür.</h3>
+    <ol class="steps"><li>Eksikler: saat ve ortam yok; ölçüm ve birim yok ("büyümüş" ne kadar?); "güzel" öznel; çıkarım gözlemle karışmış.<div class="why">Kayıt, başka birine aynı bilgiyi vermeli; öznel sözcük ölçülemez.</div></li>
+    <li>Yeni kayıt: "2. gün, 08.00, oda 19 °C · boy 63 mm (cetvel), 2 yaprak, koyu yeşil, gövde dik." Çıkarım sütununa: "Sulama miktarı uzamayı etkiliyor mu?"<div class="why">Ölçüm birim ve araçla yazılır; tek gözlem neden-sonuç kanıtlamaz, bu yüzden çıkarım soru olarak kalır.</div></li></ol></div>
+  <div class="card"><h3>Temel · Gölet suyu damlası mikroskopta: A hücresi yaklaşık 30 μm, zarla çevrili çekirdeği ve kloroplastları var. B hücresi yaklaşık 2 μm, çekirdeği yok, ortamdaki hazır organik maddeyi alıyor. Hücre tipini ve beslenme çeşidini belirle.</h3>
+    <ol class="steps"><li>A: zarla çevrili çekirdek → ökaryot; kloroplast → fotosentetik ototrof olabilir (ör. bir alg).<div class="why">Hücre tipinin ölçütü çekirdek zarıdır; kloroplast besin üretmenin yapısal ipucudur.</div></li>
+    <li>B: çekirdeksiz ve yaklaşık 2 μm → prokaryot; hazır besin alıyor → heterotrof.<div class="why">Boyut tek başına ölçüt değildir; çekirdeksizlikle birlikte prokaryotu gösterir.</div></li>
+    <li>A'nın gerçekten fotosentez yaptığı, ışıkta CO₂ tüketimiyle (BTB) sınanır.<div class="why">Kloroplast görmek fotosentezi doğrudan göstermez; ölçülebilir etki gerekir.</div></li></ol></div>
+  <div class="card"><h3>Orta · İpek böceği tırtılı dut yapraklı bir kutuda iki gün gözleniyor; ikinci bir kutuya tırtılsız yaprak konuyor. Terazi: tırtıllı kutuda yaprak 20,0 g → 12,8 g; tırtılsız kutuda 20,0 g → 18,4 g; tırtıl 1,2 g → 1,9 g. Tırtıl kaç g yaprak yedi; hangi özellikler doğrudan gözlendi?</h3>
+    <ol class="steps"><li>Tırtılsız kutu kontroldür: yaprak kendiliğinden 20,0 − 18,4 = 1,6 g su kaybetti.<div class="why">Kontrol, yalnız tırtıla bağlı değişimi ayırır.</div></li>
+    <li>Tırtıllı kutuda azalma 20,0 − 12,8 = 7,2 g; yenen ≈ 7,2 − 1,6 = 5,6 g, günde ≈ 2,8 g.<div class="why">Kuruma iki kutuda eşit kabul edilir ve toplam azalmadan çıkarılır.</div></li>
+    <li>Tırtıl 0,7 g ağırlaştı: yediğinin yaklaşık %12,5'i vücuduna katıldı. Doğrudan gözlenen: beslenme, büyüme, boşaltım (dışkı).<div class="why">Kalan kütlenin dışkı ve solunumla gittiği dolaylı bir çıkarımdır; kaynakla doğrulanır.</div></li></ol></div>
+  <div class="card"><h3>Orta · Bir öğrenci performans görevi için balkondaki domates fidesini ve kafesteki muhabbet kuşunu seçiyor. Büyüme, beslenme, uyarılara tepki ve enerji üretimi için gözlem planı yap.</h3>
+    <ol class="steps"><li>Büyüme: fide boyu cetvelle, her gün aynı saatte. Kuşun üç günde ölçülebilir büyümesi beklenmez; "gözlenmedi" yazılır.<div class="why">Üç gün her özelliği görmeye yetmeyebilir; görülmeyeni uydurmak yerine not etmek bilimseldir.</div></li>
+    <li>Beslenme: kuşun yem yemesi doğrudan; fidenin besin üretmesi dolaylı (ışıkta CO₂ tüketimi, kaynakla doğrulama).<div class="why">Ototrofun beslenmesi gözle görülmez; ölçülebilir etkisi aranır.</div></li>
+    <li>Uyarılara tepki: kuş sese başını çevirir; fide pencereye eğilir. İkisinde de doğrudan.<div class="why">Ortak özelliği iki canlıda da doğrudan gözlemek raporun en güçlü kanıtıdır.</div></li>
+    <li>Enerji üretimi: kuşta soluk alıp verme hareketleri sayılır, fidede karanlıkta CO₂ artışı ölçülür; ikisi de dolaylı kanıttır.<div class="why">Hücredeki enerji üretimi görülmez; hareket sayısı ve CO₂ onun etkileridir.</div></li></ol></div>
+  <div class="card"><h3>Fen lisesi · Kurdele çiçeği ve hamster raporundan cümleler: (1) "Hamsterın kütlesi 3 günde 112 g'dan 115 g'a çıktı: büyüme." (2) "Kurdele çiçeği pencereye doğru eğildi: uyarılara tepki." (3) "İki canlı da hücrelerden oluşur." (4) "Kurdele çiçeği gece canlılık göstermez, çünkü hareket etmez." Değerlendir ve sonucu düzelt.</h3>
+    <ol class="steps"><li>(1) Ölçüm doğrudan ama 3 g, yeme ve dışkıya bağlı günlük dalgalanma olabilir; "büyüme" için daha uzun süre, hep aynı saatte tartım gerekir.<div class="why">Çıkarım, verinin taşıyabileceğinden büyük olmamalı.</div></li>
+    <li>(2) Doğru ve doğrudan; açıölçer ve aynı açıdan fotoğrafla desteklenir.<div class="why">Nicel kanıt yorumu güçlendirir.</div></li>
+    <li>(3) Doğru ama doğrudan gözlem değil: dolaylı olduğu ve kaynağı yazılmalı.<div class="why">Bilinen bilgi gözlem yerine geçmez.</div></li>
+    <li>(4) Kanıtsız ve yanlış: hareketsizlik canlılık yokluğu değildir; bitkide solunum gece de sürer.<div class="why">Gözlenmeyen özellik "yok" sayılmaz; dolaylı ölçümle sınanır.</div></li>
+    <li>Sonuç: "Doğrudan gözlenen ortak özellik: uyarılara tepki. Hücresel yapı ikisinde de kaynakla doğrulandı."<div class="why">Ortak özellik tanımı hangi kanıta dayandığını söyler.</div></li></ol></div>
+  <div class="card"><h3>Fen lisesi · <b>Bilgi:</b> Gerçek boy = görüntü boyu ÷ büyütme. 400 kez büyüten bir ışık mikroskobunda yoğurt örneğindeki çubuk biçimli hücreler 0,8 mm, yanak hücreleri 8 mm uzunluğunda görünüyor; yanak hücresinin ortasında koyu bir çekirdek seçiliyor. Hücre tiplerini değerlendir.</h3>
+    <ol class="steps"><li>Yanak hücresi: 8 mm ÷ 400 = 0,02 mm = 20 μm. Çubuk hücre: 0,8 mm ÷ 400 = 0,002 mm = 2 μm.<div class="why">Birimi μm'ye çevirmek, tablodaki tipik boyutlarla karşılaştırmayı sağlar.</div></li>
+    <li>Yanak hücresi: 20 μm ve çekirdek görülüyor → ökaryot.<div class="why">Çekirdeğin görülmesi ökaryotun belirleyici ölçütüdür.</div></li>
+    <li>Çubuk hücre: 2 μm ve çekirdek seçilmiyor → büyük olasılıkla prokaryot (yoğurt bakterisi). Ama ışık mikroskobunda bu kadar küçük hücrenin içi seçilemez; sonuç kaynakla doğrulanır.<div class="why">"Görülmedi" ile "yok" aynı değildir; aracın sınırı çıkarıma yazılır.</div></li></ol></div>
+  <div class="nextbtn"><button class="btn" data-done="6" data-go="7">Kendini sına →</button></div>
+</section>
+<section class="tab" id="t7" role="tabpanel" aria-labelledby="tab7">
+  <h2>Kendini sına</h2>
+  <p>12 soru: 4 temel, 5 orta, 3 fen lisesi; ardından 2 açık uçlu soru. Sonunda kaydet; değerlendirme öğretmenine iletilir.</p>
+  <div id="quiz"></div><div class="score" id="scoreBox"></div>
+  <div class="nextbtn"><button class="btn" id="quizCheck">Cevapları kaydet</button><button class="btn alt" id="quizReset">Testi temizle</button><button class="btn" data-done="7" data-go="8">Özete geç →</button></div>
+</section>
+<section class="tab" id="t8" role="tabpanel" aria-labelledby="tab8">
+  <h2>Özet ve tuzaklar</h2>
+  <div class="summary">
+    <div class="card"><b>Ortak özellikler</b>On bir özellik dört grupta: yapı, madde ve enerji, denge ve yanıt, süreklilik. Hepsi bir arada ve hücre temelinde.</div>
+    <div class="card"><b>Doğrudan ve dolaylı</b>Doğrudan: duyu ve basit araç (cetvel, terazi, termometre, kronometre). Dolaylı: ölçülebilir etki (CO₂, ısı, sabit vücut sıcaklığı) ve çıkarım, kaynakla doğrulama.</div>
+    <div class="card"><b>Gözlem formu</b>Aynı saatler, birimli ölçüm, ortam koşulları, nitel not; gözlem ve çıkarım ayrı sütunda; ölçülemeyen boş ve gerekçeli; canlıya saygı.</div>
+    <div class="card"><b>Hücre tipi ve beslenme</b>Prokaryot: çekirdek zarı yok (bakteri, arke). Ökaryot: çekirdek zarı ve zarlı organeller var. Ototrof (fotosentetik, kemosentetik), heterotrof (yiyerek, çürükçül, parazit), miksotrof.</div>
+  </div>
+  <h3>Sık yapılan 5 hata</h3>
+  <ol>
+    <li>Tek bir özelliği canlılık kanıtı saymak: tuz kristali de büyür; özellikler bir arada aranır.</li>
+    <li>Bilinen bilgiyi gözlem sanmak: "hücrelerden oluşur" doğrudan gözlem değildir, kaynakla doğrulanan dolaylı bilgidir.</li>
+    <li>Formu düzensiz doldurmak: farklı saatler, birimsiz sayılar, ölçülemeyen saati tahminle doldurmak, beklenmeyen veriyi silmek.</li>
+    <li>Tek hücreliyi prokaryot sanmak: amip ve öglena tek hücreli ökaryottur.</li>
+    <li>Bitkilerin solunum yapmadığını sanmak: ışıkta da solunum sürer; BTB'nin mavileşmesi yalnız net CO₂ tüketimini gösterir.</li>
+  </ol>
+  <div class="box life"><div class="t">Gelecek haftaya köprü</div><b>Hafta 12 · Virüsler canlı mı?</b> Bu haftanın ortak özellikler listesini virüslere uygulayacağız: yapı ve genel çoğalma, bakteriyofajların antibiyotiklere alternatif tedavide kullanımı ve virüslerin canlı yaşamına olumlu katkıları (BİY.9.1.4 c). Ara değerlendirme AD-2 Hafta 12'den sonra, Hafta 5-12 (H5–H12) kapsamında.</div>
+  <div class="nextbtn"><button class="btn" data-done="8" data-go="1">Haftayı tamamladım ✓</button></div>
+</section>
+</main>
+<footer><span>Fen Lisesi 9 · Biyoloji · Tema 1 · Hafta 11 · MEB Türkiye Yüzyılı Maarif Modeli'ne göre hazırlandı · <b>s4.0</b></span><button class="btn alt" id="resetAll" style="min-height:32px;padding:4px 10px;font-size:13px">İlerlemeyi sıfırla</button></footer>
+<script>
+(function(){
+"use strict";
+const S=JSON.parse(localStorage.getItem('ah9-student')||'null');
+const PAKET='biy-h11', HAFTA=11;
+const BASEKEY='ah9-biy-h11';
+const KEY=BASEKEY+(S?'-'+S.id:'');
+/* ==== VELİ RAPORU AYARI: Apps Script web uygulaması URL'sini tırnak içine yapıştır ==== */
+let WEBHOOK=localStorage.getItem('ah9-webhook')||'https://script.google.com/macros/s/AKfycbw8VTyagXZXHCfXm4SAO73OP6yTJWAshco_J7Yhiptx7QrNQC-NFwAMXmG-ELhO2PLpuQ/exec';
+const STUDENT='Öğrenci', PACKAGE='Biyoloji 9 · Tema 1 · Hafta 11 · Canlıların ortak özellikleri: gözlem ve veri kaydı';
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+let state={done:[],quiz:{},mini:{},theme:'light',motion:'on',session:null};
+try{const s=JSON.parse(localStorage.getItem(KEY));if(s)state=Object.assign(state,s);}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}};
+const TABS=['Neden?','Hatırlatma','Konu','Günlük yaşam','Etkileşim','Çözümlü','Kendini sına','Özet'];
+
+/* tema / hareket */
+const body=document.body;
+function applyTheme(){body.dataset.theme=state.theme;$('#themeBtn').textContent=state.theme==='dark'?'☀ Açık tema':'☾ Koyu tema';}
+function applyMotion(){body.dataset.motion=state.motion;$('#motionBtn').textContent=state.motion==='on'?'⏸ Animasyonları durdur':'▶ Animasyonları aç';if(state.motion==='off'){k6stopAll();if(typeof stopAll==='function')stopAll();}if(matchMedia('(prefers-reduced-motion: reduce)').matches)$('#motionBtn').textContent='Hareket azaltma açık (cihaz ayarı)';}
+$('#themeBtn').onclick=()=>{state.theme=state.theme==='dark'?'light':'dark';save();applyTheme();k4themeFix();};
+/* tema değişince (ya da önceden okunmuş renkle çizilen) şekilleri geçerli temanın renklerine çevir */
+const k4TM=(()=>{const names=[...new Set(([...document.querySelectorAll('style')].map(s=>s.textContent).join('').match(/--[a-z0-9-]+(?=\s*:)/g))||[])];
+  const rgb=v=>{const m=/^#([0-9a-f]{3}|[0-9a-f]{6})$/.exec(v);if(!m)return null;let h=m[1];if(h.length===3)h=h.replace(/./g,'$&$&');return 'rgb('+parseInt(h.slice(0,2),16)+', '+parseInt(h.slice(2,4),16)+', '+parseInt(h.slice(4,6),16)+')';};
+  const read=th=>{const o=body.dataset.theme;body.dataset.theme=th;const cs=getComputedStyle(body),r={};names.forEach(n=>{r[n]=cs.getPropertyValue(n).trim().toLowerCase();});body.dataset.theme=o;return r;};
+  const L=read('light'),D=read('dark');
+  const mk=(a,b)=>{const m={};names.forEach(n=>{const x=a[n],y=b[n];if(!x||!y||x===y||!/^#[0-9a-f]{3,6}$/.test(x))return;if(!(x in m)){m[x]=y;const rx=rgb(x),ry=rgb(y);if(rx&&ry)m[rx]=ry;}});const vals=new Set(Object.values(m));Object.keys(m).forEach(k=>{if(vals.has(k))delete m[k];});return m;};
+  return {toDark:mk(L,D),toLight:mk(D,L)};})();
+const k4COLA=['fill','stroke','stop-color'],k4COLSEL='[fill],[stroke],[stop-color],[style]';
+const k4curMap=()=>state.theme==='dark'?k4TM.toDark:k4TM.toLight;
+function k4fixEl(e,m){if(!e.getAttribute)return;for(const a of k4COLA){const v=e.getAttribute(a);if(v){const k=m[v.trim().toLowerCase()];if(k)e.setAttribute(a,k);}}
+  const st=e.getAttribute('style');if(st&&/#|rgb/.test(st)){const n=st.replace(/#[0-9a-fA-F]{6}\b|#[0-9a-fA-F]{3}\b|rgb\(\d+,\s*\d+,\s*\d+\)/g,x=>m[x.toLowerCase()]||x);if(n!==st)e.setAttribute('style',n);}}
+function k4themeFix(){const m=k4curMap();$$('main '+k4COLSEL.split(',').join(',main ')).forEach(e=>k4fixEl(e,m));}
+new MutationObserver(ms=>{const m=k4curMap();for(const r of ms){if(r.type==='attributes')k4fixEl(r.target,m);else r.addedNodes.forEach(n=>{if(n.nodeType===1){k4fixEl(n,m);n.querySelectorAll(k4COLSEL).forEach(e=>k4fixEl(e,m));}});}})
+  .observe(document.querySelector('main'),{subtree:true,childList:true,attributes:true,attributeFilter:['fill','stroke','stop-color','style']});
+$('#motionBtn').onclick=()=>{state.motion=state.motion==='on'?'off':'on';save();applyMotion();};
+const motionOn=()=>state.motion==='on'&&!matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* sekmeler */
+const bar=$('#tabbar');
+TABS.forEach((t,i)=>{const b=document.createElement('button');b.role='tab';b.id='tab'+(i+1);b.innerHTML='<span class="n">'+(i+1)+'</span>'+t;b.onclick=()=>go(i+1);bar.appendChild(b);});
+function go(i){k6stopAll();$$('section.tab').forEach(s=>s.classList.remove('active'));$('#t'+i).classList.add('active');
+  $$('#tabbar button').forEach((b,j)=>{b.setAttribute('aria-selected',j===i-1);b.classList.toggle('done',state.done.includes(j+1));});
+  window.scrollTo({top:0,behavior:motionOn()?'smooth':'auto'});location.hash='b'+i;renderProg();
+  const tb=$('#tab'+i),bx=$('#tabbar');if(tb&&bx){const r=tb.getBoundingClientRect(),br=bx.getBoundingClientRect();bx.scrollLeft+=r.left-br.left-(br.width-r.width)/2;}
+  const c=$('#tabCnt');if(c)c.textContent=i+'/8';state.last={t:i,y:0};save();setTimeout(k4tblHints,40);k5onTab(i);}
+function k4tblHints(){const sec=$('section.tab.active');if(!sec)return;k5tables(sec);sec.querySelectorAll('table').forEach(t=>{const sc=t.scrollWidth>t.clientWidth+4,h=t.previousElementSibling,has=!!(h&&h.classList.contains('tblhint'));
+  if(sc&&!has)t.insertAdjacentHTML('beforebegin','<div class="tblhint">↔ Tablo yana kayıyor: kaydırarak tamamını gör</div>');else if(!sc&&has)h.remove();t.classList.toggle('scrollx',sc);});}
+window.addEventListener('resize',()=>{clearTimeout(k4tblHints.t);k4tblHints.t=setTimeout(k4tblHints,200);});
+function k4toast(t){let e=$('#toast');if(!e){e=document.createElement('div');e.id='toast';e.setAttribute('role','status');document.body.appendChild(e);}e.textContent=t;e.classList.add('on');clearTimeout(e.t);e.t=setTimeout(()=>e.classList.remove('on'),2800);}
+function markDone(i){const nw=!state.done.includes(i);if(nw)state.done.push(i);save();syncProgress();if(nw)k4toast('✓ '+TABS[i-1]+' tamamlandı'+(S?' · +10 puan':'')+' · '+state.done.length+'/8');}
+let syncT=null;
+function syncProgress(){if(!S||!WEBHOOK)return;clearTimeout(syncT);syncT=setTimeout(()=>{const mini=MINI.reduce((a,q,i)=>a+(state.mini['m'+i]!=null&&+state.mini['m'+i]===q.a?1:0),0);
+  const d={action:'progress',id:S.id,pin:S.pin,paket:PAKET,hafta:HAFTA,done:state.done,mini,miniOf:MINI.length,activeSec:state.session?state.session.activeSec:0};
+  const cb='cb'+Date.now();const sc=document.createElement('script');window[cb]=r=>{delete window[cb];sc.remove();try{const p=r&&r.progress&&r.progress[PAKET];if(p){if(p.released&&p.locked&&state.quiz.submitted&&!state.quiz.released){state.quiz.released=1;save();renderQuiz();}if(!p.locked&&state.quiz.submitted){state.quiz.submitted='';state.quiz.released=0;save();renderQuiz();$('#scoreBox').textContent='Öğretmenin testi yeniden açtı; cevaplarını düzenleyip tekrar kaydedebilirsin.';}else if(p.locked&&!state.quiz.submitted){state.quiz.submitted=p.quizSubmitted||new Date().toISOString();save();renderQuiz();}}}catch(e){}};sc.onerror=()=>{delete window[cb];sc.remove();};sc.src=WEBHOOK+'?cb='+cb+'&d='+encodeURIComponent(JSON.stringify(d));document.body.appendChild(sc);},800);}
+function renderProg(){const p=Math.round(state.done.length/8*100);$('#progBar').style.width=p+'%';$('nav.tabs').style.setProperty('--p',p+'%');$('#progText').textContent='İlerleme %'+p;
+  $$('#tabbar button').forEach((b,j)=>b.classList.toggle('done',state.done.includes(j+1)));}
+$$('[data-go]').forEach(b=>b.onclick=()=>{markDone(+b.dataset.done);go(+b.dataset.go);});
+$('#resetAll').onclick=()=>{if(confirm('Tüm ilerleme ve test sonuçları silinsin mi?')){state.done=[];state.quiz={};state.mini={};state.chk={};state.pred={};state.goz={};state.hes={};state.last={t:1,y:0};state.session.resets=(state.session.resets||0)+1;save();location.hash='b1';location.reload();}};
+
+/* mini test */
+const MINI=[{"s": "<span class='tag'>Geçen hafta</span> Bir öğrenci \"Salyangozlar en çok geceleri etkindir\" bilgisini tek bir forum yazısında buluyor; başka güvenilir bir kaynakta bulamıyor. Bu bilgiyi doğrulama tablosuna nasıl kaydetmelidir?", "o": ["\"Doğrulanamadı\" sonucu ve \"tek kaynak\" notuyla", "\"Doğrulandı\" sonucuyla, çünkü bilgi bir kaynakta yazıyor", "\"Çürütüldü\" sonucuyla, çünkü ikinci kaynak bulunamadı", "Kaynağını yazmadan, kendi gözlemiymiş gibi"], "a": 0, "e": "Tek kaynakla sınanamayan bilgi kesin gibi yazılmaz; \"doğrulanamadı\" sonucu ve \"tek kaynak\" notuyla kaydedilir. İkinci kaynağın bulunamaması bilgiyi çürütmez. Başkasının bilgisini kendi gözlemi gibi yazmak dürüstlüğe aykırıdır. Bu hafta kendi gözleminle sınayabilirsin."}, {"s": "<span class='tag'>2 hafta önce</span> Hücre teorisi \"Bütün canlılar hücrelerden oluşur ve her hücre önceden var olan bir hücreden oluşur\" der. Bilimin doğasına göre bu teoriyle ilgili hangisi doğrudur?", "o": ["İncelenen bütün canlılarla desteklenmiştir; ona uymayan sağlam bir kanıt bulunursa gözden geçirilir", "Yeterince kanıtlandığı için artık değişmez bir bilimsel kanuna dönüşmüştür", "Yalnız mikroskopla görülebilen küçük canlılar için geçerli bir açıklamadır", "Bir bilim insanının kişisel görüşüdür, bu nedenle gözlemle sınanamaz"], "a": 0, "e": "Teori çok sayıda kanıtla desteklenen kapsamlı bir açıklamadır ve yeni kanıtla gözden geçirilebilir; kanıtlanınca kanuna dönüşmez. Hücre teorisi bütün canlılar için geçerlidir ve gözlemle sınanır: bu hafta \"hücresel yapı\" ortak özelliği olarak karşımıza çıkıyor."}, {"s": "<span class='tag'>Köprü: Matematik</span> Bir tere fidesinin boyu üç gün boyunca h(g) = 9g + 25 kuralına uyuyor (g: gün, h: mm). Hangi yorum doğrudur?", "o": ["Fide her gün 9 mm uzar; gözlem başında (g = 0) boyu 25 mm'dir", "Fide her gün 25 mm uzar; gözlem başında boyu 9 mm'dir", "3. günün sonunda fidenin boyu 27 mm olur", "Fidenin boyu her gün iki katına çıkar"], "a": 0, "e": "Doğrusal fonksiyonda g'nin katsayısı (9) her gün eklenen miktar, sabit terim (25) başlangıç değeridir. 3. gün: 9 · 3 + 25 = 52 mm; 27 mm sabit terimi unutmaktır. İki katına çıkma doğrusal değil üstel büyümedir."}];
+function renderMini(){const box=$('#miniQuiz');box.innerHTML='';MINI.forEach((q,i)=>box.appendChild(makeQ(q,'m'+i,state.mini,true)));}
+/* ana test */
+const QUIZ=[{"s": "Bir öğrenci saksıdaki sardunyayı üç gün gözlüyor. Aşağıdakilerden hangisini çıplak gözle ya da basit bir araçla doğrudan gözlemleyebilir?", "o": ["Üç gün içinde yeni bir yaprağın açılmasını", "Yaprak hücrelerinde zarla çevrili çekirdek bulunmasını", "Bitkinin karanlıkta çevresine CO₂ vermesini", "Hücrelerinde yapım ve yıkım tepkimelerinin sürmesini"], "a": 0, "e": "Yeni yaprak gözle görülür (büyüme ve gelişme). Çekirdek mikroskop ya da kaynak, CO₂ verme ölçülebilir bir etki, metabolizma tepkimeleri çıkarım gerektirir: dolaylıdır."}, {"s": "Bağırsakta yaşayan bir bakteri (<i>E. coli</i>) ile insan karaciğer hücresinin ikisinde de bulunan yapı hangisidir?", "o": ["Ribozom", "Zarla çevrili çekirdek", "Mitokondri", "Kloroplast"], "a": 0, "e": "Ribozom, hücre zarı ve DNA her iki hücre tipinde de vardır. Zarla çevrili çekirdek ve mitokondri yalnız ökaryotta; kloroplast yalnız bitki ve alg hücrelerinde bulunur."}, {"s": "Üç günlük bir gözlemde verilerin birbiriyle karşılaştırılabilir olması için en önemli kural hangisidir?", "o": ["Ölçümlerin her gün aynı saatlerde ve aynı araçla yapılması", "Her kayıtta canlıyla ilgili duygu ve beğenilerin ayrıntılı anlatılması", "Beklentiye uymayan ölçümlerin karışıklık yaratmaması için tablodan çıkarılması", "Ölçülemeyen saatlerin bir önceki günün aynı saatindeki değerle doldurulması"], "a": 0, "e": "Aynı saat ve aynı araç, farkın canlıdan mı ölçümden mi geldiğini ayırmayı sağlar. Duygular ölçülemez; veriyi silmek çarpıtma, tahminle doldurmak uydurmadır."}, {"s": "Heterotrof beslenmeyle ilgili hangisi doğrudur?", "o": ["Hazır organik besin alınır; yiyerek, emerek ya da konaktan", "Işık enerjisiyle CO₂ ve sudan kendi organik besinini üretir", "Yalnız hayvanlar âleminde görülen bir beslenme çeşididir", "Hazır besin alan canlının solunum yapmasına gerek kalmaz"], "a": 0, "e": "Heterotrof hazır organik besin alır: hayvanlar yiyerek, mantarlar ve birçok bakteri çürükçül olarak emerek, parazitler canlı bir konaktan. Mantarlar ve birçok bakteri de heterotroftur; besin üretmek ototrofun özelliğidir; her canlı solunum yapar."}, {"tag": "bağlam", "s": "Bir mısır fidesinin boyu (mm) cetvelle ölçülüyor: 1. gün 08.00: 40 · 20.00: 46 · 2. gün 08.00: 54 · 20.00: 59 · 3. gün 08.00: 64. Fide hangi 12 saatlik aralıkta en çok uzamıştır?", "o": ["1. gün 20.00 ile 2. gün 08.00 arası", "2. gün 20.00 ile 3. gün 08.00 arası", "1. gün 08.00 ile 20.00 arası", "2. gün 08.00 ile 2. gün 20.00 arası"], "a": 0, "e": "Aralık farkları: 6, 8, 5, 5 mm. En çok uzama 1. gün 20.00 ile 2. gün 08.00 arasında (8 mm). En büyük ölçüm (64 mm) son kayıttır ama uzama miktarı değildir: hız farkla bulunur."}, {"tag": "bağlam", "s": "Kapalı bir tüpe bir canlı ve yeşil BTB çözeltisi konuyor; tüp aydınlıkta bekletiliyor. 4 saat sonra çözelti sarı oluyor. Bu sonuç tek başına hangisini gösterir?", "o": ["Canlının o koşulda ürettiği CO₂'nin tükettiğinden fazla olduğunu", "Canlının kesinlikle heterotrof beslenen bir canlı olduğunu", "Canlının ışıkta bile hiçbir koşulda fotosentez yapamayan bir canlı olduğunu", "Canlının hücresinde zarla çevrili çekirdek bulunmadığını"], "a": 0, "e": "Sarıya dönüş net CO₂ artışını gösterir. Işık zayıfsa bir bitki de net CO₂ verebilir; bu yüzden heterotrofluk ya da fotosentez yapamama kesinleşmez. Renk hücre tipi hakkında bilgi vermez."}, {"s": "Bir öğrenci \"Tek hücreli canlıların hepsi prokaryottur\" diyor. Bu iddiayı çürütmek için en uygun kanıt hangisidir?", "o": ["Tek hücreli maya hücresinde zarla çevrili çekirdek bulunması", "Bakteri hücrelerinde zarla çevrili çekirdek bulunmaması", "Bitkilerin ve hayvanların çok hücreli canlılar olması", "Arkelerin de bakteriler gibi tek hücreli canlılar olması"], "a": 0, "e": "Bir genellemeyi çürütmek için ona uymayan tek bir sağlam örnek yeter: maya tek hücrelidir ama çekirdek zarı vardır, ökaryottur. Öteki seçenekler iddiayla çelişmez."}, {"s": "Bir öğrenci bir canlının homeostazi gösterdiğini dolaylı gözlemle ortaya koymak istiyor. En uygun ölçüm planı hangisidir?", "o": ["Ortam sıcaklığı değişirken vücut sıcaklığını düzenli ölçüp karşılaştırmak", "Canlının bir saat boyunca kaç kez yer değiştirdiğini sayıp gözlem formuna kaydetmek", "Canlının boyunu üç gün boyunca her gün aynı saatte cetvelle ölçmek", "Canlının bir öğünde yediği besinin kütlesini terazide bir kez tartmak"], "a": 0, "e": "Homeostazi iç ortamın dengede tutulmasıdır; ortam değişirken iç değerin (vücut sıcaklığı) sabit kalması onun ölçülebilir etkisidir. Öteki ölçümler hareket, büyüme ve beslenmeyle ilgilidir."}, {"tag": "bağlam", "s": "<b>Bilgi:</b> Küsküt (<i>Cuscuta</i>), klorofil taşımayan, sarı-turuncu ipliksi gövdesiyle başka bitkilere sarılan ve emeçleriyle onların iletim borularından besin alan bir bitkidir.<br>Bir bağda asmalara sarılmış küsküt görülüyor. Küskütün beslenme çeşidi ve bunu destekleyen gözlem hangisidir?", "o": ["Parazit heterotrof: yeşil değil, canlı konağa emeçlerle bağlı", "Fotosentetik ototrof: bir bitkidir ve bütün bitkiler fotosentez yapar", "Çürükçül heterotrof: ölü bitki kalıntılarını dışarıda sindirip emer", "Kemosentetik ototrof: ışık kullanmadan kendi besinini üretir"], "a": 0, "e": "Klorofil yok, besin canlı bir konaktan alınıyor: parazit heterotrof. \"Bitki = ototrof\" genellemesi bu örnekte geçersizdir. Konak canlıdır, bu yüzden çürükçül değildir."}, {"tag": "bağlam", "s": "<b>Bilgi:</b> Kireç suyu CO₂ ile bulanıklaşır.<br>Bir öğrenci iki kapalı kavanoza eşit miktarda nemli bahçe toprağı koyuyor; birindeki toprağı önceden fırında bir saat ısıtıp soğutuyor. Her kavanoza açık bir kap kireç suyu yerleştiriyor. İki gün sonra yalnız ısıtılmamış topraklı kavanozdaki kireç suyu bulanık. En uygun sonuç hangisidir?", "o": ["Toprakta gözle görülmeyen, solunum yapan canlılar vardır; ısıtma onları öldürmüştür", "Toprağın kendisi canlıdır, çünkü bir kavanozda CO₂ üretmiştir", "Isıtılmış kavanozda hiç canlı bulunmadığı için deney geçersizdir", "Bahçe toprağındaki canlıların hepsinin prokaryot olduğu kanıtlanmıştır"], "a": 0, "e": "Isıtılmış toprak kontrol grubudur; fark, canlıların solunumuyla açıklanır. Toprak bir ortamdır, canlı değildir. Kontrol grubunun boş çıkması deneyi geçersiz kılmaz, tersine gerekir. Hücre tipi bu düzenekle belirlenemez."}, {"s": "Üç canlı için gözlem verileri: K: tek hücreli, zarla çevrili çekirdekli; ışıkta fotosentez yapar, karanlıkta ortamdaki organik maddeyi alarak yaşar. L: çekirdeksiz; karanlık toprakta, amonyak gibi maddelerin tepkimelerinden aldığı enerjiyle CO₂'den organik madde üretir. M: çok hücreli, kloroplastı yok; besinini yutup vücudunda sindirir. Hangi eşleştirme doğrudur?", "o": ["K: ökaryot, miksotrof · L: prokaryot, kemosentetik ototrof · M: ökaryot, heterotrof", "K: prokaryot, fotosentetik ototrof · L: prokaryot, heterotrof · M: ökaryot, heterotrof", "K: ökaryot, heterotrof · L: ökaryot, kemosentetik ototrof · M: ökaryot, çürükçül heterotrof", "K: ökaryot, miksotrof · L: prokaryot, fotosentetik ototrof · M: prokaryot, heterotrof"], "a": 0, "e": "K çekirdek zarlı (ökaryot), hem üretir hem hazır alır (miksotrof). L çekirdeksiz (prokaryot), ışıksız kimyasal enerjiyle üretir (kemosentetik ototrof). M çok hücreli ve yutarak beslenir (ökaryot heterotrof)."}, {"tag": "bağlam", "s": "Aynı paketten alınan tere tohumları aynı saksıya ekiliyor. 3. günün sonunda 10 fidenin boyları 18 ile 31 mm arasında. Bu veriden hangi sonuç çıkarılabilir?", "o": ["Boy farkı doğrudan gözlenmiştir; farkın kalıtsal mı ortamdan mı olduğu bu veriyle ayırt edilemez", "Farkın tamamı kalıtsaldır, çünkü tohumların hepsi aynı paketten alınmıştır", "Kısa kalan fideler büyüme özelliği göstermediği için cansız sayılmalıdır", "Fideler aynı türden olduğundan bu fark yalnız ölçüm hatasından kaynaklanır"], "a": 0, "e": "Bireyler arası fark cetvelle doğrudan görülür. Varyasyon kalıtsal farktır; ama aynı saksıdaki konum, ışık ya da su farkı da boyu etkiler: ayırmak için kontrollü deney gerekir. Kısa fide de büyümüştür; 13 mm'lik fark cetvelin hatasından çok büyüktür."}, {"open": true, "s": "Performans görevine hazırlık: Çevrenden iki canlı seç. (a) Her biri için üç gün boyunca doğrudan gözleyebileceğin iki özelliği, kullanacağın aracı ve birimi yaz. (b) Dolaylı gözlemlenebilen bir özellik için tahminini ve onu sınayacak ölçülebilir bir etkiyi yaz. (c) Gözlem sırasında uyacağın iki etik kuralı yaz.", "ans": "Örnek: Saksıdaki fesleğen ve bahçedeki karıncalar. (a) Fesleğen: boy (cetvel, mm), ışığa eğilme (açıölçer, derece). Karınca: yuvadan bir dakikada çıkan karınca sayısı (kronometre, sayı/dk), şeker parçasına ulaşma süresi (kronometre, s). (b) Tahmin: fesleğen solunum yapar; karanlıkta kapalı bir düzenekte kireç suyu bulanıklaşır ya da BTB sarıya döner; sonuç iki güvenilir kaynakla doğrulanır. (c) Bitkiyi koparmamak, yuvayı bozmamak; gözlemden sonra elleri yıkamak.", "e": "Ölçütler: her özellik için uygun araç ve birim; doğrudan ile dolaylının doğru ayrılması; ölçülebilir etkinin somut olması; etik kuralların canlıya saygıya dayanması."}, {"open": true, "s": "Bir arkadaşın \"Kuru fasulye tohumları cansızdır, çünkü üç gün izlesek de hiçbir değişiklik göstermez\" diyor. <b>Bilgi:</b> Kuru tohumda metabolizma çok yavaştır; tohum su alınca hızlanır ve çimlenme başlar. (a) Bu çıkarımdaki hatayı doğrudan ve dolaylı gözlem kavramlarıyla açıkla. (b) Tohumların canlılığını dolaylı olarak sınayan, kontrol gruplu bir düzenek tasarla: gruplar, ölçülecek etki, araç ve beklenen sonuç.", "ans": "(a) Değişiklik görülmemesi canlılık özelliği olmadığını göstermez; yavaş metabolizma doğrudan görülmez, ölçülebilir etkisiyle (CO₂, ısı) sınanmalıdır. (b) Grup A: ıslatılıp çimlenmeye bırakılan tohumlar; grup B (kontrol): haşlanıp soğutulan aynı sayıda tohum. Her grup kapalı bir kavanozda, yanında kireç suyu (ya da termos içinde termometre). Beklenen: A'da kireç suyu bulanıklaşır ya da sıcaklık artar, B'de belirgin değişim olmaz. Sonuç: canlı tohumlar solunum yapar.", "e": "Ölçütler: \"gözlenmedi\" ile \"yok\" ayrımı; kontrol grubunun tek farkının canlılık olması; ölçülebilir etkinin ve aracın belirtilmesi; beklenen sonucun karşılaştırmalı yazılması."}];
+const K5EK={"paket":"biy-h11","kontrol":[{"bolum":"3.1","s":"Doymuş tuz çözeltisine asılan bir tuz kristali günlerce büyüyor. Bu kristal neden canlı sayılmaz?","o":["Hücresi yok; büyümesi madde birikmesidir, öteki ortak özellikler yok","Hareket etmiyor; yerinden kendiliğinden ayrılabilen her şey canlı sayılır","Çok yavaş büyüyor; canlılar her zaman hızlı büyür","Rengi değişmiyor; canlıların rengi sürekli değişir"],"a":0,"ipucu":"Tek bir özellik yeter mi, yoksa ortak özellikler bir arada mı aranır?","e":"Büyüme tek başına canlılık kanıtı değildir. Kristal hücreli değildir; büyümesi çözeltideki maddenin yüzeyde birikmesidir. Beslenme, solunum, tepki, üreme gibi öteki ortak özellikler görülmez."},{"bolum":"3.2","s":"Aşağıdakilerden hangisi dolaylı bir gözlemdir?","o":["Su bitkisinden ışıkta kabarcık çıkmasından besin ürettiğini çıkarmak","Kedinin bir öğünde yediği mamanın kütlesini terazide tartıp forma kaydetmek","Örümceğin ağına dokunulunca hızla ağın kenarına kaçtığını görmek","Kurbağa yavrusunun arka bacaklarının çıktığını büyüteçle görmek"],"a":0,"ipucu":"Hangisinde gözlenen şey ile varılan sonuç aynı şey değil?","e":"Kabarcık doğrudan görülür; ama besin üretimi görülmez, bu ölçülebilir etkiden çıkarılır ve kaynakla doğrulanır. Öteki üçü duyu ya da basit araçla doğrudan gözlemdir."},{"bolum":"3.3","s":"Bir gözlem formundaki satırlardan hangisi bilimsel kayda en uygundur?","o":["2. gün, 14.00, 21 °C: boy 47 mm (cetvel); 3. yaprak açılıyor","2. gün: fide epey uzadı, yaprakları çok güzel ve sağlıklı görünüyor","14.00: fide 47, susamış gibi duruyor, yarın bol sularım","2. gün, 14.00: fide hızla büyüdü, çünkü bol güneş aldı"],"a":0,"ipucu":"Zaman, ortam, birimli ölçüm ve araç; yorum yok.","e":"İyi kayıt gün ve saat, ortam koşulu, birimli ölçüm ve aracı içerir; nitel gözlem nesnel yazılır. \"Güzel\", \"susamış gibi\" öznel; \"çünkü güneş aldı\" çıkarımdır, ayrı sütuna yazılır."},{"bolum":"3.4","s":"Mikroskopta incelenen bir hücrenin prokaryot mu ökaryot mu olduğuna karar vermek için en belirleyici ölçüt hangisidir?","o":["Zarla çevrili bir çekirdeğinin bulunup bulunmadığı","Hücrenin tek başına mı yoksa koloni hâlinde mi yaşadığı","Hücrenin hareket edip etmediği","Hücrenin yeşil renkli olup olmadığı"],"a":0,"ipucu":"Amip tek hücreli, ama ökaryot. Ölçüt hücre sayısı olamaz.","e":"Prokaryotta zarla çevrili çekirdek yoktur, ökaryotta vardır. Tek hücrelilik, hareket ya da renk iki tipte de görülebilir."},{"bolum":"3.5","s":"Aşağıdaki canlı ve beslenme çeşidi eşleştirmelerinden hangisi doğrudur?","o":["Siyanobakteri: fotosentetik ototrof","Nitrifikasyon bakterisi: fotosentetik ototrof","Ekmek küfü: kemosentetik ototrof","Su veba otu: heterotrof"],"a":0,"ipucu":"Işık mı, inorganik tepkime mi, hazır besin mi?","e":"Siyanobakteriler ışıkla fotosentez yapar. Nitrifikasyon bakterileri ışık kullanmaz, kemosentetiktir; ekmek küfü çürükçül heterotroftur; su veba otu fotosentetik ototroftur."}],"tahmin":[{"sim":"BTB tüpleri: CO₂ kim veriyor, kim alıyor?","s":"Çalıştırmadan önce tahmin et: tüpe yalnız su veba otu koyup \"☾ Karanlık\" seçersen 6 saat sonra çözelti ne olur?","o":["Maviye döner, çünkü bitki CO₂ tüketir","Yeşil kalır, çünkü bitki karanlıkta hiçbir şey yapmaz","Sarıya döner, çünkü karanlıkta yalnız solunum sürer"],"a":2,"e":"Karanlıkta fotosentez olmaz ama solunum sürer: bitki CO₂ verir, net +1 birim/saat. 6 saatte çözelti sarıya döner. Bitkiler de solunum yapar."},{"sim":"Üç günlük gözlem: tere ve salyangoz","s":"Çalıştırmadan önce tahmin et: salyangoz marulun çoğunu hangi saatler arasında yer?","o":["Gündüz, 08.00 ile 20.00 arasında","Gece, 20.00 ile 08.00 arasında","Gün boyu eşit hızla"],"a":1,"e":"Kayıtlarda yenen 7,5 cm²'nin 6 cm²'si gece yenmiş. Salyangoz gündüz kabuğunda kalır, gece etkindir: gözlem saatleri bunu kapsamalıdır."}],"gozlem":["Işıkta su veba otunun fotosentezle tükettiği CO₂ (−3), iki canlının solunumla verdiği CO₂'ye (+2 ve +1) eşit: net 0, renk yeşil kalır. Bu solunum olmadığını göstermez; ikisi de solunum yapıyor, yalnız net değişim yok. Ayırmak için her canlı ayrı tüpte ve karanlıkta da sınanır.","Tere 10 mm'den 34 mm'ye uzadı: 24 mm. 24 mm ÷ 60 saat = 0,4 mm/saat, günde yaklaşık 9,6 mm.","Yenen 7,5 cm² marulun 6 cm²'si akşam 20.00 ile sabah 08.00 arasında yenmiş: salyangoz gece etkindir. Yalnız gündüz gözlem yapan biri beslenmeyi neredeyse göremezdi; gözlem saatleri canlının etkin olduğu zamanı da kapsamalıdır.","Uyarılara tepki: tere ışığa doğru eğildi, salyangoz dokununca kabuğuna çekildi. Enerji üretimi (solunum) ikisinde de dolaylıdır: kapalı kapta kireç suyunun bulanıklaşması ya da BTB'nin sarıya dönmesi (tere için karanlıkta) ile gösterilir ve kaynakla doğrulanır."],"hesap":[{"kart":1,"s":"Önce sen hesapla: Ilık sudaki üç 15 saniyelik sayım 20, 22 ve 21. Ortalamayı dakikaya çevir: solungaç kapağı dakikada kaç kez açılıp kapanır?","cevap":84,"tol":0,"birim":"kez/dk"}],"duzey":["temel","temel","temel","temel","orta","orta","orta","orta","orta","fen lisesi","fen lisesi","fen lisesi","açık uçlu","açık uçlu"],"gorsel":[{"bolum":"3.3","yer":"Fasulye fidesi 60 saatte","baslik":"Tablodan grafiğe: büyüme hızı","vb":[420,280],"nesne":[{"id":"ax","t":"cizgi","x1":50,"y1":240,"x2":400,"y2":240,"renk":"line","kal":2},{"id":"ay","t":"cizgi","x1":50,"y1":40,"x2":50,"y2":240,"renk":"line","kal":2},{"id":"axT","t":"yazi","x":400,"y":262,"s":"zaman (saat) →","renk":"ink2","fs":13,"hiza":"sag"},{"id":"ayT","t":"yazi","x":58,"y":34,"s":"boy (mm)","renk":"ink2","fs":13,"hiza":"sol"},{"id":"x0","t":"yazi","x":60,"y":262,"s":"0","renk":"ink2","fs":13},{"id":"x6","t":"yazi","x":390,"y":228,"s":"60","renk":"ink2","fs":13},{"id":"y52","t":"yazi","x":44,"y":197,"s":"52","renk":"ink2","fs":13,"hiza":"sag"},{"id":"y82","t":"yazi","x":44,"y":77,"s":"82","renk":"ink2","fs":13,"hiza":"sag"},{"id":"tr","t":"cizgi","x1":60.0,"y1":192,"x2":390.0,"y2":72,"renk":"gold","kal":2.5,"kesik":true,"o":0,"bilgi":"Eğilim çizgisi: ilk ve son ölçümü birleştirir. Eğimi ortalama büyüme hızıdır."},{"id":"p0","t":"daire","cx":60.0,"cy":192,"r":7,"renk":"navy","dolgu":"navy","kal":1.5,"bilgi":"1. gün 08.00: 52 mm"},{"id":"p1","t":"daire","cx":126.0,"cy":168,"r":7,"renk":"navy","dolgu":"navy","kal":1.5,"bilgi":"1. gün 20.00: 58 mm"},{"id":"p2","t":"daire","cx":192.0,"cy":148,"r":7,"renk":"navy","dolgu":"navy","kal":1.5,"bilgi":"2. gün 08.00: 63 mm"},{"id":"p3","t":"daire","cx":258.0,"cy":120,"r":7,"renk":"navy","dolgu":"navy","kal":1.5,"bilgi":"2. gün 20.00: 70 mm"},{"id":"p4","t":"daire","cx":324.0,"cy":100,"r":7,"renk":"navy","dolgu":"navy","kal":1.5,"bilgi":"3. gün 08.00: 75 mm"},{"id":"p5","t":"daire","cx":390.0,"cy":72,"r":7,"renk":"navy","dolgu":"navy","kal":1.5,"bilgi":"3. gün 20.00: 82 mm"},{"id":"dx","t":"cizgi","x1":60.0,"y1":192,"x2":390.0,"y2":192,"renk":"warn","kal":2,"kesik":true,"o":0},{"id":"dy","t":"cizgi","x1":390.0,"y1":192,"x2":390.0,"y2":72,"renk":"warn","kal":2,"kesik":true,"o":0},{"id":"dxT","t":"yazi","x":225,"y":214,"s":"60 saat","renk":"warn","fs":14,"kalin":true,"o":0},{"id":"dyT","t":"yazi","x":380,"y":140,"s":"30 mm","renk":"warn","fs":14,"kalin":true,"hiza":"sag","o":0},{"id":"h1","t":"yazi","x":220,"y":60,"s":"Altı ölçüm, eşit aralık","renk":"ink","fs":16,"kalin":true}],"adim":[{"yazi":"Tablodaki altı ölçümü noktalara dök: yatay eksen zaman, dikey eksen boy. Ölçümler <b>eşit aralıklarla<\/b> alındığı için noktalar karşılaştırılabilir."},{"yazi":"İlk ve son noktayı birleştiren <b>eğilim çizgisi<\/b> genel yönü gösterir: fide düzenli uzuyor. Noktaların çizgiden biraz sapması doğaldır.","ms":900,"d":{"tr":{"o":1},"h1":{"s":"Eğilim: düzenli uzama"}}},{"yazi":"Hız = boydaki değişim ÷ süre = 30 mm ÷ 60 saat = <b>0,5 mm/saat<\/b>. Ölçülemeyen bir saat olsaydı nokta boş kalırdı; tahminle doldurmak veri uydurmaktır.","ms":900,"d":{"dx":{"o":1},"dy":{"o":1},"dxT":{"o":1},"dyT":{"o":1},"h1":{"s":"30 mm ÷ 60 saat = 0,5 mm/saat"}}}]},{"bolum":"3.4","yer":"Gözün ayırt edebildiği","baslik":"Hücreler hangi boyda?","vb":[420,260],"nesne":[{"id":"ax","t":"cizgi","x1":40,"y1":180,"x2":380,"y2":180,"renk":"line","kal":2},{"id":"k1μm","t":"cizgi","x1":50,"y1":172,"x2":50,"y2":188,"renk":"ink2","kal":2},{"id":"l1μm","t":"yazi","x":50,"y":208,"s":"1 μm","renk":"ink2","fs":13},{"id":"k10μm","t":"cizgi","x1":150,"y1":172,"x2":150,"y2":188,"renk":"ink2","kal":2},{"id":"l10μm","t":"yazi","x":150,"y":208,"s":"10 μm","renk":"ink2","fs":13},{"id":"k100μm","t":"cizgi","x1":250,"y1":172,"x2":250,"y2":188,"renk":"ink2","kal":2},{"id":"l100μm","t":"yazi","x":250,"y":208,"s":"100 μm","renk":"ink2","fs":13},{"id":"k1mm","t":"cizgi","x1":350,"y1":172,"x2":350,"y2":188,"renk":"ink2","kal":2},{"id":"l1mm","t":"yazi","x":350,"y":208,"s":"1 mm","renk":"ink2","fs":13},{"id":"pk","t":"kutu","x":50,"y":112,"w":70,"h":24,"rx":6,"renk":"def","dolgu":"def2","o":0,"bilgi":"Prokaryot hücre: yaklaşık 1-5 μm. Çekirdek zarı yok."},{"id":"pkT","t":"yazi","x":85,"y":102,"s":"prokaryot","renk":"def","fs":13,"kalin":true,"o":0},{"id":"ok","t":"kutu","x":150,"y":112,"w":100,"h":24,"rx":6,"renk":"ok","dolgu":"paper","o":0,"bilgi":"Ökaryot hücre: yaklaşık 10-100 μm. Çekirdek zarı ve zarlı organeller var."},{"id":"okT","t":"yazi","x":200,"y":102,"s":"ökaryot","renk":"ok","fs":13,"kalin":true,"o":0},{"id":"gz","t":"cizgi","x1":250,"y1":60,"x2":250,"y2":180,"renk":"warn","kal":2.5,"kesik":true,"o":0,"bilgi":"Gözün ayırt edebildiği en küçük ayrıntı: yaklaşık 0,1 mm = 100 μm."},{"id":"gzT","t":"yazi","x":258,"y":76,"s":"göz sınırı ≈ 0,1 mm","renk":"warn","fs":13,"kalin":true,"hiza":"sol","o":0},{"id":"gzA","t":"yazi","x":300,"y":146,"s":"çıplak göz","renk":"ink2","fs":13,"o":0},{"id":"h1","t":"yazi","x":210,"y":36,"s":"Her çizgi bir öncekinin 10 katı","renk":"ink","fs":15,"kalin":true},{"id":"h2","t":"yazi","x":210,"y":242,"s":"","renk":"ink2","fs":14}],"adim":[{"yazi":"Ölçek <b>logaritmik<\/b>: her işaret bir öncekinin 10 katı. 1 μm = 0,001 mm; 1 mm = 1000 μm."},{"yazi":"Prokaryot hücreler çoğunlukla 1-5 μm, ökaryot hücreler 10-100 μm aralığındadır. İkisi de göz sınırının solunda kalır.","ms":900,"d":{"pk":{"o":1},"pkT":{"o":1},"ok":{"o":1},"okT":{"o":1}}},{"yazi":"Göz yaklaşık 0,1 mm'yi (100 μm) ayırt eder: 1 μm'lik bakteri bundan <b>100 kat<\/b> küçük. Hücre tipini mikroskopla ya da güvenilir kaynakla belirlersin.","ms":900,"d":{"gz":{"o":1},"gzT":{"o":1},"gzA":{"o":1},"h2":{"s":"hücre tipi: mikroskop ya da kaynak"}}}]},{"bolum":"3.5","yer":"Bilgi: Bromtimol mavisi","baslik":"BTB ile CO₂ alışverişini görmek","vb":[420,262],"nesne":[{"id":"t0","t":"kutu","x":42,"y":50,"w":56,"h":130,"rx":16,"renk":"ink2","dolgu":"ok","kal":2.5,"bilgi":"Başlangıçta yeşil BTB çözeltisi."},{"id":"a0","t":"yazi","x":70,"y":204,"s":"veba otu","renk":"ink","fs":14,"kalin":true},{"id":"b0","t":"yazi","x":70,"y":224,"s":"ışıkta","renk":"ink2","fs":13},{"id":"c0","t":"yazi","x":70,"y":40,"s":"yeşil","renk":"ink2","fs":13},{"id":"t1","t":"kutu","x":182,"y":50,"w":56,"h":130,"rx":16,"renk":"ink2","dolgu":"ok","kal":2.5,"bilgi":"Başlangıçta yeşil BTB çözeltisi."},{"id":"a1","t":"yazi","x":210,"y":204,"s":"veba otu","renk":"ink","fs":14,"kalin":true},{"id":"b1","t":"yazi","x":210,"y":224,"s":"karanlıkta","renk":"ink2","fs":13},{"id":"c1","t":"yazi","x":210,"y":40,"s":"yeşil","renk":"ink2","fs":13},{"id":"t2","t":"kutu","x":322,"y":50,"w":56,"h":130,"rx":16,"renk":"ink2","dolgu":"ok","kal":2.5,"bilgi":"Başlangıçta yeşil BTB çözeltisi."},{"id":"a2","t":"yazi","x":350,"y":204,"s":"salyangoz","renk":"ink","fs":14,"kalin":true},{"id":"b2","t":"yazi","x":350,"y":224,"s":"ışıkta","renk":"ink2","fs":13},{"id":"c2","t":"yazi","x":350,"y":40,"s":"yeşil","renk":"ink2","fs":13},{"id":"h1","t":"yazi","x":210,"y":250,"s":"Başlangıç: üçü de yeşil","renk":"ink","fs":15,"kalin":true}],"adim":[{"yazi":"Üç kapalı tüpte yeşil BTB var: ışıkta su veba otu, karanlıkta su veba otu, ışıkta salyangoz. Renk, suyun CO₂ miktarının <b>ölçülebilir etkisidir<\/b>."},{"yazi":"Işıktaki bitki fotosentezle solunumda verdiğinden fazla CO₂ tüketir: çözelti <b>maviye<\/b> döner.","ms":900,"d":{"t0":{"dolgu":"def"},"c0":{"s":"mavi","renk":"def"},"h1":{"s":"Işıkta bitki: net CO₂ alır"}}},{"yazi":"Karanlıktaki bitkide yalnız solunum sürer; salyangoz ışıkta da yalnız solunum yapar. İkisi de CO₂ verir: çözeltiler <b>sarıya<\/b> döner. Bitkiler de solunum yapar.","ms":900,"d":{"t1":{"dolgu":"warn"},"c1":{"s":"sarı","renk":"warn"},"t2":{"dolgu":"warn"},"c2":{"s":"sarı","renk":"warn"},"h1":{"s":"Solunum: CO₂ verir"}}}]}],"harita":{"baslik":"Haftanın haritası: ölçütten gözleme, gözlemden kayda","vb":[380,400],"nesne":[{"id":"n0","t":"kutu","x":90,"y":8,"w":200,"h":56,"rx":10,"renk":"navy","dolgu":"paper","git":"3.1"},{"id":"t0","t":"yazi","x":190.0,"y":31,"s":"Canlılık ölçütleri","fs":15,"renk":"ink","kalin":true,"git":"3.1"},{"id":"s0","t":"yazi","x":190.0,"y":52,"s":"11 ortak özellik","fs":13,"renk":"ink2","git":"3.1"},{"id":"n3","t":"kutu","x":4,"y":110,"w":160,"h":56,"rx":10,"renk":"navy","dolgu":"paper","git":"3.4","o":0},{"id":"t3","t":"yazi","x":84.0,"y":133,"s":"Hücre tipi","fs":15,"renk":"ink","kalin":true,"git":"3.4","o":0},{"id":"s3","t":"yazi","x":84.0,"y":154,"s":"prokaryot, ökaryot","fs":13,"renk":"ink2","git":"3.4","o":0},{"id":"n4","t":"kutu","x":216,"y":110,"w":160,"h":56,"rx":10,"renk":"navy","dolgu":"paper","git":"3.5","o":0},{"id":"t4","t":"yazi","x":296.0,"y":133,"s":"Beslenme çeşidi","fs":15,"renk":"ink","kalin":true,"git":"3.5","o":0},{"id":"s4","t":"yazi","x":296.0,"y":154,"s":"ototrof, heterotrof","fs":13,"renk":"ink2","git":"3.5","o":0},{"id":"n1","t":"kutu","x":90,"y":220,"w":200,"h":56,"rx":10,"renk":"navy","dolgu":"paper","git":"3.2","o":0},{"id":"t1","t":"yazi","x":190.0,"y":243,"s":"Doğrudan / dolaylı","fs":15,"renk":"ink","kalin":true,"git":"3.2","o":0},{"id":"s1","t":"yazi","x":190.0,"y":264,"s":"duyu, araç, etki","fs":13,"renk":"ink2","git":"3.2","o":0},{"id":"n2","t":"kutu","x":90,"y":330,"w":200,"h":56,"rx":10,"renk":"navy","dolgu":"paper","git":"3.3","o":0},{"id":"t2","t":"yazi","x":190.0,"y":353,"s":"Gözlem formu","fs":15,"renk":"ink","kalin":true,"git":"3.3","o":0},{"id":"s2","t":"yazi","x":190.0,"y":374,"s":"düzenli veri kaydı","fs":13,"renk":"ink2","git":"3.3","o":0},{"id":"a3","t":"ok","x1":150,"y1":64,"x2":100,"y2":107,"renk":"ink2","kal":2,"o":0},{"id":"a4","t":"ok","x1":230,"y1":64,"x2":280,"y2":107,"renk":"ink2","kal":2,"o":0},{"id":"a1","t":"ok","x1":190,"y1":64,"x2":190,"y2":217,"renk":"ink2","kal":2,"o":0},{"id":"a2","t":"ok","x1":190,"y1":276,"x2":190,"y2":327,"renk":"ink2","kal":2,"o":0}],"adim":[{"yazi":"Merkezde canlılığın <b>on bir ortak özelliği<\/b> var: yapı, madde ve enerji, denge ve yanıt, süreklilik. Tek özellik kanıt değildir (3.1)."},{"yazi":"İki özellik ayrıca anahtar kavramdır: <b>hücre tipi<\/b> (prokaryot, ökaryot) ve <b>beslenme çeşidi<\/b> (ototrof, heterotrof, miksotrof) (3.4, 3.5).","d":{"n3":{"o":1},"t3":{"o":1},"s3":{"o":1},"n4":{"o":1},"t4":{"o":1},"s4":{"o":1},"a3":{"o":1},"a4":{"o":1}}},{"yazi":"Her özellik ya <b>doğrudan<\/b> (duyu, basit araç) ya da <b>dolaylı<\/b> (ölçülebilir etki ve çıkarım) gözlenir (3.2).","d":{"n1":{"o":1},"t1":{"o":1},"s1":{"o":1},"a1":{"o":1}}},{"yazi":"Gözlemler aynı saatlerde, birimli olarak <b>gözlem formuna<\/b> kaydedilir; gözlem ve çıkarım ayrı yazılır (3.3). Bir kutuya dokun, o bölüme git.","d":{"n2":{"o":1},"t2":{"o":1},"s2":{"o":1},"a2":{"o":1}}}]},"tekrar":[{"bolum":"3.1","on":"Canlılığın ortak özellikleri hangi dört grupta toplanabilir?","arka":"Yapı; madde ve enerji; denge ve yanıt; süreklilik."},{"bolum":"3.1","on":"Tek bir ortak özellik canlılığı kanıtlar mı?","arka":"Hayır. Tuz kristali de büyür; canlıda özellikler bir arada ve hücre temelinde bulunur."},{"bolum":"3.2","on":"Doğrudan gözlemlenebilen özellik nedir?","arka":"Duyularla ya da büyüteç, cetvel, terazi, termometre, kronometre gibi basit araçlarla belirlenebilen özellik."},{"bolum":"3.2","on":"Dolaylı gözlemlenebilen bir özellik nasıl tanımlanır? Bir örnek ver.","arka":"Ölçülebilir bir etkisinden çıkarımla ve kaynakla doğrulanarak. Örnek: çimlenen tohumların ısı açığa çıkarmasından enerji üretimini çıkarmak."},{"bolum":"3.3","on":"Gözlem formunda gözlem ile çıkarım neden ayrı sütunlara yazılır?","arka":"Görülen ve ölçülen veri, yorumdan ayrı kalsın; okuyan kişi neyin kanıt, neyin açıklama olduğunu görsün."},{"bolum":"3.3","on":"Ölçemediğin bir gözlem saatini formda ne yaparsın?","arka":"Boş bırakır, nedenini yazarsın. Tahminle doldurmak veri uydurmaktır."},{"bolum":"3.4","on":"Prokaryot ile ökaryot hücre arasındaki temel fark nedir?","arka":"Ökaryotta zarla çevrili çekirdek ve zarlı organeller vardır; prokaryotta yoktur, DNA sitoplazmadadır."},{"bolum":"3.4","on":"Bir bakteriyi neden çıplak gözle göremezsin?","arka":"Göz yaklaşık 0,1 mm (100 μm) ayırt eder; tipik bakteri 1-5 μm, yani çok daha küçüktür."},{"bolum":"3.5","on":"Ototroflar solunum yapar mı?","arka":"Evet, gece gündüz. Karanlıkta yalnız solunum sürdüğü için çevreye CO₂ verirler."},{"bolum":"3.5","on":"Miksotrof canlı ne demektir?","arka":"Hem fotosentezle besin üretebilen hem de hazır besin alabilen canlı; örnek öglena."}]};
+function makeQ(q,id,store,instant){
+  const d=document.createElement('div');d.className='q';d.dataset.id=id;
+  let h='<div class="stem">'+q.s+(q.tag?'<span class="tag">Maarif tarzı · bağlam</span>':'')+'</div>';
+  if(q.open){h+='<textarea rows="4" placeholder="Cevabını yaz. Alt maddeler (a, b, c…) varsa her birini ayrı satıra yaz." style="width:100%">'+String(store[id]||'').replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</textarea><div class="fb"></div>';}
+  else{const order=shuf([0,1,2,3],id);h+='<div class="opts">'+order.map(k=>'<label><input type="radio" name="'+id+'" value="'+k+'"'+(store[id]==k?' checked':'')+'> <span>'+q.o[k]+'</span></label>').join('')+'</div><div class="fb"></div>';}
+  d.innerHTML=h;
+  if(q.open){const ta=d.querySelector('textarea'),fit=()=>{ta.style.height='auto';ta.style.height=Math.max(110,ta.scrollHeight+4)+'px';};ta.oninput=e=>{store[id]=e.target.value;save();fit();};ta.addEventListener('focus',fit);}
+  else{d.querySelectorAll('input').forEach(r=>r.onchange=()=>{if(instant)k5ans(d,q,id,store,+r.value);else{store[id]=+r.value;save();}});if(instant&&store[id]!=null)k5show(d,q,id,store);}
+  return d;
+}
+function shuf(arr,seed){let h=2166136261;for(const c of seed)h=Math.imul(h^c.charCodeAt(0),16777619)>>>0;const a=arr.slice();for(let i=a.length-1;i>0;i--){h=(Math.imul(h,1103515245)+12345)>>>0;const j=h%(i+1);[a[i],a[j]]=[a[j],a[i]];}return a;}
+function grade(d,q){const v=d.querySelector('input:checked');if(!v){d.classList.remove('right','wrong');return false;}
+  const ok=+v.value===q.a;d.classList.toggle('right',ok);d.classList.toggle('wrong',!ok);
+  d.querySelector('.fb').innerHTML=(ok?'<b>Doğru.</b> ':'<b>Yanlış.</b> Doğru cevap: '+q.o[q.a]+'. ')+q.e;return ok;}
+function lockQuiz(){const on=!!state.quiz.submitted;$$('#quiz input,#quiz textarea').forEach(i=>i.disabled=on);$('#quizCheck').disabled=on;$('#quizCheck').textContent=on?'Kaydedildi · kilitli 🔒':'Cevapları kaydet';$('#quizReset').style.display=on?'none':'';}
+function renderQuiz(){const box=$('#quiz');box.innerHTML='';QUIZ.forEach((q,i)=>{const d=makeQ(q,'q'+i,state.quiz,false);const LV={'temel':['Temel','l1'],'orta':['Orta','l2'],'fen lisesi':['Fen lisesi','l3'],'açık uçlu':['Açık uçlu','l4']}[(K5EK.duzey||[])[i]];d.querySelector('.stem').insertAdjacentHTML('afterbegin','<span class="qn">Soru '+(i+1)+'/'+QUIZ.length+'</span>'+(LV?'<span class="lv '+LV[1]+'">'+LV[0]+'</span>':''));box.appendChild(d);});lockQuiz();showResults();}
+/* test sonucu: kayıttan hemen sonra puan ve ✔/✘; doğru cevap ve açıklamalar RELEASE_DAYS gün sonra ya da öğretmen açınca */
+const RELEASE_DAYS=3;
+function qStage(){const s=state.quiz.submitted;if(!s)return 0;return (state.quiz.released||Date.now()-new Date(s).getTime()>=RELEASE_DAYS*864e5)?2:1;}
+function relDate(){return new Date(new Date(state.quiz.submitted).getTime()+RELEASE_DAYS*864e5).toLocaleDateString('tr-TR',{weekday:'long',day:'numeric',month:'long'});}
+function markKey(d,q){d.querySelectorAll('.opts label').forEach(l=>{if(+l.querySelector('input').value===q.a)l.classList.add('key');});}
+function showResults(){let res=$('#quizRes');if(!res){$('#quiz').insertAdjacentHTML('beforebegin','<div id="quizRes"></div>');res=$('#quizRes');}
+  const st=qStage(),sb=$('#scoreBox');if(!st){res.innerHTML='';sb.textContent='';return;}
+  const when='Cevapların '+new Date(state.quiz.submitted).toLocaleString('tr-TR')+' tarihinde kaydedildi ve kilitlendi.';
+  if(!QUIZ.some((q,i)=>state.quiz['q'+i]!=null&&state.quiz['q'+i]!=='')){res.innerHTML='<div class="res">'+when+'<div class="note">Cevapların bu cihazda yok (başka bir cihazda çözülmüş olabilir). Puanını ana sayfada görebilirsin.</div></div>';sb.textContent='';return;}
+  let ok=0,n=0,bo=0,bn=0;const wrong=[],empty=[];
+  QUIZ.forEach((q,i)=>{const d=$('#quiz .q[data-id="q'+i+'"]');if(!d)return;const v=state.quiz['q'+i],fb=d.querySelector('.fb');
+    if(q.open){d.classList.add('shown');if(fb)fb.innerHTML=st===2?'<b>Örnek cevap:</b> '+q.ans+(q.e?'<br><b>Neye bakılır:</b> '+q.e:''):'Açık uçlu soru: öğretmenin değerlendirecek. Örnek cevap '+relDate()+' açılacak.';return;}
+    n++;if(q.tag)bn++;
+    if(v==null||v===''){empty.push(i+1);d.classList.add('empty');fb.innerHTML=st===2?'<b>Boş bıraktın.</b> Doğru cevap: '+q.o[q.a]+'. '+q.e:'Boş bıraktın.';if(st===2)markKey(d,q);return;}
+    const r=+v===q.a;if(r){ok++;if(q.tag)bo++;}else wrong.push(i+1);
+    d.classList.add(r?'right':'wrong');
+    fb.innerHTML=st===2?(r?'<b>Doğru.</b> ':'<b>Yanlış.</b> Doğru cevap: '+q.o[q.a]+'. ')+q.e:(r?'<b>✔ Doğru.</b>':'<b>✘ Yanlış.</b> Doğru cevap ve açıklama '+relDate()+' açılacak; o zamana kadar konuyu yeniden çalışıp kendin bulmayı dene.');
+    if(st===2&&!r)markKey(d,q);});
+  let h='<div class="res"><div class="big">'+n+' sorudan '+ok+' doğru · %'+(n?Math.round(ok/n*100):0)+(n&&ok===n?' · tam isabet! 🎯':'')+'</div>';
+  if(bn)h+='<div>Bağlam soruları: '+bo+'/'+bn+'</div>';
+  if(wrong.length||empty.length)h+='<div class="chips">'+wrong.map(k=>'<a href="#" data-q="'+(k-1)+'">Soru '+k+' ✘</a>').join('')+empty.map(k=>'<a class="e" href="#" data-q="'+(k-1)+'">Soru '+k+' · boş</a>').join('')+'</div>';
+  h+='<div class="note">'+when+' '+(st===2?'Açıklamalar açık: her sorunun altında doğru cevabı ve nedenini görebilirsin.':'Doğru cevaplar ve açıklamalar <b>'+relDate()+'</b> açılacak; öğretmenin daha önce de açabilir.'+(wrong.length?' ✘ işaretli soruları konudan yeniden çalış.':''))+'</div></div>';
+  res.innerHTML=h;res.querySelectorAll('a[data-q]').forEach(a=>a.onclick=e=>{e.preventDefault();$('#quiz .q[data-id="q'+a.dataset.q+'"]').scrollIntoView({behavior:motionOn()?'smooth':'auto',block:'center'});});
+  sb.innerHTML='<span style="font-size:16px;font-weight:600">Sonuç: '+ok+'/'+n+' · <a href="#quizRes">özete dön ↑</a></span>';}
+$('#quizCheck').onclick=()=>{const empty=QUIZ.filter((q,i)=>state.quiz['q'+i]==null||state.quiz['q'+i]==='').length;
+  if(empty&&!confirm(empty+' soru boş. Yine de kaydedilsin mi?'))return;
+  state.quiz.submitted=new Date().toISOString();save();report('quiz');lockQuiz();showResults();$('#quizRes').scrollIntoView({behavior:motionOn()?'smooth':'auto',block:'start'});};
+$('#quizReset').onclick=()=>{if(state.quiz.submitted)return;if(!confirm('İşaretlediğin bütün test cevapları silinsin mi?'))return;state.quiz={};save();renderQuiz();};
+
+/* SVG yardımcıları */
+const NS='http://www.w3.org/2000/svg';
+function el(t,a,txt){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;return e;}
+const css=v=>getComputedStyle(body).getPropertyValue(v).trim();
+
+
+
+/* ortak */
+function tx(svg,x,y,t,o){const a=Object.assign({x,y,'text-anchor':'middle','font-size':'14',fill:css('--ink')},o||{});svg.appendChild(el('text',a,t));}
+function hx(c){c=(c||'').trim();if(c[0]==='#'){if(c.length===4)c='#'+c[1]+c[1]+c[2]+c[2]+c[3]+c[3];return [1,3,5].map(i=>parseInt(c.slice(i,i+2),16));}const m=c.match(/\d+/g);return m?m.slice(0,3).map(Number):[128,128,128];}
+function mix(a,b,u){const A=hx(a),B=hx(b);return 'rgb('+A.map((v,i)=>Math.round(v+(B[i]-v)*u)).join(',')+')';}
+const f1=x=>String(Math.round(x*10)/10).replace('.',',');
+/* --- Gözlem notu ayıklayıcı --- */
+const DDC=['Doğrudan','Dolaylı','Gözlem değil'],DDI=[{"t": "Tere fidesinin boyu 08.00'de 34 mm, 20.00'de 39 mm (cetvel).", "c": 0, "w": "cetvelle ölçülen boy artışı: büyüme, doğrudan."}, {"t": "Salyangozun başına dokununca 2 saniye içinde kabuğuna çekildi (kronometre).", "c": 0, "w": "duyu ve kronometreyle görülen tepki: uyarılara tepki, doğrudan."}, {"t": "Kapalı kavanozda bir gece kalan salyangozun yanındaki kireç suyu bulanıklaştı: salyangoz CO₂ veriyor.", "c": 1, "w": "solunum görülmez; CO₂'nin ölçülebilir etkisinden (bulanıklık) çıkarılır: enerji üretimi, dolaylı."}, {"t": "Marul yaprağında yeni delikler ve salyangozun yanında üç dışkı tanesi görüldü.", "c": 0, "w": "gözle görülen yeme izi ve atık: beslenme ve boşaltım, doğrudan."}, {"t": "Karanlıkta kapalı kavanozda bekleyen tere fidelerinin yanındaki kireç suyu bulanıklaştı: tere de solunum yapıyor.", "c": 1, "w": "bitkinin solunumu da yalnız etkisinden (CO₂ artışı) çıkarılabilir: dolaylı."}, {"t": "Tere fidelerinde üç gün içinde ilk gerçek yapraklar açıldı.", "c": 0, "w": "yapı değişimi gözle görülür: gelişme, doğrudan."}, {"t": "Salyangoz gündüz yalnız kalmaktan sıkıldığı için kabuğuna çekiliyor.", "c": 2, "w": "'sıkılmak' ölçülemez; canlıya insan duygusu yükleyen kanıtsız bir yorum."}, {"t": "Fideler yarın da bugünkü hızla uzayacak.", "c": 2, "w": "henüz gerçekleşmemiş bir tahmin; gözlem değil, yarın ölçülerek sınanır."}];let DD=[];
+function ddInit(){$('#ddReset').onclick=ddDraw;ddDraw();}
+function ddDraw(){DD=DDI.map(()=>null);$('#ddList').innerHTML=DDI.map((x,i)=>'<div class="q ddq"><div>'+(i+1)+') '+x.t+'</div><div class="ctrl" id="dds'+i+'"></div><div class="ddfb" id="ddf'+i+'"></div></div>').join('');
+  DDI.forEach((x,i)=>k5seg($('#dds'+i),DDC,-1,k=>{DD[i]=k;ddFb(i);}));ddSum();}
+function ddFb(i){const x=DDI[i],ok=DD[i]===x.c,f=$('#ddf'+i);f.className='ddfb '+(ok?'ok':'no');f.innerHTML=(ok?'✔ Doğru: ':'✘ Bu not <b>'+DDC[x.c]+'</b>: ')+x.w;ddSum();}
+function ddSum(){const n=DD.filter(v=>v!==null).length,ok=DD.filter((v,i)=>v===DDI[i].c).length;
+  $('#ddOut').innerHTML='Sınıflanan: <b>'+n+' / '+DDI.length+'</b> · doğru: <b>'+ok+'</b>'+(ok===DDI.length?' · <span class="okc">Tamam: doğrudan gözlem duyu ve basit araçla, dolaylı gözlem ölçülebilir etkiden çıkarımla yapılır.</span>':'');}
+/* --- BTB tüpleri --- */
+const BTR={"s": 2, "b": 1, "f": 3},BTN=['Boş','Su veba otu','Salyangoz','İkisi'];
+let BT={c:1,l:0,t:0,run:false,raf:0,last:0};
+function btNet(){const sn=BT.c===2||BT.c===3,pl=BT.c===1||BT.c===3,r=(sn?BTR.s:0)+(pl?BTR.b:0),f=(pl&&BT.l===0)?BTR.f:0;return {r,f,n:r-f,sn,pl};}
+function btCol(x){const g=css('--ok');return x<=0?mix(g,css('--def'),Math.min(1,-x/4)):mix(g,css('--warn'),Math.min(1,x/4));}
+function btName(x){return x<=-4?'mavi':x<-1?'mavi-yeşil':x<=1?'yeşil':x<4?'sarı-yeşil':'sarı';}
+function btInit(){k5seg($('#btTup'),BTN,BT.c,i=>{BT.c=i;btNew();});k5seg($('#btIs'),['☀ Işık','☾ Karanlık'],BT.l,i=>{BT.l=i;btNew();});
+  $('#btT').addEventListener('input',()=>{btStop();BT.t=+$('#btT').value;btDraw();});
+  $('#btGo').onclick=()=>{if(BT.run){btStop();return;}if(BT.t>=6)BT.t=0;if(!motionOn()){BT.t=6;btDraw();return;}BT.run=true;$('#btGo').textContent='⏸ Durdur';BT.last=performance.now();BT.raf=requestAnimationFrame(btLoop);};
+  $('#btRs').onclick=()=>{btStop();BT={c:1,l:0,t:0,run:false,raf:0,last:0};btInit();};btDraw();}
+function btNew(){btStop();BT.t=0;btDraw();}
+function btStop(){BT.run=false;cancelAnimationFrame(BT.raf);$('#btGo').textContent='▶ Başlat';}
+function btLoop(ts){if(!BT.run)return;const dt=Math.min(0.05,Math.max(0,(ts-BT.last)/1000));BT.last=ts;BT.t=Math.min(6,BT.t+dt*1.2);btDraw();if(BT.t>=6){btStop();return;}BT.raf=requestAnimationFrame(btLoop);}
+function btDraw(){const N=btNet(),x=N.n*BT.t,svg=$('#btSvg');svg.innerHTML='';$('#btT').value=BT.t;$('#btTo').value=f1(BT.t)+' saat';
+  const ink=css('--ink'),ink2=css('--ink2');
+  if(BT.l===0){svg.appendChild(el('circle',{cx:28,cy:30,r:14,fill:css('--gold')}));tx(svg,28,66,'ışık',{'font-size':'14'});}
+  else{svg.appendChild(el('path',{d:'M34 16 A14 14 0 1 0 34 44 A11 11 0 1 1 34 16 Z',fill:ink2}));tx(svg,28,66,'karanlık',{'font-size':'14'});}
+  svg.appendChild(el('rect',{x:72,y:66,width:86,height:132,rx:18,fill:btCol(x)}));
+  svg.appendChild(el('rect',{x:68,y:20,width:94,height:182,rx:22,fill:'none',stroke:ink2,'stroke-width':3}));
+  svg.appendChild(el('rect',{x:62,y:12,width:106,height:12,rx:4,fill:ink2}));
+  if(N.pl){svg.appendChild(el('path',{d:'M105 196 C102 160 110 130 104 92',fill:'none',stroke:css('--navy'),'stroke-width':4}));
+    [[104,170,-1],[106,146,1],[104,122,-1],[105,100,1]].forEach(p=>svg.appendChild(el('ellipse',{cx:p[0]+p[2]*12,cy:p[1],rx:12,ry:5,fill:css('--navy'),transform:'rotate('+(p[2]*-25)+' '+(p[0]+p[2]*12)+' '+p[1]+')'})));}
+  if(N.sn){svg.appendChild(el('ellipse',{cx:132,cy:188,rx:20,ry:7,fill:css('--gold')}));svg.appendChild(el('circle',{cx:136,cy:176,r:11,fill:css('--gold2'),stroke:css('--gold'),'stroke-width':3}));}
+  const X0=190,W=176,mk=X0+W*(Math.max(-6,Math.min(6,x))+6)/12;
+  [-6,-3,0,3,6].forEach((v,k)=>svg.appendChild(el('rect',{x:X0+k*W/5,y:118,width:W/5,height:22,fill:btCol(v)})));
+  svg.appendChild(el('path',{d:'M'+mk+' 114 l-7 -11 h14 Z',fill:ink}));
+  tx(svg,X0+W*0.1,160,'mavi');tx(svg,X0+W*0.5,160,'yeşil');tx(svg,X0+W*0.9,160,'sarı');
+  tx(svg,X0+W/2,186,'CO₂ az  ←  →  CO₂ çok',{fill:ink2,'font-size':'13'});
+  tx(svg,X0+W/2,34,'Süre: '+f1(BT.t)+' / 6 saat',{'font-size':'15','font-weight':'700'});
+  tx(svg,X0+W/2,62,'Solunum +'+N.r+'  Fotosentez −'+N.f,{fill:ink2});
+  tx(svg,X0+W/2,86,'Net: '+(N.n>0?'+':'')+N.n+' birim/saat',{fill:ink2});
+  let s=BTN[BT.c]+' · '+(BT.l===0?'ışık':'karanlık')+' · '+f1(BT.t)+' saat · renk <b>'+btName(x)+'</b>.';
+  if(BT.c===0)s+=' Kontrol tüpü: canlı yok, CO₂ değişmez.';
+  else if(N.n>0)s+=' Verilen CO₂ tüketilenden fazla: çözelti sarıya gider.';
+  else if(N.n<0)s+=' Fotosentezle tüketilen CO₂ solunumla verilenden fazla: çözelti maviye gider.';
+  else s+=' Verilen ve tüketilen CO₂ eşit: renk değişmez, ama solunum sürüyor.';
+  $('#btOut').innerHTML=s;}
+/* --- Üç günlük gözlem --- */
+const GF={"sl": [0, 6, 12, 24, 30, 36, 48, 54, 60], "lab": ["1. gün 08.00", "1. gün 14.00", "1. gün 20.00", "2. gün 08.00", "2. gün 14.00", "2. gün 20.00", "3. gün 08.00", "3. gün 14.00", "3. gün 20.00"], "tere": [10, 12, 15, 20, 22, 24, 29, 32, 34], "aci": [0, 2, 5, 10, 12, 14, 19, 22, 24], "mar": [0, 0, 0.5, 3.5, 3.5, 4, 7, 7, 7.5], "dis": [0, 0, 1, 4, 4, 4, 7, 7, 8], "oda": [19, 22, 21, 19, 23, 21, 18, 22, 21], "akt": [0, 0, 1, 0, 0, 1, 0, 0, 1]},GFEAT=["Beslenme", "Boşaltım", "Büyüme ve gelişme", "Uyarılara tepki", "Üreme", "Enerji üretimi (solunum)"],GOK={"tere": [2, 3], "sal": [0, 1, 3]},GWHY={"tere": ["Teredeki besin üretimi (fotosentez) gözle görülmez; ışıkta CO₂ tüketimi gibi bir etkiden çıkarılır: dolaylı.", "Bu kayıtta bitkinin attığı bir atık görülmedi.", "Boy 10 mm'den 34 mm'ye çıktı ve yeni yapraklar açıldı (cetvel): doğrudan.", "Fideler pencereye doğru eğildi (eğilme açısı arttı): ışığa tepki, doğrudan.", "Üç günde çiçek, tohum ya da yeni birey görülmedi; kaynaktan doğrulanır.", "Solunum gözle görülmez; karanlıkta CO₂ artışı gibi bir etkiden çıkarılır: dolaylı."], "sal": ["Marul yaprağı yendi (kareli kâğıtla ölçülen alan): doğrudan.", "Dışkı sayısı arttı: doğrudan.", "Üç günde ölçülebilir bir büyüme kaydedilmedi; tartmak için canlıyı rahatsız etmek de gerekirdi.", "Dokununca kabuğuna çekildi; gündüz kabuğunda, gece etkin: doğrudan.", "Üç günde yumurta ya da yavru görülmedi; kaynaktan doğrulanır.", "Solunum doğrudan görülmez; kapalı kapta kireç suyu ya da BTB ile CO₂ artışından çıkarılır: dolaylı."]};
+let GC={i:0,t:0,run:false,raf:0,last:0,rec:[],tch:{},tu:0};
+function gcInit(){GC={i:0,t:0,run:false,raf:0,last:0,rec:GF.sl.map(()=>false),tch:{},tu:0};
+  $('#gcNext').onclick=gcNext;$('#gcRec').onclick=()=>{if(GC.run||GC.t!==GF.sl[GC.i])return;GC.rec[GC.i]=true;gcDraw();};
+  $('#gcTouch').onclick=()=>{if(GC.run)return;GC.tch[GC.i]=1;GC.tu=performance.now()+1500;gcDraw();setTimeout(gcDraw,1600);};
+  $('#gcAll').onclick=()=>{gcStop();GC.rec=GF.sl.map(()=>true);GC.i=GF.sl.length-1;GC.t=GF.sl[GC.i];gcDraw();};
+  $('#gcRs').onclick=()=>{gcStop();gcInit();};$('#gcEv').onclick=gcEval;
+  $('#gcFeat').innerHTML='<p class="sub">Doğrudan gözlenen özellikleri işaretle:</p>'+GFEAT.map((f,k)=>'<div class="gcf"><b>'+f+'</b><label><input type="checkbox" id="gct'+k+'"> Tere</label><label><input type="checkbox" id="gcs'+k+'"> Salyangoz</label></div>').join('');
+  $('#gcFb').innerHTML='';gcDraw();}
+function gcStop(){GC.run=false;cancelAnimationFrame(GC.raf);}
+function gcNext(){if(GC.run||GC.i>=GF.sl.length-1)return;const goal=GF.sl[GC.i+1];if(!motionOn()){GC.i++;GC.t=goal;gcDraw();return;}
+  GC.run=true;GC.last=performance.now();const lp=ts=>{if(!GC.run)return;const dt=Math.min(0.05,Math.max(0,(ts-GC.last)/1000));GC.last=ts;GC.t=Math.min(goal,GC.t+dt*7);
+    if(GC.t>=goal){GC.run=false;GC.i++;GC.t=goal;gcDraw();return;}gcDraw();GC.raf=requestAnimationFrame(lp);};GC.raf=requestAnimationFrame(lp);}
+function gcAt(a){const s=GF.sl,t=GC.t;let k=0;while(k<s.length-2&&t>s[k+1])k++;const u=Math.max(0,Math.min(1,(t-s[k])/(s[k+1]-s[k])));return a[k]+(a[k+1]-a[k])*u;}
+function gcDraw(){const svg=$('#gcSvg');svg.innerHTML='';const t=GC.t,hr=(8+t)%24,day=hr>=8&&hr<20,ink=css('--ink'),ink2=css('--ink2'),nv=css('--navy');
+  svg.appendChild(el('rect',{x:0,y:0,width:380,height:210,fill:day?css('--sky'):css('--line')}));
+  if(day)svg.appendChild(el('circle',{cx:22,cy:24,r:12,fill:css('--gold')}));else svg.appendChild(el('path',{d:'M26 12 A12 12 0 1 0 26 36 A9 9 0 1 1 26 12 Z',fill:ink2}));
+  const gun=Math.floor(t/24)+1,sa=Math.round(hr*10)/10,hh=Math.floor(sa),mm=Math.round((sa-hh)*60);
+  tx(svg,190,24,gun+'. gün · '+String(hh).padStart(2,'0')+'.'+String(mm).padStart(2,'0')+' · oda '+Math.round(gcAt(GF.oda))+' °C',{'font-size':'15','font-weight':'700'});
+  /* tere saksısı ve cetvel */
+  const h=gcAt(GF.tere),a=gcAt(GF.aci)*Math.PI/180,py=176,sc=3;
+  svg.appendChild(el('path',{d:'M40 '+py+' h90 l-10 28 h-70 Z',fill:css('--gold')}));
+  [55,70,85,100,115].forEach((x0,k)=>{const L=h*sc*(0.92+0.04*(k%3)),x1=x0-L*Math.sin(a),y1=py-L*Math.cos(a);
+    svg.appendChild(el('line',{x1:x0,y1:py,x2:x1,y2:y1,stroke:css('--ok'),'stroke-width':2.5}));svg.appendChild(el('ellipse',{cx:x1-4,cy:y1,rx:6,ry:3.5,fill:css('--ok')}));svg.appendChild(el('ellipse',{cx:x1+4,cy:y1,rx:6,ry:3.5,fill:css('--ok')}));});
+  svg.appendChild(el('line',{x1:142,y1:py,x2:142,y2:py-120,stroke:ink2,'stroke-width':2}));
+  [0,10,20,30,40].forEach(v=>{const y=py-v*sc;svg.appendChild(el('line',{x1:142,y1:y,x2:150,y2:y,stroke:ink2}));if(v%20===0)tx(svg,166,y+5,String(v),{'font-size':'13',fill:ink2});});
+  tx(svg,84,py-130,'← pencere',{'font-size':'13',fill:ink2});
+  /* salyangoz kutusu */
+  svg.appendChild(el('rect',{x:196,y:60,width:176,height:140,rx:8,fill:css('--paper'),stroke:ink2}));
+  svg.appendChild(el('ellipse',{cx:250,cy:150,rx:42,ry:28,fill:css('--ok')}));
+  const mar=gcAt(GF.mar),dis=Math.round(gcAt(GF.dis));
+  for(let k=0;k<Math.round(mar*2);k++)svg.appendChild(el('circle',{cx:226+(k%4)*15,cy:138+Math.floor(k/4)*14,r:5,fill:css('--paper')}));
+  for(let k=0;k<dis;k++)svg.appendChild(el('circle',{cx:310+(k%4)*10,cy:186-Math.floor(k/4)*9,r:3,fill:ink}));
+  const akt=!day,tch=performance.now()<GC.tu,sx=akt&&!tch?300-30*Math.sin(t):334,cek=tch||!akt;
+  if(!cek)svg.appendChild(el('ellipse',{cx:sx,cy:110,rx:22,ry:7,fill:css('--gold')}));
+  svg.appendChild(el('circle',{cx:sx+(cek?0:6),cy:cek?108:98,r:12,fill:css('--gold2'),stroke:css('--gold'),'stroke-width':3}));
+  tx(svg,284,80,tch?'kabuğuna çekildi':(akt?'salyangoz etkin':'salyangoz kabuğunda'),{'font-size':'13',fill:ink2});
+  /* okuma ve form */
+  const atS=!GC.run&&t===GF.sl[GC.i];let o='Tere boyu ≈ <b>'+Math.round(h)+' mm</b> · eğilme ≈ '+Math.round(gcAt(GF.aci))+'° · yenen marul ≈ '+f1(mar)+' cm² · dışkı '+dis;
+  o+=atS?(GC.rec[GC.i]?'<br>Bu gözlem kaydedildi.':'<br>Gözlem saati: "📋 Kaydet" ile forma yaz.'):'<br>Zaman ilerliyor…';
+  $('#gcOut').innerHTML=o;$('#gcRec').disabled=!atS||GC.rec[GC.i];
+  let tb='<tr><th>Gün, saat</th><th>°C</th><th>Tere (mm)</th><th>Eğilme (°)</th><th>Yenen marul (cm²)</th><th>Dışkı</th><th>Not</th></tr>';
+  GF.sl.forEach((s,k)=>{if(!GC.rec[k])return;const nt=(GF.akt[k]?'salyangoz etkin':'salyangoz kabuğunda')+(GC.tch[k]?'; dokununca kabuğa çekildi':'');
+    tb+='<tr><td>'+GF.lab[k]+'</td><td>'+GF.oda[k]+'</td><td>'+GF.tere[k]+'</td><td>'+GF.aci[k]+'</td><td>'+f1(GF.mar[k])+'</td><td>'+GF.dis[k]+'</td><td>'+nt+'</td></tr>';});
+  $('#gcTab').innerHTML=tb+'<tr><td colspan="7">Kayıt: '+GC.rec.filter(Boolean).length+' / 9</td></tr>';}
+function gcEval(){let ok=0,h='';const rows=[];
+  GFEAT.forEach((f,k)=>{[['tere','Tere','gct'],['sal','Salyangoz','gcs']].forEach(o=>{const want=GOK[o[0]].includes(k),got=$('#'+o[2]+k).checked;if(want===got)ok++;
+    if(want||got)rows.push('<li>'+(want===got?'✔ ':'✘ ')+'<b>'+o[1]+' · '+f+'</b>: '+(want?'':'doğrudan gözlenmedi. ')+GWHY[o[0]][k]+'</li>');});});
+  const n=GC.rec.filter(Boolean).length;
+  h='Doğru işaret: <b>'+ok+' / 12</b>'+(n<9?' · forma '+n+' / 9 kayıt girdin; kanıt için hepsini kaydet.':'');
+  if(ok===12)h+=' · <span class="okc">İki canlıda da doğrudan gözlenen ortak özellik: uyarılara tepki. Beslenme salyangozda doğrudan, terede dolaylı.</span>';
+  $('#gcFb').innerHTML=h+(rows.length?'<ul>'+rows.join('')+'</ul>':'<br>Hiçbir kutu işaretlenmedi.');}
+$('#themeBtn').addEventListener('click',()=>{btDraw();gcDraw();});
+function stopAll(){if(BT.run)btStop();if(GC.run){gcStop();GC.t=GF.sl[GC.i];gcDraw();}}
+
+
+
+/* --- oturum takibi (öğrenciye gösterilmez) --- */
+function curTab(){const a=$('section.tab.active');return a?+a.id.slice(1):1;}
+if(!state.session)state.session={start:new Date().toISOString(),activeSec:0,tabs:{},visits:0,ua:navigator.userAgent.slice(0,120)};
+state.session.visits++;state.session.lastOpen=new Date().toISOString();save();
+let lastTick=Date.now();
+function tick(){if(document.visibilityState!=='visible')return;const now=Date.now(),dt=Math.min(60,Math.round((now-lastTick)/1000));lastTick=now;
+  if(dt<=0)return;state.session.activeSec+=dt;const t=curTab();state.session.tabs[t]=(state.session.tabs[t]||0)+dt;state.session.lastActive=new Date().toISOString();save();if(!(state.session.activeSec%120))syncProgress();}
+setInterval(tick,5000);
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')lastTick=Date.now();else tick();});
+function fmt(sec){const h=Math.floor(sec/3600),m=Math.round(sec%3600/60);return (h?h+' sa ':'')+m+' dk';}
+function plain(h){return h.replace(/<svg[\s\S]*?<\/svg>/g,'[şekil]').replace(/<sup>(.*?)<\/sup>/g,'^$1').replace(/<span class="rad[^"]*"><i>/g,'√(').replace(/<\/i><\/span>/g,')').replace(/<span class="frac"><span>(.*?)<\/span><span>(.*?)<\/span><\/span>/g,'($1)/($2)').replace(/&lt;/g,'<').replace(/&gt;/g,'>');}
+function buildReport(ev){const ans=QUIZ.map((q,i)=>{const v=state.quiz['q'+i];
+  return q.open?{n:i+1,soru:plain(q.s),cevap:v||'',dogru:plain(q.ans),tip:'açık uçlu'}
+  :{n:i+1,soru:plain(q.s),cevap:v==null?'':plain(q.o[v]),dogru:plain(q.o[q.a]),puan:v==null?0:(+v===q.a?1:0),tip:q.tag||'standart'};});
+  const mini=MINI.map((q,i)=>{const v=state.mini['m'+i];return {n:i+1,cevap:v==null?'':plain(q.o[v]),puan:v==null?0:(+v===q.a?1:0)};});
+  return {event:ev,student:S?S.ad:STUDENT,studentId:S?S.id:'',studentPin:S?S.pin:'',paket:PAKET,hafta:HAFTA,package:PACKAGE,sent:new Date().toISOString(),
+    session:{start:state.session.start,lastActive:state.session.lastActive,activeSec:state.session.activeSec,active:fmt(state.session.activeSec),visits:state.session.visits,
+      tabs:TABS.map((t,i)=>({tab:(i+1)+' '+t,sec:state.session.tabs[i+1]||0,dk:Math.round((state.session.tabs[i+1]||0)/60)})),done:state.done.slice().sort(),ua:state.session.ua},
+    mini:{score:mini.reduce((a,b)=>a+b.puan,0),of:MINI.length,items:mini},
+    quiz:{submitted:state.quiz.submitted||null,score:ans.reduce((a,b)=>a+(b.puan||0),0),of:QUIZ.filter(q=>!q.open).length,items:ans}};}
+function report(ev){const payload=buildReport(ev);const box=JSON.parse(localStorage.getItem(KEY+'-outbox')||'[]');box.push(payload);localStorage.setItem(KEY+'-outbox',JSON.stringify(box.slice(-20)));flush();}
+async function flush(){if(!WEBHOOK||!navigator.onLine)return;let box=JSON.parse(localStorage.getItem(KEY+'-outbox')||'[]');if(!box.length)return;
+  const rest=[];for(const p of box){try{await fetch(WEBHOOK,{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'text/plain'},body:JSON.stringify(p)});}catch(e){rest.push(p);}}
+  localStorage.setItem(KEY+'-outbox',JSON.stringify(rest));}
+window.addEventListener('online',flush);
+document.querySelector('[data-done="8"]').addEventListener('click',()=>setTimeout(()=>report('week_done'),50));
+/* gizli kurulum ekranı: adres çubuğuna #kurulum ekle */
+function setupScreen(){
+  const d=document.createElement('div');
+  d.style.cssText='position:fixed;inset:0;z-index:99;background:var(--paper);padding:20px;overflow:auto';
+  d.innerHTML='<h2>Veli raporu kurulumu</h2><p style="max-width:60ch">Apps Script\'ten aldığın <b>Web uygulaması URL</b>\'sini aşağıya yapıştır ve kaydet. Bu bilgi yalnızca bu cihazda saklanır; öğrenci ekranında görünmez.</p>'+
+    '<input type="text" id="whIn" placeholder="https://script.google.com/macros/s/.../exec" style="width:100%;max-width:520px;margin:10px 0">'+
+    '<div class="ctrl"><button class="btn" id="whSave">Kaydet</button><button class="btn alt" id="whTest">Deneme raporu gönder</button><button class="btn alt" id="whClose">Kapat</button></div>'+
+    '<div id="whMsg" class="readout" style="display:none"></div>'+
+    '<p style="font-size:14px;color:var(--ink2);max-width:60ch">Kurulumu <b>öğrencinin kullanacağı cihazda</b> bir kez yapman gerekir. Bu ekrana her zaman adresin sonuna <b>#kurulum</b> yazarak dönebilirsin.</p>';
+  document.body.appendChild(d);
+  const msg=t=>{const m=d.querySelector('#whMsg');m.style.display='inline-block';m.textContent=t;};
+  d.querySelector('#whIn').value=WEBHOOK;
+  d.querySelector('#whSave').onclick=()=>{const v=d.querySelector('#whIn').value.trim();
+    if(v&&!/^https:\/\/script\.google\.com\/macros\/s\/.+\/exec$/.test(v)){msg('URL beklenen biçimde değil; ".../exec" ile bitmeli. Yine de kaydedildi.');}
+    WEBHOOK=v;localStorage.setItem('ah9-webhook',v);msg(v?'Kaydedildi. Raporlar bu adrese gönderilecek.':'Adres silindi; rapor gönderilmeyecek.');};
+  d.querySelector('#whTest').onclick=()=>{if(!WEBHOOK)return msg('Önce adresi kaydet.');report('kurulum_denemesi');msg('Deneme raporu gönderildi. Bir dakika içinde e-postana bak.');};
+  d.querySelector('#whClose').onclick=()=>{d.remove();location.hash='b1';};
+}
+if(location.hash==='#kurulum')setTimeout(setupScreen,100);
+window.addEventListener('hashchange',()=>{if(location.hash==='#kurulum')setupScreen();});
+/* ===== s5 · öğrenme akışı (İyileştirme 2) ve bileşen kiti (İyileştirme 3) ===== */
+/* animasyon hızı: requestAnimationFrame ve performance.now sanal saatle (0,5× · 1× · 2×) */
+const k5raf=window.requestAnimationFrame.bind(window),k5pn=performance.now.bind(performance);
+let k5spd=[0.5,1,2].includes(state.spd)?state.spd:1,k5base={r:k5pn(),v:k5pn()},k5evSim=null;
+const k5vnow=r=>k5base.v+(r-k5base.r)*k5spd;
+try{performance.now=()=>k5vnow(k5pn());}catch(e){}
+window.requestAnimationFrame=cb=>{if(k5evSim){k5spdStrip(k5evSim);}return k5raf(t=>cb(k5vnow(t)));};
+['click','input','change','keydown'].forEach(ev=>document.addEventListener(ev,e=>{const s=e.target&&e.target.closest&&e.target.closest('main .sim');if(!s)return;k5evSim=s;setTimeout(()=>{if(k5evSim===s)k5evSim=null;},0);},true));
+function k5setSpd(s){const r=k5pn();k5base={r,v:k5vnow(r)};k5spd=s;state.spd=s;save();$$('.spd button').forEach(b=>{const on=+b.dataset.s===s;b.className=on?'':'alt';b.setAttribute('aria-pressed',on);});}
+function k5spdStrip(sim){if(sim.querySelector('.spd'))return;const d=document.createElement('div');d.className='ctrl spd';d.setAttribute('role','group');d.setAttribute('aria-label','Animasyon hızı');
+  d.innerHTML='<span class="sub">Hız:</span>'+[0.5,1,2].map(s=>'<button type="button" data-s="'+s+'" class="'+(s===k5spd?'':'alt')+'" aria-pressed="'+(s===k5spd)+'">'+String(s).replace('.',',')+'×</button>').join('');
+  d.querySelectorAll('button').forEach(b=>b.onclick=()=>k5setSpd(+b.dataset.s));const cs=sim.querySelectorAll(':scope>.ctrl');const c=cs.length?cs[cs.length-1]:null;if(c)c.after(d);else(sim.querySelector('h3')||sim.firstChild).after(d);}
+['chk','pred','goz','hes'].forEach(k=>{if(!state[k]||typeof state[k]!=='object')state[k]={};});
+const k5pl=h=>{const t=document.createElement('div');t.innerHTML=h;return t.textContent.replace(/\s+/g,' ').trim();};
+const k5heads=()=>{const t3=$('#t3');return t3?[...t3.querySelectorAll('h3')].filter(h=>/^3\.\d+\s/.test(h.textContent.trim())&&!h.closest('.sim')):[];};
+function k5top(n,sec){while(n.parentElement&&n.parentElement!==sec)n=n.parentElement;return n;}
+/* iki deneme: ilk cevap puanlanır; yanlışsa ipucu ve bir hak daha */
+function k5ans(d,q,id,store,v){if(store[id]==null)store[id]=v;else if(+store[id]!==q.a&&store[id+'_2']==null)store[id+'_2']=v;else return;save();k5show(d,q,id,store);if(id[0]==='k')k5chipMarks();}
+function k5show(d,q,id,store){const f=store[id],s2=store[id+'_2'],fb=d.querySelector('.fb'),ins=[...d.querySelectorAll('input')];
+  d.classList.remove('right','wrong','try');ins.forEach(i=>{i.disabled=false;i.closest('label').classList.remove('off','key');});if(f==null)return;
+  if(+f===q.a){d.classList.add('right');ins.forEach(i=>{i.checked=+i.value===q.a;i.disabled=true;});fb.innerHTML='<b>Doğru.</b> '+q.e;return;}
+  if(s2==null){d.classList.add('try');ins.forEach(i=>{if(+i.value===+f){i.checked=false;i.disabled=true;i.closest('label').classList.add('off');}});
+    fb.innerHTML='<b>Henüz değil.</b> '+(q.ipucu?'İpucu: '+q.ipucu:'Hatırlatma notlarını aç, ilgili kartı oku ve yeniden düşün.')+' <span class="sub">Bir hakkın daha var.</span>';return;}
+  ins.forEach(i=>{i.disabled=true;i.checked=+i.value===+s2;if(+i.value===+f)i.closest('label').classList.add('off');});
+  if(+s2===q.a){d.classList.add('right');fb.innerHTML='<b>Doğru (ikinci denemede).</b> '+q.e;}else{d.classList.add('wrong');markKey(d,q);fb.innerHTML='<b>Yanlış.</b> Doğru cevap: '+q.o[q.a]+'. '+q.e;}}
+/* Konu: "Bu bölümde" çipleri ve "Dur ve dene" soruları */
+function k5chips(){const t3=$('#t3'),hs=k5heads();if(!t3||hs.length<3||$('nav.secchips'))return;
+  const nav=document.createElement('nav');nav.className='secchips';nav.setAttribute('aria-label','Bu bölümde');
+  nav.innerHTML='<span class="sub">Bu bölümde:</span>'+hs.map((h,i)=>{if(!h.id)h.id='k5h'+i;const m=h.textContent.trim().match(/^(3\.\d+)\s+(.*)$/);let l=m[2];if(l.length>28)l=l.slice(0,26).replace(/\s+\S*$/,'')+'…';return '<a href="#'+h.id+'" data-h="'+h.id+'" data-b="'+m[1]+'"><b>'+m[1]+'</b> '+l+'</a>';}).join('');
+  const h2=t3.querySelector('h2');if(h2)h2.after(nav);else t3.prepend(nav);
+  nav.querySelectorAll('a').forEach(a=>a.onclick=e=>{e.preventDefault();document.getElementById(a.dataset.h).scrollIntoView({behavior:motionOn()?'smooth':'auto',block:'start'});});k5chipMarks();}
+function k5chipMarks(){const K=K5EK.kontrol||[];$$('nav.secchips a').forEach(a=>{const i=K.findIndex(q=>q.bolum===a.dataset.b);a.classList.toggle('ok',i>=0&&state.chk['k'+i]!=null&&(+state.chk['k'+i]===K[i].a||+state.chk['k'+i+'_2']===K[i].a));});}
+function k5checks(){const t3=$('#t3'),hs=k5heads();if(!t3)return;
+  (K5EK.kontrol||[]).forEach((q,i)=>{const h=hs.find(x=>x.textContent.trim().startsWith(q.bolum+' '));if(!h||$('#dvd'+i))return;
+    let n=k5top(h,t3).nextElementSibling;while(n&&!hs.some(x=>x===n||n.contains(x))&&!n.classList.contains('nextbtn'))n=n.nextElementSibling;
+    const w=document.createElement('div');w.className='dvd';w.id='dvd'+i;w.innerHTML='<div class="dvdh">✋ Dur ve dene <span class="sub">'+q.bolum+' · ilk cevabın sayılır; yanlışsa ipucu ve bir hak daha</span></div>';
+    w.appendChild(makeQ(q,'k'+i,state.chk,true));if(n)n.before(w);else t3.appendChild(w);});}
+/* Etkileşim: önce tahmin et */
+function k5preds(){(K5EK.tahmin||[]).forEach((p,i)=>{const sim=$$('main .sim').find(s=>{const h=s.querySelector('h3');return h&&k5pl(h.innerHTML)===k5pl(p.sim);});if(!sim||sim.querySelector('.pred[data-i="'+i+'"]'))return;
+  const c=document.createElement('div');c.className='pred';c.dataset.i=i;const pv=sim.querySelectorAll('.pred');(pv.length?pv[pv.length-1]:(sim.querySelector(':scope>.hint')||sim.querySelector('h3'))).after(c);k5predDraw(c,p,i);});}
+function k5predDraw(c,p,i){const st=state.pred[i]||{};
+  let h='<div class="predh">🔮 Önce tahmin et</div><div>'+p.s+'</div><div class="ctrl">'+p.o.map((o,k)=>'<button type="button" class="'+(st.c===k?'':'alt')+'" data-k="'+k+'" aria-pressed="'+(st.c===k)+'"'+(st.c!=null?' disabled':'')+'>'+o+'</button>').join('')+'</div>';
+  if(st.c!=null&&!st.r)h+='<div class="sub">Tahminin kaydedildi. Şimdi aşağıda dene; sonra karşılaştır.</div><div class="ctrl"><button type="button" class="alt k5cmp">Simülasyonla karşılaştır</button></div>';
+  if(st.r)h+='<div class="predr '+(st.c===p.a?'ok':'no')+'">'+(st.c===p.a?'✔ Tahminin tuttu. ':'✘ Tahminin tutmadı; tahmin edip yanılmak da öğrenmenin parçası. ')+'<b>Doğrusu:</b> '+p.o[p.a]+'. '+p.e+'</div>';
+  c.innerHTML=h;c.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{if(state.pred[i]&&state.pred[i].c!=null)return;state.pred[i]={c:+b.dataset.k};save();k5predDraw(c,p,i);});
+  const cm=c.querySelector('.k5cmp');if(cm)cm.onclick=()=>{state.pred[i].r=1;save();k5predDraw(c,p,i);};}
+/* Etkileşim: gözlem sorularına yazılı cevap + örnek cevap */
+function k5goz(){const G=K5EK.gozlem;if(!G||!G.length)return;const box=$$('main .box').find(b=>{const t=b.querySelector(':scope>.t');return t&&t.textContent.trim()==='Gözlem soruları';});if(!box||box.querySelector('.goz'))return;
+  const t=box.querySelector(':scope>.t'),raw=box.innerHTML.replace(t.outerHTML,''),parts=raw.split(/(?:^\s*|&nbsp;\s*|\u00a0\s*)(\d)\)\s/),qs=[];
+  for(let k=1;k<parts.length;k+=2)qs.push(parts[k+1].replace(/(?:&nbsp;|\s| )+$/,''));if(qs.length!==G.length)return;
+  box.innerHTML='';box.appendChild(t);box.insertAdjacentHTML('beforeend','<div class="sub">Önce kendi gözlemini ve nedenini yaz; sonra örnek cevapla karşılaştır.</div>');
+  qs.forEach((q,i)=>{const d=document.createElement('div');d.className='goz';const v=state.goz[i]||{};
+    d.innerHTML='<div><b>'+(i+1)+')</b> '+q+'</div><textarea rows="2" placeholder="Gözlemini ve nedenini yaz…" aria-label="'+(i+1)+'. gözlem sorusuna cevabın"></textarea><div class="ctrl" style="margin:6px 0"><button type="button" class="alt">Örnek cevabı gör</button><span class="sub"></span></div><div class="ans" hidden><b>Örnek cevap:</b> '+G[i]+'</div>';
+    const ta=d.querySelector('textarea'),b=d.querySelector('button'),sb=d.querySelector('.ctrl .sub'),an=d.querySelector('.ans');ta.value=v.t||'';
+    const upd=()=>{const ok=ta.value.trim().length>=10;b.disabled=!ok&&!v.s;b.hidden=!!v.s;sb.textContent=v.s||ok?'':'En az bir cümle yaz, sonra karşılaştır.';an.hidden=!v.s;};
+    ta.oninput=()=>{v.t=ta.value;state.goz[i]=v;save();upd();};b.onclick=()=>{v.s=1;state.goz[i]=v;save();upd();};upd();box.appendChild(d);});}
+/* Günlük yaşam: önce sen hesapla */
+function k5num(s){s=String(s).trim().replace(/\s/g,'');if(/,/.test(s)&&/\./.test(s))s=s.replace(/\./g,'');else if(/^\d{1,3}(\.\d{3})+$/.test(s))s=s.replace(/\./g,'');return parseFloat(s.replace(',','.'));}
+function k5hesap(){const cards=$$('#t4 .card');(K5EK.hesap||[]).forEach((x,i)=>{const c=cards[x.kart-1];if(!c||c.querySelector('.calc'))return;
+  const dp=[...c.children].find(p=>p.tagName==='P'&&/Durum:/.test(p.textContent));if(!dp)return;const v=state.hes[i]||{};
+  const box=document.createElement('div');box.className='calc';
+  box.innerHTML='<div class="calch">🧮 Önce sen hesapla</div><div>'+x.s+'</div><div class="ctrl"><input type="text" inputmode="decimal" aria-label="Cevabın"><span>'+(x.birim||'')+'</span><button type="button">Kontrol et</button></div><div class="calcfb" aria-live="polite"></div>';
+  dp.after(box);const rest=[];for(let n=box.nextSibling;n;n=n.nextSibling)rest.push(n);
+  const det=document.createElement('details');det.className='fold';det.innerHTML='<summary>Çözüm ve açıklama <span class="sub">Önce dene, sonra aç</span></summary>';rest.forEach(r=>det.appendChild(r));box.after(det);
+  const inp=box.querySelector('input'),btn=box.querySelector('button'),fb=box.querySelector('.calcfb');
+  const show=()=>{if(v.ok){fb.innerHTML='<span class="okc">✔ Doğru'+(v.n>1?' ('+v.n+'. denemede)':'')+'.</span> Çözümü açıp adımlarını karşılaştır.';inp.value=v.last;inp.disabled=true;btn.disabled=true;}
+    else if(v.n){inp.value=v.last||'';fb.innerHTML='<span class="noc">✘ Henüz değil.</span> '+(v.n>=2?'Çözümü aç, adımları izle; sonra yeniden dene.':'İşlemini ve birimini kontrol edip bir daha dene.');}};
+  btn.onclick=()=>{const num=k5num(inp.value);if(inp.value.trim()===''||isNaN(num)){fb.textContent='Bir sayı yaz (ondalık için virgül kullanabilirsin).';return;}
+    v.n=(v.n||0)+1;v.last=inp.value;v.ok=Math.abs(num-x.cevap)<=(+x.tol||0)+1e-9;if(v.n===1)v.first=v.ok?1:0;state.hes[i]=v;save();show();};
+  inp.addEventListener('keydown',e=>{if(e.key==='Enter')btn.click();});show();});}
+/* süre rozeti: kelime, simülasyon ve soru sayısından */
+function k5minutes(){const per=[];for(let i=1;i<=8;i++){const s=$('#t'+i);if(!s){per.push(0);continue;}
+  const c=s.cloneNode(true);c.querySelectorAll('script,style,svg,.res').forEach(x=>x.remove());const w=(c.textContent.match(/[0-9A-Za-zÇĞİÖŞÜçğıöşüÂÎÛâîû]+/g)||[]).length;
+  let m=w/130+s.querySelectorAll('.sim').length*3+s.querySelectorAll('.q').length*1.2;
+  if(i===7)m=QUIZ.filter(q=>!q.open).length*1.5+QUIZ.filter(q=>q.open).length*5+2;per.push(Math.max(2,Math.round(m)));}return per;}
+function k5time(){const per=k5minutes(),tot=per.reduce((a,b)=>a+b,0);
+  per.forEach((m,i)=>{const s=$('#t'+(i+1));const h=s&&s.querySelector('h1,h2');if(h&&!h.querySelector('.dk'))h.insertAdjacentHTML('beforeend','<span class="dk" title="Tahmini çalışma süresi">~'+m+' dk</span>');const b=$('#tab'+(i+1));if(b)b.title='~'+m+' dk';});
+  const t1=$('#t1');if(t1&&!t1.querySelector('.plan')){const n=Math.max(1,Math.round(tot/20));const a=t1.querySelector('.lead')||t1.querySelector('h1');if(a)a.insertAdjacentHTML('afterend','<div class="plan">⏱ Bu paket yaklaşık <b>'+tot+' dakika</b>: 20 dakikalık yaklaşık <b>'+n+' oturum</b>. Her oturumda 1-2 sekme bitir; kaldığın yeri sayfa hatırlar.</div>');}}
+/* Özet: bu haftanın kişisel özeti */
+function k5summary(){const t8=$('#t8');if(!t8)return;let c=$('#k5sum');if(!c){c=document.createElement('div');c.id='k5sum';c.className='card wk';const h=t8.querySelector('h2');if(h)h.after(c);else t8.prepend(c);}
+  const cnt=(L,st,p)=>L.filter((q,i)=>st[p+i]!=null).length,okc=(L,st,p)=>L.filter((q,i)=>st[p+i]!=null&&+st[p+i]===q.a).length;
+  const K=K5EK.kontrol||[],P=K5EK.tahmin||[],G=K5EK.gozlem||[],H=K5EK.hesap||[];
+  const cells=[['Bölümler',state.done.length+'/8'],['Hatırlatma (ilk deneme)',okc(MINI,state.mini,'m')+'/'+MINI.length+(cnt(MINI,state.mini,'m')<MINI.length?' · '+(MINI.length-cnt(MINI,state.mini,'m'))+' boş':'')]];
+  if(K.length)cells.push(['Dur ve dene (ilk deneme)',okc(K,state.chk,'k')+'/'+K.length+(cnt(K,state.chk,'k')<K.length?' · '+(K.length-cnt(K,state.chk,'k'))+' boş':'')]);
+  if(P.length)cells.push(['Tahminler',P.filter((p,i)=>state.pred[i]&&state.pred[i].c!=null).length+'/'+P.length+' yapıldı']);
+  if(G.length)cells.push(['Gözlemler',G.filter((g,i)=>state.goz[i]&&(state.goz[i].t||'').trim().length>=10).length+'/'+G.length+' yazıldı']);
+  if(H.length)cells.push(['Önce sen hesapla',H.filter((x,i)=>state.hes[i]&&state.hes[i].first).length+'/'+H.length+' ilk denemede']);
+  const qs=qStage();let qt='kaydedilmedi';if(qs){const n=QUIZ.filter(q=>!q.open).length,ok=QUIZ.filter((q,i)=>!q.open&&state.quiz['q'+i]!=null&&+state.quiz['q'+i]===q.a).length;qt=ok+'/'+n;}
+  cells.push(['Test',qt]);cells.push(['Çalışma süresi',fmt(state.session?state.session.activeSec:0)]);
+  const weak=K.map((q,i)=>({q,i})).filter(x=>state.chk['k'+x.i]!=null&&+state.chk['k'+x.i]!==x.q.a);
+  c.innerHTML='<b>Bu haftanın özeti</b><div class="wkg">'+cells.map(x=>'<div><b>'+x[1]+'</b>'+x[0]+'</div>').join('')+'</div>'+
+    (weak.length?'<div class="sub">Yeniden bakman önerilen bölümler: '+weak.map(x=>'<a href="#" data-dvd="'+x.i+'">'+x.q.bolum+'</a>').join(', ')+'</div>':(qs?'':'<div class="sub">Test kaydedilmediyse "Kendini sına" sekmesine dön.</div>'));
+  c.querySelectorAll('a[data-dvd]').forEach(a=>a.onclick=e=>{e.preventDefault();go(3);setTimeout(()=>{const d=$('#dvd'+a.dataset.dvd);if(d)d.scrollIntoView({block:'center'});},120);});}
+/* ---- bileşen kiti ---- */
+/* SVG yazıları: telefonda en az 11 px (en çok 1,4 kat büyütme); yetmiyorsa "⤢ Büyüt" */
+const k5MIN=11,k5CAP=1.4;
+function k5fitOne(svg){if(svg.closest('#k5zoom'))return;const vb=svg.viewBox&&svg.viewBox.baseVal,w=svg.getBoundingClientRect().width;if(!vb||!vb.width||!w)return;const sc=w/vb.width;let minEff=99,n=0;
+  svg.querySelectorAll('text,tspan[font-size]').forEach(t=>{let f0=t.dataset.fs0;if(f0==null){f0=parseFloat(t.getAttribute('font-size'))||parseFloat(t.style.fontSize)||(t.tagName==='text'?parseFloat(getComputedStyle(t).fontSize):0)||0;t.dataset.fs0=f0;}f0=+f0;if(!f0)return;
+    let f=f0;if(f0*sc<k5MIN)f=Math.min(k5MIN/sc,f0*k5CAP);const cur=parseFloat(t.getAttribute('font-size'));if(Math.abs((cur||f0)-f)>0.01){t.setAttribute('font-size',f.toFixed(2));if(t.style.fontSize)t.style.fontSize=f.toFixed(2)+'px';}
+    if(t.textContent.trim()){n++;minEff=Math.min(minEff,f*sc);}});
+  k5zoomBtn(svg,n>0&&minEff<k5MIN-0.6);}
+function k5svgFit(root){const s=root||$('section.tab.active');if(s)s.querySelectorAll('svg').forEach(k5fitOne);}
+function k5zoomBtn(svg,need){let r=svg.k5z;if(!need){if(r)r.hidden=true;return;}if(!r){r=document.createElement('div');r.className='zrow';r.innerHTML='<button type="button" class="zbtn">⤢ Büyüt</button>';r.firstChild.onclick=()=>k5zoom(svg);svg.after(r);svg.k5z=r;}r.hidden=false;}
+function k5zoom(svg){const vb=svg.viewBox.baseVal;let mn=99;svg.querySelectorAll('text').forEach(t=>{const f=parseFloat(t.getAttribute('font-size'))||+t.dataset.fs0||12;if(t.textContent.trim())mn=Math.min(mn,f);});
+  const W=Math.round(Math.min(2600,Math.max(innerWidth*1.15,vb.width*13/mn))),ph=document.createComment('k5z'),o=document.createElement('div');o.id='k5zoom';o.setAttribute('role','dialog');o.setAttribute('aria-label','Büyütülmüş şekil');
+  o.innerHTML='<div class="zbar"><span>Büyütülmüş şekil · parmağınla kaydır</span><button type="button" class="btn">✕ Kapat</button></div><div class="zin"></div>';
+  const keep={w:svg.style.width,mw:svg.style.maxWidth,mh:svg.style.maxHeight};svg.before(ph);document.body.appendChild(o);svg.style.width=W+'px';svg.style.maxWidth='none';svg.style.maxHeight='none';o.querySelector('.zin').appendChild(svg);document.body.style.overflow='hidden';
+  const close=()=>{document.removeEventListener('keydown',esc);ph.replaceWith(svg);svg.style.width=keep.w;svg.style.maxWidth=keep.mw;svg.style.maxHeight=keep.mh;o.remove();document.body.style.overflow='';k5fitOne(svg);};
+  const esc=e=>{if(e.key==='Escape')close();};document.addEventListener('keydown',esc);o.querySelector('.zbar button').onclick=close;o.querySelector('.zbar button').focus();}
+let k5fitQ=new Set();
+new MutationObserver(ms=>{for(const r of ms){const s=r.target.closest?r.target.closest('svg')||(r.target.querySelector&&r.target.querySelector('svg')):null;if(s)k5fitQ.add(s);r.addedNodes.forEach(n=>{if(n.nodeType===1){if(n.tagName==='svg')k5fitQ.add(n);else if(n.closest&&n.closest('svg'))k5fitQ.add(n.closest('svg'));else if(n.querySelectorAll)n.querySelectorAll('svg').forEach(x=>k5fitQ.add(x));}});}
+  /* gözlemci boyamadan önce çalışır: her karede yeniden çizilen animasyonlarda yazı boyu titremez */
+  if(k5fitQ.size){const q=[...k5fitQ];k5fitQ.clear();q.forEach(s=>{if(s.isConnected&&s.closest('section.tab.active'))k5fitOne(s);});}}).observe(document.querySelector('main'),{subtree:true,childList:true});
+window.addEventListener('resize',()=>{clearTimeout(k5fitOne.t);k5fitOne.t=setTimeout(()=>k5svgFit(),200);});
+/* ↺ Sıfırla: sıfırlama düğmesi olmayan simülasyonlara, başlangıç değerlerine dönüş */
+const K5PLAY=/^\W*(oynat|başlat|durdur|duraklat|yürüt|devam|çalıştır|adım)/i;
+function k5resets(){$$('main .sim').forEach(sim=>{if(sim.hasAttribute('data-k5noreset'))return;const bs=[...sim.querySelectorAll('button')].filter(b=>!b.closest('.pred,.spd,.goz,.zrow'));
+  if(bs.some(b=>/sıfırla|baştan|yeniden|temizle|↺|başa dön/i.test(b.textContent)))return;
+  const ins=[...sim.querySelectorAll('input,select')].filter(x=>!x.closest('.pred,.spd,.goz')&&x.type!=='button');if(!ins.length)return;
+  /* seçmeli düğme grupları (biri seçili, diğerleri .alt) başlangıç seçimine döner; başka durum tutan düğme varsa genel sıfırlama güvenli değil */
+  const seg=[],used=new Set();const byKey={};bs.forEach(b=>{const k=Object.keys(b.dataset)[0];if(k)(byKey[k]=byKey[k]||[]).push(b);});
+  Object.values(byKey).forEach(g=>{if(g.length<2)return;const on=g.filter(b=>!b.classList.contains('alt')&&b.getAttribute('aria-pressed')!=='false');
+    if(on.length===1){seg.push(on[0]);g.forEach(b=>used.add(b));}});
+  if(bs.some(b=>!used.has(b)&&!K5PLAY.test(b.textContent.trim())))return;
+  const init=ins.map(x=>({x,v:x.value,c:x.checked}));const b=document.createElement('button');b.type='button';b.className='alt k5reset';b.textContent='↺ Sıfırla';
+  b.onclick=()=>{if(typeof stopAll==='function'){try{stopAll();}catch(e){}}seg.forEach(x=>x.click());init.forEach(o=>{o.x.value=o.v;o.x.checked=o.c;});init.forEach(o=>{if(o.x.type==='radio'&&!o.x.checked)return;o.x.dispatchEvent(new Event('input',{bubbles:true}));o.x.dispatchEvent(new Event('change',{bubbles:true}));});};
+  const cs=sim.querySelectorAll('.ctrl:not(.spd)');(cs.length?cs[cs.length-1]:sim).appendChild(b);});}
+/* dar ekranda taşan tablolar karta dönüşür */
+function k5tables(sec){if(!matchMedia('(max-width:600px)').matches)return;sec.querySelectorAll('table').forEach(t=>{if(t.dataset.k5c||t.closest('.sim')||!t.clientWidth)return;t.dataset.k5c=1;
+  const rows=[...t.rows];if(rows.length<3)return;const hr=rows[0],n=hr.cells.length;if(n<3||![...hr.cells].every(c=>c.tagName==='TH'))return;
+  if(t.querySelector('[rowspan],[colspan]')||rows.some(r=>r.cells.length!==n)||t.scrollWidth<=t.clientWidth+4)return;
+  const hs=[...hr.cells].map(c=>c.textContent.trim());rows.slice(1).forEach(r=>[...r.cells].forEach((c,j)=>{if(hs[j])c.dataset.th=hs[j];}));hr.classList.add('k5hr');t.classList.add('tcards');});}
+/* yeni paketler için yardımcılar: k5drag (SVG'de sürükleme), k5seg (tek seçili düğme grubu) */
+function k5drag(svg,el,cb){el.style.cursor='grab';el.style.touchAction='none';el.addEventListener('pointerdown',e=>{e.preventDefault();el.setPointerCapture(e.pointerId);
+  const mv=ev=>{const p=svg.createSVGPoint();p.x=ev.clientX;p.y=ev.clientY;const q=p.matrixTransform(svg.getScreenCTM().inverse());cb({x:q.x,y:q.y});},up=()=>{el.removeEventListener('pointermove',mv);el.removeEventListener('pointerup',up);};
+  el.addEventListener('pointermove',mv);el.addEventListener('pointerup',up);});}
+function k5seg(box,labels,cur,cb){box.setAttribute('role','group');box.innerHTML=labels.map((l,i)=>'<button type="button" class="'+(i===cur?'':'alt')+'" aria-pressed="'+(i===cur)+'" data-i="'+i+'">'+l+'</button>').join('');
+  box.querySelectorAll('button').forEach(b=>b.onclick=()=>{box.querySelectorAll('button').forEach(x=>{const on=x===b;x.className=on?'':'alt';x.setAttribute('aria-pressed',on);});cb(+b.dataset.i);});}
+function k5onTab(i){setTimeout(()=>{const s=$('#t'+i);if(s)k5svgFit(s);if(i===8)k5summary();},60);}
+function k5init(){k5chips();k5checks();k5preds();k5goz();k5hesap();k5resets();k5time();k5summary();}
+/* ==== k6: adım adım animasyonlu şema (kit_ek "gorsel") ==== */
+const K6C={navy:'--navy2',koyu:'--navy',gold:'--gold',ok:'--ok',bad:'--bad',ink:'--ink',ink2:'--ink2',sky:'--sky',paper:'--paper',bg:'--bg',line:'--line',def:'--def',warn:'--warn',def2:'--def2',warn2:'--warn2',gold2:'--gold2'};
+const K6N=['x','y','x1','y1','x2','y2','cx','cy','r','rx','ry','w','h','o','kal','dx','dy','rot','ol','fs'];
+const k6col=v=>v==null?'none':v==='yok'?'none':K6C[v]?css(K6C[v]):v;
+const k6ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
+const k6words=s=>(String(s).replace(/<[^>]+>/g,'').match(/\S+/g)||[]).length;
+let K6=[];
+function k6state(g,n){const S={};g.nesne.forEach(o=>{S[o.id]=Object.assign({},o);});for(let i=0;i<=n;i++){const d=(g.adim[i]||{}).d||{};for(const id in d)if(S[id])Object.assign(S[id],d[id]);}return S;}
+function k6draw(A,S){const svg=A.svg;svg.innerHTML='';const defs=el('defs',{});
+  svg.appendChild(defs);
+  A.g.nesne.forEach(o0=>{const o=S[o0.id];if(!o||(o.o!=null&&o.o<=0.001))return;let e;const st=k6col(o.renk||(o.t==='yazi'?'ink':'navy')),fl=o.dolgu!=null?k6col(o.dolgu):(o.t==='yazi'?st:'none'),kw=o.kal!=null?o.kal:(o.t==='yazi'?0:2.5);
+    if(o.t==='daire')e=el('circle',{cx:o.cx,cy:o.cy,r:Math.max(0,o.r)});
+    else if(o.t==='elips')e=el('ellipse',{cx:o.cx,cy:o.cy,rx:Math.max(0,o.rx),ry:Math.max(0,o.ry)});
+    else if(o.t==='kutu')e=el('rect',{x:o.x,y:o.y,width:Math.max(0,o.w),height:Math.max(0,o.h),rx:o.rx||0});
+    else if(o.t==='cizgi'||o.t==='ok')e=el('line',{x1:o.x1,y1:o.y1,x2:o.x2,y2:o.y2});
+    else if(o.t==='yol')e=el('path',{d:o.d});
+    else if(o.t==='yazi'){e=el('text',{x:o.x,y:o.y,'font-size':o.fs||14,'text-anchor':o.hiza==='sol'?'start':o.hiza==='sag'?'end':'middle','font-weight':o.kalin?700:400});e.innerHTML=o.s;}
+    else return;
+    if(o.t!=='yazi'){e.setAttribute('stroke',st);e.setAttribute('stroke-width',kw);e.setAttribute('fill',(o.t==='cizgi'||o.t==='ok')?'none':fl);if(o.kesik)e.setAttribute('stroke-dasharray','6 5');e.setAttribute('stroke-linecap','round');e.setAttribute('stroke-linejoin','round');}
+    else{e.setAttribute('fill',st);if(o.dolgu)e.setAttribute('fill',fl);}
+    if(o.t==='ok'){const mid=A.mid+'_'+o0.id;const mk=el('marker',{id:mid,viewBox:'0 0 10 10',refX:8,refY:5,markerWidth:4,markerHeight:4,orient:'auto-start-reverse'});mk.appendChild(el('path',{d:'M0 0 L10 5 L0 10 z',fill:st}));defs.appendChild(mk);e.setAttribute('marker-end','url(#'+mid+')');}
+    if(o.o!=null&&o.o<1)e.setAttribute('opacity',o.o);
+    const tr=[];if(o.dx||o.dy)tr.push('translate('+(o.dx||0)+' '+(o.dy||0)+')');if(o.rot){const c=k6ctr(o);tr.push('rotate('+o.rot+' '+c[0]+' '+c[1]+')');}if(o.ol!=null&&o.ol!==1){const c=k6ctr(o);tr.push('translate('+c[0]+' '+c[1]+') scale('+o.ol+') translate('+(-c[0])+' '+(-c[1])+')');}
+    if(tr.length)e.setAttribute('transform',tr.join(' '));
+    if(o.git){e.setAttribute('tabindex','0');e.setAttribute('role','link');e.setAttribute('aria-label',(o.s?String(o.s).replace(/<[^>]+>/g,'')+': ':'')+o.git+' bölümüne git');e.classList.add('k6hot','k6git');
+      e.addEventListener('click',()=>k6git(o.git));e.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();k6git(o.git);}});}
+    else if(o.bilgi){e.setAttribute('tabindex','0');e.setAttribute('role','button');e.setAttribute('aria-label',(o.s?String(o.s).replace(/<[^>]+>/g,'')+': ':'')+'açıklamayı göster');e.classList.add('k6hot');
+      const sh=()=>{A.cap.innerHTML='🔎 '+o.bilgi;A.svg.querySelectorAll('.k6sel').forEach(x=>x.classList.remove('k6sel'));e.classList.add('k6sel');};e.addEventListener('click',sh);e.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();sh();}});}
+    svg.appendChild(e);});}
+function k6ctr(o){if(o.cx!=null)return [o.cx,o.cy];if(o.x1!=null)return [(o.x1+o.x2)/2,(o.y1+o.y2)/2];if(o.w!=null)return [o.x+o.w/2,o.y+o.h/2];return [o.x||0,o.y||0];}
+function k6mix(a,b,t){const S={};for(const id in b){const A=a[id]||b[id],B=b[id],o=Object.assign({},t<0.5?A:B);
+    K6N.forEach(k=>{const va=A[k]!=null?A[k]:(k==='o'||k==='ol'?1:k==='dx'||k==='dy'||k==='rot'?0:null),vb=B[k]!=null?B[k]:(k==='o'||k==='ol'?1:k==='dx'||k==='dy'||k==='rot'?0:null);if(va!=null&&vb!=null&&typeof va==='number'&&typeof vb==='number')o[k]=va+(vb-va)*t;});
+    if(A.o===0&&B.o!==0&&t<0.5)o.s=B.s;S[id]=o;}return S;}
+function k6go(A,n,anim){n=Math.max(0,Math.min(A.g.adim.length-1,n));const from=A.S,to=k6state(A.g,n);A.i=n;cancelAnimationFrame(A.raf);
+  const step=A.g.adim[n];A.cap.innerHTML=step.yazi||'';A.num.textContent=(n+1)+' / '+A.g.adim.length;A.prev.disabled=n===0;A.next.disabled=n===A.g.adim.length-1;
+  A.dots.querySelectorAll('i').forEach((d,k)=>d.classList.toggle('on',k<=n));
+  if(!anim||!motionOn()||!from){A.S=to;k6draw(A,to);return;}
+  const ms=step.ms||900;let t0=null;const fr=ts=>{if(t0==null)t0=ts;const t=Math.min(1,(ts-t0)/ms);A.S=k6mix(from,to,k6ease(t));k6draw(A,A.S);if(t<1)A.raf=requestAnimationFrame(fr);else{A.S=to;k6draw(A,to);}};A.raf=requestAnimationFrame(fr);}
+function k6hold(A){const s=A.g.adim[A.i];return (s.ms||900)+Math.max(2200,k6words(s.yazi||'')*330);}
+function k6play(A){if(A.play){k6stop(A);return;}if(A.i>=A.g.adim.length-1)k6go(A,0,false);A.play=true;A.pb.textContent='⏸ Duraklat';
+  const tick=()=>{if(!A.play)return;if(!motionOn()&&A.auto===1&&!A.user){k6stop(A);return;}if(A.i>=A.g.adim.length-1){k6stop(A);A.pb.textContent='↺ Yeniden oynat';return;}k6go(A,A.i+1,true);A.tm=setTimeout(tick,k6hold(A)/k5spd);};A.tm=setTimeout(tick,(A.i===0?1400:300)/k5spd);}
+function k6stop(A){A.play=false;clearTimeout(A.tm);A.pb.textContent='▶ Oynat';}
+function k6one(g,i,mode){const t3=$('#t3');if(!t3)return;const hs=k5heads(),h=mode?null:hs.find(x=>x.textContent.trim().startsWith(g.bolum+' '));if(!mode&&!h)return;
+  const box=document.createElement('div');box.className='sim anim'+(mode?' k6map':'');box.id='k6a'+i;
+  box.innerHTML='<h3>'+(mode?'🗺️ ':'🎬 ')+g.baslik+'</h3><div class="svgwrap"><svg viewBox="0 0 '+g.vb[0]+' '+g.vb[1]+'" role="img" aria-label="'+g.baslik.replace(/"/g,'')+'"></svg></div><div class="k6cap" aria-live="polite"></div><div class="ctrl k6ctl"><button type="button" class="k6pb">▶ Oynat</button><button type="button" class="alt k6p" aria-label="Önceki adım">◀</button><span class="k6num sub"></span><button type="button" class="alt k6n" aria-label="Sonraki adım">▶</button><span class="k6dots">'+g.adim.map(()=>'<i></i>').join('')+'</span></div>'+(g.nesne.some(o=>o.git)?'<div class="sub k6tip">Kutulara dokun: o konunun anlatıldığı bölüme gidersin.</div>':g.nesne.some(o=>o.bilgi)?'<div class="sub k6tip">Renkli işaretlere dokun: açıklaması yukarıda çıkar.</div>':'');
+  /* yerleştir: bölüm başlığından hemen sonra ya da belirtilen paragraftan sonra */
+  if(mode==='harita'){if(hs[0])hs[0].before(box);else{const h2=t3.querySelector('h2');h2?h2.after(box):t3.prepend(box);}}
+  else if(mode==='ozet'){const t8=$('#t8');if(!t8)return;const h2=t8.querySelector('h2');h2?h2.after(box):t8.prepend(box);}
+  else{let at=h;if(g.yer&&g.yer!=='bas'){for(let n=h.nextElementSibling;n&&!(n.tagName==='H3'&&/^3\.\d+/.test(n.textContent.trim()));n=n.nextElementSibling){if(n.classList.contains('grid2')){const cs=[...n.children],ci=cs.findIndex(c=>k5pl(c.innerHTML).startsWith(k5pl(g.yer)));if(ci>=0){at=n;if(ci<cs.length-1){const g2=document.createElement('div');g2.className=n.className;cs.slice(ci+1).forEach(c=>g2.appendChild(c));n.after(g2);}break;}continue;}if(k5pl(n.innerHTML).startsWith(k5pl(g.yer))){at=n;break;}}}
+  at.after(box);}
+  if(!mode&&g.katla&&g.katla.length){const blocks=[];for(let n=h.nextElementSibling;n&&!(n.tagName==='H3'&&/^3\.\d+/.test(n.textContent.trim()));n=n.nextElementSibling){if(g.katla.some(k=>k5pl(n.innerHTML).startsWith(k5pl(k))))blocks.push(n);}
+    if(blocks.length){const det=document.createElement('details');det.className='fold k6txt';det.innerHTML='<summary>📄 Metin olarak oku <span class="sub">animasyondaki bilginin yazılı hali</span></summary>';blocks[0].before(det);blocks.forEach(b=>det.appendChild(b));}}
+  const A={g,box,svg:box.querySelector('svg'),cap:box.querySelector('.k6cap'),pb:box.querySelector('.k6pb'),prev:box.querySelector('.k6p'),next:box.querySelector('.k6n'),num:box.querySelector('.k6num'),dots:box.querySelector('.k6dots'),mid:'k6m'+i,i:0,S:null,play:false,mode:mode,auto:mode==='ozet'?1:0};
+  A.pb.onclick=()=>{A.user=1;k6play(A);};A.prev.onclick=()=>{k6stop(A);k6go(A,A.i-1,true);};A.next.onclick=()=>{k6stop(A);k6go(A,A.i+1,true);};
+  A.dots.querySelectorAll('i').forEach((d,k)=>d.onclick=()=>{k6stop(A);k6go(A,k,true);});
+  k6go(A,mode==='ozet'?g.adim.length-1:0,false);if(mode==='ozet')A.pb.textContent='↺ Yeniden oynat';K6.push(A);}
+function k6init(){(K5EK.gorsel||[]).forEach((g,i)=>k6one(g,i));if(K5EK.harita){k6one(K5EK.harita,'h','harita');k6one(K5EK.harita,'o','ozet');}if(!K6.length)return;
+  /* ekrana ilk girişte kendiliğinden bir kez oynar (hareket açıksa) */
+  if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{const A=K6.find(a=>a.box===e.target);if(A&&e.isIntersecting&&!A.auto&&motionOn()&&e.target.closest('section.tab.active')){A.auto=1;k6play(A);io.unobserve(e.target);}}),{threshold:0.6});K6.forEach(A=>io.observe(A.box));}
+  const tb=$('#themeBtn');if(tb)tb.addEventListener('click',()=>setTimeout(()=>K6.forEach(A=>k6draw(A,A.S)),30));}
+function k6stopAll(){K6.forEach(k6stop);}
+/* Çözümlü örnekler: adımlar tek tek açılır (k7) */
+function k7init(){const t6=$('#t6');if(!t6)return;state.k7=state.k7||{};
+  t6.querySelectorAll('.card').forEach((c,ci)=>{const ol=c.querySelector('ol.steps');if(!ol||ol.dataset.k7)return;const li=[...ol.children].filter(x=>x.tagName==='LI');if(li.length<2)return;ol.dataset.k7=1;
+    let n=Math.max(1,Math.min(li.length,state.k7[ci]||1));const bar=document.createElement('div');bar.className='k7bar';
+    bar.innerHTML='<p class="k7q sub">🤔 Sonraki adımı açmadan önce düşün: sen olsan ne yapardın?</p><div class="k7row"><button type="button" class="btn alt sm k7n"></button><button type="button" class="btn link k7all">Hepsini göster</button></div>';ol.after(bar);
+    const show=(k,anim)=>{n=Math.min(li.length,k);li.forEach((x,j)=>{const vis=j<n;if(vis&&anim&&x.classList.contains('k7h')&&motionOn()){x.classList.add('k7in');setTimeout(()=>x.classList.remove('k7in'),500);}x.classList.toggle('k7h',!vis);});
+      bar.hidden=n>=li.length;if(!bar.hidden)bar.querySelector('.k7n').textContent='Sonraki adım ('+(n+1)+'/'+li.length+') ▸';state.k7[ci]=n;};
+    bar.querySelector('.k7n').onclick=()=>{show(n+1,true);save();};bar.querySelector('.k7all').onclick=()=>{show(li.length,true);save();};show(n,false);});}
+function k6git(b){K6.forEach(A=>{k6stop(A);if(A.mode)A.auto=1;});if(curTab()!==3)go(3);setTimeout(()=>{const h=k5heads().find(x=>x.textContent.trim().startsWith(b+' '));if(!h)return;const tb=$('nav.tabs'),off=()=>(tb?tb.getBoundingClientRect().height:0)+12;window.scrollTo({top:h.getBoundingClientRect().top+scrollY-off(),behavior:motionOn()?'smooth':'auto'});h.classList.add('k6flash');setTimeout(()=>h.classList.remove('k6flash'),1600);
+ /* kaydırma bitince sayfa düzeni kaydıysa başlığı yeniden hizala */
+ let y=-1,n=0;const t=setInterval(()=>{if(scrollY===y||++n>30){clearInterval(t);const d=h.getBoundingClientRect().top-off();if(Math.abs(d)>8)window.scrollTo({top:scrollY+d,behavior:'auto'});}y=scrollY;},120);},80);}
+/* başlat */
+if(!S)$('#noLogin').style.display='';setTimeout(syncProgress,1500);applyTheme();applyMotion();renderMini();renderQuiz();ddInit();btInit();gcInit();flush();
+function k4enhance(){
+  $$('.readout').forEach(r=>{if(!r.hasAttribute('aria-live'))r.setAttribute('aria-live','polite');});
+  const fold=(box,label)=>{const d=document.createElement('details');d.className=box.className+' fold';const s=document.createElement('summary');s.innerHTML=label;d.appendChild(s);const t=box.querySelector(':scope>.t');if(t)t.remove();while(box.firstChild)d.appendChild(box.firstChild);box.replaceWith(d);};
+  $$('main .box').forEach(b=>{const t=b.querySelector(':scope>.t');if(!t)return;const x=t.textContent.trim();
+    if(/^Bu simülasyon neyi gösteriyor/.test(x))fold(b,'Bu simülasyon neyi gösteriyor? <span class="sub">Önce kendin dene, sonra aç</span>');
+    else if(/^Fen lisesi derinliği/.test(x))fold(b,t.innerHTML+' <span class="sub">İsteğe bağlı · aç</span>');});
+  const t2=$('#t2'),g=t2&&t2.querySelector('.grid2'),mq=$('#miniQuiz');
+  if(g&&mq&&t2.contains(mq)&&(g.compareDocumentPosition(mq)&Node.DOCUMENT_POSITION_FOLLOWING)){const h3=mq.previousElementSibling&&mq.previousElementSibling.tagName==='H3'?mq.previousElementSibling:null;
+    const tip=document.createElement('p');tip.className='lead';tip.style.fontSize='16px';tip.textContent='Önce notlara bakmadan cevaplamayı dene: hatırlamaya çalışmak, yeniden okumaktan daha kalıcıdır. Takılırsan aşağıdaki notları aç.';
+    if(h3)g.before(h3);g.before(tip);g.before(mq);const d=document.createElement('details');d.className='recall';d.innerHTML='<summary>Hatırlatma notları <span class="sub">Takılırsan aç</span></summary>';g.before(d);d.appendChild(g);}
+  const nav=$('nav.tabs');if(nav&&!$('#tabCnt')){const c=document.createElement('span');c.id='tabCnt';c.setAttribute('aria-hidden','true');nav.appendChild(c);}
+  const qr=$('#quizReset'),nb=qr&&qr.closest('.nextbtn');if(nb){const w=document.createElement('div');w.className='resetline';nb.after(w);w.appendChild(qr);qr.className='btn link';}}
+const k4LAST=state.last;k4enhance();k6init();k5init();k7init();k4themeFix();
+const k4hh=+(location.hash.replace('#b',''))||0,k4st0=k4hh>=1&&k4hh<=8?k4hh:((k4LAST&&k4LAST.t>=1&&k4LAST.t<=8)?k4LAST.t:1);go(k4st0);
+if(k4LAST&&k4LAST.t===k4st0&&(k4st0>1||k4LAST.y>400)){setTimeout(()=>{if(k4LAST.y>0)window.scrollTo(0,k4LAST.y);},80);k4toast('Kaldığın yerden devam: '+k4st0+'. '+TABS[k4st0-1]);}
+let k4lastSv=0;window.addEventListener('scroll',()=>{const n=Date.now();if(n-k4lastSv<800)return;k4lastSv=n;state.last={t:curTab(),y:Math.round(scrollY)};save();},{passive:true});
+document.addEventListener('keydown',e=>{if(e.target.matches('input,select,textarea'))return;const cur=+$('section.tab.active').id.slice(1);if(e.key==='ArrowRight'&&cur<8)go(cur+1);if(e.key==='ArrowLeft'&&cur>1)go(cur-1);});
+})();
+</script>
+</body>
+</html>

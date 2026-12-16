@@ -1,0 +1,1562 @@
+{
+ "paket": "mat-h11",
+ "kontrol": [
+  {
+   "bolum": "3.1",
+   "s": "|5 − x| = 2 denkleminin çözüm kümesi hangisidir?",
+   "o": [
+    "{3, 7}",
+    "{3}",
+    "{−7, −3}",
+    "{−3, 3}"
+   ],
+   "a": 0,
+   "ipucu": "İçerideki 5 − x ya 2'ye ya da −2'ye eşittir. İki denklemi ayrı ayrı kur ve x'i bul.",
+   "e": "5 − x = 2 → x = 3; 5 − x = −2 → x = 7. Kontrol: |2| = |−2| = 2. {3} ikinci durumu unutmaktır; {−7, −3} x'in önündeki eksiyi atlamaktır; {−3, 3} ise |x| = 3 gibi düşünmektir."
+  },
+  {
+   "bolum": "3.2",
+   "s": "|2x + 2| &lt; 8 eşitsizliğinin çözüm kümesi hangisidir?",
+   "o": [
+    "(−5, 3)",
+    "(−3, 5)",
+    "[−5, 3]",
+    "(−∞, −5) ∪ (3, ∞)"
+   ],
+   "a": 0,
+   "ipucu": "\"&lt; k\" arada demektir: −8 &lt; 2x + 2 &lt; 8 yaz, üç taraftan aynı sayıyı çıkar, sonra böl.",
+   "e": "−8 &lt; 2x + 2 &lt; 8 → −10 &lt; 2x &lt; 6 → −5 &lt; x &lt; 3. (−3, 5) 2'yi çıkarmak yerine eklemektir; köşeli parantez &lt;'yi ≤ okumaktır; son seçenek \"&gt;\" eşitsizliğinin kümesidir."
+  },
+  {
+   "bolum": "3.3",
+   "s": "|x − 7| &gt; −1 eşitsizliğinin çözüm kümesi hangisidir?",
+   "o": [
+    "ℝ",
+    "∅",
+    "(6, 8)",
+    "ℝ ∖ {7}"
+   ],
+   "a": 0,
+   "ipucu": "Bir mutlak değerin alabileceği en küçük değer nedir? Bu değer −1'den büyük mü?",
+   "e": "|x − 7| ≥ 0 &gt; −1 her x için doğru: çözüm kümesi ℝ. ∅, sağdaki negatif sayıyı görünce \"çözüm yok\" demektir (bu &lt; için doğru olurdu); (6, 8) −1'i 1 gibi işlemektir; x = 7'de |0| = 0 &gt; −1 sağlandığı için 7 de dahildir."
+  },
+  {
+   "bolum": "3.4",
+   "s": "|x − 1| = 2x + 4 denkleminin çözüm kümesi hangisidir?",
+   "o": [
+    "{−1}",
+    "{−5, −1}",
+    "{−5}",
+    "∅"
+   ],
+   "a": 0,
+   "ipucu": "İki durumu çöz, sonra her adayı 2x + 4 ≥ 0 koşuluyla kontrol et.",
+   "e": "Durum 1: x − 1 = 2x + 4 → x = −5; 2 · (−5) + 4 = −6 &lt; 0: elenir. Durum 2: x − 1 = −2x − 4 → x = −1; 2 · (−1) + 4 = 2 ve |−2| = 2 ✓. {−5, −1} kontrol yapmamaktır; ∅ iki adayı da elemektir."
+  },
+  {
+   "bolum": "3.5",
+   "s": "|f(x)| ≤ g(x) eşitsizliğinde g(x) &lt; 0 olan x'ler için hangisi doğrudur?",
+   "o": [
+    "Hiçbiri çözüm olamaz",
+    "Hepsi çözümdür",
+    "Yalnız f(x) = 0 olanlar çözümdür",
+    "f(x)'in işaretine bakmak gerekir"
+   ],
+   "a": 0,
+   "ipucu": "Sol tarafın alabileceği en küçük değeri düşün ve negatif bir sayıyla karşılaştır.",
+   "e": "|f(x)| ≥ 0 &gt; g(x) olduğundan |f(x)| ≤ g(x) sağlanamaz. f(x) = 0 olsa bile 0 ≤ negatif sayı yanlıştır. Tersine |f(x)| ≥ g(x) bu x'lerin hepsinde kendiliğinden sağlanır."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "V ile yatay doğru: |ax + b| ve k",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: a = 2, b = −4, \"=\" seçili ve k = 6 iken iki çözüm var. k'yi 0'a indirirsen kaç çözüm olur?",
+   "o": [
+    "Hiç çözüm yok",
+    "1 çözüm",
+    "2 çözüm",
+    "Sonsuz çok çözüm"
+   ],
+   "a": 1,
+   "e": "k = 0'da yatay doğru x eksenidir ve V'ye yalnız tepesinde (2, 0) değer: |2x − 4| = 0 → x = 2. k negatif olunca kesişim tümüyle kaybolur."
+  },
+  {
+   "sim": "Aday kök denetleyici: |f(x)| ve g(x)",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: f(x) = 2x − 4 ve g(x) = x + 1 iken iki aday da geçerli. m = 3, c = −1 yaparsan kaç aday geçerli kalır?",
+   "o": [
+    "İkisi de",
+    "Yalnız biri",
+    "Hiçbiri"
+   ],
+   "a": 1,
+   "e": "g(x) = 3x − 1 olur. Durum 1 x = −3 verir ama g(−3) = −10 &lt; 0: elenir. Durum 2 x = 1 verir, g(1) = 2 ✓. Doğru V'nin kollarından dik olduğu için V'yi tek noktada keser."
+  }
+ ],
+ "gozlem": [
+  "İki aday var ve ikisi de geçerli. Durum 1: 2x − 4 = −x + 5 → x = 3, g(3) = 2 ≥ 0. Durum 2: 2x − 4 = x − 5 → x = −1, g(−1) = 6 ≥ 0. Çözüm kümesi {−1, 3}: doğru V'yi iki noktada keser.",
+  "g(x) = 2x, V'nin sağ koluyla (y = 2x − 4) aynı eğimde; Durum 1'de 2x − 4 = 2x çelişkidir (paralel doğrular), aday çıkmaz. Durum 2: 2x − 4 = −2x → x = 1, g(1) = 2 ✓. Çözüm kümesi {1}.",
+  "0,5x − 1 ≤ −1 → x ≤ 0 veya 0,5x − 1 ≥ 1 → x ≥ 4. Eşitsizlik ≥ olduğu için eşitlik de kabul: x = 0 ve x = 4'te |0,5x − 1| = 1 ≥ 1 sağlanır, uçlar dahil. Küme (−∞, 0] ∪ [4, ∞)."
+ ],
+ "hesap": [
+  {
+   "kart": 2,
+   "s": "Konumlar 20t ve 6 + 12t (km, t saat). Telsizler aradaki uzaklık en çok 2 km iken haberleşiyor: |8t − 6| ≤ 2. Telsiz bağlantısı yola çıkıştan kaç dakika sonra kopar?",
+   "cevap": 60,
+   "tol": 0,
+   "birim": "dk"
+  },
+  {
+   "kart": 3,
+   "s": "Tartı 198 g gösteriyor; hata gerçek kütle x'in %10'unu geçmiyor: |198 − x| ≤ 0,1x. Gerçek kütle en çok kaç gram olabilir?",
+   "cevap": 220,
+   "tol": 0,
+   "birim": "g"
+  }
+ ],
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "fen lisesi",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ],
+ "gorsel": [
+  {
+   "bolum": "3.2",
+   "yer": "bas",
+   "baslik": "Neden |2x − 4| < 6 tek bir aralık verir?",
+   "vb": [
+    400,
+    270
+   ],
+   "nesne": [
+    {
+     "id": "ax",
+     "t": "cizgi",
+     "x1": 36,
+     "y1": 230,
+     "x2": 392,
+     "y2": 230,
+     "renk": "ink",
+     "kal": 1.5
+    },
+    {
+     "id": "ay",
+     "t": "cizgi",
+     "x1": 145,
+     "y1": 262,
+     "x2": 145,
+     "y2": 20,
+     "renk": "ink",
+     "kal": 1.5
+    },
+    {
+     "id": "t1",
+     "t": "yazi",
+     "x": 110,
+     "y": 250,
+     "s": "−1",
+     "fs": 13,
+     "renk": "ink2"
+    },
+    {
+     "id": "t2",
+     "t": "yazi",
+     "x": 215,
+     "y": 250,
+     "s": "2",
+     "fs": 13,
+     "renk": "ink2"
+    },
+    {
+     "id": "t5",
+     "t": "yazi",
+     "x": 320,
+     "y": 250,
+     "s": "5",
+     "fs": 13,
+     "renk": "ink2"
+    },
+    {
+     "id": "t6",
+     "t": "yazi",
+     "x": 138,
+     "y": 92,
+     "s": "6",
+     "fs": 13,
+     "renk": "ink2",
+     "hiza": "sag"
+    },
+    {
+     "id": "k",
+     "t": "cizgi",
+     "x1": 40,
+     "y1": 98,
+     "x2": 390,
+     "y2": 98,
+     "renk": "gold",
+     "kal": 2.5
+    },
+    {
+     "id": "kl",
+     "t": "yazi",
+     "x": 388,
+     "y": 90,
+     "s": "y = 6",
+     "fs": 13,
+     "renk": "gold",
+     "hiza": "sag",
+     "kalin": true
+    },
+    {
+     "id": "vl",
+     "t": "yazi",
+     "x": 232,
+     "y": 44,
+     "s": "y = |2x − 4|",
+     "fs": 14,
+     "renk": "navy",
+     "hiza": "sol",
+     "kalin": true
+    },
+    {
+     "id": "v",
+     "t": "yol",
+     "d": "M57.5 32 L215 230 L372.5 32",
+     "renk": "navy",
+     "kal": 3.5
+    },
+    {
+     "id": "hl",
+     "t": "yol",
+     "d": "M110 98 L215 230 L320 98",
+     "renk": "ok",
+     "kal": 6,
+     "o": 0
+    },
+    {
+     "id": "v1",
+     "t": "cizgi",
+     "x1": 110,
+     "y1": 98,
+     "x2": 110,
+     "y2": 230,
+     "renk": "ink2",
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "v2",
+     "t": "cizgi",
+     "x1": 320,
+     "y1": 98,
+     "x2": 320,
+     "y2": 230,
+     "renk": "ink2",
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "sg",
+     "t": "cizgi",
+     "x1": 110,
+     "y1": 230,
+     "x2": 320,
+     "y2": 230,
+     "renk": "ok",
+     "kal": 7,
+     "o": 0
+    },
+    {
+     "id": "c1",
+     "t": "daire",
+     "cx": 110,
+     "cy": 230,
+     "r": 6,
+     "renk": "ok",
+     "dolgu": "paper",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "c2",
+     "t": "daire",
+     "cx": 320,
+     "cy": 230,
+     "r": 6,
+     "renk": "ok",
+     "dolgu": "paper",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "lab",
+     "t": "yazi",
+     "x": 385,
+     "y": 200,
+     "s": "(−1, 5)",
+     "fs": 16,
+     "renk": "ok",
+     "hiza": "sag",
+     "kalin": true,
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Mavi V: y&nbsp;= |2x&nbsp;− 4|. Sarı doğru: y&nbsp;= 6. |2x&nbsp;− 4| &lt; 6 sorusu: V'nin hangi noktaları sarı doğrunun <b>altında</b>?"
+    },
+    {
+     "yazi": "V, x&nbsp;= −1 ile x&nbsp;= 5 arasında doğrunun altındadır. Bu iki uç, |2x&nbsp;− 4| = 6 denkleminin çözümleridir.",
+     "ms": 1100,
+     "d": {
+      "hl": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Bu x'leri x eksenine indir: <b>−1 &lt; x &lt; 5</b>. Daireler boş, çünkü uçlarda |2x&nbsp;− 4| = 6 olur ve 6 &lt; 6 sağlanmaz.",
+     "ms": 1200,
+     "d": {
+      "v1": {
+       "o": 1
+      },
+      "v2": {
+       "o": 1
+      },
+      "sg": {
+       "o": 1
+      },
+      "c1": {
+       "o": 1
+      },
+      "c2": {
+       "o": 1
+      },
+      "lab": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "≤ olsaydı uçlar da sağlardı: daireler dolar, küme <b>[−1, 5]</b> olur. Cebirde aynısı: −6 ≤ 2x&nbsp;− 4 ≤ 6.",
+     "ms": 1000,
+     "d": {
+      "c1": {
+       "dolgu": "ok"
+      },
+      "c2": {
+       "dolgu": "ok"
+      },
+      "lab": {
+       "s": "[−1, 5]"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.3",
+   "yer": "bas",
+   "baslik": "Neden |2x − 4| > 6 iki parçaya ayrılır?",
+   "vb": [
+    400,
+    285
+   ],
+   "nesne": [
+    {
+     "id": "ax",
+     "t": "cizgi",
+     "x1": 36,
+     "y1": 230,
+     "x2": 392,
+     "y2": 230,
+     "renk": "ink",
+     "kal": 1.5
+    },
+    {
+     "id": "ay",
+     "t": "cizgi",
+     "x1": 145,
+     "y1": 277,
+     "x2": 145,
+     "y2": 20,
+     "renk": "ink",
+     "kal": 1.5
+    },
+    {
+     "id": "t1",
+     "t": "yazi",
+     "x": 110,
+     "y": 250,
+     "s": "−1",
+     "fs": 13,
+     "renk": "ink2"
+    },
+    {
+     "id": "t2",
+     "t": "yazi",
+     "x": 215,
+     "y": 250,
+     "s": "2",
+     "fs": 13,
+     "renk": "ink2"
+    },
+    {
+     "id": "t5",
+     "t": "yazi",
+     "x": 320,
+     "y": 250,
+     "s": "5",
+     "fs": 13,
+     "renk": "ink2"
+    },
+    {
+     "id": "t6",
+     "t": "yazi",
+     "x": 138,
+     "y": 92,
+     "s": "6",
+     "fs": 13,
+     "renk": "ink2",
+     "hiza": "sag"
+    },
+    {
+     "id": "k",
+     "t": "cizgi",
+     "x1": 40,
+     "y1": 98,
+     "x2": 390,
+     "y2": 98,
+     "renk": "gold",
+     "kal": 2.5
+    },
+    {
+     "id": "kl",
+     "t": "yazi",
+     "x": 388,
+     "y": 90,
+     "s": "y = 6",
+     "fs": 13,
+     "renk": "gold",
+     "hiza": "sag",
+     "kalin": true
+    },
+    {
+     "id": "vl",
+     "t": "yazi",
+     "x": 232,
+     "y": 44,
+     "s": "y = |2x − 4|",
+     "fs": 14,
+     "renk": "navy",
+     "hiza": "sol",
+     "kalin": true
+    },
+    {
+     "id": "v",
+     "t": "yol",
+     "d": "M57.5 32 L215 230 L372.5 32",
+     "renk": "navy",
+     "kal": 3.5
+    },
+    {
+     "id": "hL",
+     "t": "yol",
+     "d": "M57.5 32 L110 98",
+     "renk": "warn",
+     "kal": 6,
+     "o": 0
+    },
+    {
+     "id": "hR",
+     "t": "yol",
+     "d": "M320 98 L372.5 32",
+     "renk": "warn",
+     "kal": 6,
+     "o": 0
+    },
+    {
+     "id": "rL",
+     "t": "ok",
+     "x1": 110,
+     "y1": 230,
+     "x2": 40,
+     "y2": 230,
+     "renk": "ok",
+     "kal": 6,
+     "o": 0
+    },
+    {
+     "id": "rR",
+     "t": "ok",
+     "x1": 320,
+     "y1": 230,
+     "x2": 392,
+     "y2": 230,
+     "renk": "ok",
+     "kal": 6,
+     "o": 0
+    },
+    {
+     "id": "c1",
+     "t": "daire",
+     "cx": 110,
+     "cy": 230,
+     "r": 6,
+     "renk": "ok",
+     "dolgu": "paper",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "c2",
+     "t": "daire",
+     "cx": 320,
+     "cy": 230,
+     "r": 6,
+     "renk": "ok",
+     "dolgu": "paper",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "lab",
+     "t": "yazi",
+     "x": 215,
+     "y": 276,
+     "s": "(−∞, −1) ∪ (5, ∞)",
+     "fs": 15,
+     "renk": "ok",
+     "kalin": true,
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Şimdi soru tersine döndü: |2x&nbsp;− 4| &gt; 6. V'nin hangi noktaları sarı doğrunun <b>üstünde</b>?"
+    },
+    {
+     "yazi": "V doğrunun üstüne <b>iki ayrı yerde</b> çıkar: sol kolda x&nbsp;&lt; −1, sağ kolda x&nbsp;&gt; 5. Ortadaki parça altta kalır.",
+     "ms": 1100,
+     "d": {
+      "hL": {
+       "o": 1
+      },
+      "hR": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "x eksenine iki ayrı ışın düşer. Tek bir aralık yoktur; iki parçanın <b>birleşimi</b> alınır.",
+     "ms": 1200,
+     "d": {
+      "rL": {
+       "o": 1
+      },
+      "rR": {
+       "o": 1
+      },
+      "c1": {
+       "o": 1
+      },
+      "c2": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Çözüm kümesi (−∞, −1) ∪ (5, ∞). Cebirdeki bağlaç <b>veya</b>: 2x&nbsp;− 4 &lt; −6 veya 2x&nbsp;− 4 &gt; 6.",
+     "ms": 900,
+     "d": {
+      "lab": {
+       "o": 1
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.4",
+   "yer": "bas",
+   "baslik": "Aday kök nereden çıkar, neden elenir?",
+   "vb": [
+    400,
+    290
+   ],
+   "nesne": [
+    {
+     "id": "ax",
+     "t": "cizgi",
+     "x1": 36,
+     "y1": 133,
+     "x2": 392,
+     "y2": 133,
+     "renk": "ink",
+     "kal": 1.5
+    },
+    {
+     "id": "ay",
+     "t": "cizgi",
+     "x1": 215.0,
+     "y1": 272,
+     "x2": 215.0,
+     "y2": 20,
+     "renk": "ink",
+     "kal": 1.5
+    },
+    {
+     "id": "t1",
+     "t": "yazi",
+     "x": 258.8,
+     "y": 151,
+     "s": "1",
+     "fs": 13,
+     "renk": "ink2"
+    },
+    {
+     "id": "t3",
+     "t": "yazi",
+     "x": 83.8,
+     "y": 125,
+     "s": "−3",
+     "fs": 13,
+     "renk": "ink2"
+    },
+    {
+     "id": "ty",
+     "t": "yazi",
+     "x": 208.0,
+     "y": 114,
+     "s": "2",
+     "fs": 13,
+     "renk": "ink2",
+     "hiza": "sag"
+    },
+    {
+     "id": "v",
+     "t": "yol",
+     "d": "M105.6 25 L302.5 133 L390 85",
+     "renk": "navy",
+     "kal": 3.5
+    },
+    {
+     "id": "g",
+     "t": "cizgi",
+     "x1": 69.2,
+     "y1": 265,
+     "x2": 360.8,
+     "y2": 25,
+     "renk": "gold",
+     "kal": 2.5
+    },
+    {
+     "id": "vl",
+     "t": "yazi",
+     "x": 40,
+     "y": 70,
+     "s": "y = |2x − 4|",
+     "fs": 13,
+     "renk": "navy",
+     "hiza": "sol",
+     "kalin": true
+    },
+    {
+     "id": "gl",
+     "t": "yazi",
+     "x": 330,
+     "y": 22,
+     "s": "y = 3x − 1",
+     "fs": 13,
+     "renk": "gold",
+     "hiza": "sag",
+     "kalin": true
+    },
+    {
+     "id": "ex",
+     "t": "cizgi",
+     "x1": 302.5,
+     "y1": 133,
+     "x2": 61.9,
+     "y2": 265,
+     "renk": "navy",
+     "kal": 2,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "p1",
+     "t": "daire",
+     "cx": 83.8,
+     "cy": 253,
+     "r": 7,
+     "renk": "bad",
+     "dolgu": "paper",
+     "kal": 2.5,
+     "o": 0
+    },
+    {
+     "id": "x1",
+     "t": "cizgi",
+     "x1": 74.8,
+     "y1": 244,
+     "x2": 92.8,
+     "y2": 262,
+     "renk": "bad",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "x2",
+     "t": "cizgi",
+     "x1": 74.8,
+     "y1": 262,
+     "x2": 92.8,
+     "y2": 244,
+     "renk": "bad",
+     "kal": 3,
+     "o": 0
+    },
+    {
+     "id": "l1",
+     "t": "yazi",
+     "x": 100,
+     "y": 282,
+     "s": "(−3, −10): V'nin üstünde değil",
+     "fs": 13,
+     "renk": "bad",
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "p2",
+     "t": "daire",
+     "cx": 258.8,
+     "cy": 109,
+     "r": 7,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "l2",
+     "t": "yazi",
+     "x": 250,
+     "y": 60,
+     "s": "(1, 2) ✓",
+     "fs": 14,
+     "renk": "ok",
+     "hiza": "sag",
+     "kalin": true,
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "V: y&nbsp;= |2x&nbsp;− 4|. Sarı doğru: y&nbsp;= 3x&nbsp;− 1. |2x&nbsp;− 4| = 3x&nbsp;− 1, ikisinin kesiştiği x'leri soruyor."
+    },
+    {
+     "yazi": "Durum 1 (2x&nbsp;− 4 = 3x&nbsp;− 1) V'nin sağ kolunu <b>uzatıp</b> doğruyla kesiştirir: x&nbsp;= −3. Bu nokta x ekseninin altında: (−3, −10).",
+     "ms": 1300,
+     "d": {
+      "ex": {
+       "o": 1
+      },
+      "p1": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Orada g(−3) = −10 &lt; 0. Mutlak değer negatif olamaz: |2 · (−3) − 4| = 10. <b>Aday elenir.</b>",
+     "ms": 900,
+     "d": {
+      "x1": {
+       "o": 1
+      },
+      "x2": {
+       "o": 1
+      },
+      "l1": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Durum 2 (−(2x&nbsp;− 4) = 3x&nbsp;− 1) sol kolu doğruyla kesiştirir: x&nbsp;= 1, g(1) = 2 ≥ 0 ✓. Çözüm kümesi <b>{1}</b>.",
+     "ms": 1000,
+     "d": {
+      "p2": {
+       "o": 1
+      },
+      "l2": {
+       "o": 1
+      },
+      "ex": {
+       "o": 0.35
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.5",
+   "yer": "bas",
+   "baslik": "|2x − 4| ≤ x + 1: V doğrunun neresinde altta?",
+   "vb": [
+    400,
+    285
+   ],
+   "nesne": [
+    {
+     "id": "ax",
+     "t": "cizgi",
+     "x1": 36,
+     "y1": 220,
+     "x2": 392,
+     "y2": 220,
+     "renk": "ink",
+     "kal": 1.5
+    },
+    {
+     "id": "ay",
+     "t": "cizgi",
+     "x1": 117.8,
+     "y1": 272,
+     "x2": 117.8,
+     "y2": 20,
+     "renk": "ink",
+     "kal": 1.5
+    },
+    {
+     "id": "t1",
+     "t": "yazi",
+     "x": 156.7,
+     "y": 240,
+     "s": "1",
+     "fs": 13,
+     "renk": "ink2"
+    },
+    {
+     "id": "t5",
+     "t": "yazi",
+     "x": 312.2,
+     "y": 240,
+     "s": "5",
+     "fs": 13,
+     "renk": "ink2"
+    },
+    {
+     "id": "tm",
+     "t": "yazi",
+     "x": 78.9,
+     "y": 240,
+     "s": "−1",
+     "fs": 13,
+     "renk": "ink2"
+    },
+    {
+     "id": "v",
+     "t": "yol",
+     "d": "M59.4 73 L195.6 220 L370.6 31",
+     "renk": "navy",
+     "kal": 3.5
+    },
+    {
+     "id": "g",
+     "t": "cizgi",
+     "x1": 40.0,
+     "y1": 241,
+     "x2": 390.0,
+     "y2": 52,
+     "renk": "gold",
+     "kal": 2.5
+    },
+    {
+     "id": "vl",
+     "t": "yazi",
+     "x": 232,
+     "y": 40,
+     "s": "y = |2x − 4|",
+     "fs": 14,
+     "renk": "navy",
+     "hiza": "sol",
+     "kalin": true
+    },
+    {
+     "id": "gl",
+     "t": "yazi",
+     "x": 320,
+     "y": 150,
+     "s": "y = x + 1",
+     "fs": 14,
+     "renk": "gold",
+     "hiza": "sol",
+     "kalin": true
+    },
+    {
+     "id": "hl",
+     "t": "yol",
+     "d": "M156.7 178 L195.6 220 L312.2 94",
+     "renk": "ok",
+     "kal": 6,
+     "o": 0
+    },
+    {
+     "id": "p1",
+     "t": "daire",
+     "cx": 156.7,
+     "cy": 178,
+     "r": 6,
+     "renk": "ink",
+     "dolgu": "gold",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "p2",
+     "t": "daire",
+     "cx": 312.2,
+     "cy": 94,
+     "r": 6,
+     "renk": "ink",
+     "dolgu": "gold",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "sg",
+     "t": "cizgi",
+     "x1": 156.7,
+     "y1": 220,
+     "x2": 312.2,
+     "y2": 220,
+     "renk": "ok",
+     "kal": 7,
+     "o": 0
+    },
+    {
+     "id": "c1",
+     "t": "daire",
+     "cx": 156.7,
+     "cy": 220,
+     "r": 6,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "c2",
+     "t": "daire",
+     "cx": 312.2,
+     "cy": 220,
+     "r": 6,
+     "renk": "ok",
+     "dolgu": "ok",
+     "kal": 2,
+     "o": 0
+    },
+    {
+     "id": "lab",
+     "t": "yazi",
+     "x": 234.4,
+     "y": 266,
+     "s": "[1, 5]",
+     "fs": 16,
+     "renk": "ok",
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "ng",
+     "t": "cizgi",
+     "x1": 40,
+     "y1": 220,
+     "x2": 78.9,
+     "y2": 220,
+     "renk": "bad",
+     "kal": 7,
+     "o": 0
+    },
+    {
+     "id": "nl",
+     "t": "yazi",
+     "x": 42,
+     "y": 196,
+     "s": "g negatif",
+     "fs": 13,
+     "renk": "bad",
+     "hiza": "sol",
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "V: y&nbsp;= |2x&nbsp;− 4|. Sarı doğru: y&nbsp;= x&nbsp;+ 1. Eşitsizlik, V'nin doğrunun <b>altında ya da üstünde</b> kaldığı x'leri soruyor."
+    },
+    {
+     "yazi": "Kesişimler (1, 2) ve (5, 6): |2x&nbsp;− 4| = x&nbsp;+ 1 denkleminin kökleri. Aralarında V doğrunun <b>altındadır</b>.",
+     "ms": 1200,
+     "d": {
+      "hl": {
+       "o": 1
+      },
+      "p1": {
+       "o": 1
+      },
+      "p2": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "≤ olduğu için uçlar dahil: çözüm kümesi <b>[1, 5]</b>. Cebirdeki −(x&nbsp;+ 1) ≤ 2x&nbsp;− 4 ≤ x&nbsp;+ 1 ile aynı sonuç.",
+     "ms": 1100,
+     "d": {
+      "sg": {
+       "o": 1
+      },
+      "c1": {
+       "o": 1
+      },
+      "c2": {
+       "o": 1
+      },
+      "lab": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "x&nbsp;&lt; −1 iken doğru x ekseninin altına iner: g(x) &lt; 0. |…| ≥ 0 olduğundan orada ≤ hiç sağlanmaz, &gt; ise kendiliğinden sağlanır.",
+     "ms": 900,
+     "d": {
+      "ng": {
+       "o": 1
+      },
+      "nl": {
+       "o": 1
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: uzaklık, arada ya da dışarıda",
+  "vb": [
+   380,
+   344
+  ],
+  "nesne": [
+   {
+    "id": "n0",
+    "t": "kutu",
+    "x": 100,
+    "y": 8,
+    "w": 180,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1",
+    "o": 1
+   },
+   {
+    "id": "t0",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 31,
+    "s": "|f(x)|",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1",
+    "o": 1
+   },
+   {
+    "id": "s0",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 52,
+    "s": "parçalı: f ya da −f",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1",
+    "o": 1
+   },
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 4,
+    "y": 100,
+    "w": 116,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 62.0,
+    "y": 123,
+    "s": "|f(x)| = k",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 62.0,
+    "y": 144,
+    "s": "f = ±k",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1",
+    "o": 0
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 132,
+    "y": 100,
+    "w": 116,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 123,
+    "s": "|f(x)| &lt; k",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 144,
+    "s": "arada",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 260,
+    "y": 100,
+    "w": 116,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 318.0,
+    "y": 123,
+    "s": "|f(x)| &gt; k",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 318.0,
+    "y": 144,
+    "s": "dışarıda",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 4,
+    "y": 192,
+    "w": 172,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t4",
+    "t": "yazi",
+    "x": 90.0,
+    "y": 215,
+    "s": "|f(x)| = g(x)",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 90.0,
+    "y": 236,
+    "s": "önce g(x) ≥ 0",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 204,
+    "y": 192,
+    "w": 172,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 290.0,
+    "y": 215,
+    "s": "|f(x)| ≤ g(x)",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 290.0,
+    "y": 236,
+    "s": "−g ≤ f ≤ g",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "n6",
+    "t": "kutu",
+    "x": 100,
+    "y": 284,
+    "w": 180,
+    "h": 52,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t6",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 307,
+    "s": "Grafikle oku",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s6",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 328,
+    "s": "V altta mı üstte mi",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "a1",
+    "t": "ok",
+    "x1": 150,
+    "y1": 60,
+    "x2": 64,
+    "y2": 97,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 190,
+    "y1": 60,
+    "x2": 190,
+    "y2": 97,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a3",
+    "t": "ok",
+    "x1": 230,
+    "y1": 60,
+    "x2": 316,
+    "y2": 97,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a4",
+    "t": "ok",
+    "x1": 62,
+    "y1": 152,
+    "x2": 62,
+    "y2": 189,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a5",
+    "t": "ok",
+    "x1": 196,
+    "y1": 152,
+    "x2": 250,
+    "y2": 189,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a6",
+    "t": "ok",
+    "x1": 318,
+    "y1": 152,
+    "x2": 318,
+    "y2": 189,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a7",
+    "t": "ok",
+    "x1": 90,
+    "y1": 244,
+    "x2": 150,
+    "y2": 281,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a8",
+    "t": "ok",
+    "x1": 290,
+    "y1": 244,
+    "x2": 230,
+    "y2": 281,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Haftanın kaynağı <b>|f(x)|</b>: f(x) ≥ 0 iken f(x), f(x) &lt; 0 iken −f(x). V'nin iki kolu geçen haftanın işaret tablosundan gelir (3.1)."
+   },
+   {
+    "yazi": "Sağda sabit k: <b>= k</b> iki denklem (3.1); <b>&lt; k</b> arada, tek aralık (3.2); <b>&gt; k</b> dışarıda, iki parça (3.3).",
+    "d": {
+     "n1": {
+      "o": 1
+     },
+     "t1": {
+      "o": 1
+     },
+     "s1": {
+      "o": 1
+     },
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "a1": {
+      "o": 1
+     },
+     "a2": {
+      "o": 1
+     },
+     "a3": {
+      "o": 1
+     }
+    }
+   },
+   {
+    "yazi": "k yerine g(x) gelince önce <b>g(x) ≥ 0</b>: adaylar kontrol edilir (3.4). ≤ g(x) ise −g(x) ≤ f(x) ≤ g(x) sistemidir (3.5).",
+    "d": {
+     "n4": {
+      "o": 1
+     },
+     "t4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "a4": {
+      "o": 1
+     },
+     "a5": {
+      "o": 1
+     },
+     "a6": {
+      "o": 1
+     }
+    }
+   },
+   {
+    "yazi": "Hepsi grafikle de okunur: V'nin doğrunun altında ya da üstünde kaldığı x'ler; uçlar kesişimlerin apsisleri (3.5). Bir kutuya dokun, o bölüme git.",
+    "d": {
+     "n6": {
+      "o": 1
+     },
+     "t6": {
+      "o": 1
+     },
+     "s6": {
+      "o": 1
+     },
+     "a7": {
+      "o": 1
+     },
+     "a8": {
+      "o": 1
+     }
+    }
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "k &gt; 0 iken |f(x)| = k denklemi hangi iki denkleme ayrılır?",
+   "arka": "f(x) = k veya f(x) = −k. Çözüm kümesi ikisinin birleşimidir."
+  },
+  {
+   "bolum": "3.1",
+   "on": "|f(x)| = k denkleminde k = 0 ve k &lt; 0 iken ne olur?",
+   "arka": "k = 0: tek denklem f(x) = 0. k &lt; 0: çözüm yok, çünkü uzaklık negatif olamaz."
+  },
+  {
+   "bolum": "3.2",
+   "on": "|f(x)| &lt; k (k &gt; 0) hangi çift taraflı eşitsizliğe denktir?",
+   "arka": "−k &lt; f(x) &lt; k. Çözüm tek bir aralıktır: \"arada\"."
+  },
+  {
+   "bolum": "3.2",
+   "on": "−k &lt; 3 − x &lt; k çözülürken −1 ile çarpınca ne olur?",
+   "arka": "İki eşitsizlik işaretinin de yönü döner; sonra küçükten büyüğe yeniden yazılır."
+  },
+  {
+   "bolum": "3.3",
+   "on": "|f(x)| &gt; k (k &gt; 0) çözümü neden \"ve\" ile değil \"veya\" ile yazılır?",
+   "arka": "f(x) ya k'den büyük ya da −k'den küçüktür; iki bölge ayrıdır ve birleşimleri alınır."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Sağ taraf negatif bir sayıysa |f(x)| &gt; k ve |f(x)| &lt; k ne olur?",
+   "arka": "|f(x)| &gt; k her x için doğru (ℝ); |f(x)| &lt; k hiçbir x için doğru değil (∅)."
+  },
+  {
+   "bolum": "3.4",
+   "on": "|f(x)| = g(x) çözülürken bulunan adaylar neden kontrol edilir?",
+   "arka": "Mutlak değer negatif olamaz; g(aday) &lt; 0 ise aday elenir. Koşul: g(x) ≥ 0."
+  },
+  {
+   "bolum": "3.4",
+   "on": "Bir doğru V'yi en çok bir kez kesiyorsa eğimi hakkında ne söylenir?",
+   "arka": "Eğimi, V'nin kollarının eğiminden diktir (mutlak değerce büyüktür)."
+  },
+  {
+   "bolum": "3.5",
+   "on": "|f(x)| ≤ g(x) eşitsizliği hangi sisteme denktir?",
+   "arka": "−g(x) ≤ f(x) ≤ g(x): \"ve\" ile bağlı iki eşitsizlik; kesişim alınır."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Grafikte |f(x)| &lt; g(x) çözüm kümesi nasıl okunur?",
+   "arka": "V'nin doğrunun altında kaldığı x değerleri; uçlar kesişim noktalarının apsisleridir, y değerleri değil."
+  },
+  {
+   "bolum": "3.3",
+   "on": "Sık hata: |f(x)| ≥ k çözümünü −k ≤ f(x) ≤ k yazmak. Doğrusu ne?",
+   "arka": "f(x) ≤ −k veya f(x) ≥ k. Çift taraflı yazım ≤ k içindir."
+  }
+ ]
+}

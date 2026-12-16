@@ -1,0 +1,964 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matematik 9 · Hafta 11 · Mutlak Değerli Denklem ve Eşitsizlikler</title>
+<style>
+:root{
+  --bg:#f5f7fb; --paper:#ffffff; --ink:#14213d; --ink2:#3d4a6b; --line:#d5dbe8;
+  --navy:#1b2f6e; --navy2:#2f4aa8; --sky:#dfe7ff; --gold:#c98a12; --gold2:#fff3d6;
+  --ok:#1f7a4d; --ok2:#dff5e9; --bad:#b3261e; --bad2:#fde4e2; --tip:#7a4d00;
+  --r:10px; --font:system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,sans-serif;
+}
+[data-theme="dark"]{
+  --bg:#0f1526; --paper:#182036; --ink:#e9edf7; --ink2:#b8c2dc; --line:#2b3654;
+  --navy:#9fb3ff; --navy2:#7d95f0; --sky:#1f2c55; --gold:#f0b642; --gold2:#3a2d0f;
+  --ok:#5ed39a; --ok2:#123524; --bad:#ff8a80; --bad2:#3d1613; --tip:#f0c98a;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.55;font-size:17px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+[data-motion="off"] *{animation:none!important;transition:none!important}
+
+/* üst şerit */
+.top{position:static;z-index:20;background:var(--navy);color:#fff;padding:10px 14px}
+[data-theme="dark"] .top{background:#101a3d}
+.top .row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;max-width:1040px;margin:0 auto}
+.top .crumb{font-size:14px;opacity:.9;flex:1;min-width:200px}
+.top .crumb b{font-size:16px;display:block;opacity:1}
+.top button{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:20px;padding:5px 11px;font:inherit;font-size:13px;cursor:pointer}
+.top button:focus-visible,button:focus-visible,[tabindex]:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.prog{height:6px;background:rgba(255,255,255,.25);border-radius:3px;margin-top:8px;max-width:1040px;margin-left:auto;margin-right:auto;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--gold);transition:width .4s}
+
+/* sekmeler */
+nav.tabs{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:19}
+nav.tabs .in{display:flex;gap:4px;overflow-x:auto;padding:8px 10px;max-width:1040px;margin:0 auto;scrollbar-width:thin}
+nav.tabs button{flex:0 0 auto;border:1px solid transparent;background:none;color:var(--ink2);padding:7px 12px;border-radius:20px;font:inherit;font-size:14px;cursor:pointer;white-space:nowrap;display:flex;gap:6px;align-items:center}
+nav.tabs button[aria-selected="true"]{background:var(--sky);color:var(--navy);border-color:var(--navy2);font-weight:600}
+nav.tabs button .n{width:20px;height:20px;border-radius:50%;background:var(--line);color:var(--ink);font-size:12px;display:inline-flex;align-items:center;justify-content:center;font-weight:600}
+nav.tabs button.done .n{background:var(--ok);color:#fff}
+
+main{max-width:1040px;margin:0 auto;padding:18px 14px 60px}
+section.tab{display:none}
+section.tab.active{display:block}
+h1{font-size:clamp(26px,5vw,38px);line-height:1.15;margin:8px 0 6px;color:var(--navy)}
+h2{font-size:clamp(22px,4vw,28px);margin:0 0 12px;color:var(--navy)}
+h3{font-size:19px;margin:26px 0 8px}
+p{margin:8px 0;max-width:72ch}
+.lead{font-size:19px;color:var(--ink2)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin:14px 0}
+.box{border-left:5px solid var(--navy2);background:var(--sky);padding:12px 14px;border-radius:0 var(--r) var(--r) 0;margin:14px 0}
+.box.def{border-color:var(--navy2)}
+.box.warn{border-color:var(--gold);background:var(--gold2)}
+.box.life{border-color:var(--ok);background:var(--ok2)}
+.box .t{font-weight:700;margin-bottom:4px}
+.formula{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;margin:10px 0;display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center}
+.formula .m{font-size:21px;font-variant-numeric:tabular-nums}
+.formula .why{font-size:14px;color:var(--ink2);max-width:36ch}
+@media(max-width:560px){.formula{grid-template-columns:1fr}}
+sup{font-size:.7em;vertical-align:.5em}
+.rad{white-space:nowrap}
+.rad::before{content:"√";font-size:1.05em}
+.rad>i{font-style:normal;border-top:1.5px solid currentColor;padding:0 2px}
+.rad.n3::before{content:"∛"} .rad.n4::before{content:"∜"}
+.rad.nx{position:relative} .rad.nx::before{content:"√"} .rad.nx>small{position:absolute;left:-2px;top:-8px;font-size:.55em}
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:.9em;margin:0 2px}
+.frac>span:first-child{border-bottom:1.5px solid currentColor;padding:0 3px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.steps li{margin:6px 0}
+.steps .why{color:var(--ink2);font-size:15px}
+.steps li.k7h{display:none}.steps li.k7in{animation:k7f .45s ease}@keyframes k7f{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.k7bar{margin:6px 0 2px;padding:10px 12px;border:1px dashed var(--line);border-radius:10px}.k7bar .k7q{margin:0 0 8px}.k7bar .k7row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+@media print{.steps li.k7h{display:list-item}.k7bar{display:none}}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:10px 0}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:var(--sky);color:var(--navy)}
+kbd{background:var(--line);padding:1px 6px;border-radius:4px;font-size:.85em}
+
+/* etkileşim */
+.sim{background:var(--paper);border:2px solid var(--navy2);border-radius:var(--r);padding:14px;margin:16px 0}
+.sim h3{margin-top:0}
+.sim .hint{font-size:14px;color:var(--ink2);background:var(--bg);padding:8px 10px;border-radius:6px;margin-bottom:10px}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.ctrl button,.btn{background:var(--navy2);color:#fff;border:0;border-radius:8px;padding:8px 14px;font:inherit;font-size:15px;cursor:pointer;min-height:40px}
+.ctrl button.alt,.btn.alt{background:var(--paper);color:var(--navy);border:1.5px solid var(--navy2)}
+.ctrl label{display:flex;align-items:center;gap:6px;font-size:14px}
+input[type=range]{width:260px;max-width:100%;height:32px;accent-color:var(--navy2)}
+input[type=number],input[type=text]{font:inherit;padding:7px 9px;border:1.5px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);width:110px}
+.readout{font-size:18px;font-variant-numeric:tabular-nums;margin:8px 0;padding:8px 10px;background:var(--sky);border-radius:8px;display:inline-block}
+svg{max-width:100%;height:auto;display:block}
+.svgwrap{background:var(--bg);border-radius:8px;padding:6px}
+
+/* test */
+.q{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:14px;margin:12px 0}
+.q .stem{font-weight:600;margin-bottom:8px}
+.q .tag{font-size:12px;color:var(--navy);background:var(--sky);padding:2px 8px;border-radius:10px;margin-left:6px;font-weight:600}
+.opts{display:grid;gap:6px}
+.opts label{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border:1.5px solid var(--line);border-radius:8px;cursor:pointer}
+.opts label:has(input:checked){border-color:var(--navy2);background:var(--sky)}
+.q.right .opts label:has(input:checked){border-color:var(--ok);background:var(--ok2)}
+.q.wrong .opts label:has(input:checked){border-color:var(--bad);background:var(--bad2)}
+.fb{display:none;margin-top:10px;padding:10px;border-radius:8px;font-size:15px}
+.q.right .fb{display:block;background:var(--ok2);border-left:4px solid var(--ok)}
+.q.wrong .fb{display:block;background:var(--bad2);border-left:4px solid var(--bad)}
+.q.shown .fb{display:block;background:var(--sky);border-left:4px solid var(--navy2)}
+.q .qn{display:inline-block;font-size:12px;font-weight:700;color:var(--ink2);border:1px solid var(--line);border-radius:10px;padding:1px 8px;margin-right:6px;vertical-align:1px}
+.q.empty .fb{display:block;background:var(--paper);border:1px dashed var(--line);color:var(--ink2)}
+.opts label.key{border-color:var(--ok);box-shadow:inset 4px 0 0 var(--ok)}
+.res{border:1.5px solid var(--line);border-radius:var(--r);padding:12px 14px;margin:12px 0;background:var(--paper);font-size:16px;font-weight:400}
+.res .big{font-size:21px;font-weight:700;line-height:1.3}
+.res .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.res .chips a{font-size:14px;padding:4px 12px;border-radius:999px;border:1.5px solid var(--bad);color:var(--bad);text-decoration:none;min-height:36px;display:inline-flex;align-items:center}
+.res .chips a.e{border-color:var(--line);color:var(--ink2)}
+.res .note{font-size:14.5px;color:var(--ink2);margin-top:8px}
+#quizRes{scroll-margin-top:72px}
+.score{font-size:20px;font-weight:700;margin:14px 0}
+.nextbtn{margin:24px 0 0;display:flex;gap:10px;flex-wrap:wrap}
+.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.summary .card{margin:0}
+.summary .card b{display:block;color:var(--navy);margin-bottom:4px}
+@media(max-width:600px){.top{position:static;padding:8px 12px}.top .crumb{font-size:12px}.top .crumb b{font-size:14px}.top button{padding:4px 9px;font-size:12px}nav.tabs{top:0}}
+footer{max-width:1040px;margin:0 auto;padding:10px 14px 40px;font-size:13px;color:var(--ink2);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.sr{position:absolute;left:-9999px}
+section table{display:block;max-width:100%;overflow-x:auto}
+/* s4.12: erişilebilirlik ve kullanım düzeltmeleri */
+:root{color-scheme:light}[data-theme="dark"]{color-scheme:dark}
+[data-theme="dark"] .ctrl button:not(.alt):not(.link),[data-theme="dark"] .btn:not(.alt):not(.link),[data-theme="dark"] nav.tabs button.done .n{color:#0f1526}
+.ctrl button,.btn{min-height:44px}
+.ctrl label{flex-wrap:wrap}
+select{font:inherit;font-size:16px;min-height:44px;max-width:100%;padding:6px 10px;border:1.5px solid var(--ink2);border-radius:8px;background:var(--paper);color:var(--ink)}
+input[type=radio],input[type=checkbox]{width:20px;height:20px;accent-color:var(--navy2);flex:0 0 auto}
+.sim label:has(input[type=checkbox]),.sim label:has(input[type=radio]){min-height:40px;padding:6px 0}
+textarea{font:inherit;font-size:16px;padding:8px 10px;border:1.5px solid var(--ink2);border-radius:8px;background:var(--paper);color:var(--ink);resize:vertical;min-height:110px;line-height:1.45}
+nav.tabs{background-image:linear-gradient(var(--gold),var(--gold));background-repeat:no-repeat;background-position:left bottom;background-size:var(--p,0%) 3px}
+nav.tabs button{min-height:40px}
+#tabCnt{display:none}
+@media(max-width:600px){
+ #tabCnt{position:absolute;right:0;top:0;bottom:3px;display:flex;align-items:center;padding:0 10px 0 22px;font-size:13px;font-weight:700;color:var(--ink2);background:linear-gradient(90deg,transparent,var(--paper) 18px);pointer-events:none;font-variant-numeric:tabular-nums}
+ nav.tabs .in{padding-right:58px}
+ .top .crumb{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.top .crumb b{white-space:normal}}
+@media(min-width:700px){.sim svg,.svgwrap svg{max-width:min(100%,640px);max-height:72vh;margin-inline:auto}}
+.box,.sim .hint,.q .stem,.fb,section>ul,section>ol{max-width:78ch}
+details.fold>summary,details.recall>summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center;gap:6px 10px;flex-wrap:wrap;list-style:none}
+details.fold>summary::-webkit-details-marker,details.recall>summary::-webkit-details-marker{display:none}
+details.fold>summary::before,details.recall>summary::before{content:"▸";color:var(--navy2)}
+details.fold[open]>summary::before,details.recall[open]>summary::before{content:"▾"}
+details.fold[open]>summary{margin-bottom:6px}
+summary .sub{font-weight:400;font-size:14px;color:var(--ink2)}
+details.recall{margin:18px 0;border:1px solid var(--line);border-radius:var(--r);padding:4px 14px;background:var(--paper)}
+.tblhint{font-size:13px;color:var(--ink2);margin:10px 0 -4px}
+table.scrollx{box-shadow:inset -12px 0 10px -10px rgba(0,0,0,.35)}
+.resetline{margin-top:6px}
+.btn.link{background:none;border:0;color:var(--ink2);text-decoration:underline;padding:0 4px;font-size:14px}
+#toast{position:fixed;left:50%;bottom:18px;transform:translate(-50%,16px);background:var(--ink);color:var(--paper);padding:10px 18px;border-radius:999px;font-size:15px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:50;max-width:92vw;text-align:center}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+/* s5: sabit anlamsal renkler (ders paleti yalnız marka renklerini değiştirir) */
+:root{--def:#2f4aa8;--def2:#e3eaff;--warn:#a85b00;--warn2:#fff1d6}
+[data-theme="dark"]{--def:#8ea6ff;--def2:#1c2850;--warn:#f0b642;--warn2:#3a2d0f}
+.box,.box.def{border-left-color:var(--def);background:var(--def2)}
+.box.warn{border-left-color:var(--warn);background:var(--warn2)}
+.box.life{border-left-color:var(--ok);background:var(--ok2)}
+.opts label:has(input:checked){border-color:var(--ink2);background:var(--bg);box-shadow:inset 0 0 0 1px var(--ink2)}
+h3{scroll-margin-top:64px}
+.sub{font-weight:400;font-size:14px;color:var(--ink2)}
+/* s5: iki deneme */
+.q.try .fb{display:block;background:var(--warn2);border-left:4px solid var(--warn)}
+.opts label.off{opacity:.55;text-decoration:line-through}
+.opts input:disabled+span{cursor:default}
+/* s5: Dur ve dene */
+.dvd{margin:18px 0;border:2px dashed var(--def);border-radius:var(--r);padding:10px 12px 4px;background:var(--paper)}
+.dvdh{font-weight:700;color:var(--def);display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.dvd .q{border:0;padding:6px 0;margin:6px 0}
+nav.secchips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 14px;align-items:center}
+nav.secchips a{font-size:14px;border:1.5px solid var(--line);border-radius:999px;padding:6px 12px;text-decoration:none;color:var(--ink);background:var(--paper);min-height:36px;display:inline-flex;align-items:center;gap:4px}
+nav.secchips a.ok{border-color:var(--ok)}
+nav.secchips a.ok::after{content:"✓";color:var(--ok);font-weight:700}
+/* s5: tahmin, gözlem, hesap */
+.pred{border:1.5px solid var(--def);background:var(--def2);border-radius:8px;padding:10px 12px;margin:10px 0}
+.predh,.calch{font-weight:700;margin-bottom:4px}
+.pred .ctrl button{text-align:left}
+.predr{margin-top:8px;padding:8px 10px;border-radius:6px;background:var(--paper)}
+.predr.ok{border-left:4px solid var(--ok)}.predr.no{border-left:4px solid var(--warn)}
+.goz{margin:10px 0;padding-top:8px;border-top:1px solid var(--line)}
+.goz textarea{width:100%;min-height:70px;margin-top:6px}
+.goz .ans{background:var(--paper);border-left:4px solid var(--ok);padding:8px 10px;border-radius:0 6px 6px 0}
+.calc{border:1.5px solid var(--def);background:var(--def2);border-radius:8px;padding:10px 12px;margin:10px 0}
+.calc input{width:140px;font-size:16px;min-height:44px}
+.calcfb{font-size:15px;min-height:1.2em}
+.okc{color:var(--ok);font-weight:700}.noc{color:var(--bad);font-weight:700}
+/* s5: süre, düzey, hafta özeti */
+.dk{display:inline-block;font-size:13px;font-weight:600;color:var(--ink2);border:1px solid var(--line);border-radius:999px;padding:1px 9px;margin-left:8px;vertical-align:4px;white-space:nowrap}
+.plan{font-size:15px;color:var(--ink2);margin:6px 0 12px}
+.q .lv{display:inline-block;font-size:12px;font-weight:600;border-radius:10px;padding:1px 8px;margin-right:6px;vertical-align:1px;border:1px solid var(--line);color:var(--ink2)}
+.q .lv.l1{border-color:var(--ok);color:var(--ok)}.q .lv.l2{border-color:var(--def);color:var(--def)}.q .lv.l3{border-color:var(--warn);color:var(--warn)}
+.wk .wkg{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:8px 0}
+.wk .wkg div{background:var(--bg);border-radius:8px;padding:8px 10px;font-size:14px;color:var(--ink2)}
+.wk .wkg b{display:block;font-size:19px;color:var(--ink)}
+/* s5: bileşen kiti */
+.spd{margin:4px 0 8px}.spd button{min-width:56px}
+.zrow{display:flex;justify-content:flex-end;margin-top:4px}
+.zbtn{background:var(--paper);color:var(--ink);border:1.5px solid var(--line);border-radius:8px;font:inherit;font-size:14px;padding:6px 12px;min-height:40px;cursor:pointer}
+#k5zoom{position:fixed;inset:0;z-index:60;background:var(--bg);display:flex;flex-direction:column}
+#k5zoom .zbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 12px;background:var(--paper);border-bottom:1px solid var(--line);font-size:14px;color:var(--ink2)}
+#k5zoom .zin{flex:1;overflow:auto;padding:10px;-webkit-overflow-scrolling:touch}
+#k5zoom .zin svg{max-height:none;margin:0}
+.stickyfig{position:sticky;top:56px;z-index:5;background:var(--paper)}
+@media(max-width:600px){
+ table.tcards,table.tcards tbody{display:block;border:0;box-shadow:none;overflow:visible}
+ table.tcards thead,table.tcards tr.k5hr{display:none}
+ table.tcards tr{display:block;border:1px solid var(--line);border-radius:8px;margin:8px 0;padding:6px 10px;background:var(--paper)}
+ table.tcards td,table.tcards th{display:block;border:0;padding:3px 0;background:none;color:inherit;text-align:left}
+ table.tcards [data-th]::before{content:attr(data-th);display:block;font-size:12px;font-weight:700;color:var(--ink2)}
+}
+/* k6 adım adım animasyon */
+.sim.anim{border-left:5px solid var(--gold)}
+.sim.anim .svgwrap svg{max-width:560px;display:block;margin:auto}
+.k6cap{min-height:3.2em;margin:8px 0 4px;padding:10px 12px;background:var(--gold2);border-radius:10px;font-size:16px;line-height:1.5}
+.k6ctl{align-items:center}.k6ctl .k6num{min-width:3.2em;text-align:center}
+.k6dots{display:inline-flex;gap:6px;margin-left:4px}.k6dots i{width:10px;height:10px;border-radius:50%;background:var(--line);cursor:pointer;display:inline-block}.k6dots i.on{background:var(--gold)}
+.k6hot{cursor:pointer}.k6hot:focus{outline:none}.k6hot:focus-visible,.k6hot.k6sel{stroke:var(--gold);stroke-width:4}
+text.k6hot{text-decoration:underline dotted}
+.k6tip{margin-top:2px}
+.k6map text:not(.k6hot){pointer-events:none}.k6git{cursor:pointer}text.k6git{text-decoration:none}
+h3.k6flash{background:var(--gold2);border-radius:8px;transition:background .4s}
+details.k6txt>summary{font-weight:600}
+</style>
+</head>
+<body data-theme="light" data-motion="on">
+
+<header class="top">
+  <div class="row">
+    <div class="crumb">Matematik · Tema 2 Nicelikler ve Değişimler · Hafta 11 · MAT.9.2.3, MAT.9.2.2<b>|f(x)| = k, |f(x)| < k, |f(x)| > k, |f(x)| = g(x), |f(x)| ≤ g(x); grafikle ve cebirle çözüm, aralık gösterimi</b></div>
+    <a href="index.html" style="color:#fff;font-size:13px;text-decoration:none;border:1px solid rgba(255,255,255,.35);border-radius:20px;padding:5px 11px">← Ana sayfa</a><button id="themeBtn" aria-label="Koyu/açık tema">☾ Koyu tema</button>
+    <button id="motionBtn" aria-label="Animasyonları durdur/başlat">⏸ Animasyonları durdur</button>
+  </div>
+  <div class="prog" aria-hidden="true"><i id="progBar"></i></div>
+  <span class="sr" id="progText" aria-live="polite"></span>
+</header>
+
+<nav class="tabs" aria-label="Bölümler"><div class="in" role="tablist" id="tabbar"></div></nav>
+
+<main>
+
+<div id="noLogin" class="box warn" style="display:none;margin-top:0"><div class="t">Giriş yapılmadı</div>İlerlemen yalnızca bu cihazda kalır ve puan kazanmazsın. <a href="index.html">Ana sayfadan giriş yap</a>, sonra bu sayfaya dön.</div>
+
+<section class="tab" id="t1" role="tabpanel" aria-labelledby="tab1">
+  <h1>Mutlak değerli denklem ve eşitsizlikler: V ile doğru buluşunca</h1>
+  <p class="lead">7. haftada |x|'in V biçimli grafiğini, 8. haftada doğrusal denklem ve eşitsizlikleri, geçen hafta da işaret tablosunu gördün. Bu hafta üçünü birleştiriyoruz: |2x − 4| = 6, |2x − 4| &lt; 6, |2x − 4| ≤ x + 1 gibi soruları cebirle ve grafikle çözüp cevabı aralık gösterimiyle yazacağız.</p>
+  <div class="card"><p>Mutlak değer bir <b>uzaklıktır</b>. |f(x)| &lt; k, "f(x) sıfıra k'den yakın" demektir ve çözüm tek bir aralık olur. |f(x)| &gt; k ise "k'den uzak" demektir; çözüm iki parçaya ayrılır. Sağ taraf sabit değil de g(x) olunca yeni bir durum doğar: g(x) negatifse mutlak değer ona eşit olamaz. Bu yüzden bulduğun adayları kontrol edeceksin.</p></div>
+  <div class="box life"><div class="t">Merak sorusu</div>Ucuz bir mutfak tartısının hatası, tartılan gerçek kütlenin %10'unu geçmiyor. Tartı 198 g gösteriyor. Gerçek kütle hangi aralıkta? Bu aralık 198'in iki yanına eşit mi uzanır? Soru bir mutlak değer eşitsizliğidir: |198 − x| ≤ 0,1x. 3. sekmeden sonra kendin çözebileceksin; tam çözüm 4. sekmede.</div>
+  <div class="box def"><div class="t">Program çıktıları</div><b>MAT.9.2.3</b> Doğrusal fonksiyonlarla ifade edilebilen denklem ve eşitsizlikler içeren problem çözebilme<br><b>MAT.9.2.2</b> Gerçek sayılarda m(x) = ± |ax ± b| ± c (a, b, c ∈ ℝ, a ≠ 0) şeklinde tanımlı mutlak değer fonksiyonlarının nitel özelliklerini incelemek için doğrusal fonksiyonlara bağlı analojik akıl yürütebilme<p class="k11s">Öne çıkan adımlar: bileşenleri (grafik, cebirsel temsil, işaret) belirleme · temsiller arası dönüşüm · strateji oluşturup çözme · çözümü doğrulama · stratejileri karşılaştırma · |h(x)|'in parçalı gösterimi.</p></div>
+  <div class="box def"><div class="t">Bu haftanın hedefleri (Tema 2 · Nicelikler ve Değişimler · 6 ders saati)</div>|f(x)| = k, |f(x)| &lt; k, |f(x)| &gt; k biçimlerini çözmek ve k ≤ 0 durumlarını açıklamak · |f(x)| = g(x)'te g(x) ≥ 0 koşuluyla adayları elemek · |f(x)| ≤ g(x)'i çift taraflı, parçalı ve grafikle çözüp yolları karşılaştırmak · çözüm kümesini aralıkla yazmak.</div>
+  <div class="nextbtn"><button class="btn" data-done="1" data-go="2">Anladım, hatırlatmaya geç →</button></div>
+</section>
+<section class="tab" id="t2" role="tabpanel" aria-labelledby="tab2">
+  <h2>Hatırlatma ve aralıklı tekrar</h2>
+  <div class="grid2">
+    <div class="card"><b>Geçen haftadan (H10): işaret tablosu</b><p>2x − 4'ün sıfırı 2'dir; a = 2 &gt; 0 olduğundan x &lt; 2 iken negatif, x &gt; 2 iken pozitif. Bu yüzden |2x − 4|, x ≥ 2 iken 2x − 4, x &lt; 2 iken −2x + 4'tür: V'nin iki kolu.</p></div>
+    <div class="card"><b>2 hafta önce (H9): aralığın mutlak değerle gösterimi</b><p>|x − a| &lt; r ⇔ a − r &lt; x &lt; a + r: a'ya uzaklığı r'den küçük sayılar. Bu hafta içerideki x − a yerine 2x − 4 gibi bir doğrusal ifade gelecek.</p></div>
+    <div class="card"><b>3 hafta önce (H8): yön ve bağlaç</b><p>Negatif sayıyla çarpınca ya da bölünce eşitsizlik yön değiştirir. "Ve" kesişim, "veya" birleşim verir. Bu hafta "arada" çözümler "ve", "dışarıda" çözümler "veya" ile yazılacak.</p></div>
+  </div>
+  <h3>Aralıklı tekrar (3 soru, anında geri bildirim)</h3>
+  <div id="miniQuiz"></div>
+  <div class="nextbtn"><button class="btn" data-done="2" data-go="3">Konu anlatımına geç →</button></div>
+</section>
+<section class="tab" id="t3" role="tabpanel" aria-labelledby="tab3">
+  <h2>Konu anlatımı</h2>
+  <h3>3.1 |f(x)| = k: iki denklem</h3>
+  <p>|f(x)|, f(x) sayısının sıfıra uzaklığıdır. Sıfıra uzaklığı k olan iki sayı vardır: k ve −k. Bu yüzden k &gt; 0 için:</p>
+  <div class="formula"><div class="m">|f(x)| = k ⇔ f(x) = k veya f(x) = −k</div><div class="why">İki doğrusal denklem çözülür; çözüm kümesi ikisinin birleşimidir.</div></div>
+  <p>Örnek: |2x − 4| = 6. 2x − 4 = 6 ise x = 5; 2x − 4 = −6 ise x = −1. Çözüm kümesi {−1, 5}. Kontrol: |6| = |−6| = 6 ✓.</p>
+  <div class="sim">
+    <h3>V ile yatay doğru: |ax + b| ve k</h3>
+    <div class="hint">Mavi V, y = |ax + b|; kesikli doğru içerideki y = ax + b. Sarı doğru y = k: kaydırıcıyla ya da sağdaki sarı tutamağı sürükleyerek taşı. Bağıntıyı seç; x ekseninde yeşil kalın parça çözüm kümesidir. "Oynat" k'yi −3'ten 8'e tarar: çözüm sayısı nerede değişiyor?</div>
+    <div class="ctrl">
+      <label>a <input type="range" id="saA" min="-3" max="3" step="0.5" value="2"><output id="saAo">2</output></label>
+      <label>b <input type="range" id="saB" min="-6" max="6" step="1" value="-4"><output id="saBo">−4</output></label>
+      <label>k <input type="range" id="saK" min="-3" max="8" step="0.5" value="6"><output id="saKo">6</output></label>
+    </div>
+    <div class="ctrl"><span class="k11seg" id="saRel"></span><button type="button" id="saRun">▶ Oynat: k'yi tara</button></div>
+    <div class="svgwrap"><svg id="saSvg" viewBox="0 0 400 330" role="img" aria-label="y = |ax + b| grafiği ve y = k doğrusu"><g id="saG"></g><circle id="saH" r="13" class="k11h"/></svg></div>
+    <div class="readout k11ro" id="saOut"></div>
+  </div>
+  <div class="box def"><div class="t">Bu simülasyon neyi gösteriyor?</div>Denklemin çözümlerinin V ile yatay doğrunun kesişimlerinin apsisleri olduğunu. k &gt; 0'da iki, k = 0'da tek (tepe), k &lt; 0'da hiç kesişim yoktur. &lt; seçince çözüm, V'nin doğrunun altında kaldığı tek bir aralıktır; &gt; seçince üstte kalan iki parçadır.</div>
+  <p>Grafikte V'nin iki kolu, geçen haftanın işaret tablosundan gelir: x ≥ 2 iken y = 2x − 4, x &lt; 2 iken y = −2x + 4. Tepe (2, 0), iki çözümün tam ortasındadır: (−1 + 5) / 2 = 2.</p>
+  <div class="box def"><div class="t">k'nin işareti</div>k &gt; 0: iki çözüm · k = 0: tek denklem f(x) = 0, tek çözüm (|2x − 4| = 0 → x = 2) · k &lt; 0: çözüm yok (∅), çünkü uzaklık negatif olamaz.</div>
+
+  <h3>3.2 |f(x)| &lt; k: arada</h3>
+  <p>|f(x)| &lt; k (k &gt; 0), f(x)'in sıfıra uzaklığının k'den küçük olduğunu söyler: f(x), −k ile k'nin <b>arasındadır</b>.</p>
+  <div class="formula"><div class="m">|f(x)| &lt; k ⇔ −k &lt; f(x) &lt; k &nbsp;·&nbsp; |f(x)| ≤ k ⇔ −k ≤ f(x) ≤ k</div><div class="why">Çift taraflı eşitsizlikte (H8) üç tarafa aynı işlem yapılır; negatif sayıya bölünce iki yön birden döner.</div></div>
+  <p>|2x − 4| &lt; 6 → −6 &lt; 2x − 4 &lt; 6 → (4 ekle) −2 &lt; 2x &lt; 10 → (2'ye böl) −1 &lt; x &lt; 5. Çözüm kümesi <b>(−1, 5)</b>; ≤ olsaydı [−1, 5]. Uçlar, 3.1'deki denklemin çözümleridir.</p>
+  <div class="box def"><div class="t">Uzaklık okuması (H9)</div>|2x − 4| = 2|x − 2| olduğundan |2x − 4| &lt; 6 ⇔ |x − 2| &lt; 3: 2'ye uzaklığı 3'ten küçük sayılar. Merkez 2, yarıçap 3: (2 − 3, 2 + 3) = (−1, 5).</div>
+
+  <h3>3.3 |f(x)| &gt; k: dışarıda</h3>
+  <p>|f(x)| &gt; k, f(x)'in sıfıra k'den uzak olduğunu söyler: f(x) ya k'den büyüktür ya da −k'den küçüktür. Bu iki bölge ayrıdır ve "veya" ile birleşir.</p>
+  <div class="formula"><div class="m">|f(x)| &gt; k ⇔ f(x) &lt; −k veya f(x) &gt; k</div><div class="why">"Ve" yazmak hatadır: hiçbir sayı aynı anda −6'dan küçük ve 6'dan büyük olamaz.</div></div>
+  <p>|2x − 4| &gt; 6 → 2x − 4 &lt; −6 veya 2x − 4 &gt; 6 → x &lt; −1 veya x &gt; 5. Çözüm kümesi <b>(−∞, −1) ∪ (5, ∞)</b>; ≥ olsaydı (−∞, −1] ∪ [5, ∞). Bu küme, [−1, 5] kümesinin tümleyenidir: her x, |2x − 4| ≤ 6 ile |2x − 4| &gt; 6'dan tam birini sağlar.</p>
+  <table>
+    <tr><th>Sağ taraf k ≤ 0 iken</th><th>Çözüm kümesi</th><th>Neden?</th></tr>
+    <tr><td>|2x − 4| &lt; −2 ya da |2x − 4| &lt; 0</td><td>∅</td><td>Uzaklık negatif bir sayıdan ya da 0'dan küçük olamaz.</td></tr>
+    <tr><td>|2x − 4| ≤ 0</td><td>{2}</td><td>Yalnız 2x − 4 = 0 iken sağlanır.</td></tr>
+    <tr><td>|2x − 4| &gt; 0</td><td>(−∞, 2) ∪ (2, ∞)</td><td>Tepe noktası dışında her x.</td></tr>
+    <tr><td>|2x − 4| &gt; −2 ya da |2x − 4| ≥ 0</td><td>ℝ</td><td>Her uzaklık 0 ya da pozitiftir.</td></tr>
+  </table>
+
+  <h3>3.4 |f(x)| = g(x): koşul ve kontrol</h3>
+  <p>Sağ taraf bir fonksiyon olunca aynı iki durumu yazarız. Ama mutlak değer negatif olamaz; önce <b>koşul</b> gelir: g(x) ≥ 0.</p>
+  <div class="formula"><div class="m">|f(x)| = g(x) ⇔ g(x) ≥ 0 ve (f(x) = g(x) veya f(x) = −g(x))</div><div class="why">İki durumdan gelen her aday koşulla ya da yerine koyarak kontrol edilir.</div></div>
+  <ol class="steps">
+    <li>|2x − 4| = 3x − 1 için koşul: 3x − 1 ≥ 0 → <b>x ≥ 1/3</b>.<div class="why">Bu aralığın dışındaki bir aday, eşitliğin sağında negatif sayı verir.</div></li>
+    <li>Durum 1: 2x − 4 = 3x − 1 → x = −3. −3 &lt; 1/3: <b>elenir</b>.<div class="why">Kontrol: |2 · (−3) − 4| = 10, ama 3 · (−3) − 1 = −10.</div></li>
+    <li>Durum 2: 2x − 4 = −(3x − 1) → 5x = 5 → x = 1 ≥ 1/3 ✓.<div class="why">|2 − 4| = 2 ve 3 · 1 − 1 = 2.</div></li>
+    <li>Çözüm kümesi <b>{1}</b>.<div class="why">Grafikte doğru V'yi tek noktada keser. Eğimi (3) V'nin kollarınınkinden (±2) dik olan bir doğru V'yi en çok bir kez kesebilir.</div></li>
+  </ol>
+
+  <h3>3.5 |f(x)| ≤ g(x): üç yol</h3>
+  <p>|f(x)| ≤ g(x), 3.2'deki "arada" fikridir; yalnız sınırlar artık sabit değildir:</p>
+  <div class="formula"><div class="m">|f(x)| ≤ g(x) ⇔ −g(x) ≤ f(x) ≤ g(x)</div><div class="why">İki eşitsizlik "ve" ile bağlıdır: ayrı ayrı çözülür, kesişim alınır. g(x) &lt; 0 olan x'ler kendiliğinden düşer.</div></div>
+  <p>Örnek: |2x − 4| ≤ x + 1.</p>
+  <div class="grid2">
+    <div class="card"><b>1. yol: çift taraflı</b><p>−(x + 1) ≤ 2x − 4 → 3 ≤ 3x → x ≥ 1. 2x − 4 ≤ x + 1 → x ≤ 5. Kesişim: <b>[1, 5]</b>.</p></div>
+    <div class="card"><b>2. yol: parçalı (işaret tablosu)</b><p>x ≥ 2: 2x − 4 ≤ x + 1 → x ≤ 5 → [2, 5]. x &lt; 2: −2x + 4 ≤ x + 1 → x ≥ 1 → [1, 2). Birleşim: [1, 5].</p></div>
+  </div>
+  <p><b>3. yol, grafik:</b> V'nin doğrunun altında kaldığı x'ler. Kesişimler (1, 2) ve (5, 6), yani |2x − 4| = x + 1'in kökleri, uç noktalardır. |2x − 4| &gt; x + 1 ise V doğrunun üstündedir: (−∞, 1) ∪ (5, ∞).</p>
+  <div class="box warn"><div class="t">Hangi yol?</div>Sabit k varken çift taraflı yazım en kısasıdır. g(x) varken de çalışır. Parçalı yol her zaman güvenlidir ama iki alt soru çözdürür. Grafik sonucu doğrular. Hangisini seçersen seç, uç noktaları yerine koyarak kontrol et.</div>
+  <div class="nextbtn"><button class="btn" data-done="3" data-go="4">Günlük yaşam örneklerine geç →</button></div>
+</section>
+<section class="tab" id="t4" role="tabpanel" aria-labelledby="tab4">
+  <h2>Günlük yaşamdan örnekler</h2>
+  <div class="card"><h3 class="k11h3">1 · Telefon: önerilen kullanım sıcaklığı</h3>
+    <p><b>Durum:</b> Bir telefonun kılavuzu, 0 °C ile 35 °C arasındaki ortamlarda kullanılmasını öneriyor. İzmit'te bir kış sabahı hava −3 °C.</p>
+    <p><b>Kavramla bağ:</b> Kapalı aralık, ortasına uzaklıkla yazılır: orta (0 + 35) / 2 = 17,5, yarıçap 17,5. Koşul |T − 17,5| ≤ 17,5.</p>
+    <p><b>Analiz:</b> T = −3 için |−3 − 17,5| = 20,5 &gt; 17,5. Koşul sağlanmaz.</p>
+    <p><b>Sonuç:</b> −3 °C önerilen aralığın dışında. Tek bir mutlak değer eşitsizliği iki sınırı birden taşır.</p></div>
+  <div class="card"><h3 class="k11h3">2 · Bisiklet: telsizle haberleşme</h3>
+    <p><b>Durum:</b> Sahil yolunda bir bisikletli 0. km'den saatte 20 km, ikincisi aynı anda 6. km'den saatte 12 km hızla aynı yöne gidiyor. Telsizleri en çok 2 km uzaktan haberleşiyor.</p>
+    <p><b>Kavramla bağ:</b> Konumlar 20t ve 6 + 12t (t saat). Aradaki uzaklık d(t) = |20t − (6 + 12t)| = |8t − 6|. Haberleşme koşulu |8t − 6| ≤ 2.</p>
+    <p><b>Analiz:</b> −2 ≤ 8t − 6 ≤ 2 → 4 ≤ 8t ≤ 8 → 0,5 ≤ t ≤ 1.</p>
+    <p><b>Sonuç:</b> Telsizler 30. dakikada bağlanır, 60. dakikada kopar. Arada, 45. dakikada (8t − 6 = 0) arkadaki bisikletli öndekine yetişir.</p></div>
+  <div class="card"><h3 class="k11h3">3 · Mutfak: hatalı tartı (merak sorusu)</h3>
+    <p><b>Durum:</b> Tartının hatası gerçek kütle x'in %10'unu geçmiyor; tartı 198 g gösteriyor.</p>
+    <p><b>Kavramla bağ:</b> Hata |198 − x|, sınır 0,1x: |f(x)| ≤ g(x) biçimi.</p>
+    <p><b>Analiz:</b> −0,1x ≤ 198 − x ≤ 0,1x. Sağ: 198 ≤ 1,1x → x ≥ 180. Sol: 0,9x ≤ 198 → x ≤ 220. Kontrol: |198 − 180| = 18 = 0,1 · 180 ✓, |198 − 220| = 22 = 0,1 · 220 ✓.</p>
+    <p><b>Sonuç:</b> Gerçek kütle [180, 220] g aralığında. Aralık 198'e göre simetrik değil (18 g aşağı, 22 g yukarı), çünkü sınır sabit değil, x ile büyüyor.</p></div>
+  <div class="nextbtn"><button class="btn" data-done="4" data-go="5">Etkileşimli materyale geç →</button></div>
+</section>
+<section class="tab" id="t5" role="tabpanel" aria-labelledby="tab5">
+  <h2>Etkileşimli materyal</h2>
+  <div class="sim">
+    <h3>Aday kök denetleyici: |f(x)| ve g(x)</h3>
+    <div class="hint">a, b ile f(x) = ax + b'yi; m, c ile g(x) = mx + c'yi kur. Mavi V, y = |f(x)|; sarı doğru g. Kesikli doğrular y = f(x) ve y = −f(x): adaylar bunların g ile kesişimlerinden çıkar. Yeşil ✓ geçerli, kırmızı ✗ elenen aday. Bağıntıyı değiştir: yeşil parça çözüm kümesi.</div>
+    <div class="ctrl">
+      <label>a <input type="range" id="sbA" min="-3" max="3" step="0.5" value="2"><output id="sbAo">2</output></label>
+      <label>b <input type="range" id="sbB" min="-6" max="6" step="1" value="-4"><output id="sbBo">−4</output></label>
+      <label>m <input type="range" id="sbM" min="-3" max="3" step="0.5" value="1"><output id="sbMo">1</output></label>
+      <label>c <input type="range" id="sbC" min="-6" max="8" step="1" value="1"><output id="sbCo">1</output></label>
+    </div>
+    <div class="ctrl"><span class="k11seg" id="sbRel"></span></div>
+    <div class="svgwrap"><svg id="sbSvg" viewBox="0 0 400 340" role="img" aria-label="y = |f(x)|, y = g(x) ve aday kökler"><g id="sbG"></g></svg></div>
+    <div class="readout k11ro" id="sbOut"></div>
+  </div>
+  <div class="box def"><div class="t">Bu simülasyon neyi gösteriyor?</div>|f(x)| = g(x)'in iki durumunun, V'nin kollarını <b>uzatan</b> iki doğruyu g ile kesiştirdiğini. Kesişim x ekseninin altındaysa (g &lt; 0) aday V'nin üstünde değildir ve elenir. Eşitsizliklerde çözüm, V'nin doğrunun altında ya da üstünde kaldığı x'lerdir; uçlar geçerli adaylardır.</div>
+  <div class="sim">
+    <h3>Aralık kurucu: çözüm kümesini sayı doğrusunda kur</h3>
+    <div class="hint">Her görevde bir eşitsizlik var. Önce biçimi seç: arada, dışarıda, ∅ ya da ℝ. Arada ve dışarıda için p ve q kaydırıcılarıyla uçları, sonra uçların dahil olup olmadığını seç. Sayı doğrusu seçtiğin kümeyi gösterir. "Denetle"ye bas; ilk yanlışta ipucu, ikincide doğru cevap gelir.</div>
+    <div class="ctrl"><b id="scTask"></b></div>
+    <div class="ctrl"><span class="sub">Biçim:</span><span class="k11seg" id="scTip"></span></div>
+    <div class="ctrl">
+      <label>p <input type="range" id="scP" min="-8" max="8" step="0.5" value="-2"><output id="scPo">−2</output></label>
+      <label>q <input type="range" id="scQ" min="-8" max="8" step="0.5" value="2"><output id="scQo">2</output></label>
+    </div>
+    <div class="ctrl"><span class="sub">Uçlar:</span><span class="k11seg" id="scUc"></span></div>
+    <div class="ctrl"><button type="button" id="scChk">Denetle</button><button type="button" class="alt" id="scNext">Sonraki →</button><button type="button" class="alt" id="scRst">↺ Sıfırla</button></div>
+    <div class="svgwrap"><svg id="scSvg" viewBox="0 0 400 110" role="img" aria-label="Sayı doğrusunda seçilen küme"></svg></div>
+    <div class="readout k11ro" id="scOut"></div>
+  </div>
+  <div class="box def"><div class="t">Bu simülasyon neyi gösteriyor?</div>Mutlak değer eşitsizliklerinin dört tür çözüm kümesi verdiğini: "&lt; k" ve "≤ k" tek aralık (arada), "&gt; k" ve "≥ k" iki parça (dışarıda); sağ taraf negatifse ∅ ya da ℝ. Uçlar eşitliğin çözümleridir ve yalnız ≤, ≥ iken dahildir.</div>
+  <div class="box life"><div class="t">Fen lisesi uygulaması (*): elektronik tablo</div>Programın Tema 2 için fen liselerinde zorunlu tuttuğu elektronik tablo etkinliği. A2'ye −3, A3'e <kbd>=A2+0,5</kbd> yaz ve A22'ye kadar kopyala. B2'ye <kbd>=MUTLAK(2*A2-4)</kbd>, C2'ye <kbd>=A2+1</kbd>, D2'ye <kbd>=EĞER(B2&lt;=C2;1;0)</kbd> yaz ve aşağı kopyala (İngilizce ayarlı tablolarda ABS, IF ve virgül). 1) D sütununda 1 olan satırlar hangi x'ler? 3.5'teki [1, 5] ile karşılaştır. 2) C2'yi <kbd>=6</kbd> yapıp kopyala: 1'ler hangi eşitsizliğin çözümü? 3) Tablo neden çözüm kümesini kanıtlamaz?</div>
+  <div class="box def"><div class="t">Gözlem soruları</div>1) Aday kök denetleyicide f(x) = 2x − 4 kalsın, g(x) = −x + 5 yap (m = −1, c = 5). Kaç aday var, kaçı geçerli? &nbsp; 2) Aynı f ile m = 2, c = 0 seç. Neden tek aday çıktı? &nbsp; 3) Aralık kurucuda |0,5x − 1| ≥ 1 görevinde uçlar neden dahil?</div>
+  <div class="nextbtn"><button class="btn" data-done="5" data-go="6">Çözümlü örneklere geç →</button></div>
+</section>
+<section class="tab" id="t6" role="tabpanel" aria-labelledby="tab6">
+  <h2>Çözümlü örnekler</h2>
+  <div class="card"><h3 class="k11h3">Temel · |3x + 6| = 9 denklemini çöz</h3>
+    <ol class="steps"><li>İki durum: 3x + 6 = 9 <b>veya</b> 3x + 6 = −9.<div class="why">Sıfıra uzaklığı 9 olan sayılar 9 ve −9'dur; 9 &gt; 0 olduğu için iki durum var.</div></li><li>3x = 3 → <b>x = 1</b>; 3x = −15 → <b>x = −5</b>.<div class="why">Her durum sıradan bir doğrusal denklemdir.</div></li><li>Kontrol: |9| = 9 ✓, |−9| = 9 ✓. Çözüm kümesi <b>{−5, 1}</b>.<div class="why">Tepe x = −2'dir; çözümlerin ortası (−5 + 1) / 2 = −2. V simetriktir.</div></li></ol></div>
+  <div class="card"><h3 class="k11h3">Temel · |5 − 2x| &lt; 7 eşitsizliğini çöz</h3>
+    <ol class="steps"><li>Arada: <b>−7 &lt; 5 − 2x &lt; 7</b>.<div class="why">"&lt; k" sıfıra k'den yakın demektir.</div></li><li>5 çıkar: −12 &lt; −2x &lt; 2.<div class="why">Üç tarafa aynı işlem.</div></li><li>−2'ye böl, <b>iki yön de döner</b>: 6 &gt; x &gt; −1.<div class="why">Negatif sayıya bölmek sıralamayı ters çevirir (H8).</div></li><li>Çözüm kümesi <b>(−1, 6)</b>.<div class="why">Kontrol: x = 0 için 5 &lt; 7 ✓; x = 6 için |−7| = 7 &lt; 7 sağlanmaz, uç dahil değil.</div></li></ol></div>
+  <div class="card"><h3 class="k11h3">Orta · |x − 4| = 0,5x + 1 denklemini çöz</h3>
+    <ol class="steps"><li>Koşul: 0,5x + 1 ≥ 0 → <b>x ≥ −2</b>.<div class="why">Mutlak değer negatif bir sayıya eşit olamaz.</div></li><li>Durum 1: x − 4 = 0,5x + 1 → 0,5x = 5 → <b>x = 10</b> ✓.<div class="why">10 ≥ −2. Kontrol: |6| = 6 = 0,5 · 10 + 1.</div></li><li>Durum 2: x − 4 = −0,5x − 1 → 1,5x = 3 → <b>x = 2</b> ✓.<div class="why">Kontrol: |−2| = 2 = 0,5 · 2 + 1.</div></li><li>Çözüm kümesi <b>{2, 10}</b>.<div class="why">Doğrunun eğimi (0,5), V'nin kollarınınkinden (±1) yatık; doğru V'yi iki kez kesebilir.</div></li></ol></div>
+  <div class="card"><h3 class="k11h3">Orta · |x − 3| &lt; 2x − 3 eşitsizliğini iki yolla çöz</h3>
+    <ol class="steps"><li>1. yol: −(2x − 3) &lt; x − 3 &lt; 2x − 3.<div class="why">"Arada" fikri; sınırlar fonksiyon.</div></li><li>Sol: −2x + 3 &lt; x − 3 → x &gt; 2. Sağ: x − 3 &lt; 2x − 3 → x &gt; 0. Kesişim <b>(2, ∞)</b>.<div class="why">"Ve" ile bağlı iki koşulun ikisi de sağlanmalı.</div></li><li>2. yol: x ≥ 3 için x − 3 &lt; 2x − 3 → x &gt; 0 → [3, ∞); x &lt; 3 için 3 − x &lt; 2x − 3 → x &gt; 2 → (2, 3).<div class="why">x − 3'ün işareti x = 3'te değişir; her parçada mutlak değer kalkar.</div></li><li>Birleşim yine <b>(2, ∞)</b>.<div class="why">İki yol aynı sonucu verdi. Kontrol: x = 2 için 1 &lt; 1 sağlanmaz; x = 3 için 0 &lt; 3 ✓.</div></li></ol></div>
+  <div class="card"><h3 class="k11h3">Fen lisesi · |2x − 6| &gt; x eşitsizliğini çöz ve grafikle yorumla</h3>
+    <ol class="steps"><li>Dışarıda: 2x − 6 &gt; x <b>veya</b> 2x − 6 &lt; −x.<div class="why">"&gt; g(x)" için iki ayrı bölge, "veya" ile.</div></li><li>x &gt; 6 veya 3x &lt; 6 → x &lt; 2.<div class="why">Her parça ayrı çözülür.</div></li><li>Çözüm kümesi <b>(−∞, 2) ∪ (6, ∞)</b>.<div class="why">x &lt; 0 iken sağ taraf negatiftir ve |…| ≥ 0 olduğundan eşitsizlik kendiliğinden sağlanır; bu x'ler zaten kümede.</div></li><li>Grafik: y = x doğrusu V'yi (2, 2) ve (6, 6)'da keser; V bu iki noktanın dışında doğrunun üstündedir.<div class="why">Kontrol: x = 4 için |2| = 2 &gt; 4 sağlanmaz ✓.</div></li></ol></div>
+  <div class="card"><h3 class="k11h3">Fen lisesi · |2x − m| ≤ n eşitsizliğinin çözüm kümesi [−3, 7] ise m ve n kaçtır?</h3>
+    <ol class="steps"><li>Arada: m − n ≤ 2x ≤ m + n → <b>(m − n) / 2 ≤ x ≤ (m + n) / 2</b>.<div class="why">−n ≤ 2x − m ≤ n; m ekle, 2'ye böl.</div></li><li>Uçları eşitle: m − n = −6 ve m + n = 14.<div class="why">(m − n) / 2 = −3 ve (m + n) / 2 = 7.</div></li><li>Toplayınca 2m = 8 → <b>m = 4</b>, <b>n = 10</b>.<div class="why">Kontrol: |2x − 4| ≤ 10 → −10 ≤ 2x − 4 ≤ 10 → −3 ≤ x ≤ 7 ✓.</div></li><li>Yorum: m / 2 = 2 aralığın ortası, n / 2 = 5 yarı uzunluğu.<div class="why">|2x − 4| ≤ 10 ⇔ |x − 2| ≤ 5: uzaklık okuması (H9).</div></li></ol></div>
+  <div class="nextbtn"><button class="btn" data-done="6" data-go="7">Kendini sına →</button></div>
+</section>
+<section class="tab" id="t7" role="tabpanel" aria-labelledby="tab7">
+  <h2>Kendini sına</h2>
+  <p>12 soru: 4 temel, 5 orta, 3 fen lisesi; ardından 2 açık uçlu soru. Cevaplarını işaretle ve sonunda kaydet; değerlendirme öğretmenine iletilir.</p>
+  <div id="quiz"></div><div class="score" id="scoreBox"></div>
+  <div class="nextbtn"><button class="btn" id="quizCheck">Cevapları kaydet</button><button class="btn alt" id="quizReset">Testi temizle</button><button class="btn" data-done="7" data-go="8">Özete geç →</button></div>
+</section>
+<section class="tab" id="t8" role="tabpanel" aria-labelledby="tab8">
+  <h2>Özet ve tuzaklar</h2>
+  <div class="summary">
+    <div class="card"><b>Sabit k ile</b>k &gt; 0: |f(x)| = k ⇔ f(x) = ±k; |f(x)| &lt; k ⇔ −k &lt; f(x) &lt; k (arada, tek aralık); |f(x)| &gt; k ⇔ f(x) &lt; −k veya f(x) &gt; k (dışarıda, iki parça). Uçlar yalnız ≤ ve ≥ iken dahil.</div>
+    <div class="card"><b>k ≤ 0 iken</b>|f(x)| = k: k &lt; 0 ise ∅, k = 0 ise f(x) = 0. |f(x)| &lt; k ∅; |f(x)| &gt; k ℝ (k = 0'da f'nin sıfırı hariç).</div>
+    <div class="card"><b>Sağ tarafta g(x)</b>|f(x)| = g(x): koşul g(x) ≥ 0, iki durum, adayları kontrol et. |f(x)| ≤ g(x) ⇔ −g(x) ≤ f(x) ≤ g(x); |f(x)| ≥ g(x) ⇔ f(x) ≤ −g(x) veya f(x) ≥ g(x).</div>
+    <div class="card"><b>Grafik ve strateji</b>Çözüm kümesi, V'nin doğrunun altında (≤) ya da üstünde (≥) kaldığı x'lerdir; uçlar kesişimlerin apsisleri. Çift taraflı yazım kısa, parçalı yol güvenli, grafik doğrulayıcıdır.</div>
+  </div>
+  <h3>Sık yapılan 5 hata</h3>
+  <ol>
+    <li>|f(x)| = k'de yalnız f(x) = k'yi çözüp f(x) = −k durumunu unutmak.</li>
+    <li>|f(x)| &gt; k çözümünü "ve" ile ya da −k &lt; f(x) &lt; k diye yazmak; doğrusu "veya", iki parça.</li>
+    <li>Çift taraflı eşitsizlikte negatif sayıya bölünce yalnız bir yönü çevirmek.</li>
+    <li>|f(x)| = g(x)'te adayları g(x) ≥ 0 koşuluyla kontrol etmemek.</li>
+    <li>Grafikten okurken kesişimlerin y değerlerini uç almak; çözüm kümesi x'lerden oluşur.</li>
+  </ol>
+  <div class="box life"><div class="t">Gelecek haftaya köprü</div><b>Hafta 12 · Doğrusal modelleme ve problem çözme:</b> parçalı gösterimli fonksiyonlar (ısıtılan buz verisi, tarifeler), arz-talep denge fiyatı, grafik kesişimi ile çözüm kümesi, çözüm stratejilerinin karşılaştırılması ve elektronik tablo. Bu haftanın "V'nin altı, doğrunun üstü" okuması orada iki tarifeyi karşılaştırırken iş başında. Tema 2'nin ara değerlendirmesi AD-2, 12. haftadan sonra gelecek ve 5–12. haftaları kapsayacak.</div>
+  <div class="nextbtn"><button class="btn" data-done="8" data-go="1">Haftayı tamamladım ✓</button></div>
+</section>
+</main>
+<footer><span>Fen Lisesi 9 · Matematik · Tema 2 · Hafta 11 · MAT.9.2.3, MAT.9.2.2 · MEB Türkiye Yüzyılı Maarif Modeli'ne göre hazırlandı · <b>s4.0</b></span><button class="btn alt" id="resetAll" style="min-height:32px;padding:4px 10px;font-size:13px">İlerlemeyi sıfırla</button></footer>
+<script>
+(function(){
+"use strict";
+const S=JSON.parse(localStorage.getItem('ah9-student')||'null');
+const PAKET='mat-h11', HAFTA=11;
+const BASEKEY='ah9-mat-h11';
+const KEY=BASEKEY+(S?'-'+S.id:'');
+/* ==== VELİ RAPORU AYARI: Apps Script web uygulaması URL'sini tırnak içine yapıştır ==== */
+let WEBHOOK=localStorage.getItem('ah9-webhook')||'https://script.google.com/macros/s/AKfycbw8VTyagXZXHCfXm4SAO73OP6yTJWAshco_J7Yhiptx7QrNQC-NFwAMXmG-ELhO2PLpuQ/exec';
+const STUDENT='Öğrenci', PACKAGE='Matematik 9 · Tema 2 · Hafta 11 · Mutlak değerli denklem ve eşitsizlikler';
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+let state={done:[],quiz:{},mini:{},theme:'light',motion:'on',session:null};
+try{const s=JSON.parse(localStorage.getItem(KEY));if(s)state=Object.assign(state,s);}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}};
+const TABS=['Neden?','Hatırlatma','Konu','Günlük yaşam','Etkileşim','Çözümlü','Kendini sına','Özet'];
+
+/* tema / hareket */
+const body=document.body;
+function applyTheme(){body.dataset.theme=state.theme;$('#themeBtn').textContent=state.theme==='dark'?'☀ Açık tema':'☾ Koyu tema';}
+function applyMotion(){body.dataset.motion=state.motion;$('#motionBtn').textContent=state.motion==='on'?'⏸ Animasyonları durdur':'▶ Animasyonları aç';if(state.motion==='off'){k6stopAll();if(typeof stopAll==='function')stopAll();}if(matchMedia('(prefers-reduced-motion: reduce)').matches)$('#motionBtn').textContent='Hareket azaltma açık (cihaz ayarı)';}
+$('#themeBtn').onclick=()=>{state.theme=state.theme==='dark'?'light':'dark';save();applyTheme();k4themeFix();};
+/* tema değişince (ya da önceden okunmuş renkle çizilen) şekilleri geçerli temanın renklerine çevir */
+const k4TM=(()=>{const names=[...new Set(([...document.querySelectorAll('style')].map(s=>s.textContent).join('').match(/--[a-z0-9-]+(?=\s*:)/g))||[])];
+  const rgb=v=>{const m=/^#([0-9a-f]{3}|[0-9a-f]{6})$/.exec(v);if(!m)return null;let h=m[1];if(h.length===3)h=h.replace(/./g,'$&$&');return 'rgb('+parseInt(h.slice(0,2),16)+', '+parseInt(h.slice(2,4),16)+', '+parseInt(h.slice(4,6),16)+')';};
+  const read=th=>{const o=body.dataset.theme;body.dataset.theme=th;const cs=getComputedStyle(body),r={};names.forEach(n=>{r[n]=cs.getPropertyValue(n).trim().toLowerCase();});body.dataset.theme=o;return r;};
+  const L=read('light'),D=read('dark');
+  const mk=(a,b)=>{const m={};names.forEach(n=>{const x=a[n],y=b[n];if(!x||!y||x===y||!/^#[0-9a-f]{3,6}$/.test(x))return;if(!(x in m)){m[x]=y;const rx=rgb(x),ry=rgb(y);if(rx&&ry)m[rx]=ry;}});const vals=new Set(Object.values(m));Object.keys(m).forEach(k=>{if(vals.has(k))delete m[k];});return m;};
+  return {toDark:mk(L,D),toLight:mk(D,L)};})();
+const k4COLA=['fill','stroke','stop-color'],k4COLSEL='[fill],[stroke],[stop-color],[style]';
+const k4curMap=()=>state.theme==='dark'?k4TM.toDark:k4TM.toLight;
+function k4fixEl(e,m){if(!e.getAttribute)return;for(const a of k4COLA){const v=e.getAttribute(a);if(v){const k=m[v.trim().toLowerCase()];if(k)e.setAttribute(a,k);}}
+  const st=e.getAttribute('style');if(st&&/#|rgb/.test(st)){const n=st.replace(/#[0-9a-fA-F]{6}\b|#[0-9a-fA-F]{3}\b|rgb\(\d+,\s*\d+,\s*\d+\)/g,x=>m[x.toLowerCase()]||x);if(n!==st)e.setAttribute('style',n);}}
+function k4themeFix(){const m=k4curMap();$$('main '+k4COLSEL.split(',').join(',main ')).forEach(e=>k4fixEl(e,m));}
+new MutationObserver(ms=>{const m=k4curMap();for(const r of ms){if(r.type==='attributes')k4fixEl(r.target,m);else r.addedNodes.forEach(n=>{if(n.nodeType===1){k4fixEl(n,m);n.querySelectorAll(k4COLSEL).forEach(e=>k4fixEl(e,m));}});}})
+  .observe(document.querySelector('main'),{subtree:true,childList:true,attributes:true,attributeFilter:['fill','stroke','stop-color','style']});
+$('#motionBtn').onclick=()=>{state.motion=state.motion==='on'?'off':'on';save();applyMotion();};
+const motionOn=()=>state.motion==='on'&&!matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* sekmeler */
+const bar=$('#tabbar');
+TABS.forEach((t,i)=>{const b=document.createElement('button');b.role='tab';b.id='tab'+(i+1);b.innerHTML='<span class="n">'+(i+1)+'</span>'+t;b.onclick=()=>go(i+1);bar.appendChild(b);});
+function go(i){k6stopAll();$$('section.tab').forEach(s=>s.classList.remove('active'));$('#t'+i).classList.add('active');
+  $$('#tabbar button').forEach((b,j)=>{b.setAttribute('aria-selected',j===i-1);b.classList.toggle('done',state.done.includes(j+1));});
+  window.scrollTo({top:0,behavior:motionOn()?'smooth':'auto'});location.hash='b'+i;renderProg();
+  const tb=$('#tab'+i),bx=$('#tabbar');if(tb&&bx){const r=tb.getBoundingClientRect(),br=bx.getBoundingClientRect();bx.scrollLeft+=r.left-br.left-(br.width-r.width)/2;}
+  const c=$('#tabCnt');if(c)c.textContent=i+'/8';state.last={t:i,y:0};save();setTimeout(k4tblHints,40);k5onTab(i);}
+function k4tblHints(){const sec=$('section.tab.active');if(!sec)return;k5tables(sec);sec.querySelectorAll('table').forEach(t=>{const sc=t.scrollWidth>t.clientWidth+4,h=t.previousElementSibling,has=!!(h&&h.classList.contains('tblhint'));
+  if(sc&&!has)t.insertAdjacentHTML('beforebegin','<div class="tblhint">↔ Tablo yana kayıyor: kaydırarak tamamını gör</div>');else if(!sc&&has)h.remove();t.classList.toggle('scrollx',sc);});}
+window.addEventListener('resize',()=>{clearTimeout(k4tblHints.t);k4tblHints.t=setTimeout(k4tblHints,200);});
+function k4toast(t){let e=$('#toast');if(!e){e=document.createElement('div');e.id='toast';e.setAttribute('role','status');document.body.appendChild(e);}e.textContent=t;e.classList.add('on');clearTimeout(e.t);e.t=setTimeout(()=>e.classList.remove('on'),2800);}
+function markDone(i){const nw=!state.done.includes(i);if(nw)state.done.push(i);save();syncProgress();if(nw)k4toast('✓ '+TABS[i-1]+' tamamlandı'+(S?' · +10 puan':'')+' · '+state.done.length+'/8');}
+let syncT=null;
+function syncProgress(){if(!S||!WEBHOOK)return;clearTimeout(syncT);syncT=setTimeout(()=>{const mini=MINI.reduce((a,q,i)=>a+(state.mini['m'+i]!=null&&+state.mini['m'+i]===q.a?1:0),0);
+  const d={action:'progress',id:S.id,pin:S.pin,paket:PAKET,hafta:HAFTA,done:state.done,mini,miniOf:MINI.length,activeSec:state.session?state.session.activeSec:0};
+  const cb='cb'+Date.now();const sc=document.createElement('script');window[cb]=r=>{delete window[cb];sc.remove();try{const p=r&&r.progress&&r.progress[PAKET];if(p){if(p.released&&p.locked&&state.quiz.submitted&&!state.quiz.released){state.quiz.released=1;save();renderQuiz();}if(!p.locked&&state.quiz.submitted){state.quiz.submitted='';state.quiz.released=0;save();renderQuiz();$('#scoreBox').textContent='Öğretmenin testi yeniden açtı; cevaplarını düzenleyip tekrar kaydedebilirsin.';}else if(p.locked&&!state.quiz.submitted){state.quiz.submitted=p.quizSubmitted||new Date().toISOString();save();renderQuiz();}}}catch(e){}};sc.onerror=()=>{delete window[cb];sc.remove();};sc.src=WEBHOOK+'?cb='+cb+'&d='+encodeURIComponent(JSON.stringify(d));document.body.appendChild(sc);},800);}
+function renderProg(){const p=Math.round(state.done.length/8*100);$('#progBar').style.width=p+'%';$('nav.tabs').style.setProperty('--p',p+'%');$('#progText').textContent='İlerleme %'+p;
+  $$('#tabbar button').forEach((b,j)=>b.classList.toggle('done',state.done.includes(j+1)));}
+$$('[data-go]').forEach(b=>b.onclick=()=>{markDone(+b.dataset.done);go(+b.dataset.go);});
+$('#resetAll').onclick=()=>{if(confirm('Tüm ilerleme ve test sonuçları silinsin mi?')){state.done=[];state.quiz={};state.mini={};state.chk={};state.pred={};state.goz={};state.hes={};state.last={t:1,y:0};state.session.resets=(state.session.resets||0)+1;save();location.hash='b1';location.reload();}};
+
+/* mini test */
+const MINI=[{"s": "<span class='tag'>Geçen hafta</span> x &lt; 3 için |3x − 9| ifadesi hangisine eşittir?", "o": ["9 − 3x", "3x − 9", "3x + 9", "−3x − 9"], "a": 0, "e": "3x − 9'un sıfırı 3; a = 3 &gt; 0 olduğundan x &lt; 3 iken 3x − 9 negatiftir ve mutlak değer işaretini değiştirir: −(3x − 9) = 9 − 3x. 3x − 9, x ≥ 3 için geçerli koldur; 3x + 9 ve −3x − 9 parantezi açarken işaret hatasıdır. Bu hafta: işaret tablosu V'nin iki kolunu verir."}, {"s": "<span class='tag'>2 hafta önce</span> {x ∈ ℝ : |x + 2| ≤ 5} kümesi hangisidir?", "o": ["[−7, 3]", "[−3, 7]", "(−7, 3)", "(−∞, −7] ∪ [3, ∞)"], "a": 0, "e": "|x + 2| = |x − (−2)|: −2'ye uzaklığı en çok 5 olan sayılar, −2 − 5 = −7 ile −2 + 5 = 3 arası, uçlar dahil. [−3, 7] merkezi 2 almaktır; açık aralık ≤'yi &lt; okumaktır; son seçenek \"dışarısı\"dır. Bu hafta içerideki x + 2 yerine 2x − 4 gibi ifadeler gelecek."}, {"s": "<span class='tag'>Köprü · H7</span> f(x) = 2|x − 1| − 4 fonksiyonunun grafiği x eksenini hangi noktalarda keser?", "o": ["x = −1 ve x = 3", "x = 1 ve x = 3", "x = −3 ve x = 1", "Yalnız x = 3"], "a": 0, "e": "2|x − 1| − 4 = 0 → |x − 1| = 2 → x − 1 = 2 veya x − 1 = −2 → x = 3 veya x = −1. Tepe (1, −4) x ekseninin altında, kollar yukarı: iki kesişim. \"Yalnız 3\" negatif durumu unutmaktır; diğerleri işaret ya da tepe karışıklığıdır. Bu hafta bu iki durumlu çözüm |f(x)| = k'nin kalbi."}];
+function renderMini(){const box=$('#miniQuiz');box.innerHTML='';MINI.forEach((q,i)=>box.appendChild(makeQ(q,'m'+i,state.mini,true)));}
+/* ana test */
+const QUIZ=[{"s": "|4x − 2| = 10 denkleminin çözüm kümesi hangisidir?", "o": ["{−2, 3}", "{3}", "{−3, 2}", "{−2, 2}"], "a": 0, "e": "4x − 2 = 10 → x = 3; 4x − 2 = −10 → 4x = −8 → x = −2. Kontrol: |10| = |−10| = 10. {3} negatif durumu unutmaktır; {−3, 2} içerideki −2'yi +2 almaktır; {−2, 2} yalnız 4x = ±8 yazıp ilk durumu yanlış çözmektir."}, {"s": "|3x − 3| ≤ 6 eşitsizliğinin çözüm kümesi hangisidir?", "o": ["[−1, 3]", "(−1, 3)", "[−3, 1]", "(−∞, −1] ∪ [3, ∞)"], "a": 0, "e": "−6 ≤ 3x − 3 ≤ 6 → −3 ≤ 3x ≤ 9 → −1 ≤ x ≤ 3. ≤ olduğu için uçlar dahil. Açık aralık uçları atmaktır; [−3, 1] 3 eklemek yerine çıkarmaktır; son seçenek \"&gt;\" eşitsizliğinin kümesidir."}, {"s": "|2x + 3| ≥ 7 eşitsizliğinin çözüm kümesi hangisidir?", "o": ["(−∞, −5] ∪ [2, ∞)", "[−5, 2]", "(−∞, −5) ∪ (2, ∞)", "(−∞, −2] ∪ [5, ∞)"], "a": 0, "e": "2x + 3 ≤ −7 veya 2x + 3 ≥ 7 → x ≤ −5 veya x ≥ 2. [−5, 2] \"arada\" yazmaktır (≤ için doğru olurdu); açık uçlar ≥'deki eşitliği atmaktır; son seçenek 3'ü çıkarmak yerine eklemektir."}, {"tag": "bağlam", "s": "Bir kek tarifi, fırın sıcaklığının |T − 175| ≤ 15 koşulunu sağlamasını istiyor (T: °C). Aşağıdaki sıcaklıklardan hangisi bu koşulu <b>sağlamaz</b>?", "o": ["195 °C", "160 °C", "175 °C", "190 °C"], "a": 0, "e": "|T − 175| ≤ 15 ⇔ 160 ≤ T ≤ 190. |195 − 175| = 20 &gt; 15: sağlamaz. 160 ve 190 uçlardır ve ≤ olduğu için dahildir (|−15| = |15| = 15); 175 merkezdir."}, {"s": "|3x − 6| = x + 2 denkleminin köklerinin toplamı kaçtır?", "o": ["5", "4", "6", "3"], "a": 0, "e": "Koşul x + 2 ≥ 0. 3x − 6 = x + 2 → x = 4; 3x − 6 = −(x + 2) → 4x = 4 → x = 1. İki aday da koşulu sağlar: |6| = 6, |−3| = 3. Toplam 5. 4 yalnız ilk durumu almaktır; 6, −(x + 2)'yi −x + 2 yazıp x = 2 bulmaktır; 3, ikinci durumda x = −1 gibi işaret hatasıdır."}, {"s": "Bir öğrenci |2x − 1| = x − 2 denklemini şöyle çözüyor: 2x − 1 = x − 2 → x = −1; 2x − 1 = −(x − 2) → x = 1; \"Çözüm kümesi {−1, 1}.\" Bu çözüm için hangisi doğrudur?", "o": ["İki aday da x − 2 ≥ 0 koşulunu sağlamaz; çözüm kümesi ∅", "Çözüm doğrudur; çözüm kümesi {−1, 1}", "Yalnız x = 1 çözümdür, çünkü pozitiftir", "Yalnız x = −1 çözümdür, çünkü ilk durumdan gelir"], "a": 0, "e": "Koşul x ≥ 2. x = −1: |−3| = 3 ama x − 2 = −3; x = 1: |1| = 1 ama x − 2 = −1. İki aday da elenir: ∅. Adayın kendisinin pozitif olması yetmez; sağ tarafın (g(x)) negatif olmaması gerekir."}, {"tag": "bağlam", "s": "Kocaeli'de bir apartmanın su deposunda pompa arızalanınca su yüksekliği h(t) = 80 − 5t cm oluyor (t saat). Deponun sensörü, yüksekliğin 50 cm'ye uzaklığı en çok 10 cm iken, yani |h(t) − 50| ≤ 10 iken \"normal\" gösteriyor. Sensör hangi zaman aralığında \"normal\" gösterir?", "o": ["4 ≤ t ≤ 8", "t ≤ 4 veya t ≥ 8", "−8 ≤ t ≤ −4", "14 ≤ t ≤ 18"], "a": 0, "e": "|30 − 5t| ≤ 10 → −10 ≤ 30 − 5t ≤ 10 → −40 ≤ −5t ≤ −20 → (−5'e böl, yön döner) 8 ≥ t ≥ 4. Kontrol: h(4) = 60, h(8) = 40. \"Veya\" dışarısıdır; negatif değerler bölmede yönü çevirmemektir; 14–18, 50'yi çıkarmadan |80 − 5t| ≤ 10 çözmektir."}, {"s": "Grafikte y = |f(x)| (V) ile y = g(x) (doğru) çizilmiştir; kesişim noktaları (0, 1) ve (4, 3)'tür.<svg viewBox=\"0 0 320 250\" width=\"320\" class=\"k11fig\" role=\"img\" aria-label=\"V biçimli y = |f(x)| grafiği ile y = g(x) doğrusu (0, 1) ve (4, 3) noktalarında kesişiyor\"><line x1=\"30.0\" y1=\"224.0\" x2=\"30.0\" y2=\"12.0\" class=\"k11grid\"/><line x1=\"58.0\" y1=\"224.0\" x2=\"58.0\" y2=\"12.0\" class=\"k11grid\"/><text x=\"58.0\" y=\"239.0\" text-anchor=\"middle\" class=\"k11tk\">−2</text><line x1=\"86.0\" y1=\"224.0\" x2=\"86.0\" y2=\"12.0\" class=\"k11grid\"/><line x1=\"114.0\" y1=\"224.0\" x2=\"114.0\" y2=\"12.0\" class=\"k11grid\"/><text x=\"114.0\" y=\"239.0\" text-anchor=\"middle\" class=\"k11tk\">0</text><line x1=\"142.0\" y1=\"224.0\" x2=\"142.0\" y2=\"12.0\" class=\"k11grid\"/><line x1=\"170.0\" y1=\"224.0\" x2=\"170.0\" y2=\"12.0\" class=\"k11grid\"/><text x=\"170.0\" y=\"239.0\" text-anchor=\"middle\" class=\"k11tk\">2</text><line x1=\"198.0\" y1=\"224.0\" x2=\"198.0\" y2=\"12.0\" class=\"k11grid\"/><line x1=\"226.0\" y1=\"224.0\" x2=\"226.0\" y2=\"12.0\" class=\"k11grid\"/><text x=\"226.0\" y=\"239.0\" text-anchor=\"middle\" class=\"k11tk\">4</text><line x1=\"254.0\" y1=\"224.0\" x2=\"254.0\" y2=\"12.0\" class=\"k11grid\"/><line x1=\"282.0\" y1=\"224.0\" x2=\"282.0\" y2=\"12.0\" class=\"k11grid\"/><text x=\"282.0\" y=\"239.0\" text-anchor=\"middle\" class=\"k11tk\">6</text><line x1=\"310.0\" y1=\"224.0\" x2=\"310.0\" y2=\"12.0\" class=\"k11grid\"/><line x1=\"30.0\" y1=\"224.0\" x2=\"310.0\" y2=\"224.0\" class=\"k11grid\"/><line x1=\"30.0\" y1=\"197.5\" x2=\"310.0\" y2=\"197.5\" class=\"k11grid\"/><line x1=\"30.0\" y1=\"171.0\" x2=\"310.0\" y2=\"171.0\" class=\"k11grid\"/><line x1=\"30.0\" y1=\"144.5\" x2=\"310.0\" y2=\"144.5\" class=\"k11grid\"/><text x=\"26.0\" y=\"148.5\" text-anchor=\"end\" class=\"k11tk\">2</text><line x1=\"30.0\" y1=\"118.0\" x2=\"310.0\" y2=\"118.0\" class=\"k11grid\"/><line x1=\"30.0\" y1=\"91.5\" x2=\"310.0\" y2=\"91.5\" class=\"k11grid\"/><text x=\"26.0\" y=\"95.5\" text-anchor=\"end\" class=\"k11tk\">4</text><line x1=\"30.0\" y1=\"65.0\" x2=\"310.0\" y2=\"65.0\" class=\"k11grid\"/><line x1=\"30.0\" y1=\"38.5\" x2=\"310.0\" y2=\"38.5\" class=\"k11grid\"/><text x=\"26.0\" y=\"42.5\" text-anchor=\"end\" class=\"k11tk\">6</text><line x1=\"30.0\" y1=\"12.0\" x2=\"310.0\" y2=\"12.0\" class=\"k11grid\"/><line x1=\"30.0\" y1=\"197.5\" x2=\"310.0\" y2=\"197.5\" class=\"k11ax\"/><line x1=\"114.0\" y1=\"224.0\" x2=\"114.0\" y2=\"12.0\" class=\"k11ax\"/><polyline points=\"30.0,91.5 142.0,197.5 310.0,38.5\" class=\"k11v\"/><text x=\"30.0\" y=\"78.2\" class=\"k11lb\">y = |f(x)|</text><polyline points=\"30.0,210.8 310.0,78.2\" class=\"k11g\"/><text x=\"240.0\" y=\"131.2\" class=\"k11lb\">y = g(x)</text><circle cx=\"114.0\" cy=\"171.0\" r=\"4.5\" class=\"k11pt\"/><text x=\"120.0\" y=\"163.0\" class=\"k11lb\">(0, 1)</text><circle cx=\"226.0\" cy=\"118.0\" r=\"4.5\" class=\"k11pt\"/><text x=\"232.0\" y=\"110.0\" class=\"k11lb\">(4, 3)</text></svg>|f(x)| &gt; g(x) eşitsizliğinin çözüm kümesi hangisidir?", "o": ["(−∞, 0) ∪ (4, ∞)", "(0, 4)", "[0, 4]", "(−∞, 1) ∪ (3, ∞)"], "a": 0, "e": "|f(x)| &gt; g(x): V'nin doğrunun üstünde kaldığı x'ler, iki kesişimin dışı. Kesişimlerde eşitlik var, &gt; olduğu için uçlar dahil değil. (0, 4) ve [0, 4] V'nin altta kaldığı yerdir; son seçenek kesişimlerin y değerlerini uç almaktır."}, {"s": "|2x − 7| &lt; 5 eşitsizliğini sağlayan kaç tam sayı vardır?", "o": ["4", "6", "5", "9"], "a": 0, "e": "−5 &lt; 2x − 7 &lt; 5 → 2 &lt; 2x &lt; 12 → 1 &lt; x &lt; 6: 2, 3, 4, 5, yani 4 tam sayı. 6, uçları (1 ve 6) da saymaktır; 5 bir ucu saymaktır; 9, 2'ye bölmeden 2x'in arasındaki tam sayıları (3, …, 11) saymaktır."}, {"s": "|x + 1| &lt; 5 − x eşitsizliğinin çözüm kümesi hangisidir?", "o": ["(−∞, 2)", "(−6, 2)", "(−3, 2)", "∅"], "a": 0, "e": "−(5 − x) &lt; x + 1 &lt; 5 − x. Sol: x − 5 &lt; x + 1, yani −5 &lt; 1: her x için doğru. Sağ: 2x &lt; 4 → x &lt; 2. Kesişim (−∞, 2). Kontrol: x = −10 için 9 &lt; 15 ✓. (−6, 2), −(5 − x) yerine −5 yazmaktır; (−3, 2), −(5 − x)'i −5 − x açmaktır; ∅, sol tarafın x'siz çıkmasını \"çözüm yok\" sanmaktır."}, {"tag": "bağlam", "s": "Sahil yolunda bir bisikletli 0. km'den saatte 15 km, bir koşucu aynı anda 9. km'den saatte 6 km hızla aynı yöne gidiyor. t saat sonra konumları 15t ve 9 + 6t km'dir. Aralarındaki uzaklığın, koşucunun o ana kadar koştuğu yola (6t km) eşit olduğu anlar hangileridir?", "o": ["0,6 saat ve 3 saat sonra", "Yalnız 3 saat sonra", "Yalnız 0,6 saat sonra", "Yalnız 1 saat sonra"], "a": 0, "e": "Uzaklık |15t − (9 + 6t)| = |9t − 9|. |9t − 9| = 6t, koşul 6t ≥ 0. 9t − 9 = 6t → t = 3; 9t − 9 = −6t → t = 0,6. Kontrol: t = 0,6'da |−3,6| = 3,6 = 6 · 0,6; t = 3'te 18 = 18. \"Yalnız\" seçenekleri bir durumu unutmaktır; 1 saat, uzaklığın 0 olduğu (yetişme) andır."}, {"s": "|ax − 6| &gt; 12 eşitsizliğinin çözüm kümesi (−∞, −2) ∪ (6, ∞) ise a kaçtır?", "o": ["3", "−3", "2", "6"], "a": 0, "e": "ax − 6 &gt; 12 veya ax − 6 &lt; −12 → ax &gt; 18 veya ax &lt; −6. a &gt; 0 ise x &gt; 18/a ve x &lt; −6/a: 18/a = 6 ve −6/a = −2, ikisinden de a = 3. a &lt; 0 ise eşitlikler a = −9 ve a = −1 verir; çelişir. Kontrol: |3x − 6| &gt; 12 → x &gt; 6 veya x &lt; −2 ✓. a = −3 küme (−∞, −6) ∪ (2, ∞) verir."}, {"open": true, "s": "|2x − 5| ≤ x + 2 eşitsizliği veriliyor. a) x + 2 &lt; 0 olan x'lerin neden çözüm olamayacağını açıkla. b) Eşitsizliği −g(x) ≤ f(x) ≤ g(x) yazarak çöz ve aralıkla yaz. c) Aynı eşitsizliği 2x − 5'in işaretine göre iki parçada çözerek sonucu doğrula. d) |2x − 5| = x + 2 denkleminin köklerini bul; grafikte ne anlama geldiklerini söyle. e) |2x − 5| &gt; x + 2'nin çözüm kümesini yaz.", "ans": "a) |2x − 5| ≥ 0 &gt; x + 2 olur; ≤ sağlanamaz. b) −(x + 2) ≤ 2x − 5 → 3 ≤ 3x → x ≥ 1; 2x − 5 ≤ x + 2 → x ≤ 7; çözüm kümesi [1, 7]. c) x ≥ 2,5: 2x − 5 ≤ x + 2 → x ≤ 7 → [2,5; 7]; x &lt; 2,5: 5 − 2x ≤ x + 2 → x ≥ 1 → [1; 2,5). Birleşim [1, 7] ✓. d) 2x − 5 = x + 2 → x = 7; 2x − 5 = −(x + 2) → x = 1; ikisi de x + 2 ≥ 0'ı sağlar. Grafikte V ile doğrunun kesiştiği (1, 3) ve (7, 9) noktalarının apsisleri, yani çözüm aralığının uçları. e) Tümleyen: (−∞, 1) ∪ (7, ∞).", "e": "Mutlak değerin negatif olamayacağı gerekçesi + çift taraflı çözüm ve kesişim + işarete göre parçalı çözüm ve aynı sonuç + denklemin köklerinin aralığın uçları olduğu + tümleyen küme beklenir."}, {"open": true, "s": "Bir laboratuvar buzdolabının kapısı açık kalınca iç sıcaklık T(t) = 2 + 0,5t °C oluyor (t dakika, 0 ≤ t ≤ 20). İçindeki örnekler |T − 5| ≤ 3 iken güvende. a) |T − 5| ≤ 3 koşulunu T için aralıkla yaz. b) T(t)'yi yerine koyarak koşulu t cinsinden yaz ve çöz; tanım kümesini dikkate al. c) Kapı en geç kaçıncı dakikada kapatılmalı? d) |T(t) − 5| = 1 olan anları bul. e) Örneklerin güvende olmadığı zaman aralığını yaz.", "ans": "a) −3 ≤ T − 5 ≤ 3 → 2 ≤ T ≤ 8: [2, 8] °C. b) |0,5t − 3| ≤ 3 → −3 ≤ 0,5t − 3 ≤ 3 → 0 ≤ 0,5t ≤ 6 → 0 ≤ t ≤ 12; tanım kümesi [0, 20] ile kesişim [0, 12]. c) 12. dakikada (T(12) = 8 °C). d) 0,5t − 3 = 1 → t = 8 veya 0,5t − 3 = −1 → t = 4; T(4) = 4 ve T(8) = 6 °C. e) (12, 20]: |0,5t − 3| &gt; 3 ve 0 ≤ t ≤ 20.", "e": "Aralık ↔ mutlak değer dönüşümü + yerine koyup çift taraflı çözüm ve tanım kümesiyle kesişim + bağlamda yorum + iki durumlu denklem + tümleyenin tanım kümesi içinde yazılması beklenir."}];
+const K5EK={"paket":"mat-h11","kontrol":[{"bolum":"3.1","s":"|5 − x| = 2 denkleminin çözüm kümesi hangisidir?","o":["{3, 7}","{3}","{−7, −3}","{−3, 3}"],"a":0,"ipucu":"İçerideki 5 − x ya 2'ye ya da −2'ye eşittir. İki denklemi ayrı ayrı kur ve x'i bul.","e":"5 − x = 2 → x = 3; 5 − x = −2 → x = 7. Kontrol: |2| = |−2| = 2. {3} ikinci durumu unutmaktır; {−7, −3} x'in önündeki eksiyi atlamaktır; {−3, 3} ise |x| = 3 gibi düşünmektir."},{"bolum":"3.2","s":"|2x + 2| &lt; 8 eşitsizliğinin çözüm kümesi hangisidir?","o":["(−5, 3)","(−3, 5)","[−5, 3]","(−∞, −5) ∪ (3, ∞)"],"a":0,"ipucu":"\"&lt; k\" arada demektir: −8 &lt; 2x + 2 &lt; 8 yaz, üç taraftan aynı sayıyı çıkar, sonra böl.","e":"−8 &lt; 2x + 2 &lt; 8 → −10 &lt; 2x &lt; 6 → −5 &lt; x &lt; 3. (−3, 5) 2'yi çıkarmak yerine eklemektir; köşeli parantez &lt;'yi ≤ okumaktır; son seçenek \"&gt;\" eşitsizliğinin kümesidir."},{"bolum":"3.3","s":"|x − 7| &gt; −1 eşitsizliğinin çözüm kümesi hangisidir?","o":["ℝ","∅","(6, 8)","ℝ ∖ {7}"],"a":0,"ipucu":"Bir mutlak değerin alabileceği en küçük değer nedir? Bu değer −1'den büyük mü?","e":"|x − 7| ≥ 0 &gt; −1 her x için doğru: çözüm kümesi ℝ. ∅, sağdaki negatif sayıyı görünce \"çözüm yok\" demektir (bu &lt; için doğru olurdu); (6, 8) −1'i 1 gibi işlemektir; x = 7'de |0| = 0 &gt; −1 sağlandığı için 7 de dahildir."},{"bolum":"3.4","s":"|x − 1| = 2x + 4 denkleminin çözüm kümesi hangisidir?","o":["{−1}","{−5, −1}","{−5}","∅"],"a":0,"ipucu":"İki durumu çöz, sonra her adayı 2x + 4 ≥ 0 koşuluyla kontrol et.","e":"Durum 1: x − 1 = 2x + 4 → x = −5; 2 · (−5) + 4 = −6 &lt; 0: elenir. Durum 2: x − 1 = −2x − 4 → x = −1; 2 · (−1) + 4 = 2 ve |−2| = 2 ✓. {−5, −1} kontrol yapmamaktır; ∅ iki adayı da elemektir."},{"bolum":"3.5","s":"|f(x)| ≤ g(x) eşitsizliğinde g(x) &lt; 0 olan x'ler için hangisi doğrudur?","o":["Hiçbiri çözüm olamaz","Hepsi çözümdür","Yalnız f(x) = 0 olanlar çözümdür","f(x)'in işaretine bakmak gerekir"],"a":0,"ipucu":"Sol tarafın alabileceği en küçük değeri düşün ve negatif bir sayıyla karşılaştır.","e":"|f(x)| ≥ 0 &gt; g(x) olduğundan |f(x)| ≤ g(x) sağlanamaz. f(x) = 0 olsa bile 0 ≤ negatif sayı yanlıştır. Tersine |f(x)| ≥ g(x) bu x'lerin hepsinde kendiliğinden sağlanır."}],"tahmin":[{"sim":"V ile yatay doğru: |ax + b| ve k","s":"Simülasyonu çalıştırmadan önce tahmin et: a = 2, b = −4, \"=\" seçili ve k = 6 iken iki çözüm var. k'yi 0'a indirirsen kaç çözüm olur?","o":["Hiç çözüm yok","1 çözüm","2 çözüm","Sonsuz çok çözüm"],"a":1,"e":"k = 0'da yatay doğru x eksenidir ve V'ye yalnız tepesinde (2, 0) değer: |2x − 4| = 0 → x = 2. k negatif olunca kesişim tümüyle kaybolur."},{"sim":"Aday kök denetleyici: |f(x)| ve g(x)","s":"Simülasyonu çalıştırmadan önce tahmin et: f(x) = 2x − 4 ve g(x) = x + 1 iken iki aday da geçerli. m = 3, c = −1 yaparsan kaç aday geçerli kalır?","o":["İkisi de","Yalnız biri","Hiçbiri"],"a":1,"e":"g(x) = 3x − 1 olur. Durum 1 x = −3 verir ama g(−3) = −10 &lt; 0: elenir. Durum 2 x = 1 verir, g(1) = 2 ✓. Doğru V'nin kollarından dik olduğu için V'yi tek noktada keser."}],"gozlem":["İki aday var ve ikisi de geçerli. Durum 1: 2x − 4 = −x + 5 → x = 3, g(3) = 2 ≥ 0. Durum 2: 2x − 4 = x − 5 → x = −1, g(−1) = 6 ≥ 0. Çözüm kümesi {−1, 3}: doğru V'yi iki noktada keser.","g(x) = 2x, V'nin sağ koluyla (y = 2x − 4) aynı eğimde; Durum 1'de 2x − 4 = 2x çelişkidir (paralel doğrular), aday çıkmaz. Durum 2: 2x − 4 = −2x → x = 1, g(1) = 2 ✓. Çözüm kümesi {1}.","0,5x − 1 ≤ −1 → x ≤ 0 veya 0,5x − 1 ≥ 1 → x ≥ 4. Eşitsizlik ≥ olduğu için eşitlik de kabul: x = 0 ve x = 4'te |0,5x − 1| = 1 ≥ 1 sağlanır, uçlar dahil. Küme (−∞, 0] ∪ [4, ∞)."],"hesap":[{"kart":2,"s":"Konumlar 20t ve 6 + 12t (km, t saat). Telsizler aradaki uzaklık en çok 2 km iken haberleşiyor: |8t − 6| ≤ 2. Telsiz bağlantısı yola çıkıştan kaç dakika sonra kopar?","cevap":60,"tol":0,"birim":"dk"},{"kart":3,"s":"Tartı 198 g gösteriyor; hata gerçek kütle x'in %10'unu geçmiyor: |198 − x| ≤ 0,1x. Gerçek kütle en çok kaç gram olabilir?","cevap":220,"tol":0,"birim":"g"}],"duzey":["temel","temel","temel","temel","orta","orta","orta","orta","orta","fen lisesi","fen lisesi","fen lisesi","açık uçlu","açık uçlu"],"gorsel":[{"bolum":"3.2","yer":"bas","baslik":"Neden |2x − 4| < 6 tek bir aralık verir?","vb":[400,270],"nesne":[{"id":"ax","t":"cizgi","x1":36,"y1":230,"x2":392,"y2":230,"renk":"ink","kal":1.5},{"id":"ay","t":"cizgi","x1":145,"y1":262,"x2":145,"y2":20,"renk":"ink","kal":1.5},{"id":"t1","t":"yazi","x":110,"y":250,"s":"−1","fs":13,"renk":"ink2"},{"id":"t2","t":"yazi","x":215,"y":250,"s":"2","fs":13,"renk":"ink2"},{"id":"t5","t":"yazi","x":320,"y":250,"s":"5","fs":13,"renk":"ink2"},{"id":"t6","t":"yazi","x":138,"y":92,"s":"6","fs":13,"renk":"ink2","hiza":"sag"},{"id":"k","t":"cizgi","x1":40,"y1":98,"x2":390,"y2":98,"renk":"gold","kal":2.5},{"id":"kl","t":"yazi","x":388,"y":90,"s":"y = 6","fs":13,"renk":"gold","hiza":"sag","kalin":true},{"id":"vl","t":"yazi","x":232,"y":44,"s":"y = |2x − 4|","fs":14,"renk":"navy","hiza":"sol","kalin":true},{"id":"v","t":"yol","d":"M57.5 32 L215 230 L372.5 32","renk":"navy","kal":3.5},{"id":"hl","t":"yol","d":"M110 98 L215 230 L320 98","renk":"ok","kal":6,"o":0},{"id":"v1","t":"cizgi","x1":110,"y1":98,"x2":110,"y2":230,"renk":"ink2","kesik":true,"o":0},{"id":"v2","t":"cizgi","x1":320,"y1":98,"x2":320,"y2":230,"renk":"ink2","kesik":true,"o":0},{"id":"sg","t":"cizgi","x1":110,"y1":230,"x2":320,"y2":230,"renk":"ok","kal":7,"o":0},{"id":"c1","t":"daire","cx":110,"cy":230,"r":6,"renk":"ok","dolgu":"paper","kal":2.5,"o":0},{"id":"c2","t":"daire","cx":320,"cy":230,"r":6,"renk":"ok","dolgu":"paper","kal":2.5,"o":0},{"id":"lab","t":"yazi","x":385,"y":200,"s":"(−1, 5)","fs":16,"renk":"ok","hiza":"sag","kalin":true,"o":0}],"adim":[{"yazi":"Mavi V: y&nbsp;= |2x&nbsp;− 4|. Sarı doğru: y&nbsp;= 6. |2x&nbsp;− 4| &lt; 6 sorusu: V'nin hangi noktaları sarı doğrunun <b>altında<\/b>?"},{"yazi":"V, x&nbsp;= −1 ile x&nbsp;= 5 arasında doğrunun altındadır. Bu iki uç, |2x&nbsp;− 4| = 6 denkleminin çözümleridir.","ms":1100,"d":{"hl":{"o":1}}},{"yazi":"Bu x'leri x eksenine indir: <b>−1 &lt; x &lt; 5<\/b>. Daireler boş, çünkü uçlarda |2x&nbsp;− 4| = 6 olur ve 6 &lt; 6 sağlanmaz.","ms":1200,"d":{"v1":{"o":1},"v2":{"o":1},"sg":{"o":1},"c1":{"o":1},"c2":{"o":1},"lab":{"o":1}}},{"yazi":"≤ olsaydı uçlar da sağlardı: daireler dolar, küme <b>[−1, 5]<\/b> olur. Cebirde aynısı: −6 ≤ 2x&nbsp;− 4 ≤ 6.","ms":1000,"d":{"c1":{"dolgu":"ok"},"c2":{"dolgu":"ok"},"lab":{"s":"[−1, 5]"}}}]},{"bolum":"3.3","yer":"bas","baslik":"Neden |2x − 4| > 6 iki parçaya ayrılır?","vb":[400,285],"nesne":[{"id":"ax","t":"cizgi","x1":36,"y1":230,"x2":392,"y2":230,"renk":"ink","kal":1.5},{"id":"ay","t":"cizgi","x1":145,"y1":277,"x2":145,"y2":20,"renk":"ink","kal":1.5},{"id":"t1","t":"yazi","x":110,"y":250,"s":"−1","fs":13,"renk":"ink2"},{"id":"t2","t":"yazi","x":215,"y":250,"s":"2","fs":13,"renk":"ink2"},{"id":"t5","t":"yazi","x":320,"y":250,"s":"5","fs":13,"renk":"ink2"},{"id":"t6","t":"yazi","x":138,"y":92,"s":"6","fs":13,"renk":"ink2","hiza":"sag"},{"id":"k","t":"cizgi","x1":40,"y1":98,"x2":390,"y2":98,"renk":"gold","kal":2.5},{"id":"kl","t":"yazi","x":388,"y":90,"s":"y = 6","fs":13,"renk":"gold","hiza":"sag","kalin":true},{"id":"vl","t":"yazi","x":232,"y":44,"s":"y = |2x − 4|","fs":14,"renk":"navy","hiza":"sol","kalin":true},{"id":"v","t":"yol","d":"M57.5 32 L215 230 L372.5 32","renk":"navy","kal":3.5},{"id":"hL","t":"yol","d":"M57.5 32 L110 98","renk":"warn","kal":6,"o":0},{"id":"hR","t":"yol","d":"M320 98 L372.5 32","renk":"warn","kal":6,"o":0},{"id":"rL","t":"ok","x1":110,"y1":230,"x2":40,"y2":230,"renk":"ok","kal":6,"o":0},{"id":"rR","t":"ok","x1":320,"y1":230,"x2":392,"y2":230,"renk":"ok","kal":6,"o":0},{"id":"c1","t":"daire","cx":110,"cy":230,"r":6,"renk":"ok","dolgu":"paper","kal":2.5,"o":0},{"id":"c2","t":"daire","cx":320,"cy":230,"r":6,"renk":"ok","dolgu":"paper","kal":2.5,"o":0},{"id":"lab","t":"yazi","x":215,"y":276,"s":"(−∞, −1) ∪ (5, ∞)","fs":15,"renk":"ok","kalin":true,"o":0}],"adim":[{"yazi":"Şimdi soru tersine döndü: |2x&nbsp;− 4| &gt; 6. V'nin hangi noktaları sarı doğrunun <b>üstünde<\/b>?"},{"yazi":"V doğrunun üstüne <b>iki ayrı yerde<\/b> çıkar: sol kolda x&nbsp;&lt; −1, sağ kolda x&nbsp;&gt; 5. Ortadaki parça altta kalır.","ms":1100,"d":{"hL":{"o":1},"hR":{"o":1}}},{"yazi":"x eksenine iki ayrı ışın düşer. Tek bir aralık yoktur; iki parçanın <b>birleşimi<\/b> alınır.","ms":1200,"d":{"rL":{"o":1},"rR":{"o":1},"c1":{"o":1},"c2":{"o":1}}},{"yazi":"Çözüm kümesi (−∞, −1) ∪ (5, ∞). Cebirdeki bağlaç <b>veya<\/b>: 2x&nbsp;− 4 &lt; −6 veya 2x&nbsp;− 4 &gt; 6.","ms":900,"d":{"lab":{"o":1}}}]},{"bolum":"3.4","yer":"bas","baslik":"Aday kök nereden çıkar, neden elenir?","vb":[400,290],"nesne":[{"id":"ax","t":"cizgi","x1":36,"y1":133,"x2":392,"y2":133,"renk":"ink","kal":1.5},{"id":"ay","t":"cizgi","x1":215.0,"y1":272,"x2":215.0,"y2":20,"renk":"ink","kal":1.5},{"id":"t1","t":"yazi","x":258.8,"y":151,"s":"1","fs":13,"renk":"ink2"},{"id":"t3","t":"yazi","x":83.8,"y":125,"s":"−3","fs":13,"renk":"ink2"},{"id":"ty","t":"yazi","x":208.0,"y":114,"s":"2","fs":13,"renk":"ink2","hiza":"sag"},{"id":"v","t":"yol","d":"M105.6 25 L302.5 133 L390 85","renk":"navy","kal":3.5},{"id":"g","t":"cizgi","x1":69.2,"y1":265,"x2":360.8,"y2":25,"renk":"gold","kal":2.5},{"id":"vl","t":"yazi","x":40,"y":70,"s":"y = |2x − 4|","fs":13,"renk":"navy","hiza":"sol","kalin":true},{"id":"gl","t":"yazi","x":330,"y":22,"s":"y = 3x − 1","fs":13,"renk":"gold","hiza":"sag","kalin":true},{"id":"ex","t":"cizgi","x1":302.5,"y1":133,"x2":61.9,"y2":265,"renk":"navy","kal":2,"kesik":true,"o":0},{"id":"p1","t":"daire","cx":83.8,"cy":253,"r":7,"renk":"bad","dolgu":"paper","kal":2.5,"o":0},{"id":"x1","t":"cizgi","x1":74.8,"y1":244,"x2":92.8,"y2":262,"renk":"bad","kal":3,"o":0},{"id":"x2","t":"cizgi","x1":74.8,"y1":262,"x2":92.8,"y2":244,"renk":"bad","kal":3,"o":0},{"id":"l1","t":"yazi","x":100,"y":282,"s":"(−3, −10): V'nin üstünde değil","fs":13,"renk":"bad","hiza":"sol","o":0},{"id":"p2","t":"daire","cx":258.8,"cy":109,"r":7,"renk":"ok","dolgu":"ok","kal":2,"o":0},{"id":"l2","t":"yazi","x":250,"y":60,"s":"(1, 2) ✓","fs":14,"renk":"ok","hiza":"sag","kalin":true,"o":0}],"adim":[{"yazi":"V: y&nbsp;= |2x&nbsp;− 4|. Sarı doğru: y&nbsp;= 3x&nbsp;− 1. |2x&nbsp;− 4| = 3x&nbsp;− 1, ikisinin kesiştiği x'leri soruyor."},{"yazi":"Durum 1 (2x&nbsp;− 4 = 3x&nbsp;− 1) V'nin sağ kolunu <b>uzatıp<\/b> doğruyla kesiştirir: x&nbsp;= −3. Bu nokta x ekseninin altında: (−3, −10).","ms":1300,"d":{"ex":{"o":1},"p1":{"o":1}}},{"yazi":"Orada g(−3) = −10 &lt; 0. Mutlak değer negatif olamaz: |2 · (−3) − 4| = 10. <b>Aday elenir.<\/b>","ms":900,"d":{"x1":{"o":1},"x2":{"o":1},"l1":{"o":1}}},{"yazi":"Durum 2 (−(2x&nbsp;− 4) = 3x&nbsp;− 1) sol kolu doğruyla kesiştirir: x&nbsp;= 1, g(1) = 2 ≥ 0 ✓. Çözüm kümesi <b>{1}<\/b>.","ms":1000,"d":{"p2":{"o":1},"l2":{"o":1},"ex":{"o":0.35}}}]},{"bolum":"3.5","yer":"bas","baslik":"|2x − 4| ≤ x + 1: V doğrunun neresinde altta?","vb":[400,285],"nesne":[{"id":"ax","t":"cizgi","x1":36,"y1":220,"x2":392,"y2":220,"renk":"ink","kal":1.5},{"id":"ay","t":"cizgi","x1":117.8,"y1":272,"x2":117.8,"y2":20,"renk":"ink","kal":1.5},{"id":"t1","t":"yazi","x":156.7,"y":240,"s":"1","fs":13,"renk":"ink2"},{"id":"t5","t":"yazi","x":312.2,"y":240,"s":"5","fs":13,"renk":"ink2"},{"id":"tm","t":"yazi","x":78.9,"y":240,"s":"−1","fs":13,"renk":"ink2"},{"id":"v","t":"yol","d":"M59.4 73 L195.6 220 L370.6 31","renk":"navy","kal":3.5},{"id":"g","t":"cizgi","x1":40.0,"y1":241,"x2":390.0,"y2":52,"renk":"gold","kal":2.5},{"id":"vl","t":"yazi","x":232,"y":40,"s":"y = |2x − 4|","fs":14,"renk":"navy","hiza":"sol","kalin":true},{"id":"gl","t":"yazi","x":320,"y":150,"s":"y = x + 1","fs":14,"renk":"gold","hiza":"sol","kalin":true},{"id":"hl","t":"yol","d":"M156.7 178 L195.6 220 L312.2 94","renk":"ok","kal":6,"o":0},{"id":"p1","t":"daire","cx":156.7,"cy":178,"r":6,"renk":"ink","dolgu":"gold","kal":1.5,"o":0},{"id":"p2","t":"daire","cx":312.2,"cy":94,"r":6,"renk":"ink","dolgu":"gold","kal":1.5,"o":0},{"id":"sg","t":"cizgi","x1":156.7,"y1":220,"x2":312.2,"y2":220,"renk":"ok","kal":7,"o":0},{"id":"c1","t":"daire","cx":156.7,"cy":220,"r":6,"renk":"ok","dolgu":"ok","kal":2,"o":0},{"id":"c2","t":"daire","cx":312.2,"cy":220,"r":6,"renk":"ok","dolgu":"ok","kal":2,"o":0},{"id":"lab","t":"yazi","x":234.4,"y":266,"s":"[1, 5]","fs":16,"renk":"ok","kalin":true,"o":0},{"id":"ng","t":"cizgi","x1":40,"y1":220,"x2":78.9,"y2":220,"renk":"bad","kal":7,"o":0},{"id":"nl","t":"yazi","x":42,"y":196,"s":"g negatif","fs":13,"renk":"bad","hiza":"sol","o":0}],"adim":[{"yazi":"V: y&nbsp;= |2x&nbsp;− 4|. Sarı doğru: y&nbsp;= x&nbsp;+ 1. Eşitsizlik, V'nin doğrunun <b>altında ya da üstünde<\/b> kaldığı x'leri soruyor."},{"yazi":"Kesişimler (1, 2) ve (5, 6): |2x&nbsp;− 4| = x&nbsp;+ 1 denkleminin kökleri. Aralarında V doğrunun <b>altındadır<\/b>.","ms":1200,"d":{"hl":{"o":1},"p1":{"o":1},"p2":{"o":1}}},{"yazi":"≤ olduğu için uçlar dahil: çözüm kümesi <b>[1, 5]<\/b>. Cebirdeki −(x&nbsp;+ 1) ≤ 2x&nbsp;− 4 ≤ x&nbsp;+ 1 ile aynı sonuç.","ms":1100,"d":{"sg":{"o":1},"c1":{"o":1},"c2":{"o":1},"lab":{"o":1}}},{"yazi":"x&nbsp;&lt; −1 iken doğru x ekseninin altına iner: g(x) &lt; 0. |…| ≥ 0 olduğundan orada ≤ hiç sağlanmaz, &gt; ise kendiliğinden sağlanır.","ms":900,"d":{"ng":{"o":1},"nl":{"o":1}}}]}],"harita":{"baslik":"Haftanın haritası: uzaklık, arada ya da dışarıda","vb":[380,344],"nesne":[{"id":"n0","t":"kutu","x":100,"y":8,"w":180,"h":52,"rx":10,"renk":"navy","dolgu":"paper","git":"3.1","o":1},{"id":"t0","t":"yazi","x":190.0,"y":31,"s":"|f(x)|","fs":15,"renk":"ink","kalin":true,"git":"3.1","o":1},{"id":"s0","t":"yazi","x":190.0,"y":52,"s":"parçalı: f ya da −f","fs":13,"renk":"ink2","git":"3.1","o":1},{"id":"n1","t":"kutu","x":4,"y":100,"w":116,"h":52,"rx":10,"renk":"navy","dolgu":"paper","git":"3.1","o":0},{"id":"t1","t":"yazi","x":62.0,"y":123,"s":"|f(x)| = k","fs":15,"renk":"ink","kalin":true,"git":"3.1","o":0},{"id":"s1","t":"yazi","x":62.0,"y":144,"s":"f = ±k","fs":13,"renk":"ink2","git":"3.1","o":0},{"id":"n2","t":"kutu","x":132,"y":100,"w":116,"h":52,"rx":10,"renk":"navy","dolgu":"paper","git":"3.2","o":0},{"id":"t2","t":"yazi","x":190.0,"y":123,"s":"|f(x)| &lt; k","fs":15,"renk":"ink","kalin":true,"git":"3.2","o":0},{"id":"s2","t":"yazi","x":190.0,"y":144,"s":"arada","fs":13,"renk":"ink2","git":"3.2","o":0},{"id":"n3","t":"kutu","x":260,"y":100,"w":116,"h":52,"rx":10,"renk":"navy","dolgu":"paper","git":"3.3","o":0},{"id":"t3","t":"yazi","x":318.0,"y":123,"s":"|f(x)| &gt; k","fs":15,"renk":"ink","kalin":true,"git":"3.3","o":0},{"id":"s3","t":"yazi","x":318.0,"y":144,"s":"dışarıda","fs":13,"renk":"ink2","git":"3.3","o":0},{"id":"n4","t":"kutu","x":4,"y":192,"w":172,"h":52,"rx":10,"renk":"navy","dolgu":"paper","git":"3.4","o":0},{"id":"t4","t":"yazi","x":90.0,"y":215,"s":"|f(x)| = g(x)","fs":15,"renk":"ink","kalin":true,"git":"3.4","o":0},{"id":"s4","t":"yazi","x":90.0,"y":236,"s":"önce g(x) ≥ 0","fs":13,"renk":"ink2","git":"3.4","o":0},{"id":"n5","t":"kutu","x":204,"y":192,"w":172,"h":52,"rx":10,"renk":"navy","dolgu":"paper","git":"3.5","o":0},{"id":"t5","t":"yazi","x":290.0,"y":215,"s":"|f(x)| ≤ g(x)","fs":15,"renk":"ink","kalin":true,"git":"3.5","o":0},{"id":"s5","t":"yazi","x":290.0,"y":236,"s":"−g ≤ f ≤ g","fs":13,"renk":"ink2","git":"3.5","o":0},{"id":"n6","t":"kutu","x":100,"y":284,"w":180,"h":52,"rx":10,"renk":"navy","dolgu":"paper","git":"3.5","o":0},{"id":"t6","t":"yazi","x":190.0,"y":307,"s":"Grafikle oku","fs":15,"renk":"ink","kalin":true,"git":"3.5","o":0},{"id":"s6","t":"yazi","x":190.0,"y":328,"s":"V altta mı üstte mi","fs":13,"renk":"ink2","git":"3.5","o":0},{"id":"a1","t":"ok","x1":150,"y1":60,"x2":64,"y2":97,"renk":"ink2","kal":2,"o":0},{"id":"a2","t":"ok","x1":190,"y1":60,"x2":190,"y2":97,"renk":"ink2","kal":2,"o":0},{"id":"a3","t":"ok","x1":230,"y1":60,"x2":316,"y2":97,"renk":"ink2","kal":2,"o":0},{"id":"a4","t":"ok","x1":62,"y1":152,"x2":62,"y2":189,"renk":"ink2","kal":2,"o":0},{"id":"a5","t":"ok","x1":196,"y1":152,"x2":250,"y2":189,"renk":"ink2","kal":2,"o":0},{"id":"a6","t":"ok","x1":318,"y1":152,"x2":318,"y2":189,"renk":"ink2","kal":2,"o":0},{"id":"a7","t":"ok","x1":90,"y1":244,"x2":150,"y2":281,"renk":"ink2","kal":2,"o":0},{"id":"a8","t":"ok","x1":290,"y1":244,"x2":230,"y2":281,"renk":"ink2","kal":2,"o":0}],"adim":[{"yazi":"Haftanın kaynağı <b>|f(x)|<\/b>: f(x) ≥ 0 iken f(x), f(x) &lt; 0 iken −f(x). V'nin iki kolu geçen haftanın işaret tablosundan gelir (3.1)."},{"yazi":"Sağda sabit k: <b>= k<\/b> iki denklem (3.1); <b>&lt; k<\/b> arada, tek aralık (3.2); <b>&gt; k<\/b> dışarıda, iki parça (3.3).","d":{"n1":{"o":1},"t1":{"o":1},"s1":{"o":1},"n2":{"o":1},"t2":{"o":1},"s2":{"o":1},"n3":{"o":1},"t3":{"o":1},"s3":{"o":1},"a1":{"o":1},"a2":{"o":1},"a3":{"o":1}}},{"yazi":"k yerine g(x) gelince önce <b>g(x) ≥ 0<\/b>: adaylar kontrol edilir (3.4). ≤ g(x) ise −g(x) ≤ f(x) ≤ g(x) sistemidir (3.5).","d":{"n4":{"o":1},"t4":{"o":1},"s4":{"o":1},"n5":{"o":1},"t5":{"o":1},"s5":{"o":1},"a4":{"o":1},"a5":{"o":1},"a6":{"o":1}}},{"yazi":"Hepsi grafikle de okunur: V'nin doğrunun altında ya da üstünde kaldığı x'ler; uçlar kesişimlerin apsisleri (3.5). Bir kutuya dokun, o bölüme git.","d":{"n6":{"o":1},"t6":{"o":1},"s6":{"o":1},"a7":{"o":1},"a8":{"o":1}}}]},"tekrar":[{"bolum":"3.1","on":"k &gt; 0 iken |f(x)| = k denklemi hangi iki denkleme ayrılır?","arka":"f(x) = k veya f(x) = −k. Çözüm kümesi ikisinin birleşimidir."},{"bolum":"3.1","on":"|f(x)| = k denkleminde k = 0 ve k &lt; 0 iken ne olur?","arka":"k = 0: tek denklem f(x) = 0. k &lt; 0: çözüm yok, çünkü uzaklık negatif olamaz."},{"bolum":"3.2","on":"|f(x)| &lt; k (k &gt; 0) hangi çift taraflı eşitsizliğe denktir?","arka":"−k &lt; f(x) &lt; k. Çözüm tek bir aralıktır: \"arada\"."},{"bolum":"3.2","on":"−k &lt; 3 − x &lt; k çözülürken −1 ile çarpınca ne olur?","arka":"İki eşitsizlik işaretinin de yönü döner; sonra küçükten büyüğe yeniden yazılır."},{"bolum":"3.3","on":"|f(x)| &gt; k (k &gt; 0) çözümü neden \"ve\" ile değil \"veya\" ile yazılır?","arka":"f(x) ya k'den büyük ya da −k'den küçüktür; iki bölge ayrıdır ve birleşimleri alınır."},{"bolum":"3.3","on":"Sağ taraf negatif bir sayıysa |f(x)| &gt; k ve |f(x)| &lt; k ne olur?","arka":"|f(x)| &gt; k her x için doğru (ℝ); |f(x)| &lt; k hiçbir x için doğru değil (∅)."},{"bolum":"3.4","on":"|f(x)| = g(x) çözülürken bulunan adaylar neden kontrol edilir?","arka":"Mutlak değer negatif olamaz; g(aday) &lt; 0 ise aday elenir. Koşul: g(x) ≥ 0."},{"bolum":"3.4","on":"Bir doğru V'yi en çok bir kez kesiyorsa eğimi hakkında ne söylenir?","arka":"Eğimi, V'nin kollarının eğiminden diktir (mutlak değerce büyüktür)."},{"bolum":"3.5","on":"|f(x)| ≤ g(x) eşitsizliği hangi sisteme denktir?","arka":"−g(x) ≤ f(x) ≤ g(x): \"ve\" ile bağlı iki eşitsizlik; kesişim alınır."},{"bolum":"3.5","on":"Grafikte |f(x)| &lt; g(x) çözüm kümesi nasıl okunur?","arka":"V'nin doğrunun altında kaldığı x değerleri; uçlar kesişim noktalarının apsisleridir, y değerleri değil."},{"bolum":"3.3","on":"Sık hata: |f(x)| ≥ k çözümünü −k ≤ f(x) ≤ k yazmak. Doğrusu ne?","arka":"f(x) ≤ −k veya f(x) ≥ k. Çift taraflı yazım ≤ k içindir."}]};
+function makeQ(q,id,store,instant){
+  const d=document.createElement('div');d.className='q';d.dataset.id=id;
+  let h='<div class="stem">'+q.s+(q.tag?'<span class="tag">Maarif tarzı · bağlam</span>':'')+'</div>';
+  if(q.open){h+='<textarea rows="4" placeholder="Cevabını yaz. Alt maddeler (a, b, c…) varsa her birini ayrı satıra yaz." style="width:100%">'+String(store[id]||'').replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</textarea><div class="fb"></div>';}
+  else{const order=shuf([0,1,2,3],id);h+='<div class="opts">'+order.map(k=>'<label><input type="radio" name="'+id+'" value="'+k+'"'+(store[id]==k?' checked':'')+'> <span>'+q.o[k]+'</span></label>').join('')+'</div><div class="fb"></div>';}
+  d.innerHTML=h;
+  if(q.open){const ta=d.querySelector('textarea'),fit=()=>{ta.style.height='auto';ta.style.height=Math.max(110,ta.scrollHeight+4)+'px';};ta.oninput=e=>{store[id]=e.target.value;save();fit();};ta.addEventListener('focus',fit);}
+  else{d.querySelectorAll('input').forEach(r=>r.onchange=()=>{if(instant)k5ans(d,q,id,store,+r.value);else{store[id]=+r.value;save();}});if(instant&&store[id]!=null)k5show(d,q,id,store);}
+  return d;
+}
+function shuf(arr,seed){let h=2166136261;for(const c of seed)h=Math.imul(h^c.charCodeAt(0),16777619)>>>0;const a=arr.slice();for(let i=a.length-1;i>0;i--){h=(Math.imul(h,1103515245)+12345)>>>0;const j=h%(i+1);[a[i],a[j]]=[a[j],a[i]];}return a;}
+function grade(d,q){const v=d.querySelector('input:checked');if(!v){d.classList.remove('right','wrong');return false;}
+  const ok=+v.value===q.a;d.classList.toggle('right',ok);d.classList.toggle('wrong',!ok);
+  d.querySelector('.fb').innerHTML=(ok?'<b>Doğru.</b> ':'<b>Yanlış.</b> Doğru cevap: '+q.o[q.a]+'. ')+q.e;return ok;}
+function lockQuiz(){const on=!!state.quiz.submitted;$$('#quiz input,#quiz textarea').forEach(i=>i.disabled=on);$('#quizCheck').disabled=on;$('#quizCheck').textContent=on?'Kaydedildi · kilitli 🔒':'Cevapları kaydet';$('#quizReset').style.display=on?'none':'';}
+function renderQuiz(){const box=$('#quiz');box.innerHTML='';QUIZ.forEach((q,i)=>{const d=makeQ(q,'q'+i,state.quiz,false);const LV={'temel':['Temel','l1'],'orta':['Orta','l2'],'fen lisesi':['Fen lisesi','l3'],'açık uçlu':['Açık uçlu','l4']}[(K5EK.duzey||[])[i]];d.querySelector('.stem').insertAdjacentHTML('afterbegin','<span class="qn">Soru '+(i+1)+'/'+QUIZ.length+'</span>'+(LV?'<span class="lv '+LV[1]+'">'+LV[0]+'</span>':''));box.appendChild(d);});lockQuiz();showResults();}
+/* test sonucu: kayıttan hemen sonra puan ve ✔/✘; doğru cevap ve açıklamalar RELEASE_DAYS gün sonra ya da öğretmen açınca */
+const RELEASE_DAYS=3;
+function qStage(){const s=state.quiz.submitted;if(!s)return 0;return (state.quiz.released||Date.now()-new Date(s).getTime()>=RELEASE_DAYS*864e5)?2:1;}
+function relDate(){return new Date(new Date(state.quiz.submitted).getTime()+RELEASE_DAYS*864e5).toLocaleDateString('tr-TR',{weekday:'long',day:'numeric',month:'long'});}
+function markKey(d,q){d.querySelectorAll('.opts label').forEach(l=>{if(+l.querySelector('input').value===q.a)l.classList.add('key');});}
+function showResults(){let res=$('#quizRes');if(!res){$('#quiz').insertAdjacentHTML('beforebegin','<div id="quizRes"></div>');res=$('#quizRes');}
+  const st=qStage(),sb=$('#scoreBox');if(!st){res.innerHTML='';sb.textContent='';return;}
+  const when='Cevapların '+new Date(state.quiz.submitted).toLocaleString('tr-TR')+' tarihinde kaydedildi ve kilitlendi.';
+  if(!QUIZ.some((q,i)=>state.quiz['q'+i]!=null&&state.quiz['q'+i]!=='')){res.innerHTML='<div class="res">'+when+'<div class="note">Cevapların bu cihazda yok (başka bir cihazda çözülmüş olabilir). Puanını ana sayfada görebilirsin.</div></div>';sb.textContent='';return;}
+  let ok=0,n=0,bo=0,bn=0;const wrong=[],empty=[];
+  QUIZ.forEach((q,i)=>{const d=$('#quiz .q[data-id="q'+i+'"]');if(!d)return;const v=state.quiz['q'+i],fb=d.querySelector('.fb');
+    if(q.open){d.classList.add('shown');if(fb)fb.innerHTML=st===2?'<b>Örnek cevap:</b> '+q.ans+(q.e?'<br><b>Neye bakılır:</b> '+q.e:''):'Açık uçlu soru: öğretmenin değerlendirecek. Örnek cevap '+relDate()+' açılacak.';return;}
+    n++;if(q.tag)bn++;
+    if(v==null||v===''){empty.push(i+1);d.classList.add('empty');fb.innerHTML=st===2?'<b>Boş bıraktın.</b> Doğru cevap: '+q.o[q.a]+'. '+q.e:'Boş bıraktın.';if(st===2)markKey(d,q);return;}
+    const r=+v===q.a;if(r){ok++;if(q.tag)bo++;}else wrong.push(i+1);
+    d.classList.add(r?'right':'wrong');
+    fb.innerHTML=st===2?(r?'<b>Doğru.</b> ':'<b>Yanlış.</b> Doğru cevap: '+q.o[q.a]+'. ')+q.e:(r?'<b>✔ Doğru.</b>':'<b>✘ Yanlış.</b> Doğru cevap ve açıklama '+relDate()+' açılacak; o zamana kadar konuyu yeniden çalışıp kendin bulmayı dene.');
+    if(st===2&&!r)markKey(d,q);});
+  let h='<div class="res"><div class="big">'+n+' sorudan '+ok+' doğru · %'+(n?Math.round(ok/n*100):0)+(n&&ok===n?' · tam isabet! 🎯':'')+'</div>';
+  if(bn)h+='<div>Bağlam soruları: '+bo+'/'+bn+'</div>';
+  if(wrong.length||empty.length)h+='<div class="chips">'+wrong.map(k=>'<a href="#" data-q="'+(k-1)+'">Soru '+k+' ✘</a>').join('')+empty.map(k=>'<a class="e" href="#" data-q="'+(k-1)+'">Soru '+k+' · boş</a>').join('')+'</div>';
+  h+='<div class="note">'+when+' '+(st===2?'Açıklamalar açık: her sorunun altında doğru cevabı ve nedenini görebilirsin.':'Doğru cevaplar ve açıklamalar <b>'+relDate()+'</b> açılacak; öğretmenin daha önce de açabilir.'+(wrong.length?' ✘ işaretli soruları konudan yeniden çalış.':''))+'</div></div>';
+  res.innerHTML=h;res.querySelectorAll('a[data-q]').forEach(a=>a.onclick=e=>{e.preventDefault();$('#quiz .q[data-id="q'+a.dataset.q+'"]').scrollIntoView({behavior:motionOn()?'smooth':'auto',block:'center'});});
+  sb.innerHTML='<span style="font-size:16px;font-weight:600">Sonuç: '+ok+'/'+n+' · <a href="#quizRes">özete dön ↑</a></span>';}
+$('#quizCheck').onclick=()=>{const empty=QUIZ.filter((q,i)=>state.quiz['q'+i]==null||state.quiz['q'+i]==='').length;
+  if(empty&&!confirm(empty+' soru boş. Yine de kaydedilsin mi?'))return;
+  state.quiz.submitted=new Date().toISOString();save();report('quiz');lockQuiz();showResults();$('#quizRes').scrollIntoView({behavior:motionOn()?'smooth':'auto',block:'start'});};
+$('#quizReset').onclick=()=>{if(state.quiz.submitted)return;if(!confirm('İşaretlediğin bütün test cevapları silinsin mi?'))return;state.quiz={};save();renderQuiz();};
+
+/* SVG yardımcıları */
+const NS='http://www.w3.org/2000/svg';
+function el(t,a,txt){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;return e;}
+const css=v=>getComputedStyle(body).getPropertyValue(v).trim();
+
+
+
+/* --- yardımcılar --- */
+document.head.insertAdjacentHTML('beforeend','<style>.svgwrap svg text{paint-order:stroke;stroke:var(--bg);stroke-width:3px;stroke-linejoin:round}.k11seg{display:inline-flex;flex-wrap:wrap;gap:6px;align-items:center}.k11seg button{min-width:46px}.k11ro{display:block}.k11b{font-size:19px}.k11s{margin:6px 0 0;font-size:15px}.k11fb{margin-top:6px;padding:6px 8px;border-radius:6px;background:var(--gold2)}.k11fb.ok{background:var(--ok2)}.k11y{color:var(--ok);font-weight:700}.k11n{color:var(--bad);font-weight:700}.k11h{fill:var(--gold);stroke:var(--paper);stroke-width:3;cursor:grab}.k11h3{margin-top:0}.k11fig{max-width:100%;height:auto;display:block;margin:8px 0}.k11grid{stroke:var(--line);stroke-width:1}.k11ax{stroke:var(--ink);stroke-width:1.6}.k11tk{fill:var(--ink2);font-size:12px}.k11v{fill:none;stroke:var(--navy2);stroke-width:3.5;stroke-linejoin:round}.k11g{fill:none;stroke:var(--gold);stroke-width:3}.k11pt{fill:var(--ink);stroke:var(--paper);stroke-width:1.5}.k11lb{fill:var(--ink);font-size:12px;font-weight:700;paint-order:stroke;stroke:var(--bg);stroke-width:3px}</style>');
+function gcd(a,b){a=Math.abs(a);b=Math.abs(b);while(b){[a,b]=[b,a%b];}return a;}
+function fmtN(v){if(v==null||!isFinite(v))return 'tanımsız';let r=Math.round(v*1000)/1000;if(Object.is(r,-0))r=0;return String(r).replace('.',',').replace('-','−');}
+function fracS(n,d){if(d<0){n=-n;d=-d;}const g=gcd(n,d)||1;n/=g;d/=g;return d===1?fmtN(n):(n<0?'−':'')+Math.abs(n)+'/'+d;}
+function toFr(v){if(!isFinite(v))return fmtN(v);for(let d=1;d<=64;d++){const n=Math.round(v*d);if(Math.abs(n/d-v)<1e-9)return fracS(n,d);}return fmtN(v);}
+function numS(v){return Math.abs(v*20-Math.round(v*20))<1e-9?fmtN(v):toFr(v);}
+function lin(a,b,v){v=v||'x';let s='';
+  if(Math.abs(a)>1e-12){const A=numS(Math.abs(a));s=(a<0?'−':'')+(A==='1'?'':A.indexOf('/')>=0?'('+A+')':A)+v;}
+  if(Math.abs(b)>1e-12||!s){const B=numS(Math.abs(b));s=s?s+(b<0?' − ':' + ')+B:(b<0?'−':'')+B;}
+  return s;}
+const eqN=(u,v)=>u===v||Math.abs(u-v)<1e-9;
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const RELS=['=','<','≤','>','≥'],RELH={'=':'=','<':'&lt;','≤':'≤','>':'&gt;','≥':'≥'};
+/* |a x + b| rel (m x + c): aralık listesi {lo,lc,hi,hc}; tek nokta lo === hi */
+function absSolve(a,b,m,c,rel){const h=x=>Math.abs(a*x+b)-(m*x+c);
+  const ok=v=>rel==='='?Math.abs(v)<1e-9:rel==='<'?v<-1e-9:rel==='≤'?v<=1e-9:rel==='>'?v>1e-9:v>=-1e-9;
+  const cr=[];[[a-m,b-c],[a+m,b+c],[a,b]].forEach(([p,q])=>{if(Math.abs(p)>1e-12)cr.push(Math.round(-q/p*1e9)/1e9);});
+  const xs=[...new Set(cr)].sort((u,v)=>u-v),pc=[];
+  if(!xs.length)pc.push({lo:-Infinity,hi:Infinity,in:ok(h(0))});
+  else{pc.push({lo:-Infinity,hi:xs[0],in:ok(h(xs[0]-1))});
+    xs.forEach((x,i)=>{const nx=i<xs.length-1?xs[i+1]:Infinity;pc.push({pt:x,in:ok(h(x))});pc.push({lo:x,hi:nx,in:ok(h(nx===Infinity?x+1:(x+nx)/2))});});}
+  const out=[];let cur=null;
+  pc.forEach(p=>{const isP=p.pt!==undefined;if(p.in){if(!cur)cur=isP?{lo:p.pt,lc:true,hi:p.pt,hc:true}:{lo:p.lo,lc:false,hi:p.hi,hc:false};else{cur.hi=isP?p.pt:p.hi;cur.hc=isP;}}else if(cur){out.push(cur);cur=null;}});
+  if(cur)out.push(cur);return out;}
+function ivS(iv){if(!iv.length)return '∅';if(iv.every(v=>v.lo===v.hi))return '{'+iv.map(v=>numS(v.lo)).join(', ')+'}';
+  return iv.map(v=>v.lo===-Infinity&&v.hi===Infinity?'ℝ':v.lo===v.hi?'{'+numS(v.lo)+'}':(v.lc?'[':'(')+(v.lo===-Infinity?'−∞':numS(v.lo))+', '+(v.hi===Infinity?'∞':numS(v.hi))+(v.hc?']':')')).join(' ∪ ');}
+function plot(svg,o){const R=o.root||svg;R.innerHTML='';const W=o.W||400,H=o.H||330,L=40,Rm=12,B=30,T=12;
+  const X=x=>L+(x-o.x0)/(o.x1-o.x0)*(W-L-Rm),Y=y=>H-B-(y-o.y0)/(o.y1-o.y0)*(H-T-B),iY=v=>o.y0+(H-B-v)/(H-T-B)*(o.y1-o.y0);
+  const ln=css('--line'),ink2=css('--ink2'),ink=css('--ink');
+  const cid=svg.id+'Cp',defs=el('defs',{}),cp=el('clipPath',{id:cid});cp.appendChild(el('rect',{x:L,y:T,width:W-L-Rm,height:H-T-B}));defs.appendChild(cp);R.appendChild(defs);
+  const nx=Math.round((o.x1-o.x0)/o.sx),ny=Math.round((o.y1-o.y0)/o.sy);
+  for(let i=0;i<=nx;i++){const x=o.x0+i*o.sx;R.appendChild(el('line',{x1:X(x),y1:Y(o.y0),x2:X(x),y2:Y(o.y1),stroke:ln,'stroke-width':1}));if(!o.lx||i%o.lx===0)R.appendChild(el('text',{x:X(x),y:H-B+16,'text-anchor':'middle','font-size':'12',fill:ink2},fmtN(x)));}
+  for(let i=0;i<=ny;i++){const y=o.y0+i*o.sy;R.appendChild(el('line',{x1:X(o.x0),y1:Y(y),x2:X(o.x1),y2:Y(y),stroke:ln,'stroke-width':1}));if(o.ly!==-1&&(!o.ly||i%o.ly===0))R.appendChild(el('text',{x:L-5,y:Y(y)+4,'text-anchor':'end','font-size':'12',fill:ink2},fmtN(y)));}
+  if(o.y0<=0&&o.y1>=0)R.appendChild(el('line',{x1:X(o.x0),y1:Y(0),x2:X(o.x1),y2:Y(0),stroke:ink,'stroke-width':1.6}));
+  if(o.x0<=0&&o.x1>=0)R.appendChild(el('line',{x1:X(0),y1:Y(o.y0),x2:X(0),y2:Y(o.y1),stroke:ink,'stroke-width':1.6}));
+  const g=el('g',{'clip-path':'url(#'+cid+')'});R.appendChild(g);
+  return {X,Y,iY,g,svg:R,o,inX:x=>x>=o.x0-1e-9&&x<=o.x1+1e-9,inY:y=>y>=o.y0-1e-9&&y<=o.y1+1e-9};}
+function dot(P,x,y,col,r,lab,dx,dy,open){if(!P.inX(x)||!P.inY(y))return;P.svg.appendChild(el('circle',{cx:P.X(x),cy:P.Y(y),r:r||6,fill:open?css('--paper'):col,stroke:open?col:css('--paper'),'stroke-width':open?2.5:2}));
+  if(lab)P.svg.appendChild(el('text',{x:P.X(x)+(dx==null?9:dx),y:P.Y(y)+(dy==null?-8:dy),'text-anchor':dx<0?'end':'start','font-size':'13','font-weight':'700',fill:col},lab));}
+function path(P,pts,at){P.g.appendChild(el('path',Object.assign({d:pts.map((q,i)=>(i?'L':'M')+P.X(q[0]).toFixed(1)+' '+P.Y(q[1]).toFixed(1)).join(' '),fill:'none'},at)));}
+function vPts(a,b,x0,x1){const p=[[x0,Math.abs(a*x0+b)]];if(Math.abs(a)>1e-12){const v=-b/a;if(v>x0&&v<x1)p.push([v,0]);}p.push([x1,Math.abs(a*x1+b)]);return p;}
+/* çözüm kümesini x ekseninde göster */
+function drawSet(P,iv,col){const x0=P.o.x0,x1=P.o.x1;iv.forEach(v=>{if(v.lo===v.hi){dot(P,v.lo,0,col,6.5,'',0,0);return;}
+  const u=Math.max(v.lo,x0),w=Math.min(v.hi,x1);if(w>u)P.g.appendChild(el('line',{x1:P.X(u),y1:P.Y(0),x2:P.X(w),y2:P.Y(0),stroke:col,'stroke-width':7,'stroke-opacity':.85}));
+  if(isFinite(v.lo))dot(P,v.lo,0,col,6,'',0,0,!v.lc);if(isFinite(v.hi))dot(P,v.hi,0,col,6,'',0,0,!v.hc);});}
+
+/* --- V ile yatay doğru --- */
+const SA={raf:null,rel:0,P:null};
+function saDraw(){const a=+$('#saA').value,b=+$('#saB').value,k=+$('#saK').value,rel=RELS[SA.rel];
+  $('#saAo').value=fmtN(a);$('#saBo').value=fmtN(b);$('#saKo').value=fmtN(k);
+  const P=plot($('#saSvg'),{root:$('#saG'),H:330,x0:-8,x1:8,y0:-4,y1:12,sx:1,sy:2,lx:2,ly:1});SA.P=P;
+  const nv=css('--navy2'),gd=css('--gold'),ok=css('--ok'),ink2=css('--ink2');
+  path(P,[[-8,a*-8+b],[8,a*8+b]],{stroke:ink2,'stroke-width':1.6,'stroke-dasharray':'5 5'});
+  path(P,vPts(a,b,-8,8),{stroke:nv,'stroke-width':4,'stroke-linejoin':'round'});
+  path(P,[[-8,k],[8,k]],{stroke:gd,'stroke-width':3});
+  const iv=absSolve(a,b,0,k,rel);drawSet(P,iv,ok);
+  absSolve(a,b,0,k,'=').forEach(v=>{if(v.lo===v.hi)dot(P,v.lo,k,gd,5.5,'',0,0);});
+  const hd=$('#saH');hd.setAttribute('cx',P.X(7.3));hd.setAttribute('cy',P.Y(clamp(k,-4,12)));
+  const F='|'+lin(a,b)+'|',ks=numS(k),fs=lin(a,b);
+  P.svg.appendChild(el('text',{x:48,y:30,'font-size':'14','font-weight':'700',fill:nv},'y = '+F));
+  let h='<b class="k11b">'+F+' '+RELH[rel]+' '+ks+'</b><br>';
+  if(eqN(a,0))h+='a = 0: '+F+' sabit bir sayı. Bu hafta a ≠ 0 alıyoruz.<br>';
+  else if(k<0)h+='k &lt; 0: '+F+' ≥ 0 &gt; '+ks+'. '+(rel==='>'||rel==='≥'?'Her x sağlar.':'Hiçbir x sağlamaz.')+'<br>';
+  else if(eqN(k,0))h+='k = 0: '+(rel==='<'?'uzaklık 0\'dan küçük olamaz.':rel==='≥'?'her uzaklık ≥ 0.':rel==='>'?'yalnız '+fs+' = 0 olan x hariç.':'yalnız '+fs+' = 0.')+'<br>';
+  else h+=(rel==='='?fs+' = '+ks+' veya '+fs+' = −'+ks:rel==='<'||rel==='≤'?'Arada: −'+ks+' '+RELH[rel]+' '+fs+' '+RELH[rel]+' '+ks:'Dışarıda: '+fs+' '+RELH[rel==='>'?'<':'≤']+' −'+ks+' veya '+fs+' '+RELH[rel]+' '+ks)+'<br>';
+  h+='Çözüm kümesi: <b>'+ivS(iv)+'</b>';
+  $('#saOut').innerHTML=h;}
+function saStop(){if(SA.raf){cancelAnimationFrame(SA.raf);SA.raf=null;}$('#saRun').textContent="▶ Oynat: k'yi tara";}
+function saRun(){if(SA.raf){saStop();return;}if(!motionOn()){$('#saK').value=8;saDraw();return;}
+  $('#saRun').textContent='⏸ Durdur';let t0=null;const k0=-3,k1=8,dur=6000;
+  const st=ts=>{if(t0==null)t0=ts;const f=Math.min(1,Math.max(0,(ts-t0)/dur)),k=Math.round((k0+(k1-k0)*f)*2)/2;if(+$('#saK').value!==k){$('#saK').value=k;saDraw();}
+    if(f<1)SA.raf=requestAnimationFrame(st);else{SA.raf=null;saStop();}};SA.raf=requestAnimationFrame(st);}
+k5seg($('#saRel'),RELS.map(r=>RELH[r]),0,i=>{SA.rel=i;saDraw();});
+['#saA','#saB'].forEach(s=>$(s).addEventListener('input',saDraw));$('#saK').addEventListener('input',()=>{saStop();saDraw();});$('#saRun').onclick=saRun;
+k5drag($('#saSvg'),$('#saH'),p=>{if(!SA.P)return;saStop();$('#saK').value=clamp(Math.round(SA.P.iY(p.y)*2)/2,-3,8);saDraw();});
+
+/* --- Aday kök denetleyici --- */
+const SB={rel:0};
+function sbCase(n,a,b,m,c){/* n=1: f = g, n=2: f = −g */const p=n===1?a-m:a+m,q=n===1?c-b:-c-b,rhs=n===1?lin(m,c):'−('+lin(m,c)+')';
+  let h='Durum '+n+': '+lin(a,b)+' = '+rhs+' → ';
+  if(Math.abs(p)<1e-12)return {h:h+(Math.abs(q)<1e-12?'her x için doğru (doğrular çakışık).':'çözüm yok (doğrular paralel).'),x:null};
+  const x=q/p,gx=m*x+c,ok=gx>=-1e-9;return {x,ok,h:h+'x = '+numS(x)+' · g('+numS(x)+') = '+numS(gx)+(ok?' ≥ 0 <span class="k11y">✓ geçerli</span>':' &lt; 0 <span class="k11n">✗ elenir</span>')};}
+function sbDraw(){const a=+$('#sbA').value,b=+$('#sbB').value,m=+$('#sbM').value,c=+$('#sbC').value,rel=RELS[SB.rel];
+  $('#sbAo').value=fmtN(a);$('#sbBo').value=fmtN(b);$('#sbMo').value=fmtN(m);$('#sbCo').value=fmtN(c);
+  const C1=sbCase(1,a,b,m,c),C2=sbCase(2,a,b,m,c);
+  const ys=[C1,C2].filter(C=>C.x!==null&&C.x>=-6&&C.x<=8).map(C=>m*C.x+c);
+  const y0=Math.min(-8,4*Math.floor((Math.min(0,...ys)-2)/4)),y1=Math.max(12,4*Math.ceil((Math.max(0,...ys)+2)/4)),sy=(y1-y0)>48?8:(y1-y0)>24?4:2;
+  const P=plot($('#sbSvg'),{root:$('#sbG'),H:340,x0:-6,x1:8,y0:y0,y1:y1,sx:1,sy:sy,lx:2,ly:sy>2?1:2});
+  const nv=css('--navy2'),gd=css('--gold'),ok=css('--ok'),bad=css('--bad'),ink2=css('--ink2');
+  path(P,[[-6,a*-6+b],[8,a*8+b]],{stroke:ink2,'stroke-width':1.5,'stroke-dasharray':'5 5'});
+  path(P,[[-6,-(a*-6+b)],[8,-(a*8+b)]],{stroke:ink2,'stroke-width':1.5,'stroke-dasharray':'2 4'});
+  path(P,vPts(a,b,-6,8),{stroke:nv,'stroke-width':4,'stroke-linejoin':'round'});
+  path(P,[[-6,m*-6+c],[8,m*8+c]],{stroke:gd,'stroke-width':3});
+  const iv=absSolve(a,b,m,c,rel);if(rel!=='=')drawSet(P,iv,ok);
+  [C1,C2].forEach(C=>{if(C.x===null)return;const y=m*C.x+c;dot(P,C.x,y,C.ok?ok:bad,7,C.ok?'✓':'✗',8,-8);});
+  P.svg.appendChild(el('rect',{x:44,y:15,width:172,height:40,rx:6,fill:css('--paper'),'fill-opacity':.88}));
+  P.svg.appendChild(el('text',{x:48,y:30,'font-size':'14','font-weight':'700',fill:nv},'y = |'+lin(a,b)+'|'));
+  P.svg.appendChild(el('text',{x:48,y:48,'font-size':'14','font-weight':'700',fill:gd},'g(x) = '+lin(m,c)));
+  const G=lin(m,c),F='|'+lin(a,b)+'|';
+  let h='<b class="k11b">'+F+' '+RELH[rel]+' '+G+'</b><br>';
+  h+='Koşul g(x) ≥ 0: '+(eqN(m,0)?(c>=0?'her x':'hiçbir x'):'x '+(m>0?'≥':'≤')+' '+numS(-c/m))+'<br>'+C1.h+'<br>'+C2.h+'<br>';
+  h+=F+' = '+G+' çözüm kümesi: <b>'+ivS(absSolve(a,b,m,c,'='))+'</b>';
+  if(rel!=='=')h+='<br>'+F+' '+RELH[rel]+' '+G+' çözüm kümesi: <b>'+ivS(iv)+'</b> (V doğrunun '+(rel==='<'||rel==='≤'?'altında':'üstünde')+')';
+  $('#sbOut').innerHTML=h;}
+k5seg($('#sbRel'),RELS.map(r=>RELH[r]),0,i=>{SB.rel=i;sbDraw();});
+['#sbA','#sbB','#sbM','#sbC'].forEach(s=>$(s).addEventListener('input',sbDraw));
+
+/* --- Aralık kurucu --- */
+const AK=[{"s": "|x + 3| ≤ 2", "t": 0, "p": -5, "q": -1, "c": 0, "ip": "≤ k: arada. −2 ≤ x + 3 ≤ 2'den 3 çıkar."}, {"s": "|2x − 1| &gt; 5", "t": 1, "p": -2, "q": 3, "c": 1, "ip": "&gt; k: dışarıda. 2x − 1 &lt; −5 veya 2x − 1 &gt; 5."}, {"s": "|3 − x| &lt; 4", "t": 0, "p": -1, "q": 7, "c": 1, "ip": "−4 &lt; 3 − x &lt; 4; −1 ile çarpınca iki yön de döner."}, {"s": "|x − 1| ≥ −3", "t": 3, "ip": "Mutlak değer hiçbir zaman negatif değildir; negatif bir sayıyla karşılaştır."}, {"s": "|2x + 6| &lt; −1", "t": 2, "ip": "Bir uzaklık negatif bir sayıdan küçük olabilir mi?"}, {"s": "|0,5x − 1| ≥ 1", "t": 1, "p": 0, "q": 4, "c": 0, "ip": "0,5x − 1 ≤ −1 veya 0,5x − 1 ≥ 1; ≥ olduğu için uçlar dahil."}],TIPS=['arada','dışarıda','∅','ℝ'],UCS=['dahil','dahil değil'];
+const SC={i:0,tip:0,uc:0,score:0,done:{},tries:0,shown:false};
+function scSet(){const t=AK[SC.i],p=+$('#scP').value,q=+$('#scQ').value,cl=SC.uc===0;
+  if(SC.tip===2)return [];if(SC.tip===3)return [{lo:-Infinity,lc:false,hi:Infinity,hc:false}];
+  if(SC.tip===0)return p<q?[{lo:p,lc:cl,hi:q,hc:cl}]:[];
+  return [{lo:-Infinity,lc:false,hi:p,hc:cl},{lo:q,lc:cl,hi:Infinity,hc:false}];}
+function scRight(){const t=AK[SC.i];if(SC.tip!==t.t)return false;if(t.t>1)return true;return eqN(+$('#scP').value,t.p)&&eqN(+$('#scQ').value,t.q)&&SC.uc===t.c;}
+function scAns(t){return t.t===2?'∅':t.t===3?'ℝ':t.t===0?(t.c?'(':'[')+numS(t.p)+', '+numS(t.q)+(t.c?')':']'):'(−∞, '+numS(t.p)+(t.c?')':']')+' ∪ '+(t.c?'(':'[')+numS(t.q)+', ∞)';}
+function scDraw(){const t=AK[SC.i];$('#scPo').value=fmtN(+$('#scP').value);$('#scQo').value=fmtN(+$('#scQ').value);
+  $('#scTask').innerHTML='Görev '+(SC.i+1)+'/'+AK.length+': '+t.s+' &nbsp;·&nbsp; Puan '+SC.score+'/'+AK.length;
+  const P=plot($('#scSvg'),{W:400,H:110,x0:-8,x1:8,y0:-1,y1:1,sx:1,sy:2,lx:2,ly:-1});
+  const nv=css('--navy2'),ok=css('--ok');const S=scSet();drawSet(P,S,nv);
+  let h='Seçtiğin küme: <b>'+ivS(S)+'</b>'+(SC.tip===0&&+$('#scP').value>=+$('#scQ').value?' (arada için p &lt; q olmalı)':'');
+  $('#scOut').innerHTML=h+(SC.fb||'');}
+function scChk(){const t=AK[SC.i],r=scRight();const first=!(SC.i in SC.done);
+  if(first&&(r||SC.tries>=1)){SC.done[SC.i]=r&&SC.tries===0;if(SC.done[SC.i])SC.score++;}
+  if(r)SC.fb='<div class="k11fb ok"><b>✔ Doğru.</b> '+t.s+' → '+scAns(t)+'</div>';
+  else if(SC.tries===0){SC.tries=1;SC.fb='<div class="k11fb"><b>Henüz değil.</b> İpucu: '+t.ip+'</div>';}
+  else SC.fb='<div class="k11fb"><b>Doğru cevap:</b> '+scAns(t)+'. '+t.ip+'</div>';
+  scDraw();}
+function scLoad(i){SC.i=i;SC.tries=0;SC.fb='';SC.tip=0;SC.uc=0;$('#scP').value=-2;$('#scQ').value=2;
+  k5seg($('#scTip'),TIPS,0,j=>{SC.tip=j;scDraw();});k5seg($('#scUc'),UCS,0,j=>{SC.uc=j;scDraw();});scDraw();}
+function akLoad(){SC.score=0;SC.done={};scLoad(0);}
+['#scP','#scQ'].forEach(s=>$(s).addEventListener('input',scDraw));
+$('#scChk').onclick=scChk;$('#scNext').onclick=()=>scLoad((SC.i+1)%AK.length);$('#scRst').onclick=akLoad;
+function stopAll(){saStop();}
+
+
+
+/* --- oturum takibi (öğrenciye gösterilmez) --- */
+function curTab(){const a=$('section.tab.active');return a?+a.id.slice(1):1;}
+if(!state.session)state.session={start:new Date().toISOString(),activeSec:0,tabs:{},visits:0,ua:navigator.userAgent.slice(0,120)};
+state.session.visits++;state.session.lastOpen=new Date().toISOString();save();
+let lastTick=Date.now();
+function tick(){if(document.visibilityState!=='visible')return;const now=Date.now(),dt=Math.min(60,Math.round((now-lastTick)/1000));lastTick=now;
+  if(dt<=0)return;state.session.activeSec+=dt;const t=curTab();state.session.tabs[t]=(state.session.tabs[t]||0)+dt;state.session.lastActive=new Date().toISOString();save();if(!(state.session.activeSec%120))syncProgress();}
+setInterval(tick,5000);
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')lastTick=Date.now();else tick();});
+function fmt(sec){const h=Math.floor(sec/3600),m=Math.round(sec%3600/60);return (h?h+' sa ':'')+m+' dk';}
+function plain(h){return h.replace(/<svg[\s\S]*?<\/svg>/g,'[şekil]').replace(/<sup>(.*?)<\/sup>/g,'^$1').replace(/<span class="rad[^"]*"><i>/g,'√(').replace(/<\/i><\/span>/g,')').replace(/<span class="frac"><span>(.*?)<\/span><span>(.*?)<\/span><\/span>/g,'($1)/($2)').replace(/&lt;/g,'<').replace(/&gt;/g,'>');}
+function buildReport(ev){const ans=QUIZ.map((q,i)=>{const v=state.quiz['q'+i];
+  return q.open?{n:i+1,soru:plain(q.s),cevap:v||'',dogru:plain(q.ans),tip:'açık uçlu'}
+  :{n:i+1,soru:plain(q.s),cevap:v==null?'':plain(q.o[v]),dogru:plain(q.o[q.a]),puan:v==null?0:(+v===q.a?1:0),tip:q.tag||'standart'};});
+  const mini=MINI.map((q,i)=>{const v=state.mini['m'+i];return {n:i+1,cevap:v==null?'':plain(q.o[v]),puan:v==null?0:(+v===q.a?1:0)};});
+  return {event:ev,student:S?S.ad:STUDENT,studentId:S?S.id:'',studentPin:S?S.pin:'',paket:PAKET,hafta:HAFTA,package:PACKAGE,sent:new Date().toISOString(),
+    session:{start:state.session.start,lastActive:state.session.lastActive,activeSec:state.session.activeSec,active:fmt(state.session.activeSec),visits:state.session.visits,
+      tabs:TABS.map((t,i)=>({tab:(i+1)+' '+t,sec:state.session.tabs[i+1]||0,dk:Math.round((state.session.tabs[i+1]||0)/60)})),done:state.done.slice().sort(),ua:state.session.ua},
+    mini:{score:mini.reduce((a,b)=>a+b.puan,0),of:MINI.length,items:mini},
+    quiz:{submitted:state.quiz.submitted||null,score:ans.reduce((a,b)=>a+(b.puan||0),0),of:QUIZ.filter(q=>!q.open).length,items:ans}};}
+function report(ev){const payload=buildReport(ev);const box=JSON.parse(localStorage.getItem(KEY+'-outbox')||'[]');box.push(payload);localStorage.setItem(KEY+'-outbox',JSON.stringify(box.slice(-20)));flush();}
+async function flush(){if(!WEBHOOK||!navigator.onLine)return;let box=JSON.parse(localStorage.getItem(KEY+'-outbox')||'[]');if(!box.length)return;
+  const rest=[];for(const p of box){try{await fetch(WEBHOOK,{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'text/plain'},body:JSON.stringify(p)});}catch(e){rest.push(p);}}
+  localStorage.setItem(KEY+'-outbox',JSON.stringify(rest));}
+window.addEventListener('online',flush);
+document.querySelector('[data-done="8"]').addEventListener('click',()=>setTimeout(()=>report('week_done'),50));
+/* gizli kurulum ekranı: adres çubuğuna #kurulum ekle */
+function setupScreen(){
+  const d=document.createElement('div');
+  d.style.cssText='position:fixed;inset:0;z-index:99;background:var(--paper);padding:20px;overflow:auto';
+  d.innerHTML='<h2>Veli raporu kurulumu</h2><p style="max-width:60ch">Apps Script\'ten aldığın <b>Web uygulaması URL</b>\'sini aşağıya yapıştır ve kaydet. Bu bilgi yalnızca bu cihazda saklanır; öğrenci ekranında görünmez.</p>'+
+    '<input type="text" id="whIn" placeholder="https://script.google.com/macros/s/.../exec" style="width:100%;max-width:520px;margin:10px 0">'+
+    '<div class="ctrl"><button class="btn" id="whSave">Kaydet</button><button class="btn alt" id="whTest">Deneme raporu gönder</button><button class="btn alt" id="whClose">Kapat</button></div>'+
+    '<div id="whMsg" class="readout" style="display:none"></div>'+
+    '<p style="font-size:14px;color:var(--ink2);max-width:60ch">Kurulumu <b>öğrencinin kullanacağı cihazda</b> bir kez yapman gerekir. Bu ekrana her zaman adresin sonuna <b>#kurulum</b> yazarak dönebilirsin.</p>';
+  document.body.appendChild(d);
+  const msg=t=>{const m=d.querySelector('#whMsg');m.style.display='inline-block';m.textContent=t;};
+  d.querySelector('#whIn').value=WEBHOOK;
+  d.querySelector('#whSave').onclick=()=>{const v=d.querySelector('#whIn').value.trim();
+    if(v&&!/^https:\/\/script\.google\.com\/macros\/s\/.+\/exec$/.test(v)){msg('URL beklenen biçimde değil; ".../exec" ile bitmeli. Yine de kaydedildi.');}
+    WEBHOOK=v;localStorage.setItem('ah9-webhook',v);msg(v?'Kaydedildi. Raporlar bu adrese gönderilecek.':'Adres silindi; rapor gönderilmeyecek.');};
+  d.querySelector('#whTest').onclick=()=>{if(!WEBHOOK)return msg('Önce adresi kaydet.');report('kurulum_denemesi');msg('Deneme raporu gönderildi. Bir dakika içinde e-postana bak.');};
+  d.querySelector('#whClose').onclick=()=>{d.remove();location.hash='b1';};
+}
+if(location.hash==='#kurulum')setTimeout(setupScreen,100);
+window.addEventListener('hashchange',()=>{if(location.hash==='#kurulum')setupScreen();});
+/* ===== s5 · öğrenme akışı (İyileştirme 2) ve bileşen kiti (İyileştirme 3) ===== */
+/* animasyon hızı: requestAnimationFrame ve performance.now sanal saatle (0,5× · 1× · 2×) */
+const k5raf=window.requestAnimationFrame.bind(window),k5pn=performance.now.bind(performance);
+let k5spd=[0.5,1,2].includes(state.spd)?state.spd:1,k5base={r:k5pn(),v:k5pn()},k5evSim=null;
+const k5vnow=r=>k5base.v+(r-k5base.r)*k5spd;
+try{performance.now=()=>k5vnow(k5pn());}catch(e){}
+window.requestAnimationFrame=cb=>{if(k5evSim){k5spdStrip(k5evSim);}return k5raf(t=>cb(k5vnow(t)));};
+['click','input','change','keydown'].forEach(ev=>document.addEventListener(ev,e=>{const s=e.target&&e.target.closest&&e.target.closest('main .sim');if(!s)return;k5evSim=s;setTimeout(()=>{if(k5evSim===s)k5evSim=null;},0);},true));
+function k5setSpd(s){const r=k5pn();k5base={r,v:k5vnow(r)};k5spd=s;state.spd=s;save();$$('.spd button').forEach(b=>{const on=+b.dataset.s===s;b.className=on?'':'alt';b.setAttribute('aria-pressed',on);});}
+function k5spdStrip(sim){if(sim.querySelector('.spd'))return;const d=document.createElement('div');d.className='ctrl spd';d.setAttribute('role','group');d.setAttribute('aria-label','Animasyon hızı');
+  d.innerHTML='<span class="sub">Hız:</span>'+[0.5,1,2].map(s=>'<button type="button" data-s="'+s+'" class="'+(s===k5spd?'':'alt')+'" aria-pressed="'+(s===k5spd)+'">'+String(s).replace('.',',')+'×</button>').join('');
+  d.querySelectorAll('button').forEach(b=>b.onclick=()=>k5setSpd(+b.dataset.s));const cs=sim.querySelectorAll(':scope>.ctrl');const c=cs.length?cs[cs.length-1]:null;if(c)c.after(d);else(sim.querySelector('h3')||sim.firstChild).after(d);}
+['chk','pred','goz','hes'].forEach(k=>{if(!state[k]||typeof state[k]!=='object')state[k]={};});
+const k5pl=h=>{const t=document.createElement('div');t.innerHTML=h;return t.textContent.replace(/\s+/g,' ').trim();};
+const k5heads=()=>{const t3=$('#t3');return t3?[...t3.querySelectorAll('h3')].filter(h=>/^3\.\d+\s/.test(h.textContent.trim())&&!h.closest('.sim')):[];};
+function k5top(n,sec){while(n.parentElement&&n.parentElement!==sec)n=n.parentElement;return n;}
+/* iki deneme: ilk cevap puanlanır; yanlışsa ipucu ve bir hak daha */
+function k5ans(d,q,id,store,v){if(store[id]==null)store[id]=v;else if(+store[id]!==q.a&&store[id+'_2']==null)store[id+'_2']=v;else return;save();k5show(d,q,id,store);if(id[0]==='k')k5chipMarks();}
+function k5show(d,q,id,store){const f=store[id],s2=store[id+'_2'],fb=d.querySelector('.fb'),ins=[...d.querySelectorAll('input')];
+  d.classList.remove('right','wrong','try');ins.forEach(i=>{i.disabled=false;i.closest('label').classList.remove('off','key');});if(f==null)return;
+  if(+f===q.a){d.classList.add('right');ins.forEach(i=>{i.checked=+i.value===q.a;i.disabled=true;});fb.innerHTML='<b>Doğru.</b> '+q.e;return;}
+  if(s2==null){d.classList.add('try');ins.forEach(i=>{if(+i.value===+f){i.checked=false;i.disabled=true;i.closest('label').classList.add('off');}});
+    fb.innerHTML='<b>Henüz değil.</b> '+(q.ipucu?'İpucu: '+q.ipucu:'Hatırlatma notlarını aç, ilgili kartı oku ve yeniden düşün.')+' <span class="sub">Bir hakkın daha var.</span>';return;}
+  ins.forEach(i=>{i.disabled=true;i.checked=+i.value===+s2;if(+i.value===+f)i.closest('label').classList.add('off');});
+  if(+s2===q.a){d.classList.add('right');fb.innerHTML='<b>Doğru (ikinci denemede).</b> '+q.e;}else{d.classList.add('wrong');markKey(d,q);fb.innerHTML='<b>Yanlış.</b> Doğru cevap: '+q.o[q.a]+'. '+q.e;}}
+/* Konu: "Bu bölümde" çipleri ve "Dur ve dene" soruları */
+function k5chips(){const t3=$('#t3'),hs=k5heads();if(!t3||hs.length<3||$('nav.secchips'))return;
+  const nav=document.createElement('nav');nav.className='secchips';nav.setAttribute('aria-label','Bu bölümde');
+  nav.innerHTML='<span class="sub">Bu bölümde:</span>'+hs.map((h,i)=>{if(!h.id)h.id='k5h'+i;const m=h.textContent.trim().match(/^(3\.\d+)\s+(.*)$/);let l=m[2];if(l.length>28)l=l.slice(0,26).replace(/\s+\S*$/,'')+'…';return '<a href="#'+h.id+'" data-h="'+h.id+'" data-b="'+m[1]+'"><b>'+m[1]+'</b> '+l+'</a>';}).join('');
+  const h2=t3.querySelector('h2');if(h2)h2.after(nav);else t3.prepend(nav);
+  nav.querySelectorAll('a').forEach(a=>a.onclick=e=>{e.preventDefault();document.getElementById(a.dataset.h).scrollIntoView({behavior:motionOn()?'smooth':'auto',block:'start'});});k5chipMarks();}
+function k5chipMarks(){const K=K5EK.kontrol||[];$$('nav.secchips a').forEach(a=>{const i=K.findIndex(q=>q.bolum===a.dataset.b);a.classList.toggle('ok',i>=0&&state.chk['k'+i]!=null&&(+state.chk['k'+i]===K[i].a||+state.chk['k'+i+'_2']===K[i].a));});}
+function k5checks(){const t3=$('#t3'),hs=k5heads();if(!t3)return;
+  (K5EK.kontrol||[]).forEach((q,i)=>{const h=hs.find(x=>x.textContent.trim().startsWith(q.bolum+' '));if(!h||$('#dvd'+i))return;
+    let n=k5top(h,t3).nextElementSibling;while(n&&!hs.some(x=>x===n||n.contains(x))&&!n.classList.contains('nextbtn'))n=n.nextElementSibling;
+    const w=document.createElement('div');w.className='dvd';w.id='dvd'+i;w.innerHTML='<div class="dvdh">✋ Dur ve dene <span class="sub">'+q.bolum+' · ilk cevabın sayılır; yanlışsa ipucu ve bir hak daha</span></div>';
+    w.appendChild(makeQ(q,'k'+i,state.chk,true));if(n)n.before(w);else t3.appendChild(w);});}
+/* Etkileşim: önce tahmin et */
+function k5preds(){(K5EK.tahmin||[]).forEach((p,i)=>{const sim=$$('main .sim').find(s=>{const h=s.querySelector('h3');return h&&k5pl(h.innerHTML)===k5pl(p.sim);});if(!sim||sim.querySelector('.pred[data-i="'+i+'"]'))return;
+  const c=document.createElement('div');c.className='pred';c.dataset.i=i;const pv=sim.querySelectorAll('.pred');(pv.length?pv[pv.length-1]:(sim.querySelector(':scope>.hint')||sim.querySelector('h3'))).after(c);k5predDraw(c,p,i);});}
+function k5predDraw(c,p,i){const st=state.pred[i]||{};
+  let h='<div class="predh">🔮 Önce tahmin et</div><div>'+p.s+'</div><div class="ctrl">'+p.o.map((o,k)=>'<button type="button" class="'+(st.c===k?'':'alt')+'" data-k="'+k+'" aria-pressed="'+(st.c===k)+'"'+(st.c!=null?' disabled':'')+'>'+o+'</button>').join('')+'</div>';
+  if(st.c!=null&&!st.r)h+='<div class="sub">Tahminin kaydedildi. Şimdi aşağıda dene; sonra karşılaştır.</div><div class="ctrl"><button type="button" class="alt k5cmp">Simülasyonla karşılaştır</button></div>';
+  if(st.r)h+='<div class="predr '+(st.c===p.a?'ok':'no')+'">'+(st.c===p.a?'✔ Tahminin tuttu. ':'✘ Tahminin tutmadı; tahmin edip yanılmak da öğrenmenin parçası. ')+'<b>Doğrusu:</b> '+p.o[p.a]+'. '+p.e+'</div>';
+  c.innerHTML=h;c.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{if(state.pred[i]&&state.pred[i].c!=null)return;state.pred[i]={c:+b.dataset.k};save();k5predDraw(c,p,i);});
+  const cm=c.querySelector('.k5cmp');if(cm)cm.onclick=()=>{state.pred[i].r=1;save();k5predDraw(c,p,i);};}
+/* Etkileşim: gözlem sorularına yazılı cevap + örnek cevap */
+function k5goz(){const G=K5EK.gozlem;if(!G||!G.length)return;const box=$$('main .box').find(b=>{const t=b.querySelector(':scope>.t');return t&&t.textContent.trim()==='Gözlem soruları';});if(!box||box.querySelector('.goz'))return;
+  const t=box.querySelector(':scope>.t'),raw=box.innerHTML.replace(t.outerHTML,''),parts=raw.split(/(?:^\s*|&nbsp;\s*|\u00a0\s*)(\d)\)\s/),qs=[];
+  for(let k=1;k<parts.length;k+=2)qs.push(parts[k+1].replace(/(?:&nbsp;|\s| )+$/,''));if(qs.length!==G.length)return;
+  box.innerHTML='';box.appendChild(t);box.insertAdjacentHTML('beforeend','<div class="sub">Önce kendi gözlemini ve nedenini yaz; sonra örnek cevapla karşılaştır.</div>');
+  qs.forEach((q,i)=>{const d=document.createElement('div');d.className='goz';const v=state.goz[i]||{};
+    d.innerHTML='<div><b>'+(i+1)+')</b> '+q+'</div><textarea rows="2" placeholder="Gözlemini ve nedenini yaz…" aria-label="'+(i+1)+'. gözlem sorusuna cevabın"></textarea><div class="ctrl" style="margin:6px 0"><button type="button" class="alt">Örnek cevabı gör</button><span class="sub"></span></div><div class="ans" hidden><b>Örnek cevap:</b> '+G[i]+'</div>';
+    const ta=d.querySelector('textarea'),b=d.querySelector('button'),sb=d.querySelector('.ctrl .sub'),an=d.querySelector('.ans');ta.value=v.t||'';
+    const upd=()=>{const ok=ta.value.trim().length>=10;b.disabled=!ok&&!v.s;b.hidden=!!v.s;sb.textContent=v.s||ok?'':'En az bir cümle yaz, sonra karşılaştır.';an.hidden=!v.s;};
+    ta.oninput=()=>{v.t=ta.value;state.goz[i]=v;save();upd();};b.onclick=()=>{v.s=1;state.goz[i]=v;save();upd();};upd();box.appendChild(d);});}
+/* Günlük yaşam: önce sen hesapla */
+function k5num(s){s=String(s).trim().replace(/\s/g,'');if(/,/.test(s)&&/\./.test(s))s=s.replace(/\./g,'');else if(/^\d{1,3}(\.\d{3})+$/.test(s))s=s.replace(/\./g,'');return parseFloat(s.replace(',','.'));}
+function k5hesap(){const cards=$$('#t4 .card');(K5EK.hesap||[]).forEach((x,i)=>{const c=cards[x.kart-1];if(!c||c.querySelector('.calc'))return;
+  const dp=[...c.children].find(p=>p.tagName==='P'&&/Durum:/.test(p.textContent));if(!dp)return;const v=state.hes[i]||{};
+  const box=document.createElement('div');box.className='calc';
+  box.innerHTML='<div class="calch">🧮 Önce sen hesapla</div><div>'+x.s+'</div><div class="ctrl"><input type="text" inputmode="decimal" aria-label="Cevabın"><span>'+(x.birim||'')+'</span><button type="button">Kontrol et</button></div><div class="calcfb" aria-live="polite"></div>';
+  dp.after(box);const rest=[];for(let n=box.nextSibling;n;n=n.nextSibling)rest.push(n);
+  const det=document.createElement('details');det.className='fold';det.innerHTML='<summary>Çözüm ve açıklama <span class="sub">Önce dene, sonra aç</span></summary>';rest.forEach(r=>det.appendChild(r));box.after(det);
+  const inp=box.querySelector('input'),btn=box.querySelector('button'),fb=box.querySelector('.calcfb');
+  const show=()=>{if(v.ok){fb.innerHTML='<span class="okc">✔ Doğru'+(v.n>1?' ('+v.n+'. denemede)':'')+'.</span> Çözümü açıp adımlarını karşılaştır.';inp.value=v.last;inp.disabled=true;btn.disabled=true;}
+    else if(v.n){inp.value=v.last||'';fb.innerHTML='<span class="noc">✘ Henüz değil.</span> '+(v.n>=2?'Çözümü aç, adımları izle; sonra yeniden dene.':'İşlemini ve birimini kontrol edip bir daha dene.');}};
+  btn.onclick=()=>{const num=k5num(inp.value);if(inp.value.trim()===''||isNaN(num)){fb.textContent='Bir sayı yaz (ondalık için virgül kullanabilirsin).';return;}
+    v.n=(v.n||0)+1;v.last=inp.value;v.ok=Math.abs(num-x.cevap)<=(+x.tol||0)+1e-9;if(v.n===1)v.first=v.ok?1:0;state.hes[i]=v;save();show();};
+  inp.addEventListener('keydown',e=>{if(e.key==='Enter')btn.click();});show();});}
+/* süre rozeti: kelime, simülasyon ve soru sayısından */
+function k5minutes(){const per=[];for(let i=1;i<=8;i++){const s=$('#t'+i);if(!s){per.push(0);continue;}
+  const c=s.cloneNode(true);c.querySelectorAll('script,style,svg,.res').forEach(x=>x.remove());const w=(c.textContent.match(/[0-9A-Za-zÇĞİÖŞÜçğıöşüÂÎÛâîû]+/g)||[]).length;
+  let m=w/130+s.querySelectorAll('.sim').length*3+s.querySelectorAll('.q').length*1.2;
+  if(i===7)m=QUIZ.filter(q=>!q.open).length*1.5+QUIZ.filter(q=>q.open).length*5+2;per.push(Math.max(2,Math.round(m)));}return per;}
+function k5time(){const per=k5minutes(),tot=per.reduce((a,b)=>a+b,0);
+  per.forEach((m,i)=>{const s=$('#t'+(i+1));const h=s&&s.querySelector('h1,h2');if(h&&!h.querySelector('.dk'))h.insertAdjacentHTML('beforeend','<span class="dk" title="Tahmini çalışma süresi">~'+m+' dk</span>');const b=$('#tab'+(i+1));if(b)b.title='~'+m+' dk';});
+  const t1=$('#t1');if(t1&&!t1.querySelector('.plan')){const n=Math.max(1,Math.round(tot/20));const a=t1.querySelector('.lead')||t1.querySelector('h1');if(a)a.insertAdjacentHTML('afterend','<div class="plan">⏱ Bu paket yaklaşık <b>'+tot+' dakika</b>: 20 dakikalık yaklaşık <b>'+n+' oturum</b>. Her oturumda 1-2 sekme bitir; kaldığın yeri sayfa hatırlar.</div>');}}
+/* Özet: bu haftanın kişisel özeti */
+function k5summary(){const t8=$('#t8');if(!t8)return;let c=$('#k5sum');if(!c){c=document.createElement('div');c.id='k5sum';c.className='card wk';const h=t8.querySelector('h2');if(h)h.after(c);else t8.prepend(c);}
+  const cnt=(L,st,p)=>L.filter((q,i)=>st[p+i]!=null).length,okc=(L,st,p)=>L.filter((q,i)=>st[p+i]!=null&&+st[p+i]===q.a).length;
+  const K=K5EK.kontrol||[],P=K5EK.tahmin||[],G=K5EK.gozlem||[],H=K5EK.hesap||[];
+  const cells=[['Bölümler',state.done.length+'/8'],['Hatırlatma (ilk deneme)',okc(MINI,state.mini,'m')+'/'+MINI.length+(cnt(MINI,state.mini,'m')<MINI.length?' · '+(MINI.length-cnt(MINI,state.mini,'m'))+' boş':'')]];
+  if(K.length)cells.push(['Dur ve dene (ilk deneme)',okc(K,state.chk,'k')+'/'+K.length+(cnt(K,state.chk,'k')<K.length?' · '+(K.length-cnt(K,state.chk,'k'))+' boş':'')]);
+  if(P.length)cells.push(['Tahminler',P.filter((p,i)=>state.pred[i]&&state.pred[i].c!=null).length+'/'+P.length+' yapıldı']);
+  if(G.length)cells.push(['Gözlemler',G.filter((g,i)=>state.goz[i]&&(state.goz[i].t||'').trim().length>=10).length+'/'+G.length+' yazıldı']);
+  if(H.length)cells.push(['Önce sen hesapla',H.filter((x,i)=>state.hes[i]&&state.hes[i].first).length+'/'+H.length+' ilk denemede']);
+  const qs=qStage();let qt='kaydedilmedi';if(qs){const n=QUIZ.filter(q=>!q.open).length,ok=QUIZ.filter((q,i)=>!q.open&&state.quiz['q'+i]!=null&&+state.quiz['q'+i]===q.a).length;qt=ok+'/'+n;}
+  cells.push(['Test',qt]);cells.push(['Çalışma süresi',fmt(state.session?state.session.activeSec:0)]);
+  const weak=K.map((q,i)=>({q,i})).filter(x=>state.chk['k'+x.i]!=null&&+state.chk['k'+x.i]!==x.q.a);
+  c.innerHTML='<b>Bu haftanın özeti</b><div class="wkg">'+cells.map(x=>'<div><b>'+x[1]+'</b>'+x[0]+'</div>').join('')+'</div>'+
+    (weak.length?'<div class="sub">Yeniden bakman önerilen bölümler: '+weak.map(x=>'<a href="#" data-dvd="'+x.i+'">'+x.q.bolum+'</a>').join(', ')+'</div>':(qs?'':'<div class="sub">Test kaydedilmediyse "Kendini sına" sekmesine dön.</div>'));
+  c.querySelectorAll('a[data-dvd]').forEach(a=>a.onclick=e=>{e.preventDefault();go(3);setTimeout(()=>{const d=$('#dvd'+a.dataset.dvd);if(d)d.scrollIntoView({block:'center'});},120);});}
+/* ---- bileşen kiti ---- */
+/* SVG yazıları: telefonda en az 11 px (en çok 1,4 kat büyütme); yetmiyorsa "⤢ Büyüt" */
+const k5MIN=11,k5CAP=1.4;
+function k5fitOne(svg){if(svg.closest('#k5zoom'))return;const vb=svg.viewBox&&svg.viewBox.baseVal,w=svg.getBoundingClientRect().width;if(!vb||!vb.width||!w)return;const sc=w/vb.width;let minEff=99,n=0;
+  svg.querySelectorAll('text,tspan[font-size]').forEach(t=>{let f0=t.dataset.fs0;if(f0==null){f0=parseFloat(t.getAttribute('font-size'))||parseFloat(t.style.fontSize)||(t.tagName==='text'?parseFloat(getComputedStyle(t).fontSize):0)||0;t.dataset.fs0=f0;}f0=+f0;if(!f0)return;
+    let f=f0;if(f0*sc<k5MIN)f=Math.min(k5MIN/sc,f0*k5CAP);const cur=parseFloat(t.getAttribute('font-size'));if(Math.abs((cur||f0)-f)>0.01){t.setAttribute('font-size',f.toFixed(2));if(t.style.fontSize)t.style.fontSize=f.toFixed(2)+'px';}
+    if(t.textContent.trim()){n++;minEff=Math.min(minEff,f*sc);}});
+  k5zoomBtn(svg,n>0&&minEff<k5MIN-0.6);}
+function k5svgFit(root){const s=root||$('section.tab.active');if(s)s.querySelectorAll('svg').forEach(k5fitOne);}
+function k5zoomBtn(svg,need){let r=svg.k5z;if(!need){if(r)r.hidden=true;return;}if(!r){r=document.createElement('div');r.className='zrow';r.innerHTML='<button type="button" class="zbtn">⤢ Büyüt</button>';r.firstChild.onclick=()=>k5zoom(svg);svg.after(r);svg.k5z=r;}r.hidden=false;}
+function k5zoom(svg){const vb=svg.viewBox.baseVal;let mn=99;svg.querySelectorAll('text').forEach(t=>{const f=parseFloat(t.getAttribute('font-size'))||+t.dataset.fs0||12;if(t.textContent.trim())mn=Math.min(mn,f);});
+  const W=Math.round(Math.min(2600,Math.max(innerWidth*1.15,vb.width*13/mn))),ph=document.createComment('k5z'),o=document.createElement('div');o.id='k5zoom';o.setAttribute('role','dialog');o.setAttribute('aria-label','Büyütülmüş şekil');
+  o.innerHTML='<div class="zbar"><span>Büyütülmüş şekil · parmağınla kaydır</span><button type="button" class="btn">✕ Kapat</button></div><div class="zin"></div>';
+  const keep={w:svg.style.width,mw:svg.style.maxWidth,mh:svg.style.maxHeight};svg.before(ph);document.body.appendChild(o);svg.style.width=W+'px';svg.style.maxWidth='none';svg.style.maxHeight='none';o.querySelector('.zin').appendChild(svg);document.body.style.overflow='hidden';
+  const close=()=>{document.removeEventListener('keydown',esc);ph.replaceWith(svg);svg.style.width=keep.w;svg.style.maxWidth=keep.mw;svg.style.maxHeight=keep.mh;o.remove();document.body.style.overflow='';k5fitOne(svg);};
+  const esc=e=>{if(e.key==='Escape')close();};document.addEventListener('keydown',esc);o.querySelector('.zbar button').onclick=close;o.querySelector('.zbar button').focus();}
+let k5fitQ=new Set();
+new MutationObserver(ms=>{for(const r of ms){const s=r.target.closest?r.target.closest('svg')||(r.target.querySelector&&r.target.querySelector('svg')):null;if(s)k5fitQ.add(s);r.addedNodes.forEach(n=>{if(n.nodeType===1){if(n.tagName==='svg')k5fitQ.add(n);else if(n.closest&&n.closest('svg'))k5fitQ.add(n.closest('svg'));else if(n.querySelectorAll)n.querySelectorAll('svg').forEach(x=>k5fitQ.add(x));}});}
+  /* gözlemci boyamadan önce çalışır: her karede yeniden çizilen animasyonlarda yazı boyu titremez */
+  if(k5fitQ.size){const q=[...k5fitQ];k5fitQ.clear();q.forEach(s=>{if(s.isConnected&&s.closest('section.tab.active'))k5fitOne(s);});}}).observe(document.querySelector('main'),{subtree:true,childList:true});
+window.addEventListener('resize',()=>{clearTimeout(k5fitOne.t);k5fitOne.t=setTimeout(()=>k5svgFit(),200);});
+/* ↺ Sıfırla: sıfırlama düğmesi olmayan simülasyonlara, başlangıç değerlerine dönüş */
+const K5PLAY=/^\W*(oynat|başlat|durdur|duraklat|yürüt|devam|çalıştır|adım)/i;
+function k5resets(){$$('main .sim').forEach(sim=>{if(sim.hasAttribute('data-k5noreset'))return;const bs=[...sim.querySelectorAll('button')].filter(b=>!b.closest('.pred,.spd,.goz,.zrow'));
+  if(bs.some(b=>/sıfırla|baştan|yeniden|temizle|↺|başa dön/i.test(b.textContent)))return;
+  const ins=[...sim.querySelectorAll('input,select')].filter(x=>!x.closest('.pred,.spd,.goz')&&x.type!=='button');if(!ins.length)return;
+  /* seçmeli düğme grupları (biri seçili, diğerleri .alt) başlangıç seçimine döner; başka durum tutan düğme varsa genel sıfırlama güvenli değil */
+  const seg=[],used=new Set();const byKey={};bs.forEach(b=>{const k=Object.keys(b.dataset)[0];if(k)(byKey[k]=byKey[k]||[]).push(b);});
+  Object.values(byKey).forEach(g=>{if(g.length<2)return;const on=g.filter(b=>!b.classList.contains('alt')&&b.getAttribute('aria-pressed')!=='false');
+    if(on.length===1){seg.push(on[0]);g.forEach(b=>used.add(b));}});
+  if(bs.some(b=>!used.has(b)&&!K5PLAY.test(b.textContent.trim())))return;
+  const init=ins.map(x=>({x,v:x.value,c:x.checked}));const b=document.createElement('button');b.type='button';b.className='alt k5reset';b.textContent='↺ Sıfırla';
+  b.onclick=()=>{if(typeof stopAll==='function'){try{stopAll();}catch(e){}}seg.forEach(x=>x.click());init.forEach(o=>{o.x.value=o.v;o.x.checked=o.c;});init.forEach(o=>{if(o.x.type==='radio'&&!o.x.checked)return;o.x.dispatchEvent(new Event('input',{bubbles:true}));o.x.dispatchEvent(new Event('change',{bubbles:true}));});};
+  const cs=sim.querySelectorAll('.ctrl:not(.spd)');(cs.length?cs[cs.length-1]:sim).appendChild(b);});}
+/* dar ekranda taşan tablolar karta dönüşür */
+function k5tables(sec){if(!matchMedia('(max-width:600px)').matches)return;sec.querySelectorAll('table').forEach(t=>{if(t.dataset.k5c||t.closest('.sim')||!t.clientWidth)return;t.dataset.k5c=1;
+  const rows=[...t.rows];if(rows.length<3)return;const hr=rows[0],n=hr.cells.length;if(n<3||![...hr.cells].every(c=>c.tagName==='TH'))return;
+  if(t.querySelector('[rowspan],[colspan]')||rows.some(r=>r.cells.length!==n)||t.scrollWidth<=t.clientWidth+4)return;
+  const hs=[...hr.cells].map(c=>c.textContent.trim());rows.slice(1).forEach(r=>[...r.cells].forEach((c,j)=>{if(hs[j])c.dataset.th=hs[j];}));hr.classList.add('k5hr');t.classList.add('tcards');});}
+/* yeni paketler için yardımcılar: k5drag (SVG'de sürükleme), k5seg (tek seçili düğme grubu) */
+function k5drag(svg,el,cb){el.style.cursor='grab';el.style.touchAction='none';el.addEventListener('pointerdown',e=>{e.preventDefault();el.setPointerCapture(e.pointerId);
+  const mv=ev=>{const p=svg.createSVGPoint();p.x=ev.clientX;p.y=ev.clientY;const q=p.matrixTransform(svg.getScreenCTM().inverse());cb({x:q.x,y:q.y});},up=()=>{el.removeEventListener('pointermove',mv);el.removeEventListener('pointerup',up);};
+  el.addEventListener('pointermove',mv);el.addEventListener('pointerup',up);});}
+function k5seg(box,labels,cur,cb){box.setAttribute('role','group');box.innerHTML=labels.map((l,i)=>'<button type="button" class="'+(i===cur?'':'alt')+'" aria-pressed="'+(i===cur)+'" data-i="'+i+'">'+l+'</button>').join('');
+  box.querySelectorAll('button').forEach(b=>b.onclick=()=>{box.querySelectorAll('button').forEach(x=>{const on=x===b;x.className=on?'':'alt';x.setAttribute('aria-pressed',on);});cb(+b.dataset.i);});}
+function k5onTab(i){setTimeout(()=>{const s=$('#t'+i);if(s)k5svgFit(s);if(i===8)k5summary();},60);}
+function k5init(){k5chips();k5checks();k5preds();k5goz();k5hesap();k5resets();k5time();k5summary();}
+/* ==== k6: adım adım animasyonlu şema (kit_ek "gorsel") ==== */
+const K6C={navy:'--navy2',koyu:'--navy',gold:'--gold',ok:'--ok',bad:'--bad',ink:'--ink',ink2:'--ink2',sky:'--sky',paper:'--paper',bg:'--bg',line:'--line',def:'--def',warn:'--warn',def2:'--def2',warn2:'--warn2',gold2:'--gold2'};
+const K6N=['x','y','x1','y1','x2','y2','cx','cy','r','rx','ry','w','h','o','kal','dx','dy','rot','ol','fs'];
+const k6col=v=>v==null?'none':v==='yok'?'none':K6C[v]?css(K6C[v]):v;
+const k6ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
+const k6words=s=>(String(s).replace(/<[^>]+>/g,'').match(/\S+/g)||[]).length;
+let K6=[];
+function k6state(g,n){const S={};g.nesne.forEach(o=>{S[o.id]=Object.assign({},o);});for(let i=0;i<=n;i++){const d=(g.adim[i]||{}).d||{};for(const id in d)if(S[id])Object.assign(S[id],d[id]);}return S;}
+function k6draw(A,S){const svg=A.svg;svg.innerHTML='';const defs=el('defs',{});
+  svg.appendChild(defs);
+  A.g.nesne.forEach(o0=>{const o=S[o0.id];if(!o||(o.o!=null&&o.o<=0.001))return;let e;const st=k6col(o.renk||(o.t==='yazi'?'ink':'navy')),fl=o.dolgu!=null?k6col(o.dolgu):(o.t==='yazi'?st:'none'),kw=o.kal!=null?o.kal:(o.t==='yazi'?0:2.5);
+    if(o.t==='daire')e=el('circle',{cx:o.cx,cy:o.cy,r:Math.max(0,o.r)});
+    else if(o.t==='elips')e=el('ellipse',{cx:o.cx,cy:o.cy,rx:Math.max(0,o.rx),ry:Math.max(0,o.ry)});
+    else if(o.t==='kutu')e=el('rect',{x:o.x,y:o.y,width:Math.max(0,o.w),height:Math.max(0,o.h),rx:o.rx||0});
+    else if(o.t==='cizgi'||o.t==='ok')e=el('line',{x1:o.x1,y1:o.y1,x2:o.x2,y2:o.y2});
+    else if(o.t==='yol')e=el('path',{d:o.d});
+    else if(o.t==='yazi'){e=el('text',{x:o.x,y:o.y,'font-size':o.fs||14,'text-anchor':o.hiza==='sol'?'start':o.hiza==='sag'?'end':'middle','font-weight':o.kalin?700:400});e.innerHTML=o.s;}
+    else return;
+    if(o.t!=='yazi'){e.setAttribute('stroke',st);e.setAttribute('stroke-width',kw);e.setAttribute('fill',(o.t==='cizgi'||o.t==='ok')?'none':fl);if(o.kesik)e.setAttribute('stroke-dasharray','6 5');e.setAttribute('stroke-linecap','round');e.setAttribute('stroke-linejoin','round');}
+    else{e.setAttribute('fill',st);if(o.dolgu)e.setAttribute('fill',fl);}
+    if(o.t==='ok'){const mid=A.mid+'_'+o0.id;const mk=el('marker',{id:mid,viewBox:'0 0 10 10',refX:8,refY:5,markerWidth:4,markerHeight:4,orient:'auto-start-reverse'});mk.appendChild(el('path',{d:'M0 0 L10 5 L0 10 z',fill:st}));defs.appendChild(mk);e.setAttribute('marker-end','url(#'+mid+')');}
+    if(o.o!=null&&o.o<1)e.setAttribute('opacity',o.o);
+    const tr=[];if(o.dx||o.dy)tr.push('translate('+(o.dx||0)+' '+(o.dy||0)+')');if(o.rot){const c=k6ctr(o);tr.push('rotate('+o.rot+' '+c[0]+' '+c[1]+')');}if(o.ol!=null&&o.ol!==1){const c=k6ctr(o);tr.push('translate('+c[0]+' '+c[1]+') scale('+o.ol+') translate('+(-c[0])+' '+(-c[1])+')');}
+    if(tr.length)e.setAttribute('transform',tr.join(' '));
+    if(o.git){e.setAttribute('tabindex','0');e.setAttribute('role','link');e.setAttribute('aria-label',(o.s?String(o.s).replace(/<[^>]+>/g,'')+': ':'')+o.git+' bölümüne git');e.classList.add('k6hot','k6git');
+      e.addEventListener('click',()=>k6git(o.git));e.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();k6git(o.git);}});}
+    else if(o.bilgi){e.setAttribute('tabindex','0');e.setAttribute('role','button');e.setAttribute('aria-label',(o.s?String(o.s).replace(/<[^>]+>/g,'')+': ':'')+'açıklamayı göster');e.classList.add('k6hot');
+      const sh=()=>{A.cap.innerHTML='🔎 '+o.bilgi;A.svg.querySelectorAll('.k6sel').forEach(x=>x.classList.remove('k6sel'));e.classList.add('k6sel');};e.addEventListener('click',sh);e.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();sh();}});}
+    svg.appendChild(e);});}
+function k6ctr(o){if(o.cx!=null)return [o.cx,o.cy];if(o.x1!=null)return [(o.x1+o.x2)/2,(o.y1+o.y2)/2];if(o.w!=null)return [o.x+o.w/2,o.y+o.h/2];return [o.x||0,o.y||0];}
+function k6mix(a,b,t){const S={};for(const id in b){const A=a[id]||b[id],B=b[id],o=Object.assign({},t<0.5?A:B);
+    K6N.forEach(k=>{const va=A[k]!=null?A[k]:(k==='o'||k==='ol'?1:k==='dx'||k==='dy'||k==='rot'?0:null),vb=B[k]!=null?B[k]:(k==='o'||k==='ol'?1:k==='dx'||k==='dy'||k==='rot'?0:null);if(va!=null&&vb!=null&&typeof va==='number'&&typeof vb==='number')o[k]=va+(vb-va)*t;});
+    if(A.o===0&&B.o!==0&&t<0.5)o.s=B.s;S[id]=o;}return S;}
+function k6go(A,n,anim){n=Math.max(0,Math.min(A.g.adim.length-1,n));const from=A.S,to=k6state(A.g,n);A.i=n;cancelAnimationFrame(A.raf);
+  const step=A.g.adim[n];A.cap.innerHTML=step.yazi||'';A.num.textContent=(n+1)+' / '+A.g.adim.length;A.prev.disabled=n===0;A.next.disabled=n===A.g.adim.length-1;
+  A.dots.querySelectorAll('i').forEach((d,k)=>d.classList.toggle('on',k<=n));
+  if(!anim||!motionOn()||!from){A.S=to;k6draw(A,to);return;}
+  const ms=step.ms||900;let t0=null;const fr=ts=>{if(t0==null)t0=ts;const t=Math.min(1,(ts-t0)/ms);A.S=k6mix(from,to,k6ease(t));k6draw(A,A.S);if(t<1)A.raf=requestAnimationFrame(fr);else{A.S=to;k6draw(A,to);}};A.raf=requestAnimationFrame(fr);}
+function k6hold(A){const s=A.g.adim[A.i];return (s.ms||900)+Math.max(2200,k6words(s.yazi||'')*330);}
+function k6play(A){if(A.play){k6stop(A);return;}if(A.i>=A.g.adim.length-1)k6go(A,0,false);A.play=true;A.pb.textContent='⏸ Duraklat';
+  const tick=()=>{if(!A.play)return;if(!motionOn()&&A.auto===1&&!A.user){k6stop(A);return;}if(A.i>=A.g.adim.length-1){k6stop(A);A.pb.textContent='↺ Yeniden oynat';return;}k6go(A,A.i+1,true);A.tm=setTimeout(tick,k6hold(A)/k5spd);};A.tm=setTimeout(tick,(A.i===0?1400:300)/k5spd);}
+function k6stop(A){A.play=false;clearTimeout(A.tm);A.pb.textContent='▶ Oynat';}
+function k6one(g,i,mode){const t3=$('#t3');if(!t3)return;const hs=k5heads(),h=mode?null:hs.find(x=>x.textContent.trim().startsWith(g.bolum+' '));if(!mode&&!h)return;
+  const box=document.createElement('div');box.className='sim anim'+(mode?' k6map':'');box.id='k6a'+i;
+  box.innerHTML='<h3>'+(mode?'🗺️ ':'🎬 ')+g.baslik+'</h3><div class="svgwrap"><svg viewBox="0 0 '+g.vb[0]+' '+g.vb[1]+'" role="img" aria-label="'+g.baslik.replace(/"/g,'')+'"></svg></div><div class="k6cap" aria-live="polite"></div><div class="ctrl k6ctl"><button type="button" class="k6pb">▶ Oynat</button><button type="button" class="alt k6p" aria-label="Önceki adım">◀</button><span class="k6num sub"></span><button type="button" class="alt k6n" aria-label="Sonraki adım">▶</button><span class="k6dots">'+g.adim.map(()=>'<i></i>').join('')+'</span></div>'+(g.nesne.some(o=>o.git)?'<div class="sub k6tip">Kutulara dokun: o konunun anlatıldığı bölüme gidersin.</div>':g.nesne.some(o=>o.bilgi)?'<div class="sub k6tip">Renkli işaretlere dokun: açıklaması yukarıda çıkar.</div>':'');
+  /* yerleştir: bölüm başlığından hemen sonra ya da belirtilen paragraftan sonra */
+  if(mode==='harita'){if(hs[0])hs[0].before(box);else{const h2=t3.querySelector('h2');h2?h2.after(box):t3.prepend(box);}}
+  else if(mode==='ozet'){const t8=$('#t8');if(!t8)return;const h2=t8.querySelector('h2');h2?h2.after(box):t8.prepend(box);}
+  else{let at=h;if(g.yer&&g.yer!=='bas'){for(let n=h.nextElementSibling;n&&!(n.tagName==='H3'&&/^3\.\d+/.test(n.textContent.trim()));n=n.nextElementSibling){if(n.classList.contains('grid2')){const cs=[...n.children],ci=cs.findIndex(c=>k5pl(c.innerHTML).startsWith(k5pl(g.yer)));if(ci>=0){at=n;if(ci<cs.length-1){const g2=document.createElement('div');g2.className=n.className;cs.slice(ci+1).forEach(c=>g2.appendChild(c));n.after(g2);}break;}continue;}if(k5pl(n.innerHTML).startsWith(k5pl(g.yer))){at=n;break;}}}
+  at.after(box);}
+  if(!mode&&g.katla&&g.katla.length){const blocks=[];for(let n=h.nextElementSibling;n&&!(n.tagName==='H3'&&/^3\.\d+/.test(n.textContent.trim()));n=n.nextElementSibling){if(g.katla.some(k=>k5pl(n.innerHTML).startsWith(k5pl(k))))blocks.push(n);}
+    if(blocks.length){const det=document.createElement('details');det.className='fold k6txt';det.innerHTML='<summary>📄 Metin olarak oku <span class="sub">animasyondaki bilginin yazılı hali</span></summary>';blocks[0].before(det);blocks.forEach(b=>det.appendChild(b));}}
+  const A={g,box,svg:box.querySelector('svg'),cap:box.querySelector('.k6cap'),pb:box.querySelector('.k6pb'),prev:box.querySelector('.k6p'),next:box.querySelector('.k6n'),num:box.querySelector('.k6num'),dots:box.querySelector('.k6dots'),mid:'k6m'+i,i:0,S:null,play:false,mode:mode,auto:mode==='ozet'?1:0};
+  A.pb.onclick=()=>{A.user=1;k6play(A);};A.prev.onclick=()=>{k6stop(A);k6go(A,A.i-1,true);};A.next.onclick=()=>{k6stop(A);k6go(A,A.i+1,true);};
+  A.dots.querySelectorAll('i').forEach((d,k)=>d.onclick=()=>{k6stop(A);k6go(A,k,true);});
+  k6go(A,mode==='ozet'?g.adim.length-1:0,false);if(mode==='ozet')A.pb.textContent='↺ Yeniden oynat';K6.push(A);}
+function k6init(){(K5EK.gorsel||[]).forEach((g,i)=>k6one(g,i));if(K5EK.harita){k6one(K5EK.harita,'h','harita');k6one(K5EK.harita,'o','ozet');}if(!K6.length)return;
+  /* ekrana ilk girişte kendiliğinden bir kez oynar (hareket açıksa) */
+  if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{const A=K6.find(a=>a.box===e.target);if(A&&e.isIntersecting&&!A.auto&&motionOn()&&e.target.closest('section.tab.active')){A.auto=1;k6play(A);io.unobserve(e.target);}}),{threshold:0.6});K6.forEach(A=>io.observe(A.box));}
+  const tb=$('#themeBtn');if(tb)tb.addEventListener('click',()=>setTimeout(()=>K6.forEach(A=>k6draw(A,A.S)),30));}
+function k6stopAll(){K6.forEach(k6stop);}
+/* Çözümlü örnekler: adımlar tek tek açılır (k7) */
+function k7init(){const t6=$('#t6');if(!t6)return;state.k7=state.k7||{};
+  t6.querySelectorAll('.card').forEach((c,ci)=>{const ol=c.querySelector('ol.steps');if(!ol||ol.dataset.k7)return;const li=[...ol.children].filter(x=>x.tagName==='LI');if(li.length<2)return;ol.dataset.k7=1;
+    let n=Math.max(1,Math.min(li.length,state.k7[ci]||1));const bar=document.createElement('div');bar.className='k7bar';
+    bar.innerHTML='<p class="k7q sub">🤔 Sonraki adımı açmadan önce düşün: sen olsan ne yapardın?</p><div class="k7row"><button type="button" class="btn alt sm k7n"></button><button type="button" class="btn link k7all">Hepsini göster</button></div>';ol.after(bar);
+    const show=(k,anim)=>{n=Math.min(li.length,k);li.forEach((x,j)=>{const vis=j<n;if(vis&&anim&&x.classList.contains('k7h')&&motionOn()){x.classList.add('k7in');setTimeout(()=>x.classList.remove('k7in'),500);}x.classList.toggle('k7h',!vis);});
+      bar.hidden=n>=li.length;if(!bar.hidden)bar.querySelector('.k7n').textContent='Sonraki adım ('+(n+1)+'/'+li.length+') ▸';state.k7[ci]=n;};
+    bar.querySelector('.k7n').onclick=()=>{show(n+1,true);save();};bar.querySelector('.k7all').onclick=()=>{show(li.length,true);save();};show(n,false);});}
+function k6git(b){K6.forEach(A=>{k6stop(A);if(A.mode)A.auto=1;});if(curTab()!==3)go(3);setTimeout(()=>{const h=k5heads().find(x=>x.textContent.trim().startsWith(b+' '));if(!h)return;const tb=$('nav.tabs'),off=()=>(tb?tb.getBoundingClientRect().height:0)+12;window.scrollTo({top:h.getBoundingClientRect().top+scrollY-off(),behavior:motionOn()?'smooth':'auto'});h.classList.add('k6flash');setTimeout(()=>h.classList.remove('k6flash'),1600);
+ /* kaydırma bitince sayfa düzeni kaydıysa başlığı yeniden hizala */
+ let y=-1,n=0;const t=setInterval(()=>{if(scrollY===y||++n>30){clearInterval(t);const d=h.getBoundingClientRect().top-off();if(Math.abs(d)>8)window.scrollTo({top:scrollY+d,behavior:'auto'});}y=scrollY;},120);},80);}
+/* başlat */
+if(!S)$('#noLogin').style.display='';setTimeout(syncProgress,1500);applyTheme();applyMotion();renderMini();renderQuiz();saDraw();sbDraw();akLoad();flush();
+function k4enhance(){
+  $$('.readout').forEach(r=>{if(!r.hasAttribute('aria-live'))r.setAttribute('aria-live','polite');});
+  const fold=(box,label)=>{const d=document.createElement('details');d.className=box.className+' fold';const s=document.createElement('summary');s.innerHTML=label;d.appendChild(s);const t=box.querySelector(':scope>.t');if(t)t.remove();while(box.firstChild)d.appendChild(box.firstChild);box.replaceWith(d);};
+  $$('main .box').forEach(b=>{const t=b.querySelector(':scope>.t');if(!t)return;const x=t.textContent.trim();
+    if(/^Bu simülasyon neyi gösteriyor/.test(x))fold(b,'Bu simülasyon neyi gösteriyor? <span class="sub">Önce kendin dene, sonra aç</span>');
+    else if(/^Fen lisesi derinliği/.test(x))fold(b,t.innerHTML+' <span class="sub">İsteğe bağlı · aç</span>');});
+  const t2=$('#t2'),g=t2&&t2.querySelector('.grid2'),mq=$('#miniQuiz');
+  if(g&&mq&&t2.contains(mq)&&(g.compareDocumentPosition(mq)&Node.DOCUMENT_POSITION_FOLLOWING)){const h3=mq.previousElementSibling&&mq.previousElementSibling.tagName==='H3'?mq.previousElementSibling:null;
+    const tip=document.createElement('p');tip.className='lead';tip.style.fontSize='16px';tip.textContent='Önce notlara bakmadan cevaplamayı dene: hatırlamaya çalışmak, yeniden okumaktan daha kalıcıdır. Takılırsan aşağıdaki notları aç.';
+    if(h3)g.before(h3);g.before(tip);g.before(mq);const d=document.createElement('details');d.className='recall';d.innerHTML='<summary>Hatırlatma notları <span class="sub">Takılırsan aç</span></summary>';g.before(d);d.appendChild(g);}
+  const nav=$('nav.tabs');if(nav&&!$('#tabCnt')){const c=document.createElement('span');c.id='tabCnt';c.setAttribute('aria-hidden','true');nav.appendChild(c);}
+  const qr=$('#quizReset'),nb=qr&&qr.closest('.nextbtn');if(nb){const w=document.createElement('div');w.className='resetline';nb.after(w);w.appendChild(qr);qr.className='btn link';}}
+const k4LAST=state.last;k4enhance();k6init();k5init();k7init();k4themeFix();
+const k4hh=+(location.hash.replace('#b',''))||0,k4st0=k4hh>=1&&k4hh<=8?k4hh:((k4LAST&&k4LAST.t>=1&&k4LAST.t<=8)?k4LAST.t:1);go(k4st0);
+if(k4LAST&&k4LAST.t===k4st0&&(k4st0>1||k4LAST.y>400)){setTimeout(()=>{if(k4LAST.y>0)window.scrollTo(0,k4LAST.y);},80);k4toast('Kaldığın yerden devam: '+k4st0+'. '+TABS[k4st0-1]);}
+let k4lastSv=0;window.addEventListener('scroll',()=>{const n=Date.now();if(n-k4lastSv<800)return;k4lastSv=n;state.last={t:curTab(),y:Math.round(scrollY)};save();},{passive:true});
+document.addEventListener('keydown',e=>{if(e.target.matches('input,select,textarea'))return;const cur=+$('section.tab.active').id.slice(1);if(e.key==='ArrowRight'&&cur<8)go(cur+1);if(e.key==='ArrowLeft'&&cur>1)go(cur-1);});
+})();
+</script>
+</body>
+</html>
