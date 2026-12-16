@@ -16,16 +16,16 @@
   },
   {
    "bolum": "3.3",
-   "s": "Aşağıdaki çiftlerin hangisinde iki yapı homologdur?",
+   "s": "Böcek kanadı ile kuş kanadının ikisi de uçmaya yarar ve birbirine benzer. Bu benzerliği en iyi açıklayan hangisidir?",
    "o": [
-    "Yarasa kanadı ve kedi ön bacağı",
-    "Böcek kanadı ve kuş kanadı",
-    "Yunus yüzgeci ve köpek balığı yüzgeci",
-    "Köpek balığı yüzgeci ve böcek kanadı"
+    "Farklı kökenli yapılarda benzer çevre baskısı benzer çözüm üretmiştir",
+    "Böcekler ile kuşlar ortak bir atadan aynı kanadı miras almıştır",
+    "İki kanadın iskeletinde aynı kemik düzeni bulunduğu için benzerdir",
+    "Kuşlar ile böcekler aynı ortamda yaşadığı için aynı sınıftadır"
    ],
    "a": 0,
-   "ipucu": "Homolog ile analogu ayıran ölçüt işlev mi, köken ve kemik planı mı? Her çiftte iki yapının iskeletini düşün.",
-   "e": "Yarasa kanadı ile kedi ön bacağı aynı kemik düzenini taşır (bir üst kol kemiği, iki ön kol kemiği, bilek, parmaklar): işlevleri farklı olsa da ortak atadan gelir, homologdur. Böcek kanadı (deri kıvrımı) ile kuş kanadı, yunus ile köpek balığının yüzgeçleri aynı işi görür ama kökenleri farklıdır: analogdur. Köpek balığı yüzgeci ile böcek kanadının ne kökeni ne işlevi ortaktır."
+   "ipucu": "Böcek kanadı neyden, kuş kanadı neyden oluşur? Kökenleri aynı değilse benzerlik nereden gelir?",
+   "e": "Böcek kanadı bir deri kıvrımıdır, kuş kanadı kemik-kastan oluşur: kökenleri farklı, işlevleri aynı, yani analogdur. Benzerlik ortak atadan değil, uçma gibi benzer bir çevre baskısından gelir (yakınsak evrim). Böcek kanadında kemik yoktur; aynı ortamda yaşamak da akrabalık ya da aynı sınıfta olma ölçütü değildir."
   },
   {
    "bolum": "3.4",
