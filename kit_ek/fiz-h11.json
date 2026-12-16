@@ -1,0 +1,1368 @@
+{
+ "paket": "fiz-h11",
+ "kontrol": [
+  {
+   "bolum": "3.1",
+   "s": "Kareli bir kâğıtta bir ok, başlangıcından 5 kare batıya ve 2 kare güneye uzanıyor (doğu ve kuzey +). Okun bileşenleri hangisidir?",
+   "o": [
+    "(−5, −2)",
+    "(5, 2)",
+    "(−2, −5)",
+    "(5, −2)"
+   ],
+   "a": 0,
+   "ipucu": "Önce x (doğu-batı), sonra y (kuzey-güney) yazılır. Her bileşenin işaretini gidiş yönüne göre ayrı belirle.",
+   "e": "Batı x'te −, güney y'de −: (−5, −2). (5, 2) işaretleri atmak; (−2, −5) sırayı karıştırmak; (5, −2) ise yalnız bir işareti doğru yazmaktır."
+  },
+  {
+   "bolum": "3.2",
+   "s": "Uç uca eklemede önce <b>a</b> sonra <b>b</b> yerine önce <b>b</b> sonra <b>a</b> eklenirse bileşke ne olur?",
+   "o": [
+    "Aynı bileşke; sonuç sıraya bağlı değil",
+    "Büyüklüğü aynı, yönü ters bir bileşke",
+    "Farklı bir bileşke; ilk eklenen baskın olur",
+    "Paralelkenarın öbür köşegeni elde edilir"
+   ],
+   "a": 0,
+   "ipucu": "Bileşenlerle düşün: a<sub>x</sub> + b<sub>x</sub> ile b<sub>x</sub> + a<sub>x</sub> arasında bir fark var mı? Simülasyondaki \"Sıra\" düğmesini de deneyebilirsin.",
+   "e": "x'ler ve y'ler sayı olarak toplanır; sayılarda toplama sırası sonucu değiştirmez. İki sırada çizilen oklar paralelkenarın iki kenar yolunu izler ve aynı köşeye varır. Öbür köşegen ise farktır (a − b)."
+  },
+  {
+   "bolum": "3.3",
+   "s": "<b>R</b> = (−1, −7) birim. Büyüklüğü ve yönelimi hangisidir?",
+   "o": [
+    "√50 ≈ 7,1 birim; güneybatı tarafı, güneye daha yakın",
+    "8 birim; güneybatı tarafı, güneye daha yakın",
+    "√50 ≈ 7,1 birim; güneybatı tarafı, batıya daha yakın",
+    "√50 ≈ 7,1 birim; kuzeydoğu tarafı, kuzeye daha yakın"
+   ],
+   "a": 0,
+   "ipucu": "Büyüklük için bileşenlerin karelerini topla ve karekök al. Yönelim için iki işarete, sonra hangi bileşenin büyüklüğünün daha büyük olduğuna bak.",
+   "e": "√(1 + 49) = √50 ≈ 7,1; iki bileşen − olduğu için güneybatı tarafı; |−7| &gt; |−1| olduğundan güneye daha yakın. 8 birim büyüklükleri toplamak, \"batıya yakın\" büyük bileşeni karıştırmak, kuzeydoğu ise işaretleri atmaktır."
+  },
+  {
+   "bolum": "3.4",
+   "s": "<b>a</b> = (−2, 3) ise −2<b>a</b> vektörü hangisidir?",
+   "o": [
+    "(4, −6)",
+    "(−4, 6)",
+    "(4, 6)",
+    "(−4, −6)"
+   ],
+   "a": 0,
+   "ipucu": "İki bileşeni de aynı sayıyla çarp; negatif sayıyla çarpmanın her bileşenin işaretine ne yaptığını düşün.",
+   "e": "−2·(−2) = 4, −2·3 = −6: (4, −6). (−4, 6) 2<b>a</b>'dır (eksi unutulmuş); (4, 6) ve (−4, −6) ise eksiyi yalnız bir bileşene uygulamaktır."
+  },
+  {
+   "bolum": "3.5",
+   "s": "Aşağıdaki kuvvet çiftlerinden hangisinin <b>ikisinin de</b> etkisi çok uzaklara ulaşır?",
+   "o": [
+    "Kütle çekim ve elektromanyetik",
+    "Güçlü çekirdek ve zayıf çekirdek",
+    "Güçlü çekirdek ve elektromanyetik",
+    "Kütle çekim ve zayıf çekirdek"
+   ],
+   "a": 0,
+   "ipucu": "Kimlik kartları tablosunun \"Menzil\" sütununa bak: hangi iki kuvvetin etkisi çekirdeğin içinde kalıyor?",
+   "e": "Kütle çekim ve elektromanyetik kuvvetin etkisi çok uzaklara ulaşır (gezegenler, ışık). Güçlü ve zayıf çekirdek kuvvetlerinin menzili çekirdek boyu kadardır; bunlardan birini içeren her çift yanlıştır."
+  }
+ ],
+ "tahmin": [
+  {
+   "sim": "Kareli düzlemde üç yöntem",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: <b>a</b> = (5, 2), <b>b</b> = (−2, 3) iken uç uca eklemede <b>R</b> = (3, 5). \"Paralelkenar\" düğmesine geçersen <b>R</b> ne olur?",
+   "o": [
+    "Aynı kalır: (3, 5)",
+    "Öbür köşegene döner: (7, −1)",
+    "Büyüklükler toplanır, yaklaşık 9 birim olur"
+   ],
+   "a": 0,
+   "e": "Paralelkenarda a ve b aynı noktadan çizilir; ortak başlangıçtan çıkan köşegen yine (3, 5)'tir. (7, −1) a − b'dir, paralelkenarın öbür köşegeni; büyüklükler toplamı (≈ 9) ise bileşke değildir."
+  },
+  {
+   "sim": "Vektör avı: sayıyla çarp, uç uca ekle",
+   "s": "Simülasyonu çalıştırmadan önce tahmin et: Görev 2'nin hedefi (5, 0), Görev 4'ün hedefi (2,5; 0), yani onun yarısı. Görev 4'ün m ve n katsayıları için ne beklersin?",
+   "o": [
+    "İkisi de Görev 2'dekilerin yarısı olur",
+    "Yalnız m yarıya iner, n aynı kalır",
+    "Katsayılar aynı kalır; yalnız a ve b kısalır"
+   ],
+   "a": 0,
+   "e": "m·a + n·b'nin iki bileşeni de m ve n ile orantılıdır: hedef yarıya inince ikisi de yarıya iner. Görev 2'de m = 2, n = −1; Görev 4'te m = 1, n = −0,5. a ve b sabit vektörlerdir, kısalmazlar."
+  }
+ ],
+ "gozlem": [
+  "R = (4 + (−1), −1 + 3) = (3, 2); |R| = √13 ≈ 3,61 birim; kuzeydoğu tarafı, doğuya daha yakın. Üç yöntemde de aynı R çıkar; sıra değişince R değişmez.",
+  "m = 1, n = 2: m·a = (2, 1), n·b = (−2, 4); toplamları (0, 5), yani hedef.",
+  "1, 2 ve 3. cümleler (etkileşim, vektörel olma, uzaklıkla zayıflama) dördünde ortak: benzerlik. Tam iki kuvvette doğru olanlar 6. cümle (çok uzaklara ulaşır: kütle çekim ve elektromanyetik) ve 7. cümle (yalnız çekirdek boyutunda: güçlü ve zayıf çekirdek)."
+ ],
+ "hesap": [
+  {
+   "kart": 1,
+   "s": "Önce sen hesapla: Bileşke yer değiştirme (4, 6) blok ve 1 blok = 100 m. Kuş uçuşu uzaklık √(x² + y²) ile bulunur. Bu uzaklık kaç m'dir?",
+   "cevap": 721.1,
+   "tol": 2,
+   "birim": "m"
+  },
+  {
+   "kart": 2,
+   "s": "Önce sen hesapla: İki halat kuvvetinin x bileşenlerini kendi aralarında, y bileşenlerini kendi aralarında topla. Bloğa etki eden bileşke kuvvetin büyüklüğü kaç kN'dur?",
+   "cevap": 16,
+   "tol": 0.1,
+   "birim": "kN"
+  }
+ ],
+ "duzey": [
+  "temel",
+  "temel",
+  "temel",
+  "temel",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "orta",
+  "fen lisesi",
+  "fen lisesi",
+  "fen lisesi",
+  "açık uçlu",
+  "açık uçlu"
+ ],
+ "gorsel": [
+  {
+   "bolum": "3.3",
+   "yer": "Gözle. R = (3, 5) okunun",
+   "baslik": "Bileşenlerden büyüklüğe: dik üçgen nasıl kurulur?",
+   "vb": [
+    440,
+    270
+   ],
+   "nesne": [
+    {
+     "id": "gv0",
+     "t": "cizgi",
+     "x1": 60,
+     "y1": 240,
+     "x2": 60,
+     "y2": 60,
+     "renk": "line",
+     "kal": 1
+    },
+    {
+     "id": "gv1",
+     "t": "cizgi",
+     "x1": 96,
+     "y1": 240,
+     "x2": 96,
+     "y2": 60,
+     "renk": "line",
+     "kal": 1
+    },
+    {
+     "id": "gv2",
+     "t": "cizgi",
+     "x1": 132,
+     "y1": 240,
+     "x2": 132,
+     "y2": 60,
+     "renk": "line",
+     "kal": 1
+    },
+    {
+     "id": "gv3",
+     "t": "cizgi",
+     "x1": 168,
+     "y1": 240,
+     "x2": 168,
+     "y2": 60,
+     "renk": "line",
+     "kal": 1
+    },
+    {
+     "id": "gv4",
+     "t": "cizgi",
+     "x1": 204,
+     "y1": 240,
+     "x2": 204,
+     "y2": 60,
+     "renk": "line",
+     "kal": 1
+    },
+    {
+     "id": "gh0",
+     "t": "cizgi",
+     "x1": 60,
+     "y1": 240,
+     "x2": 204,
+     "y2": 240,
+     "renk": "line",
+     "kal": 1
+    },
+    {
+     "id": "gh1",
+     "t": "cizgi",
+     "x1": 60,
+     "y1": 204,
+     "x2": 204,
+     "y2": 204,
+     "renk": "line",
+     "kal": 1
+    },
+    {
+     "id": "gh2",
+     "t": "cizgi",
+     "x1": 60,
+     "y1": 168,
+     "x2": 204,
+     "y2": 168,
+     "renk": "line",
+     "kal": 1
+    },
+    {
+     "id": "gh3",
+     "t": "cizgi",
+     "x1": 60,
+     "y1": 132,
+     "x2": 204,
+     "y2": 132,
+     "renk": "line",
+     "kal": 1
+    },
+    {
+     "id": "gh4",
+     "t": "cizgi",
+     "x1": 60,
+     "y1": 96,
+     "x2": 204,
+     "y2": 96,
+     "renk": "line",
+     "kal": 1
+    },
+    {
+     "id": "gh5",
+     "t": "cizgi",
+     "x1": 60,
+     "y1": 60,
+     "x2": 204,
+     "y2": 60,
+     "renk": "line",
+     "kal": 1
+    },
+    {
+     "id": "o",
+     "t": "daire",
+     "cx": 60,
+     "cy": 240,
+     "r": 4,
+     "renk": "ink",
+     "dolgu": "ink"
+    },
+    {
+     "id": "R",
+     "t": "ok",
+     "x1": 60,
+     "y1": 240,
+     "x2": 168,
+     "y2": 60,
+     "renk": "ok",
+     "kal": 4.5,
+     "bilgi": "Bileşke R = (3, 5): başlangıçtan uca 3 kare doğu, 5 kare kuzey."
+    },
+    {
+     "id": "rx",
+     "t": "ok",
+     "x1": 60,
+     "y1": 240,
+     "x2": 168,
+     "y2": 240,
+     "renk": "navy",
+     "kal": 3,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "ry",
+     "t": "ok",
+     "x1": 168,
+     "y1": 240,
+     "x2": 168,
+     "y2": 60,
+     "renk": "gold",
+     "kal": 3,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "dik",
+     "t": "kutu",
+     "x": 156,
+     "y": 228,
+     "w": 12,
+     "h": 12,
+     "renk": "ink2",
+     "dolgu": "yok",
+     "kal": 1.5,
+     "o": 0
+    },
+    {
+     "id": "lx",
+     "t": "yazi",
+     "x": 114.0,
+     "y": 262,
+     "s": "3 kare",
+     "renk": "navy",
+     "fs": 15,
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "ly",
+     "t": "yazi",
+     "x": 180,
+     "y": 150.0,
+     "s": "5 kare",
+     "renk": "gold",
+     "fs": 15,
+     "hiza": "sol",
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "p0",
+     "t": "yazi",
+     "x": 210,
+     "y": 60,
+     "s": "R = (3, 5)",
+     "renk": "ok",
+     "fs": 16,
+     "hiza": "sol",
+     "kalin": true
+    },
+    {
+     "id": "p1",
+     "t": "yazi",
+     "x": 210,
+     "y": 96,
+     "s": "x bileşeni: 3 kare",
+     "renk": "navy",
+     "fs": 14,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "p2",
+     "t": "yazi",
+     "x": 210,
+     "y": 124,
+     "s": "y bileşeni: 5 kare",
+     "renk": "gold",
+     "fs": 14,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "p3",
+     "t": "yazi",
+     "x": 210,
+     "y": 166,
+     "s": "R² = 3² + 5² = 34",
+     "renk": "ink",
+     "fs": 15,
+     "hiza": "sol",
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "p4",
+     "t": "yazi",
+     "x": 210,
+     "y": 198,
+     "s": "|R| = √34 ≈ 5,8 birim",
+     "renk": "ok",
+     "fs": 15,
+     "hiza": "sol",
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "p5",
+     "t": "yazi",
+     "x": 210,
+     "y": 234,
+     "s": "kuzeydoğu, kuzeye yakın",
+     "renk": "ink2",
+     "fs": 14,
+     "hiza": "sol",
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "<b>R</b> = (3, 5): başlangıçtan uca 3 kare doğuya, 5 kare kuzeye gidiliyor. Bu iki gidişi ayrı ayrı çizelim."
+    },
+    {
+     "yazi": "Önce <b>x bileşeni</b>: 3 kare doğuya giden kesikli yatay ok.",
+     "ms": 1000,
+     "d": {
+      "rx": {
+       "o": 1
+      },
+      "lx": {
+       "o": 1
+      },
+      "p1": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Sonra <b>y bileşeni</b>: 5 kare kuzeye. İki bileşen ve <b>R</b> bir <b>dik üçgen</b> kurdu; <b>R</b> hipotenüs.",
+     "ms": 1000,
+     "d": {
+      "ry": {
+       "o": 1
+      },
+      "ly": {
+       "o": 1
+      },
+      "p2": {
+       "o": 1
+      },
+      "dik": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Pisagor bağıntısı: R² = 3² + 5² = 9 + 25 = 34.",
+     "ms": 900,
+     "d": {
+      "p3": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "|<b>R</b>| = √34 ≈ <b>5,8 birim</b>. Açı ya da trigonometri gerekmedi; yalnız kareleri saydık.",
+     "ms": 900,
+     "d": {
+      "p4": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Yönelim: iki bileşen de pozitif, yani kuzeydoğu tarafı. y bileşeni (5) x bileşeninden (3) büyük olduğu için ok <b>kuzeye daha yakın</b>.",
+     "ms": 900,
+     "d": {
+      "p5": {
+       "o": 1
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.4",
+   "yer": "Genelleme → kural",
+   "baslik": "2a + b kareli düzlemde nasıl kurulur?",
+   "vb": [
+    440,
+    280
+   ],
+   "nesne": [
+    {
+     "id": "kv0",
+     "t": "cizgi",
+     "x1": 60,
+     "y1": 260,
+     "x2": 60,
+     "y2": 60,
+     "renk": "line",
+     "kal": 1
+    },
+    {
+     "id": "kv1",
+     "t": "cizgi",
+     "x1": 100,
+     "y1": 260,
+     "x2": 100,
+     "y2": 60,
+     "renk": "line",
+     "kal": 1
+    },
+    {
+     "id": "kv2",
+     "t": "cizgi",
+     "x1": 140,
+     "y1": 260,
+     "x2": 140,
+     "y2": 60,
+     "renk": "line",
+     "kal": 1
+    },
+    {
+     "id": "kv3",
+     "t": "cizgi",
+     "x1": 180,
+     "y1": 260,
+     "x2": 180,
+     "y2": 60,
+     "renk": "line",
+     "kal": 1
+    },
+    {
+     "id": "kv4",
+     "t": "cizgi",
+     "x1": 220,
+     "y1": 260,
+     "x2": 220,
+     "y2": 60,
+     "renk": "line",
+     "kal": 1
+    },
+    {
+     "id": "kv5",
+     "t": "cizgi",
+     "x1": 260,
+     "y1": 260,
+     "x2": 260,
+     "y2": 60,
+     "renk": "line",
+     "kal": 1
+    },
+    {
+     "id": "kh0",
+     "t": "cizgi",
+     "x1": 60,
+     "y1": 260,
+     "x2": 260,
+     "y2": 260,
+     "renk": "line",
+     "kal": 1
+    },
+    {
+     "id": "kh1",
+     "t": "cizgi",
+     "x1": 60,
+     "y1": 220,
+     "x2": 260,
+     "y2": 220,
+     "renk": "line",
+     "kal": 1
+    },
+    {
+     "id": "kh2",
+     "t": "cizgi",
+     "x1": 60,
+     "y1": 180,
+     "x2": 260,
+     "y2": 180,
+     "renk": "line",
+     "kal": 1
+    },
+    {
+     "id": "kh3",
+     "t": "cizgi",
+     "x1": 60,
+     "y1": 140,
+     "x2": 260,
+     "y2": 140,
+     "renk": "line",
+     "kal": 1
+    },
+    {
+     "id": "kh4",
+     "t": "cizgi",
+     "x1": 60,
+     "y1": 100,
+     "x2": 260,
+     "y2": 100,
+     "renk": "line",
+     "kal": 1
+    },
+    {
+     "id": "kh5",
+     "t": "cizgi",
+     "x1": 60,
+     "y1": 60,
+     "x2": 260,
+     "y2": 60,
+     "renk": "line",
+     "kal": 1
+    },
+    {
+     "id": "o",
+     "t": "daire",
+     "cx": 140,
+     "cy": 260,
+     "r": 4,
+     "renk": "ink",
+     "dolgu": "ink"
+    },
+    {
+     "id": "va",
+     "t": "ok",
+     "x1": 140,
+     "y1": 260,
+     "x2": 180,
+     "y2": 180,
+     "renk": "navy",
+     "kal": 4.5,
+     "bilgi": "a = (1, 2) ve onun 2 katı 2a = (2, 4): aynı yönde, iki kat uzun."
+    },
+    {
+     "id": "vb",
+     "t": "ok",
+     "x1": 220,
+     "y1": 100,
+     "x2": 100,
+     "y2": 60,
+     "renk": "gold",
+     "kal": 4.5,
+     "o": 0,
+     "bilgi": "b = (−3, 1): 3 kare batıya, 1 kare kuzeye."
+    },
+    {
+     "id": "vr",
+     "t": "ok",
+     "x1": 140,
+     "y1": 260,
+     "x2": 100,
+     "y2": 60,
+     "renk": "ok",
+     "kal": 3.5,
+     "kesik": true,
+     "o": 0
+    },
+    {
+     "id": "aT",
+     "t": "yazi",
+     "x": 290,
+     "y": 70,
+     "s": "a = (1, 2)",
+     "renk": "navy",
+     "fs": 15,
+     "hiza": "sol",
+     "kalin": true
+    },
+    {
+     "id": "bT",
+     "t": "yazi",
+     "x": 290,
+     "y": 104,
+     "s": "b = (−3, 1)",
+     "renk": "gold",
+     "fs": 15,
+     "hiza": "sol",
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "rT",
+     "t": "yazi",
+     "x": 290,
+     "y": 138,
+     "s": "2a + b = (−1, 5)",
+     "renk": "ok",
+     "fs": 15,
+     "hiza": "sol",
+     "kalin": true,
+     "o": 0
+    },
+    {
+     "id": "xT",
+     "t": "yazi",
+     "x": 290,
+     "y": 190,
+     "s": "x: 2·1 + (−3) = −1",
+     "renk": "ink",
+     "fs": 14,
+     "hiza": "sol",
+     "o": 0
+    },
+    {
+     "id": "yT",
+     "t": "yazi",
+     "x": 290,
+     "y": 218,
+     "s": "y: 2·2 + 1 = 5",
+     "renk": "ink",
+     "fs": 14,
+     "hiza": "sol",
+     "o": 0
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "<b>a</b> = (1, 2): 1 kare doğu, 2 kare kuzey. Hedef: 2<b>a</b> + <b>b</b> vektörünü kurmak."
+    },
+    {
+     "yazi": "2<b>a</b>: aynı yönde, iki kat uzun. İki bileşen de 2 ile çarpıldı: (2, 4).",
+     "ms": 1100,
+     "d": {
+      "va": {
+       "x2": 220,
+       "y2": 100
+      },
+      "aT": {
+       "s": "2a = (2, 4)"
+      }
+     }
+    },
+    {
+     "yazi": "<b>b</b> = (−3, 1), 2<b>a</b>'nın ucuna eklendi: uç uca ekleme.",
+     "ms": 1000,
+     "d": {
+      "vb": {
+       "o": 1
+      },
+      "bT": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Bileşke, ilk başlangıçtan son uca: 2<b>a</b> + <b>b</b> = (−1, 5).",
+     "ms": 1000,
+     "d": {
+      "vr": {
+       "o": 1
+      },
+      "rT": {
+       "o": 1
+      }
+     }
+    },
+    {
+     "yazi": "Aynı sonuç bileşenlerden: x için 2·1 + (−3) = −1, y için 2·2 + 1 = 5. Kural: <b>önce çarp, sonra topla</b>.",
+     "ms": 900,
+     "d": {
+      "xT": {
+       "o": 1
+      },
+      "yT": {
+       "o": 1
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "3.5",
+   "yer": "Gözle. Kuvvet de bir vektördür",
+   "baslik": "Uzaklaştıkça hangi kuvvetler belirleyici kalır?",
+   "vb": [
+    420,
+    262
+   ],
+   "nesne": [
+    {
+     "id": "olc",
+     "t": "yazi",
+     "x": 210,
+     "y": 32,
+     "s": "Ölçek: atom çekirdeğinin içi",
+     "renk": "ink",
+     "fs": 16,
+     "kalin": true
+    },
+    {
+     "id": "n0",
+     "t": "yazi",
+     "x": 150,
+     "y": 83,
+     "s": "Güçlü çekirdek",
+     "renk": "ink",
+     "fs": 14,
+     "hiza": "sag",
+     "kalin": true
+    },
+    {
+     "id": "k0",
+     "t": "kutu",
+     "x": 160,
+     "y": 62,
+     "w": 230,
+     "h": 32,
+     "rx": 8,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 2
+    },
+    {
+     "id": "s0",
+     "t": "yazi",
+     "x": 275,
+     "y": 83,
+     "s": "etkin",
+     "renk": "ink",
+     "fs": 14
+    },
+    {
+     "id": "n1",
+     "t": "yazi",
+     "x": 150,
+     "y": 131,
+     "s": "Elektromanyetik",
+     "renk": "ink",
+     "fs": 14,
+     "hiza": "sag",
+     "kalin": true
+    },
+    {
+     "id": "k1",
+     "t": "kutu",
+     "x": 160,
+     "y": 110,
+     "w": 230,
+     "h": 32,
+     "rx": 8,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 2
+    },
+    {
+     "id": "s1",
+     "t": "yazi",
+     "x": 275,
+     "y": 131,
+     "s": "etkin",
+     "renk": "ink",
+     "fs": 14
+    },
+    {
+     "id": "n2",
+     "t": "yazi",
+     "x": 150,
+     "y": 179,
+     "s": "Zayıf çekirdek",
+     "renk": "ink",
+     "fs": 14,
+     "hiza": "sag",
+     "kalin": true
+    },
+    {
+     "id": "k2",
+     "t": "kutu",
+     "x": 160,
+     "y": 158,
+     "w": 230,
+     "h": 32,
+     "rx": 8,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 2
+    },
+    {
+     "id": "s2",
+     "t": "yazi",
+     "x": 275,
+     "y": 179,
+     "s": "etkin",
+     "renk": "ink",
+     "fs": 14
+    },
+    {
+     "id": "n3",
+     "t": "yazi",
+     "x": 150,
+     "y": 227,
+     "s": "Kütle çekim",
+     "renk": "ink",
+     "fs": 14,
+     "hiza": "sag",
+     "kalin": true
+    },
+    {
+     "id": "k3",
+     "t": "kutu",
+     "x": 160,
+     "y": 206,
+     "w": 230,
+     "h": 32,
+     "rx": 8,
+     "renk": "gold",
+     "dolgu": "gold2",
+     "kal": 2
+    },
+    {
+     "id": "s3",
+     "t": "yazi",
+     "x": 275,
+     "y": 227,
+     "s": "etkin",
+     "renk": "ink",
+     "fs": 14
+    }
+   ],
+   "adim": [
+    {
+     "yazi": "Çekirdeğin içinde, çok kısa uzaklıkta, <b>dört kuvvet de</b> iş başındadır. En güçlüsü güçlü çekirdek kuvvetidir."
+    },
+    {
+     "yazi": "Bir atom ötede güçlü ve zayıf kuvvetin etkisi kalmaz: menzilleri <b>çekirdek boyu</b> kadardır. Atomları ve molekülleri elektromanyetik kuvvet bağlar.",
+     "ms": 1100,
+     "d": {
+      "olc": {
+       "s": "Ölçek: atom ve molekül"
+      },
+      "k0": {
+       "o": 0.25
+      },
+      "k2": {
+       "o": 0.25
+      },
+      "s0": {
+       "s": "menzil dışı"
+      },
+      "s2": {
+       "s": "menzil dışı"
+      },
+      "s1": {
+       "s": "belirleyici"
+      }
+     }
+    },
+    {
+     "yazi": "Gök cisimleri elektrikçe yaklaşık nötrdür; artı ve eksi yüklerin etkileri birbirini götürür. Yalnız çeken <b>kütle çekim</b> birikir ve baskın olur.",
+     "ms": 1100,
+     "d": {
+      "olc": {
+       "s": "Ölçek: gezegen ve galaksi"
+      },
+      "k1": {
+       "o": 0.45
+      },
+      "s1": {
+       "s": "etkiler birbirini götürür"
+      },
+      "s3": {
+       "s": "belirleyici"
+      }
+     }
+    },
+    {
+     "yazi": "Şiddet sırası ile baskınlık aynı şey değildir: hangi kuvvetin belirleyici olduğu <b>menzile ve ölçeğe</b> de bağlıdır."
+    }
+   ]
+  }
+ ],
+ "harita": {
+  "baslik": "Haftanın haritası: bileşenlerle topla, kuvvetleri karşılaştır",
+  "vb": [
+   380,
+   352
+  ],
+  "nesne": [
+   {
+    "id": "n0",
+    "t": "kutu",
+    "x": 100,
+    "y": 6,
+    "w": 180,
+    "h": 54,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.1",
+    "o": 1
+   },
+   {
+    "id": "t0",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 29,
+    "s": "Kareli düzlem",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.1",
+    "o": 1
+   },
+   {
+    "id": "s0",
+    "t": "yazi",
+    "x": 190.0,
+    "y": 50,
+    "s": "bileşenler (x, y)",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.1",
+    "o": 1
+   },
+   {
+    "id": "n1",
+    "t": "kutu",
+    "x": 4,
+    "y": 100,
+    "w": 170,
+    "h": 54,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "t1",
+    "t": "yazi",
+    "x": 89.0,
+    "y": 123,
+    "s": "Üç yöntem",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "s1",
+    "t": "yazi",
+    "x": 89.0,
+    "y": 144,
+    "s": "tek bileşke R",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.2",
+    "o": 0
+   },
+   {
+    "id": "n2",
+    "t": "kutu",
+    "x": 4,
+    "y": 196,
+    "w": 170,
+    "h": 54,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "t2",
+    "t": "yazi",
+    "x": 89.0,
+    "y": 219,
+    "s": "Büyüklük, yön",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "s2",
+    "t": "yazi",
+    "x": 89.0,
+    "y": 240,
+    "s": "Pisagor, işaretler",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.3",
+    "o": 0
+   },
+   {
+    "id": "n3",
+    "t": "kutu",
+    "x": 206,
+    "y": 100,
+    "w": 170,
+    "h": 54,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "t3",
+    "t": "yazi",
+    "x": 291.0,
+    "y": 123,
+    "s": "Sayıyla çarp",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "s3",
+    "t": "yazi",
+    "x": 291.0,
+    "y": 144,
+    "s": "k·a = (k·x, k·y)",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.4",
+    "o": 0
+   },
+   {
+    "id": "n4",
+    "t": "kutu",
+    "x": 206,
+    "y": 196,
+    "w": 170,
+    "h": 54,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t4",
+    "t": "yazi",
+    "x": 291.0,
+    "y": 219,
+    "s": "Kuvvet",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s4",
+    "t": "yazi",
+    "x": 291.0,
+    "y": 240,
+    "s": "bir vektördür",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "n5",
+    "t": "kutu",
+    "x": 206,
+    "y": 292,
+    "w": 170,
+    "h": 54,
+    "rx": 10,
+    "renk": "navy",
+    "dolgu": "paper",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "t5",
+    "t": "yazi",
+    "x": 291.0,
+    "y": 315,
+    "s": "4 temel kuvvet",
+    "fs": 15,
+    "renk": "ink",
+    "kalin": true,
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "s5",
+    "t": "yazi",
+    "x": 291.0,
+    "y": 336,
+    "s": "benzer ve farklı",
+    "fs": 13,
+    "renk": "ink2",
+    "git": "3.5",
+    "o": 0
+   },
+   {
+    "id": "a1",
+    "t": "ok",
+    "x1": 150,
+    "y1": 60,
+    "x2": 100,
+    "y2": 97,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a2",
+    "t": "ok",
+    "x1": 206,
+    "y1": 127,
+    "x2": 177,
+    "y2": 127,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a3",
+    "t": "ok",
+    "x1": 89,
+    "y1": 154,
+    "x2": 89,
+    "y2": 193,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a4",
+    "t": "ok",
+    "x1": 150,
+    "y1": 154,
+    "x2": 250,
+    "y2": 193,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   },
+   {
+    "id": "a5",
+    "t": "ok",
+    "x1": 291,
+    "y1": 250,
+    "x2": 291,
+    "y2": 289,
+    "renk": "ink2",
+    "kal": 2,
+    "o": 0
+   }
+  ],
+  "adim": [
+   {
+    "yazi": "Kareli düzlemde her vektör iki sayıyla yazılır: <b>a</b> = (a<sub>x</sub>, a<sub>y</sub>). Sağ ve yukarı +, sol ve aşağı − (3.1)."
+   },
+   {
+    "yazi": "Bileşenler ayrı toplanınca bileşke çıkar. Uç uca ekleme ve paralelkenar aynı <b>R</b>'yi çizer; sıra önemsizdir (3.2).",
+    "d": {
+     "n1": {
+      "o": 1
+     },
+     "t1": {
+      "o": 1
+     },
+     "s1": {
+      "o": 1
+     },
+     "a1": {
+      "o": 1
+     }
+    }
+   },
+   {
+    "yazi": "<b>R</b>'nin büyüklüğü Pisagor ile, yönelimi bileşenlerin işaretlerinden okunur; trigonometri gerekmez (3.3).",
+    "d": {
+     "n2": {
+      "o": 1
+     },
+     "t2": {
+      "o": 1
+     },
+     "s2": {
+      "o": 1
+     },
+     "a3": {
+      "o": 1
+     }
+    }
+   },
+   {
+    "yazi": "Sayıyla çarpılan vektörün iki bileşeni de çarpılır; sonra aynı kuralla toplanır (3.4).",
+    "d": {
+     "n3": {
+      "o": 1
+     },
+     "t3": {
+      "o": 1
+     },
+     "s3": {
+      "o": 1
+     },
+     "a2": {
+      "o": 1
+     }
+    }
+   },
+   {
+    "yazi": "Kuvvet de bir vektördür; bütün kuvvetler dört temel kuvvete dayanır ve benzerlik ile farklılıklarıyla karşılaştırılır (3.5). Bir kutuya dokun, o bölüme git.",
+    "d": {
+     "n4": {
+      "o": 1
+     },
+     "t4": {
+      "o": 1
+     },
+     "s4": {
+      "o": 1
+     },
+     "n5": {
+      "o": 1
+     },
+     "t5": {
+      "o": 1
+     },
+     "s5": {
+      "o": 1
+     },
+     "a4": {
+      "o": 1
+     },
+     "a5": {
+      "o": 1
+     }
+    }
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "bolum": "3.1",
+   "on": "Kareli düzlemde bir vektörün bileşenleri nasıl okunur?",
+   "arka": "Başlangıçtan uca kaç kare sağa ya da sola (x), kaç kare yukarı ya da aşağı (y) gidildiği sayılır. Sağ ve yukarı +, sol ve aşağı −."
+  },
+  {
+   "bolum": "3.1",
+   "on": "Bir vektör kareli düzlemde başka bir yere kaydırılırsa bileşenleri değişir mi?",
+   "arka": "Hayır. Büyüklüğü ve yönü aynı kalır; eşit vektörlerin bileşenleri aynıdır."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Uç uca, paralelkenar ve bileşen yöntemlerinin bileşkeleri arasında nasıl bir ilişki vardır?",
+   "arka": "Üçü aynı bileşkeyi verir: <b>R</b> = (a<sub>x</sub> + b<sub>x</sub>, a<sub>y</sub> + b<sub>y</sub>)."
+  },
+  {
+   "bolum": "3.2",
+   "on": "Uç uca eklemede bileşkeyi ilk vektörün ucundan son vektörün ucuna çizmek neden yanlıştır?",
+   "arka": "Bileşke, ilk vektörün başlangıcından son vektörün ucuna çizilir. İki ucu birleştiren ok bir farktır (<b>a</b> − <b>b</b> ya da <b>b</b> − <b>a</b>)."
+  },
+  {
+   "bolum": "3.3",
+   "on": "<b>R</b> = (1, −4) birimin büyüklüğü ve yönelimi nedir?",
+   "arka": "√17 ≈ 4,1 birim; güneydoğu tarafı, güneye daha yakın (|−4| &gt; |1|)."
+  },
+  {
+   "bolum": "3.3",
+   "on": "İki vektörün büyüklükleri toplamı neden genellikle bileşkenin büyüklüğü değildir?",
+   "arka": "Farklı yönlerde bileşenlerin bir kısmı birbirini götürür: |<b>R</b>| ≤ |<b>a</b>| + |<b>b</b>|. Eşitlik yalnız aynı yöndeki vektörlerde olur."
+  },
+  {
+   "bolum": "3.4",
+   "on": "k·<b>a</b> vektörünün bileşenleri nasıl bulunur?",
+   "arka": "İki bileşen de k ile çarpılır: k·<b>a</b> = (k·a<sub>x</sub>, k·a<sub>y</sub>). k negatifse yön ters döner."
+  },
+  {
+   "bolum": "3.4",
+   "on": "2<b>a</b> − <b>b</b> hesaplanırken en sık hangi hata yapılır?",
+   "arka": "<b>b</b>'nin işaretini değiştirmeyi unutmak. Doğrusu: 2<b>a</b> + (−1)·<b>b</b> = (2a<sub>x</sub> − b<sub>x</sub>, 2a<sub>y</sub> − b<sub>y</sub>)."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Kütle çekim ile elektromanyetik kuvvet çekme ve itme bakımından nasıl ayrılır?",
+   "arka": "Kütle çekim yalnız çeker. Elektromanyetik kuvvet, yüklerin işaretine göre çeker ya da iter."
+  },
+  {
+   "bolum": "3.5",
+   "on": "Dört temel kuvvet karşılaştırılırken hangi ölçütler kullanılır?",
+   "arka": "Neye etki ettiği, menzili, şiddet sırası ve çekip itmesi. Matematiksel formül kullanılmaz."
+  }
+ ]
+}

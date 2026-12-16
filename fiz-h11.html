@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fizik 9 · Hafta 11 · Kuvvet ve vektör pekiştirme</title>
+<style>
+:root{
+  --bg:#f5f7fb; --paper:#ffffff; --ink:#14213d; --ink2:#3d4a6b; --line:#d5dbe8;
+  --navy:#1b2f6e; --navy2:#2f4aa8; --sky:#dfe7ff; --gold:#c98a12; --gold2:#fff3d6;
+  --ok:#1f7a4d; --ok2:#dff5e9; --bad:#b3261e; --bad2:#fde4e2; --tip:#7a4d00;
+  --r:10px; --font:system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,sans-serif;
+}
+[data-theme="dark"]{
+  --bg:#0f1526; --paper:#182036; --ink:#e9edf7; --ink2:#b8c2dc; --line:#2b3654;
+  --navy:#9fb3ff; --navy2:#7d95f0; --sky:#1f2c55; --gold:#f0b642; --gold2:#3a2d0f;
+  --ok:#5ed39a; --ok2:#123524; --bad:#ff8a80; --bad2:#3d1613; --tip:#f0c98a;
+}
+[data-theme="light"]{--navy:#9a3b00;--navy2:#b8470c;--sky:#ffe8d6;--gold:#1b4f9c;--gold2:#dce8ff}
+[data-theme="dark"]{--navy:#ffb37a;--navy2:#f07a2a;--sky:#4a2410;--gold:#8fb4ff;--gold2:#16264a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.55;font-size:17px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+[data-motion="off"] *{animation:none!important;transition:none!important}
+
+/* üst şerit */
+.top{position:static;z-index:20;background:var(--navy);color:#fff;padding:10px 14px}
+[data-theme="dark"] .top{background:#101a3d}
+.top .row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;max-width:1040px;margin:0 auto}
+.top .crumb{font-size:14px;opacity:.9;flex:1;min-width:200px}
+.top .crumb b{font-size:16px;display:block;opacity:1}
+.top button{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:20px;padding:5px 11px;font:inherit;font-size:13px;cursor:pointer}
+.top button:focus-visible,button:focus-visible,[tabindex]:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.prog{height:6px;background:rgba(255,255,255,.25);border-radius:3px;margin-top:8px;max-width:1040px;margin-left:auto;margin-right:auto;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--gold);transition:width .4s}
+
+/* sekmeler */
+nav.tabs{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:19}
+nav.tabs .in{display:flex;gap:4px;overflow-x:auto;padding:8px 10px;max-width:1040px;margin:0 auto;scrollbar-width:thin}
+nav.tabs button{flex:0 0 auto;border:1px solid transparent;background:none;color:var(--ink2);padding:7px 12px;border-radius:20px;font:inherit;font-size:14px;cursor:pointer;white-space:nowrap;display:flex;gap:6px;align-items:center}
+nav.tabs button[aria-selected="true"]{background:var(--sky);color:var(--navy);border-color:var(--navy2);font-weight:600}
+nav.tabs button .n{width:20px;height:20px;border-radius:50%;background:var(--line);color:var(--ink);font-size:12px;display:inline-flex;align-items:center;justify-content:center;font-weight:600}
+nav.tabs button.done .n{background:var(--ok);color:#fff}
+
+main{max-width:1040px;margin:0 auto;padding:18px 14px 60px}
+section.tab{display:none}
+section.tab.active{display:block}
+h1{font-size:clamp(26px,5vw,38px);line-height:1.15;margin:8px 0 6px;color:var(--navy)}
+h2{font-size:clamp(22px,4vw,28px);margin:0 0 12px;color:var(--navy)}
+h3{font-size:19px;margin:26px 0 8px}
+p{margin:8px 0;max-width:72ch}
+.lead{font-size:19px;color:var(--ink2)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin:14px 0}
+.box{border-left:5px solid var(--navy2);background:var(--sky);padding:12px 14px;border-radius:0 var(--r) var(--r) 0;margin:14px 0}
+.box.def{border-color:var(--navy2)}
+.box.warn{border-color:var(--gold);background:var(--gold2)}
+.box.life{border-color:var(--ok);background:var(--ok2)}
+.box .t{font-weight:700;margin-bottom:4px}
+.formula{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;margin:10px 0;display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center}
+.formula .m{font-size:21px;font-variant-numeric:tabular-nums}
+.formula .why{font-size:14px;color:var(--ink2);max-width:36ch}
+@media(max-width:560px){.formula{grid-template-columns:1fr}}
+sup{font-size:.7em;vertical-align:.5em}
+.rad{white-space:nowrap}
+.rad::before{content:"√";font-size:1.05em}
+.rad>i{font-style:normal;border-top:1.5px solid currentColor;padding:0 2px}
+.rad.n3::before{content:"∛"} .rad.n4::before{content:"∜"}
+.rad.nx{position:relative} .rad.nx::before{content:"√"} .rad.nx>small{position:absolute;left:-2px;top:-8px;font-size:.55em}
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:.9em;margin:0 2px}
+.frac>span:first-child{border-bottom:1.5px solid currentColor;padding:0 3px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.steps li{margin:6px 0}
+.steps .why{color:var(--ink2);font-size:15px}
+.steps li.k7h{display:none}.steps li.k7in{animation:k7f .45s ease}@keyframes k7f{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.k7bar{margin:6px 0 2px;padding:10px 12px;border:1px dashed var(--line);border-radius:10px}.k7bar .k7q{margin:0 0 8px}.k7bar .k7row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+@media print{.steps li.k7h{display:list-item}.k7bar{display:none}}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:10px 0}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:var(--sky);color:var(--navy)}
+kbd{background:var(--line);padding:1px 6px;border-radius:4px;font-size:.85em}
+
+/* etkileşim */
+.sim{background:var(--paper);border:2px solid var(--navy2);border-radius:var(--r);padding:14px;margin:16px 0}
+.sim h3{margin-top:0}
+.sim .hint{font-size:14px;color:var(--ink2);background:var(--bg);padding:8px 10px;border-radius:6px;margin-bottom:10px}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.ctrl button,.btn{background:var(--navy2);color:#fff;border:0;border-radius:8px;padding:8px 14px;font:inherit;font-size:15px;cursor:pointer;min-height:40px}
+.ctrl button.alt,.btn.alt{background:var(--paper);color:var(--navy);border:1.5px solid var(--navy2)}
+.ctrl label{display:flex;align-items:center;gap:6px;font-size:14px}
+input[type=range]{width:260px;max-width:100%;height:32px;accent-color:var(--navy2)}
+input[type=number],input[type=text]{font:inherit;padding:7px 9px;border:1.5px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);width:110px}
+.readout{font-size:18px;font-variant-numeric:tabular-nums;margin:8px 0;padding:8px 10px;background:var(--sky);border-radius:8px;display:inline-block}
+svg{max-width:100%;height:auto;display:block}
+.svgwrap{background:var(--bg);border-radius:8px;padding:6px}
+
+/* test */
+.q{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:14px;margin:12px 0}
+.q .stem{font-weight:600;margin-bottom:8px}
+.q .tag{font-size:12px;color:var(--navy);background:var(--sky);padding:2px 8px;border-radius:10px;margin-left:6px;font-weight:600}
+.opts{display:grid;gap:6px}
+.opts label{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border:1.5px solid var(--line);border-radius:8px;cursor:pointer}
+.opts label:has(input:checked){border-color:var(--navy2);background:var(--sky)}
+.q.right .opts label:has(input:checked){border-color:var(--ok);background:var(--ok2)}
+.q.wrong .opts label:has(input:checked){border-color:var(--bad);background:var(--bad2)}
+.fb{display:none;margin-top:10px;padding:10px;border-radius:8px;font-size:15px}
+.q.right .fb{display:block;background:var(--ok2);border-left:4px solid var(--ok)}
+.q.wrong .fb{display:block;background:var(--bad2);border-left:4px solid var(--bad)}
+.q.shown .fb{display:block;background:var(--sky);border-left:4px solid var(--navy2)}
+.q .qn{display:inline-block;font-size:12px;font-weight:700;color:var(--ink2);border:1px solid var(--line);border-radius:10px;padding:1px 8px;margin-right:6px;vertical-align:1px}
+.q.empty .fb{display:block;background:var(--paper);border:1px dashed var(--line);color:var(--ink2)}
+.opts label.key{border-color:var(--ok);box-shadow:inset 4px 0 0 var(--ok)}
+.res{border:1.5px solid var(--line);border-radius:var(--r);padding:12px 14px;margin:12px 0;background:var(--paper);font-size:16px;font-weight:400}
+.res .big{font-size:21px;font-weight:700;line-height:1.3}
+.res .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.res .chips a{font-size:14px;padding:4px 12px;border-radius:999px;border:1.5px solid var(--bad);color:var(--bad);text-decoration:none;min-height:36px;display:inline-flex;align-items:center}
+.res .chips a.e{border-color:var(--line);color:var(--ink2)}
+.res .note{font-size:14.5px;color:var(--ink2);margin-top:8px}
+#quizRes{scroll-margin-top:72px}
+.score{font-size:20px;font-weight:700;margin:14px 0}
+.nextbtn{margin:24px 0 0;display:flex;gap:10px;flex-wrap:wrap}
+.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.summary .card{margin:0}
+.summary .card b{display:block;color:var(--navy);margin-bottom:4px}
+@media(max-width:600px){.top{position:static;padding:8px 12px}.top .crumb{font-size:12px}.top .crumb b{font-size:14px}.top button{padding:4px 9px;font-size:12px}nav.tabs{top:0}}
+footer{max-width:1040px;margin:0 auto;padding:10px 14px 40px;font-size:13px;color:var(--ink2);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.sr{position:absolute;left:-9999px}
+section table{display:block;max-width:100%;overflow-x:auto}
+/* s4.12: erişilebilirlik ve kullanım düzeltmeleri */
+:root{color-scheme:light}[data-theme="dark"]{color-scheme:dark}
+[data-theme="dark"] .ctrl button:not(.alt):not(.link),[data-theme="dark"] .btn:not(.alt):not(.link),[data-theme="dark"] nav.tabs button.done .n{color:#0f1526}
+.ctrl button,.btn{min-height:44px}
+.ctrl label{flex-wrap:wrap}
+select{font:inherit;font-size:16px;min-height:44px;max-width:100%;padding:6px 10px;border:1.5px solid var(--ink2);border-radius:8px;background:var(--paper);color:var(--ink)}
+input[type=radio],input[type=checkbox]{width:20px;height:20px;accent-color:var(--navy2);flex:0 0 auto}
+.sim label:has(input[type=checkbox]),.sim label:has(input[type=radio]){min-height:40px;padding:6px 0}
+textarea{font:inherit;font-size:16px;padding:8px 10px;border:1.5px solid var(--ink2);border-radius:8px;background:var(--paper);color:var(--ink);resize:vertical;min-height:110px;line-height:1.45}
+nav.tabs{background-image:linear-gradient(var(--gold),var(--gold));background-repeat:no-repeat;background-position:left bottom;background-size:var(--p,0%) 3px}
+nav.tabs button{min-height:40px}
+#tabCnt{display:none}
+@media(max-width:600px){
+ #tabCnt{position:absolute;right:0;top:0;bottom:3px;display:flex;align-items:center;padding:0 10px 0 22px;font-size:13px;font-weight:700;color:var(--ink2);background:linear-gradient(90deg,transparent,var(--paper) 18px);pointer-events:none;font-variant-numeric:tabular-nums}
+ nav.tabs .in{padding-right:58px}
+ .top .crumb{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.top .crumb b{white-space:normal}}
+@media(min-width:700px){.sim svg,.svgwrap svg{max-width:min(100%,640px);max-height:72vh;margin-inline:auto}}
+.box,.sim .hint,.q .stem,.fb,section>ul,section>ol{max-width:78ch}
+details.fold>summary,details.recall>summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center;gap:6px 10px;flex-wrap:wrap;list-style:none}
+details.fold>summary::-webkit-details-marker,details.recall>summary::-webkit-details-marker{display:none}
+details.fold>summary::before,details.recall>summary::before{content:"▸";color:var(--navy2)}
+details.fold[open]>summary::before,details.recall[open]>summary::before{content:"▾"}
+details.fold[open]>summary{margin-bottom:6px}
+summary .sub{font-weight:400;font-size:14px;color:var(--ink2)}
+details.recall{margin:18px 0;border:1px solid var(--line);border-radius:var(--r);padding:4px 14px;background:var(--paper)}
+.tblhint{font-size:13px;color:var(--ink2);margin:10px 0 -4px}
+table.scrollx{box-shadow:inset -12px 0 10px -10px rgba(0,0,0,.35)}
+.resetline{margin-top:6px}
+.btn.link{background:none;border:0;color:var(--ink2);text-decoration:underline;padding:0 4px;font-size:14px}
+#toast{position:fixed;left:50%;bottom:18px;transform:translate(-50%,16px);background:var(--ink);color:var(--paper);padding:10px 18px;border-radius:999px;font-size:15px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:50;max-width:92vw;text-align:center}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+/* s5: sabit anlamsal renkler (ders paleti yalnız marka renklerini değiştirir) */
+:root{--def:#2f4aa8;--def2:#e3eaff;--warn:#a85b00;--warn2:#fff1d6}
+[data-theme="dark"]{--def:#8ea6ff;--def2:#1c2850;--warn:#f0b642;--warn2:#3a2d0f}
+.box,.box.def{border-left-color:var(--def);background:var(--def2)}
+.box.warn{border-left-color:var(--warn);background:var(--warn2)}
+.box.life{border-left-color:var(--ok);background:var(--ok2)}
+.opts label:has(input:checked){border-color:var(--ink2);background:var(--bg);box-shadow:inset 0 0 0 1px var(--ink2)}
+h3{scroll-margin-top:64px}
+.sub{font-weight:400;font-size:14px;color:var(--ink2)}
+/* s5: iki deneme */
+.q.try .fb{display:block;background:var(--warn2);border-left:4px solid var(--warn)}
+.opts label.off{opacity:.55;text-decoration:line-through}
+.opts input:disabled+span{cursor:default}
+/* s5: Dur ve dene */
+.dvd{margin:18px 0;border:2px dashed var(--def);border-radius:var(--r);padding:10px 12px 4px;background:var(--paper)}
+.dvdh{font-weight:700;color:var(--def);display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.dvd .q{border:0;padding:6px 0;margin:6px 0}
+nav.secchips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 14px;align-items:center}
+nav.secchips a{font-size:14px;border:1.5px solid var(--line);border-radius:999px;padding:6px 12px;text-decoration:none;color:var(--ink);background:var(--paper);min-height:36px;display:inline-flex;align-items:center;gap:4px}
+nav.secchips a.ok{border-color:var(--ok)}
+nav.secchips a.ok::after{content:"✓";color:var(--ok);font-weight:700}
+/* s5: tahmin, gözlem, hesap */
+.pred{border:1.5px solid var(--def);background:var(--def2);border-radius:8px;padding:10px 12px;margin:10px 0}
+.predh,.calch{font-weight:700;margin-bottom:4px}
+.pred .ctrl button{text-align:left}
+.predr{margin-top:8px;padding:8px 10px;border-radius:6px;background:var(--paper)}
+.predr.ok{border-left:4px solid var(--ok)}.predr.no{border-left:4px solid var(--warn)}
+.goz{margin:10px 0;padding-top:8px;border-top:1px solid var(--line)}
+.goz textarea{width:100%;min-height:70px;margin-top:6px}
+.goz .ans{background:var(--paper);border-left:4px solid var(--ok);padding:8px 10px;border-radius:0 6px 6px 0}
+.calc{border:1.5px solid var(--def);background:var(--def2);border-radius:8px;padding:10px 12px;margin:10px 0}
+.calc input{width:140px;font-size:16px;min-height:44px}
+.calcfb{font-size:15px;min-height:1.2em}
+.okc{color:var(--ok);font-weight:700}.noc{color:var(--bad);font-weight:700}
+/* s5: süre, düzey, hafta özeti */
+.dk{display:inline-block;font-size:13px;font-weight:600;color:var(--ink2);border:1px solid var(--line);border-radius:999px;padding:1px 9px;margin-left:8px;vertical-align:4px;white-space:nowrap}
+.plan{font-size:15px;color:var(--ink2);margin:6px 0 12px}
+.q .lv{display:inline-block;font-size:12px;font-weight:600;border-radius:10px;padding:1px 8px;margin-right:6px;vertical-align:1px;border:1px solid var(--line);color:var(--ink2)}
+.q .lv.l1{border-color:var(--ok);color:var(--ok)}.q .lv.l2{border-color:var(--def);color:var(--def)}.q .lv.l3{border-color:var(--warn);color:var(--warn)}
+.wk .wkg{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:8px 0}
+.wk .wkg div{background:var(--bg);border-radius:8px;padding:8px 10px;font-size:14px;color:var(--ink2)}
+.wk .wkg b{display:block;font-size:19px;color:var(--ink)}
+/* s5: bileşen kiti */
+.spd{margin:4px 0 8px}.spd button{min-width:56px}
+.zrow{display:flex;justify-content:flex-end;margin-top:4px}
+.zbtn{background:var(--paper);color:var(--ink);border:1.5px solid var(--line);border-radius:8px;font:inherit;font-size:14px;padding:6px 12px;min-height:40px;cursor:pointer}
+#k5zoom{position:fixed;inset:0;z-index:60;background:var(--bg);display:flex;flex-direction:column}
+#k5zoom .zbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 12px;background:var(--paper);border-bottom:1px solid var(--line);font-size:14px;color:var(--ink2)}
+#k5zoom .zin{flex:1;overflow:auto;padding:10px;-webkit-overflow-scrolling:touch}
+#k5zoom .zin svg{max-height:none;margin:0}
+.stickyfig{position:sticky;top:56px;z-index:5;background:var(--paper)}
+@media(max-width:600px){
+ table.tcards,table.tcards tbody{display:block;border:0;box-shadow:none;overflow:visible}
+ table.tcards thead,table.tcards tr.k5hr{display:none}
+ table.tcards tr{display:block;border:1px solid var(--line);border-radius:8px;margin:8px 0;padding:6px 10px;background:var(--paper)}
+ table.tcards td,table.tcards th{display:block;border:0;padding:3px 0;background:none;color:inherit;text-align:left}
+ table.tcards [data-th]::before{content:attr(data-th);display:block;font-size:12px;font-weight:700;color:var(--ink2)}
+}
+/* k6 adım adım animasyon */
+.sim.anim{border-left:5px solid var(--gold)}
+.sim.anim .svgwrap svg{max-width:560px;display:block;margin:auto}
+.k6cap{min-height:3.2em;margin:8px 0 4px;padding:10px 12px;background:var(--gold2);border-radius:10px;font-size:16px;line-height:1.5}
+.k6ctl{align-items:center}.k6ctl .k6num{min-width:3.2em;text-align:center}
+.k6dots{display:inline-flex;gap:6px;margin-left:4px}.k6dots i{width:10px;height:10px;border-radius:50%;background:var(--line);cursor:pointer;display:inline-block}.k6dots i.on{background:var(--gold)}
+.k6hot{cursor:pointer}.k6hot:focus{outline:none}.k6hot:focus-visible,.k6hot.k6sel{stroke:var(--gold);stroke-width:4}
+text.k6hot{text-decoration:underline dotted}
+.k6tip{margin-top:2px}
+.k6map text:not(.k6hot){pointer-events:none}.k6git{cursor:pointer}text.k6git{text-decoration:none}
+h3.k6flash{background:var(--gold2);border-radius:8px;transition:background .4s}
+details.k6txt>summary{font-weight:600}
+</style>
+</head>
+<body data-theme="light" data-motion="on">
+
+<header class="top">
+  <div class="row">
+    <div class="crumb">Fizik · Tema 2 Kuvvet ve Hareket · Hafta 11 · FİZ.9.2.4, FİZ.9.2.5<b>Kareli düzlemde dik bileşenlerle bileşke (trigonometrisiz), sayıyla çarpılmış vektörlerin toplanması ve dört temel kuvvetin benzerlik ve farkları</b></div>
+    <a href="index.html" style="color:#fff;font-size:13px;text-decoration:none;border:1px solid rgba(255,255,255,.35);border-radius:20px;padding:5px 11px">← Ana sayfa</a><button id="themeBtn" aria-label="Koyu/açık tema">☾ Koyu tema</button>
+    <button id="motionBtn" aria-label="Animasyonları durdur/başlat">⏸ Animasyonları durdur</button>
+  </div>
+  <div class="prog" aria-hidden="true"><i id="progBar"></i></div>
+  <span class="sr" id="progText" aria-live="polite"></span>
+</header>
+
+<nav class="tabs" aria-label="Bölümler"><div class="in" role="tablist" id="tabbar"></div></nav>
+
+<main>
+
+<div id="noLogin" class="box warn" style="display:none;margin-top:0"><div class="t">Giriş yapılmadı</div>İlerlemen yalnızca bu cihazda kalır ve puan kazanmazsın. <a href="index.html">Ana sayfadan giriş yap</a>, sonra bu sayfaya dön.</div>
+
+<section class="tab" id="t1" role="tabpanel" aria-labelledby="tab1">
+  <h1>İki halat çekiyor: kuvvetleri toplanıyor mu?</h1>
+  <p class="lead">Deprem tatbikatında iki iş makinesi bir beton bloğunu iki halatla çekiyor. Kareli bir planda birinci halatın kuvveti 8 kN doğuya ve 3 kN kuzeye, ikincisininki 8 kN doğuya ve 3 kN güneye uzanıyor. Her halat yaklaşık 8,5 kN ile çekiyor. Blok 17 kN'luk bir kuvvetle mi çekilir? Hangi yöne gider? Bu hafta kuvvetleri kareli düzlemde <b>dik bileşenleriyle</b> toplayıp bu soruyu trigonometri kullanmadan cevaplayacağız; sonra doğadaki <b>dört temel kuvveti</b> karşılaştıracağız.</p>
+  <div class="card"><b>Program çıktıları</b>
+    <p><b>FİZ.9.2.4</b> Vektörlerin toplanmasında kullanılan uç uca ekleme ve paralelkenar yöntemi ile bileşenlerine ayırma işlemine ilişkin tümevarımsal akıl yürütebilme: a) yöntemleri inceleyerek örüntüleri bulur; b) genelleme yapar.</p>
+    <p><b>FİZ.9.2.5</b> Doğadaki temel kuvvetleri karşılaştırabilme: a) özelliklerini belirler; b) benzerlikleri listeler; c) farklılıkları listeler.</p>
+    <p class="sm">Sınır: trigonometrik hesaplamalardan kaçınılır, bileşenlere ayırmada dik kartezyen koordinat sistemiyle sınırlı kalınır; dört temel kuvvet matematiksel model kullanmadan karşılaştırılır.</p>
+  </div>
+  <div class="box def"><div class="t">Bu haftanın hedefleri (Tema 2 · Kuvvet ve Hareket) · tahmini süre 80 dk</div>Kareli düzlemde bir vektörün bileşenlerini okumak · uç uca ekleme, paralelkenar ve bileşen yöntemlerinin aynı bileşkeyi verdiğini örüntüden genellemek · bileşkenin büyüklüğünü Pisagor ile, yönelimini bileşenlerin işaretinden bulmak · sayıyla çarpılmış vektörleri toplamak (zenginleştirme) · dört temel kuvvetin özelliklerini, benzerliklerini ve farklılıklarını listelemek.</div>
+  <div class="box warn"><div class="t">Bu haftanın sınırları</div>Açı ve trigonometri yok: H4–H5'teki özel açılı bileşen hesapları 11. sınıfın önizlemesiydi. Bileşenleri kareleri sayarak buluyoruz. Dört temel kuvvette sayısal oran ya da formül yok; yalnız özellik ve sıralama.</div>
+  <div class="nextbtn"><button class="btn" data-done="1" data-go="2">Anladım, hatırlatmaya geç →</button></div>
+</section>
+<section class="tab" id="t2" role="tabpanel" aria-labelledby="tab2">
+  <h2>Hatırlatma ve aralıklı tekrar</h2>
+  <div class="grid2">
+    <div class="card"><b>Geçen hafta: hareketin vektörleri</b><p>Yer değiştirme ve hız vektöreldir: büyüklükleri ve yönleri vardır. Ortalama hız, yer değiştirmenin yönündedir. Bu hafta vektörleri iki boyutta, kareli düzlemde topluyoruz.</p></div>
+    <div class="card"><b>H3: vektör ve sayıyla çarpma</b><p>Vektörün büyüklüğü, doğrultusu ve yönü vardır. Büyüklüğü, doğrultusu ve yönü aynı iki vektör eşittir. k·<b>a</b> vektörünün büyüklüğü |k| katıdır; k negatifse yönü ters döner.</p></div>
+    <div class="card"><b>H4–H5: bileşke ve kuvvet</b><p>Bileşke uç uca ekleme ve paralelkenarla bulunur; kuvvet bir vektördür. Dört temel kuvveti H5'te tanıdık; bu hafta onları karşılaştırıyoruz.</p></div>
+    <div class="card"><b>Matematik köprüsü</b><p>Koordinat düzleminde noktanın bölgesi işaretlerden okunur: (+, +) I, (−, +) II, (−, −) III, (+, −) IV. Dik üçgende hipotenüs² = dik kenarların kareleri toplamı (Pisagor).</p></div>
+  </div>
+  <h3>Aralıklı tekrar (3 soru, anında geri bildirim)</h3>
+  <div id="miniQuiz"></div>
+  <div class="nextbtn"><button class="btn" data-done="2" data-go="3">Konu anlatımına geç →</button></div>
+</section>
+<section class="tab" id="t3" role="tabpanel" aria-labelledby="tab3">
+  <h2>Konu anlatımı</h2>
+  <h3>3.1 Kareli düzlemde vektör ve bileşenleri</h3>
+  <p><b>Gözle.</b> Kareli düzlemde sağ doğu (+x), yukarısı kuzey (+y); bir kare 1 birim. Aşağıda <b>a</b> iki farklı yerde, <b>b</b> bir yerde çizildi; kesikli oklar her vektörün başlangıcından ucuna önce yatay, sonra düşey gidişi gösteriyor.</p>
+  <div class="svgwrap"><svg viewBox="0 0 400 274" role="img" aria-label="Kareli düzlemde a = (5, 2) iki farklı yerde ve b = (−2, −4); kesikli oklar bileşenler"><line x1="12" y1="262" x2="12" y2="12" class="s-ln" stroke-width="1"/><line x1="37" y1="262" x2="37" y2="12" class="s-ln" stroke-width="1"/><line x1="62" y1="262" x2="62" y2="12" class="s-ln" stroke-width="1"/><line x1="87" y1="262" x2="87" y2="12" class="s-ln" stroke-width="1"/><line x1="112" y1="262" x2="112" y2="12" class="s-ln" stroke-width="1"/><line x1="137" y1="262" x2="137" y2="12" class="s-ln" stroke-width="1"/><line x1="162" y1="262" x2="162" y2="12" class="s-ln" stroke-width="1"/><line x1="187" y1="262" x2="187" y2="12" class="s-ln" stroke-width="1"/><line x1="212" y1="262" x2="212" y2="12" class="s-ln" stroke-width="1"/><line x1="237" y1="262" x2="237" y2="12" class="s-ln" stroke-width="1"/><line x1="262" y1="262" x2="262" y2="12" class="s-ln" stroke-width="1"/><line x1="287" y1="262" x2="287" y2="12" class="s-ln" stroke-width="1"/><line x1="312" y1="262" x2="312" y2="12" class="s-ln" stroke-width="1"/><line x1="337" y1="262" x2="337" y2="12" class="s-ln" stroke-width="1"/><line x1="362" y1="262" x2="362" y2="12" class="s-ln" stroke-width="1"/><line x1="387" y1="262" x2="387" y2="12" class="s-ln" stroke-width="1"/><line x1="12" y1="262" x2="387" y2="262" class="s-ln" stroke-width="1"/><line x1="12" y1="237" x2="387" y2="237" class="s-ln" stroke-width="1"/><line x1="12" y1="212" x2="387" y2="212" class="s-ln" stroke-width="1"/><line x1="12" y1="187" x2="387" y2="187" class="s-ln" stroke-width="1"/><line x1="12" y1="162" x2="387" y2="162" class="s-ln" stroke-width="1"/><line x1="12" y1="137" x2="387" y2="137" class="s-ln" stroke-width="1"/><line x1="12" y1="112" x2="387" y2="112" class="s-ln" stroke-width="1"/><line x1="12" y1="87" x2="387" y2="87" class="s-ln" stroke-width="1"/><line x1="12" y1="62" x2="387" y2="62" class="s-ln" stroke-width="1"/><line x1="12" y1="37" x2="387" y2="37" class="s-ln" stroke-width="1"/><line x1="12" y1="12" x2="387" y2="12" class="s-ln" stroke-width="1"/><line x1="37.0" y1="237.0" x2="151.0" y2="237.0" class="s-i2" stroke-width="2.5" stroke-dasharray="5 4"/><polygon points="162.0,237.0 151.0,242.5 151.0,231.5" class="f-i2"/><line x1="162.0" y1="237.0" x2="162.0" y2="198.0" class="s-i2" stroke-width="2.5" stroke-dasharray="5 4"/><polygon points="162.0,187.0 167.5,198.0 156.5,198.0" class="f-i2"/><line x1="37.0" y1="237.0" x2="151.8" y2="191.1" class="s-nv" stroke-width="4"/><polygon points="162.0,187.0 153.8,196.2 149.7,186.0" class="f-nv"/><text x="99.5" y="257" text-anchor="middle" class="f-i2" font-size="14" font-weight="700">x: +5</text><text x="170" y="217" text-anchor="start" class="f-i2" font-size="14" font-weight="700">y: +2</text><text x="92.0" y="202.0" text-anchor="middle" class="f-nv" font-size="16" font-weight="700">a</text><line x1="212.0" y1="112.0" x2="326.8" y2="66.1" class="s-nv" stroke-width="4"/><polygon points="337.0,62.0 328.8,71.2 324.7,61.0" class="f-nv"/><text x="277.0" y="56" text-anchor="middle" class="f-nv" font-size="14" font-weight="700">a (kaydırıldı)</text><text x="274.5" y="132" text-anchor="middle" class="f-i2" font-size="14" font-weight="700">yine (5, 2)</text><line x1="137.0" y1="37.0" x2="98.0" y2="37.0" class="s-i2" stroke-width="2.5" stroke-dasharray="5 4"/><polygon points="87.0,37.0 98.0,31.5 98.0,42.5" class="f-i2"/><line x1="87.0" y1="37.0" x2="87.0" y2="126.0" class="s-i2" stroke-width="2.5" stroke-dasharray="5 4"/><polygon points="87.0,137.0 81.5,126.0 92.5,126.0" class="f-i2"/><line x1="137.0" y1="37.0" x2="91.9" y2="127.2" class="s-gd" stroke-width="4"/><polygon points="87.0,137.0 87.0,124.7 96.8,129.6" class="f-gd"/><text x="112" y="29" text-anchor="middle" class="f-i2" font-size="14" font-weight="700">x: −2</text><text x="79" y="92" text-anchor="end" class="f-i2" font-size="14" font-weight="700">y: −4</text><text x="124.5" y="97.0" text-anchor="middle" class="f-gd" font-size="16" font-weight="700">b</text><circle cx="37" cy="237" r="4" class="f-ink"/><circle cx="212" cy="112" r="4" class="f-ink"/><circle cx="137" cy="37" r="4" class="f-ink"/></svg></div>
+  <p><b>Karşılaştır.</b> <b>a</b> nereye kaydırılırsa kaydırılsın 5 kare sağa, 2 kare yukarı gidiyor. <b>b</b> ise 2 kare sola, 4 kare aşağı gidiyor: sol ve aşağı gidişi eksi işaretiyle yazıyoruz.</p>
+  <div class="box def"><div class="t">Genelleme → tanım: dik bileşenler</div><b>Bilgi:</b> Bir vektörün x ekseni boyunca gidişine <b>x bileşeni</b>, y ekseni boyunca gidişine <b>y bileşeni</b> denir ve <b>a</b> = (a<sub>x</sub>, a<sub>y</sub>) diye yazılır. Bileşen = uç koordinatı − başlangıç koordinatı. Sağ ve yukarı +, sol ve aşağı −. Eşit vektörlerin bileşenleri aynıdır; vektörü kaydırmak bileşenleri değiştirmez.</div>
+  <h3>3.2 Üç yöntem, tek bileşke</h3>
+  <p><b>Gözle.</b> Aşağıdaki simülasyonda <b>a</b> = (5, 2) ve <b>b</b> = (−2, 3) üç yolla toplanıyor. Yöntemleri sırayla seç, sonra okların uçlarını sürükleyip başka vektörlerle dene.</p>
+  <div class="sim">
+    <h3>Kareli düzlemde üç yöntem</h3>
+    <div class="hint">Turuncu <b>a</b>, mavi <b>b</b>, yeşil bileşke <b>R</b>. Okların uçlarındaki halkaları sürükle (uçlar kareli noktalara oturur). Yöntem düğmeleriyle uç uca ekleme, paralelkenar ve bileşenler arasında geç; "▶ Göster" yapımı oynatır. Görev: (1) Üç yöntemde R aynı mı? (2) "Sıra" düğmesiyle b'yi önce ekle: R değişiyor mu? (3) R'nin bileşenleri a ve b'nin bileşenleriyle nasıl ilişkili?</div>
+    <div class="ctrl" id="uyM"></div>
+    <div class="ctrl"><button id="uyGo">▶ Göster</button><button class="alt" id="uySw">Sıra: önce a, sonra b</button><button class="alt" id="uyRs">↺ Sıfırla</button></div>
+    <div class="svgwrap"><svg id="uySvg" viewBox="0 0 400 400" role="img" aria-label="Kareli düzlemde a ve b vektörleri ve bileşke R"><g id="uyG"></g><circle id="uyHa" r="12" cx="0" cy="0"/><circle id="uyHb" r="12" cx="0" cy="0"/></svg></div>
+    <div class="readout rd" id="uyOut"></div>
+  </div>
+  <div class="box def"><div class="t">Bu simülasyon neyi gösteriyor?</div>Uç uca eklemede b, a'nın ucuna kaydırılır; paralelkenarda ikisi aynı noktadan çizilir ve R ortak başlangıçtan çıkan köşegendir; bileşen yönteminde x'ler ve y'ler ayrı toplanır. Üçü aynı R'yi verir ve sıra sonucu değiştirmez.</div>
+  <div class="box def"><div class="t">Genelleme → tanım: bileşke vektör</div><b>Bilgi:</b> İki ya da daha çok vektörün toplamına <b>bileşke vektör</b> denir. Kareli düzlemde bileşke, bileşenler ayrı ayrı toplanarak bulunur: <b>R</b> = (a<sub>x</sub> + b<sub>x</sub>, a<sub>y</sub> + b<sub>y</sub>). Uç uca ekleme ve paralelkenar yöntemi aynı oku çizer. Toplamada sıra önemsizdir: <b>a</b> + <b>b</b> = <b>b</b> + <b>a</b>.</div>
+  <h3>3.3 Bileşkenin büyüklüğü ve yönelimi</h3>
+  <p><b>Gözle.</b> <b>R</b> = (3, 5) okunun bileşenleri bir dik üçgen kurar: yatay kenar 3 kare, düşey kenar 5 kare, <b>R</b> hipotenüs.</p>
+  <div class="box def"><div class="t">Genelleme → tanım: büyüklük ve yönelim</div><b>Bilgi:</b> Bileşkenin büyüklüğü Pisagor bağıntısıyla bulunur: |<b>R</b>| = √(R<sub>x</sub>² + R<sub>y</sub>²). (3, 5) için √34 ≈ 5,83 birim. Yönelimi işaretler söyler; büyüklüğü daha büyük olan bileşen, okun hangi yöne <b>daha yakın</b> olduğunu gösterir. Bileşenler eşit büyüklükteyse ok iki yönün tam ortasındadır.</div>
+  <div class="tw"><table>
+    <tr><th>Bileşenler</th><th>Bölge</th><th>Yönelim</th></tr>
+    <tr><td>(4, 1)</td><td>(+, +) I</td><td>kuzeydoğu tarafı, doğuya daha yakın</td></tr>
+    <tr><td>(−2, 5)</td><td>(−, +) II</td><td>kuzeybatı tarafı, kuzeye daha yakın</td></tr>
+    <tr><td>(−3, −3)</td><td>(−, −) III</td><td>güneybatı tarafı, tam ortada</td></tr>
+    <tr><td>(1, −6)</td><td>(+, −) IV</td><td>güneydoğu tarafı, güneye daha yakın</td></tr>
+  </table></div>
+  <div class="box warn"><div class="t">Tuzak: büyüklükler toplanmaz</div>3.2'deki <b>a</b> = (5, 2) ve <b>b</b> = (−2, 3) için |<b>a</b>| ≈ 5,39 ve |<b>b</b>| ≈ 3,61; toplamları yaklaşık 9 birim, ama |<b>R</b>| ≈ 5,83 birim. Farklı yönlerdeki vektörlerin bir kısmı birbirini götürür: |<b>R</b>| ≤ |<b>a</b>| + |<b>b</b>|; eşitlik yalnız aynı yönde.</div>
+  <div class="box warn"><div class="t">Fen lisesi derinliği (program dışı)</div>Açılı bir vektörün bileşenleri 11. sınıfta trigonometriyle (sinüs ve kosinüs) hesaplanır; H4–H5'teki özel üçgen hesapları bunun önizlemesiydi. Bu kutudaki bilgi bu haftanın sorularında kullanılmaz.</div>
+  <h3>3.4 Sayıyla çarpılmış vektörleri toplama (zenginleştirme)</h3>
+  <p><b>Gözle.</b> <b>a</b> = (2, −1) vektörünü farklı sayılarla çarpalım:</p>
+  <div class="tw"><table>
+    <tr><th>k</th><th>k·<b>a</b></th><th>Ne oldu?</th></tr>
+    <tr><td>3</td><td>(6, −3)</td><td>aynı yön, 3 kat uzun</td></tr>
+    <tr><td>½</td><td>(1; −0,5)</td><td>aynı yön, yarı uzunluk</td></tr>
+    <tr><td>−1</td><td>(−2, 1)</td><td>zıt vektör: yön ters</td></tr>
+    <tr><td>0</td><td>(0, 0)</td><td>sıfır vektör</td></tr>
+  </table></div>
+  <p><b>Karşılaştır.</b> Her satırda iki bileşen de aynı sayıyla çarpılıyor; işaretler k negatifken birlikte değişiyor.</p>
+  <div class="box def"><div class="t">Genelleme → kural</div><b>Bilgi:</b> k·<b>a</b> = (k·a<sub>x</sub>, k·a<sub>y</sub>). Sayıyla çarpılmış vektörleri toplamak için önce her vektörü çarp, sonra bileşenleri topla: m·<b>a</b> + n·<b>b</b> = (m·a<sub>x</sub> + n·b<sub>x</sub>, m·a<sub>y</sub> + n·b<sub>y</sub>). Fark da bir toplamdır: <b>a</b> − <b>b</b> = <b>a</b> + (−1)·<b>b</b>; paralelkenarın öbür köşegeni bu farktır.</div>
+  <h3>3.5 Dört temel kuvvet: benzer ve farklı yönler</h3>
+  <p><b>Gözle.</b> Kuvvet de bir vektördür; az önceki toplama kuralları bütün kuvvetler için geçerlidir. Peki kuvvetler nereden gelir? Bilinen bütün etkileşimler dört temel kuvvete dayanır. Kimlik kartları (şiddete göre sıralı):</p>
+  <div class="tw"><table>
+    <tr><th>Kuvvet</th><th>Neye etki eder?</th><th>Menzil</th><th>Çeker mi, iter mi?</th><th>Nerede belirleyici?</th></tr>
+    <tr><td>Güçlü çekirdek</td><td>proton ve nötronlar</td><td>çekirdek boyu kadar</td><td>çekirdekte bir arada tutar</td><td>atom çekirdeği</td></tr>
+    <tr><td>Elektromanyetik</td><td>elektrik yüklü cisimler</td><td>çok uzaklara ulaşır</td><td>hem çeker hem iter</td><td>atom, molekül, ışık, sürtünme, itme</td></tr>
+    <tr><td>Zayıf çekirdek</td><td>parçacıklar (ör. nötron)</td><td>çekirdek boyundan da kısa</td><td>parçacığın türünü değiştirir</td><td>nötronun protona dönüşmesi, Güneş'in enerjisi</td></tr>
+    <tr><td>Kütle çekim</td><td>kütlesi olan her cisim, ne kadar küçük olursa olsun</td><td>çok uzaklara ulaşır</td><td>yalnız çeker</td><td>ağırlık, gezegenler, galaksiler</td></tr>
+  </table></div>
+  <div class="grid2">
+    <div class="card"><b>Benzerlikler (dördünde ortak)</b><p>1) Hepsi iki cisim ya da parçacık arasındaki karşılıklı bir etkileşimdir. 2) Hepsi vektöreldir: büyüklüğü ve yönü vardır, öbür kuvvetlerle vektör olarak toplanır. 3) Hepsi temas gerektirmeden, aradaki boşluk üzerinden etki eder.</p></div>
+    <div class="card"><b>Farklılıklar (karşılaştırma ölçütleri)</b><p>1) Neye etki ettiği: kütle, elektrik yükü ya da çekirdek parçacıkları. 2) Menzil: ikisi çok uzaklara ulaşır, ikisi çekirdek içinde kalır. 3) Şiddet sırası: güçlü &gt; elektromanyetik &gt; zayıf &gt; kütle çekim. 4) Çekip itme: yalnız çekme, hem çekme hem itme ya da tür değiştirme.</p></div>
+  </div>
+  <div class="box life"><div class="t">Çıkış kartları (ders sonunda kâğıda yaz)</div>A) Dört temel kuvvetin bir benzerliğini yaz. B) İki farklılık yaz ve hangi ölçütü kullandığını söyle. C) Bugün gördüğün bir olayı bir temel kuvvetle eşleştir (ör. masadaki bardağın düşmemesi). D) Hâlâ merak ettiğin bir soruyu yaz.</div>
+  <div class="nextbtn"><button class="btn" data-done="3" data-go="4">Günlük yaşam örneklerine geç →</button></div>
+</section>
+<section class="tab" id="t4" role="tabpanel" aria-labelledby="tab4">
+  <h2>Günlük yaşamdan örnekler</h2>
+  <div class="card"><h3 class="h0">1 · Izgara sokaklarda kurye: hangi yoldan gidersen git</h3>
+    <p><b>Durum:</b> İzmit'te sokakları ızgara gibi dik kesişen bir mahallede bir kurye bisikleti 5 blok doğuya, 2 blok kuzeye, 1 blok batıya ve 4 blok kuzeye gidiyor (1 blok = 100 m, örnek değerler).</p>
+    <p><b>Kavramla bağ:</b> Her gidiş bir yer değiştirme vektörüdür; bileşke yer değiştirme, bileşenler ayrı toplanarak bulunur.</p>
+    <p><b>Analiz:</b> x: 5 − 1 = 4 blok; y: 2 + 4 = 6 blok. <b>R</b> = (4, 6) blok. Kurye 12 blok (1200 m) yol aldı; ızgarada geri dönmeden en kısa yol 4 + 6 = 10 blok (1000 m). Kuş uçuşu uzaklık √(4² + 6²) = √52 ≈ 7,21 blok ≈ <b>721 m</b>.</p>
+    <p><b>Sonuç:</b> Sıra ne olursa olsun bileşke aynıdır; yalnız doğu ve kuzey gidilen her rota 10 blok sürer. Batıya dönülen 1 blok, rotayı 2 blok uzattı.</p></div>
+  <div class="card"><h3 class="h0">2 · Enkaz tatbikatı: iki halatla blok çekmek</h3>
+    <p><b>Durum:</b> Kocaeli'de bir deprem tatbikatında iki iş makinesi bir beton bloğu çekiyor: <b>F</b><sub>1</sub> = (8, 3) kN, <b>F</b><sub>2</sub> = (8, −3) kN (doğu ve kuzey +; örnek değerler).</p>
+    <p><b>Kavramla bağ:</b> Bloğa etki eden toplam kuvvet, iki kuvvetin bileşkesidir; bileşenlerle toplanır.</p>
+    <p><b>Analiz:</b> x: 8 + 8 = 16 kN; y: 3 + (−3) = 0. Bileşke <b>16 kN doğuya</b>. Her halat √73 ≈ 8,5 kN çekiyor; büyüklükler toplamı ≈ 17,1 kN. Kuzey ve güney bileşenleri birbirini götürdü.</p>
+    <p><b>Sonuç:</b> Yan bileşenler bloğu ilerletmez, halatları ve bağlantı noktalarını zorlar. Halatları blokun gideceği doğrultuya yakın tutmak hem daha etkili hem daha güvenlidir.</p></div>
+  <div class="card"><h3 class="h0">3 · Güneş enerjili şarj: bir masada dört temel kuvvet</h3>
+    <p><b>Durum:</b> Bir öğrenci telefonunu balkondaki güneş enerjili şarj cihazıyla şarj ediyor; telefon masanın üstünde duruyor.</p>
+    <p><b>Kavramla bağ:</b> Bu sıradan sahnenin her parçası bir temel kuvvete dayanır.</p>
+    <p><b>Analiz:</b> Telefonu aşağı çeken ağırlık <b>kütle çekim</b>dir. Masanın telefonu tutması, ekrana dokunma ve şarj akımı <b>elektromanyetik</b>tir. Güneş'in enerjisinin ilk adımında parçacıkların türü değişir: <b>zayıf çekirdek</b> kuvveti. Telefonun atomlarındaki çekirdekleri <b>güçlü çekirdek</b> kuvveti bir arada tutar.</p>
+    <p><b>Sonuç:</b> Uzun menzilli iki kuvveti doğrudan hissederiz; kısa menzilli ikisi görünmez ama onlarsız ne madde ne Güneş ışığı olurdu.</p></div>
+  <div class="nextbtn"><button class="btn" data-done="4" data-go="5">Etkileşimli materyale geç →</button></div>
+</section>
+<section class="tab" id="t5" role="tabpanel" aria-labelledby="tab5">
+  <h2>Etkileşimli materyal</h2>
+  <div class="sim">
+    <h3>Vektör avı: sayıyla çarp, uç uca ekle</h3>
+    <div class="hint"><b>a</b> = (2, 1) ve <b>b</b> = (−1, 2) sabit. m ve n sürgüleriyle m·<b>a</b> + n·<b>b</b> vektörünü kur; ucu kırmızı halkaya (hedef) oturtmaya çalış. "▶ Kur" önce m·<b>a</b>'yı, sonra ucuna n·<b>b</b>'yi çizer. Görev: dört hedefi bul; Görev 2 ile Görev 4'ün katsayılarını karşılaştır.</div>
+    <div class="ctrl" id="vaT"></div>
+    <div class="ctrl">
+      <label>m <input type="range" id="vaM" min="-3" max="3" step="0.5" value="1"><output id="vaMo">1</output></label>
+      <label>n <input type="range" id="vaN" min="-3" max="3" step="0.5" value="0"><output id="vaNo">0</output></label>
+    </div>
+    <div class="ctrl"><button id="vaGo">▶ Kur</button><button class="alt" id="vaRs">↺ Sıfırla</button></div>
+    <div class="svgwrap"><svg id="vaSvg" viewBox="0 0 400 400" role="img" aria-label="Kareli düzlemde m·a, n·b ve hedef nokta"></svg></div>
+    <div class="readout rd" id="vaOut"></div>
+  </div>
+  <div class="box def"><div class="t">Bu simülasyon neyi gösteriyor?</div>Sayıyla çarpılan vektörün iki bileşeninin de aynı sayıyla çarpıldığını ve çarpılmış vektörlerin uç uca eklenerek toplandığını. Hedef yarıya inince iki katsayı da yarıya iner; aynı doğrultuda olmayan iki vektörle düzlemdeki her noktaya uygun m ve n ile ulaşılır.</div>
+  <div class="sim">
+    <h3>Dört temel kuvvet: kimlik kartı ayıklayıcı</h3>
+    <div class="hint">Her cümle için, cümlenin doğru olduğu kuvvetlerin düğmelerine dokun (birden çok seçebilirsin; "Hepsi" dördünü birden seçer). Sonra "Kontrol et". Dördünde de doğru olan cümleler <b>benzerlik</b>, yalnız bazılarında doğru olanlar <b>farklılık</b> listesine girer.</div>
+    <div id="kkBox"></div>
+    <div class="ctrl"><button id="kkGo">Kontrol et</button><button class="alt" id="kkRs">↺ Sıfırla</button></div>
+    <div class="ctrl" id="kkF"></div>
+    <div class="readout rd" id="kkOut"></div>
+  </div>
+  <div class="box def"><div class="t">Bu simülasyon neyi gösteriyor?</div>Dört temel kuvveti formül kullanmadan karşılaştırmayı: ortak özellikler (etkileşim olmaları, vektörel olmaları, uzaklıkla zayıflamaları) benzerliktir; neye etki ettikleri, menzilleri, şiddet sıraları ve çekip itmeleri farklılıktır.</div>
+  <div class="box def"><div class="t">Gözlem soruları</div>1) "Kareli düzlemde üç yöntem" simülasyonunda <b>a</b> = (4, −1), <b>b</b> = (−1, 3) kur. R kaçtır, büyüklüğü ve yönelimi nedir? Sırayı değiştirince ne oluyor? &nbsp; 2) Vektör avında Görev 3'ü çöz. m ve n kaçtır? m·<b>a</b> ve n·<b>b</b>'nin bileşenlerini yaz. &nbsp; 3) Kimlik kartı ayıklayıcıda hangi cümleler benzerlik çıktı? Hangi cümle tam iki kuvvette doğru?</div>
+  <div class="box life"><div class="t">Fen lisesi uygulaması (*) · Gerçek sayıyla çarpılmış vektörlerin toplanması</div>Program, bileşke hesaplanırken gerçek sayıyla çarpılmış vektörlerin toplanmasına yer verilmesini önerir. Görev: Vektör avındaki <b>a</b> ve <b>b</b> ile (1, 0) noktasına ulaşmak istiyorsun. Bileşenlerden iki eşitlik kur (x: 2m − n = 1, y: m + 2n = 0) ve m, n'yi bul. Neden sürgülerin 0,5'lik adımlarıyla bu hedefe ulaşılamıyor? Sonra kendi <b>a</b> ve <b>b</b> çiftini seç: hangi çiftlerle bazı noktalara hiç ulaşılamaz?</div>
+  <div class="nextbtn"><button class="btn" data-done="5" data-go="6">Çözümlü örneklere geç →</button></div>
+</section>
+<section class="tab" id="t6" role="tabpanel" aria-labelledby="tab6">
+  <h2>Çözümlü örnekler</h2>
+  <div class="card"><h3 class="h0">Temel · Kareli düzlemde <b>a</b> = (2, 5) ve <b>b</b> = (4, −2). Bileşkeyi bileşenlerle bul, büyüklüğünü ve yönelimini söyle.</h3>
+    <ol class="steps"><li>x: 2 + 4 = 6; y: 5 + (−2) = 3. <b>R</b> = <b>(6, 3)</b>.<div class="why">Bileşenler kendi eksenlerinde, işaretleriyle toplanır.</div></li><li>|<b>R</b>| = √(6² + 3²) = √45 ≈ <b>6,7 birim</b>.<div class="why">R<sub>x</sub> ve R<sub>y</sub> dik kenarlar, R hipotenüstür.</div></li><li>İki bileşen +, x daha büyük: <b>kuzeydoğu tarafı, doğuya daha yakın</b>.<div class="why">İşaretler bölgeyi, büyük bileşen yakın olunan yönü verir.</div></li></ol></div>
+  <div class="card"><h3 class="h0">Temel · Bir kutuya aynı anda 20 N doğuya ve 21 N kuzeye iki kuvvet etki ediyor. Bileşke kuvvet nedir?</h3>
+    <ol class="steps"><li><b>R</b> = (20, 21) N.<div class="why">Biri tamamen x, öbürü tamamen y yönünde; bileşenler doğrudan yazılır.</div></li><li>|<b>R</b>| = √(400 + 441) = √841 = <b>29 N</b>.<div class="why">Dik kuvvetlerin büyüklükleri toplanmaz (41 N değil); Pisagor kullanılır.</div></li><li>Yönelim: kuzeydoğu tarafı, kuzeye biraz daha yakın (21 &gt; 20).<div class="why">Bileşenler neredeyse eşit olduğu için ok, iki yönün ortasına çok yakındır.</div></li></ol></div>
+  <div class="card"><h3 class="h0">Orta · <b>a</b> = (1, 4), <b>b</b> = (3, −1), <b>c</b> = (−6, −1). <b>a</b> + <b>b</b> + <b>c</b> nedir? Toplama sırası değişirse ne olur?</h3>
+    <ol class="steps"><li>x: 1 + 3 − 6 = −2; y: 4 − 1 − 1 = 2. <b>R</b> = <b>(−2, 2)</b>.<div class="why">Üç ya da daha çok vektörde de kural aynı: x'ler ayrı, y'ler ayrı.</div></li><li>|<b>R</b>| = √8 ≈ <b>2,8 birim</b>; kuzeybatı tarafı, tam ortada.<div class="why">|R<sub>x</sub>| = |R<sub>y</sub>| olduğu için ok kuzey ile batının tam ortasındadır.</div></li><li>Sıra değişse de R aynı; büyüklükler toplamı ≈ 13,4 birim iken |<b>R</b>| yalnız ≈ 2,8.<div class="why">Sayıların toplanma sırası sonucu değiştirmez; büyük kısmı birbirini götürdü.</div></li></ol></div>
+  <div class="card"><h3 class="h0">Orta · <b>a</b> = (3, −1), <b>b</b> = (1, 2). 2<b>a</b> + 3<b>b</b> ve −½<b>a</b> vektörlerini bul.</h3>
+    <ol class="steps"><li>2<b>a</b> = (6, −2), 3<b>b</b> = (3, 6).<div class="why">Sayıyla çarpmada iki bileşen de çarpılır.</div></li><li>2<b>a</b> + 3<b>b</b> = (6 + 3, −2 + 6) = <b>(9, 4)</b>; büyüklüğü √97 ≈ 9,8 birim.<div class="why">Çarpılmış vektörler sıradan vektörler gibi bileşenleriyle toplanır.</div></li><li>−½<b>a</b> = <b>(−1,5; 0,5)</b>: <b>a</b>'nın zıt yönünde, yarı uzunlukta.<div class="why">Negatif sayı yönü çevirir, |−½| = ½ uzunluğu yarıya indirir.</div></li></ol></div>
+  <div class="card"><h3 class="h0">Fen lisesi · <b>a</b> = (1, −2), <b>b</b> = (2, 3). <b>a</b> + k·<b>b</b> = (7, 7) olması için k kaç olmalı? Hedef (7, 8) olsaydı?</h3>
+    <ol class="steps"><li>x: 1 + 2k = 7 → k = 3. y: −2 + 3k = 7 → k = 3.<div class="why">Her bileşen ayrı bir eşitlik verir; iki eşitlik aynı k'yi vermelidir.</div></li><li>İkisi de k = <b>3</b>: (1, −2) + (6, 9) = (7, 7) ✓.<div class="why">Sonucu yerine koyarak doğrulamak işaret hatalarını yakalar.</div></li><li>(7, 8) için x'ten k = 3, y'den k = 10/3 çıkar: uygun k <b>yoktur</b>.<div class="why">(6, 10) vektörü <b>b</b> ile aynı doğrultuda değil; k·<b>b</b> yalnız <b>b</b>'nin doğrultusundaki vektörleri verir.</div></li></ol></div>
+  <div class="card"><h3 class="h0">Fen lisesi · <b>a</b> = (2, 3), <b>b</b> = (x, −1). |<b>a</b> + <b>b</b>| = √20 olması için x kaç olabilir?</h3>
+    <ol class="steps"><li><b>a</b> + <b>b</b> = (2 + x, 2).<div class="why">Önce bileşke bileşen olarak yazılır, sonra büyüklük kurulur.</div></li><li>(2 + x)² + 2² = 20 → (2 + x)² = 16 → 2 + x = 4 ya da −4.<div class="why">Karesi 16 olan iki sayı vardır; eksi kökü unutmak bir çözümü kaybettirir.</div></li><li>x = <b>2</b> ya da x = <b>−6</b>: bileşke (4, 2) ya da (−4, 2).<div class="why">İki bileşke aynı uzunlukta ama biri doğu, öbürü batı tarafında: y eksenine göre simetrik.</div></li></ol></div>
+  <div class="nextbtn"><button class="btn" data-done="6" data-go="7">Kendini sına →</button></div>
+</section>
+<section class="tab" id="t7" role="tabpanel" aria-labelledby="tab7">
+  <h2>Kendini sına</h2>
+  <p>12 soru: 4 temel, 5 orta, 3 fen lisesi; ardından 2 açık uçlu soru. Aksi belirtilmedikçe doğu (sağ) +x, kuzey (yukarı) +y ve bir kare 1 birimdir.</p>
+  <div id="quiz"></div><div class="score" id="scoreBox"></div>
+  <div class="nextbtn"><button class="btn" id="quizCheck">Cevapları kaydet</button><button class="btn alt" id="quizReset">Testi temizle</button><button class="btn" data-done="7" data-go="8">Özete geç →</button></div>
+</section>
+<section class="tab" id="t8" role="tabpanel" aria-labelledby="tab8">
+  <h2>Özet ve tuzaklar</h2>
+  <div class="summary">
+    <div class="card"><b>Bileşenler</b>Kareli düzlemde <b>a</b> = (a<sub>x</sub>, a<sub>y</sub>): sağ ve yukarı +, sol ve aşağı −. Kaydırılan vektörün bileşenleri değişmez. k·<b>a</b> = (k·a<sub>x</sub>, k·a<sub>y</sub>).</div>
+    <div class="card"><b>Üç yöntem, tek bileşke</b>Uç uca ekleme, paralelkenar ve bileşen yöntemi aynı sonucu verir: <b>R</b> = (a<sub>x</sub> + b<sub>x</sub>, a<sub>y</sub> + b<sub>y</sub>). Sıra önemsizdir.</div>
+    <div class="card"><b>Büyüklük ve yönelim</b>|<b>R</b>| = √(R<sub>x</sub>² + R<sub>y</sub>²). İşaretler bölgeyi, büyük bileşen yakın olunan yönü söyler. |<b>R</b>| ≤ |<b>a</b>| + |<b>b</b>|. Trigonometri yok.</div>
+    <div class="card"><b>Dört temel kuvvet</b>Benzerlik: etkileşim, vektörel, uzaklıkla zayıflama. Farklılık: neye etki ettiği, menzil, şiddet sırası (güçlü &gt; elektromanyetik &gt; zayıf &gt; kütle çekim), çekip itme.</div>
+  </div>
+  <h3>Sık yapılan 5 hata</h3>
+  <ol>
+    <li>Bileşenleri işaretsiz okumak: sola ve aşağı gidişi de + yazmak.</li>
+    <li>Bileşkenin büyüklüğünü vektörlerin büyüklüklerini toplayarak bulmak.</li>
+    <li>Uç uca eklemede bileşkeyi iki ucu birleştirerek çizmek; paralelkenarda öbür köşegeni almak.</li>
+    <li>k·<b>a</b>'da yalnız bir bileşeni çarpmak ya da k negatifken işaretleri değiştirmemek.</li>
+    <li>Temel kuvvetlerde şiddet ile menzili karıştırmak: "en güçlü kuvvet her yerde baskındır" ya da "kütle çekim yalnız büyük cisimlere etki eder" demek.</li>
+  </ol>
+  <div class="box life"><div class="t">Gelecek haftaya köprü: Hafta 12</div><b>Hafta 12: Ünite 2 sentezi: nicelikler, vektörler, kuvvet, hareket.</b> Ölçme ve birimlerden hareketin kavramlarına kadar Tema 2'yi tek bir haritada birleştireceğiz. Hazırlık sorusu: Bir bisikletli 6 km doğuya, 2 km kuzeye, sonra 2 km batıya 30 dakikada gidiyor. Yer değiştirmenin bileşenleri, büyüklüğü ve ortalama hızın büyüklüğü nedir? Bisiklete etki eden ağırlık ve yolun tepkisi hangi temel kuvvetlere dayanır? <b>Ara Değerlendirme 2</b> Hafta 12'den sonra yapılacak ve H5–H12'yi kapsayacak.</div>
+  <div class="nextbtn"><button class="btn" data-done="8" data-go="1">Haftayı tamamladım ✓</button></div>
+</section>
+</main>
+<footer><span>Fen Lisesi 9 · Fizik · Tema 2 · Hafta 11 · FİZ.9.2.4, FİZ.9.2.5 · MEB Türkiye Yüzyılı Maarif Modeli'ne göre hazırlandı · <b>s4.0</b></span><button class="btn alt" id="resetAll" style="min-height:32px;padding:4px 10px;font-size:13px">İlerlemeyi sıfırla</button></footer>
+<script>
+(function(){
+"use strict";
+const S=JSON.parse(localStorage.getItem('ah9-student')||'null');
+const PAKET='fiz-h11', HAFTA=11;
+const BASEKEY='ah9-fiz-h11';
+const KEY=BASEKEY+(S?'-'+S.id:'');
+/* ==== VELİ RAPORU AYARI: Apps Script web uygulaması URL'sini tırnak içine yapıştır ==== */
+let WEBHOOK=localStorage.getItem('ah9-webhook')||'https://script.google.com/macros/s/AKfycbw8VTyagXZXHCfXm4SAO73OP6yTJWAshco_J7Yhiptx7QrNQC-NFwAMXmG-ELhO2PLpuQ/exec';
+const STUDENT='Öğrenci', PACKAGE='Fizik 9 · Tema 2 · Hafta 11 · Kuvvet ve vektör pekiştirme (FİZ.9.2.4, FİZ.9.2.5)';
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+let state={done:[],quiz:{},mini:{},theme:'light',motion:'on',session:null};
+try{const s=JSON.parse(localStorage.getItem(KEY));if(s)state=Object.assign(state,s);}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}};
+const TABS=['Neden?','Hatırlatma','Konu','Günlük yaşam','Etkileşim','Çözümlü','Kendini sına','Özet'];
+
+/* tema / hareket */
+const body=document.body;
+function applyTheme(){body.dataset.theme=state.theme;$('#themeBtn').textContent=state.theme==='dark'?'☀ Açık tema':'☾ Koyu tema';}
+function applyMotion(){body.dataset.motion=state.motion;$('#motionBtn').textContent=state.motion==='on'?'⏸ Animasyonları durdur':'▶ Animasyonları aç';if(state.motion==='off'){k6stopAll();if(typeof stopAll==='function')stopAll();}if(matchMedia('(prefers-reduced-motion: reduce)').matches)$('#motionBtn').textContent='Hareket azaltma açık (cihaz ayarı)';}
+$('#themeBtn').onclick=()=>{state.theme=state.theme==='dark'?'light':'dark';save();applyTheme();k4themeFix();};
+/* tema değişince (ya da önceden okunmuş renkle çizilen) şekilleri geçerli temanın renklerine çevir */
+const k4TM=(()=>{const names=[...new Set(([...document.querySelectorAll('style')].map(s=>s.textContent).join('').match(/--[a-z0-9-]+(?=\s*:)/g))||[])];
+  const rgb=v=>{const m=/^#([0-9a-f]{3}|[0-9a-f]{6})$/.exec(v);if(!m)return null;let h=m[1];if(h.length===3)h=h.replace(/./g,'$&$&');return 'rgb('+parseInt(h.slice(0,2),16)+', '+parseInt(h.slice(2,4),16)+', '+parseInt(h.slice(4,6),16)+')';};
+  const read=th=>{const o=body.dataset.theme;body.dataset.theme=th;const cs=getComputedStyle(body),r={};names.forEach(n=>{r[n]=cs.getPropertyValue(n).trim().toLowerCase();});body.dataset.theme=o;return r;};
+  const L=read('light'),D=read('dark');
+  const mk=(a,b)=>{const m={};names.forEach(n=>{const x=a[n],y=b[n];if(!x||!y||x===y||!/^#[0-9a-f]{3,6}$/.test(x))return;if(!(x in m)){m[x]=y;const rx=rgb(x),ry=rgb(y);if(rx&&ry)m[rx]=ry;}});const vals=new Set(Object.values(m));Object.keys(m).forEach(k=>{if(vals.has(k))delete m[k];});return m;};
+  return {toDark:mk(L,D),toLight:mk(D,L)};})();
+const k4COLA=['fill','stroke','stop-color'],k4COLSEL='[fill],[stroke],[stop-color],[style]';
+const k4curMap=()=>state.theme==='dark'?k4TM.toDark:k4TM.toLight;
+function k4fixEl(e,m){if(!e.getAttribute)return;for(const a of k4COLA){const v=e.getAttribute(a);if(v){const k=m[v.trim().toLowerCase()];if(k)e.setAttribute(a,k);}}
+  const st=e.getAttribute('style');if(st&&/#|rgb/.test(st)){const n=st.replace(/#[0-9a-fA-F]{6}\b|#[0-9a-fA-F]{3}\b|rgb\(\d+,\s*\d+,\s*\d+\)/g,x=>m[x.toLowerCase()]||x);if(n!==st)e.setAttribute('style',n);}}
+function k4themeFix(){const m=k4curMap();$$('main '+k4COLSEL.split(',').join(',main ')).forEach(e=>k4fixEl(e,m));}
+new MutationObserver(ms=>{const m=k4curMap();for(const r of ms){if(r.type==='attributes')k4fixEl(r.target,m);else r.addedNodes.forEach(n=>{if(n.nodeType===1){k4fixEl(n,m);n.querySelectorAll(k4COLSEL).forEach(e=>k4fixEl(e,m));}});}})
+  .observe(document.querySelector('main'),{subtree:true,childList:true,attributes:true,attributeFilter:['fill','stroke','stop-color','style']});
+$('#motionBtn').onclick=()=>{state.motion=state.motion==='on'?'off':'on';save();applyMotion();};
+const motionOn=()=>state.motion==='on'&&!matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* sekmeler */
+const bar=$('#tabbar');
+TABS.forEach((t,i)=>{const b=document.createElement('button');b.role='tab';b.id='tab'+(i+1);b.innerHTML='<span class="n">'+(i+1)+'</span>'+t;b.onclick=()=>go(i+1);bar.appendChild(b);});
+function go(i){k6stopAll();$$('section.tab').forEach(s=>s.classList.remove('active'));$('#t'+i).classList.add('active');
+  $$('#tabbar button').forEach((b,j)=>{b.setAttribute('aria-selected',j===i-1);b.classList.toggle('done',state.done.includes(j+1));});
+  window.scrollTo({top:0,behavior:motionOn()?'smooth':'auto'});location.hash='b'+i;renderProg();
+  const tb=$('#tab'+i),bx=$('#tabbar');if(tb&&bx){const r=tb.getBoundingClientRect(),br=bx.getBoundingClientRect();bx.scrollLeft+=r.left-br.left-(br.width-r.width)/2;}
+  const c=$('#tabCnt');if(c)c.textContent=i+'/8';state.last={t:i,y:0};save();setTimeout(k4tblHints,40);k5onTab(i);}
+function k4tblHints(){const sec=$('section.tab.active');if(!sec)return;k5tables(sec);sec.querySelectorAll('table').forEach(t=>{const sc=t.scrollWidth>t.clientWidth+4,h=t.previousElementSibling,has=!!(h&&h.classList.contains('tblhint'));
+  if(sc&&!has)t.insertAdjacentHTML('beforebegin','<div class="tblhint">↔ Tablo yana kayıyor: kaydırarak tamamını gör</div>');else if(!sc&&has)h.remove();t.classList.toggle('scrollx',sc);});}
+window.addEventListener('resize',()=>{clearTimeout(k4tblHints.t);k4tblHints.t=setTimeout(k4tblHints,200);});
+function k4toast(t){let e=$('#toast');if(!e){e=document.createElement('div');e.id='toast';e.setAttribute('role','status');document.body.appendChild(e);}e.textContent=t;e.classList.add('on');clearTimeout(e.t);e.t=setTimeout(()=>e.classList.remove('on'),2800);}
+function markDone(i){const nw=!state.done.includes(i);if(nw)state.done.push(i);save();syncProgress();if(nw)k4toast('✓ '+TABS[i-1]+' tamamlandı'+(S?' · +10 puan':'')+' · '+state.done.length+'/8');}
+let syncT=null;
+function syncProgress(){if(!S||!WEBHOOK)return;clearTimeout(syncT);syncT=setTimeout(()=>{const mini=MINI.reduce((a,q,i)=>a+(state.mini['m'+i]!=null&&+state.mini['m'+i]===q.a?1:0),0);
+  const d={action:'progress',id:S.id,pin:S.pin,paket:PAKET,hafta:HAFTA,done:state.done,mini,miniOf:MINI.length,activeSec:state.session?state.session.activeSec:0};
+  const cb='cb'+Date.now();const sc=document.createElement('script');window[cb]=r=>{delete window[cb];sc.remove();try{const p=r&&r.progress&&r.progress[PAKET];if(p){if(p.released&&p.locked&&state.quiz.submitted&&!state.quiz.released){state.quiz.released=1;save();renderQuiz();}if(!p.locked&&state.quiz.submitted){state.quiz.submitted='';state.quiz.released=0;save();renderQuiz();$('#scoreBox').textContent='Öğretmenin testi yeniden açtı; cevaplarını düzenleyip tekrar kaydedebilirsin.';}else if(p.locked&&!state.quiz.submitted){state.quiz.submitted=p.quizSubmitted||new Date().toISOString();save();renderQuiz();}}}catch(e){}};sc.onerror=()=>{delete window[cb];sc.remove();};sc.src=WEBHOOK+'?cb='+cb+'&d='+encodeURIComponent(JSON.stringify(d));document.body.appendChild(sc);},800);}
+function renderProg(){const p=Math.round(state.done.length/8*100);$('#progBar').style.width=p+'%';$('nav.tabs').style.setProperty('--p',p+'%');$('#progText').textContent='İlerleme %'+p;
+  $$('#tabbar button').forEach((b,j)=>b.classList.toggle('done',state.done.includes(j+1)));}
+$$('[data-go]').forEach(b=>b.onclick=()=>{markDone(+b.dataset.done);go(+b.dataset.go);});
+$('#resetAll').onclick=()=>{if(confirm('Tüm ilerleme ve test sonuçları silinsin mi?')){state.done=[];state.quiz={};state.mini={};state.chk={};state.pred={};state.goz={};state.hes={};state.last={t:1,y:0};state.session.resets=(state.session.resets||0)+1;save();location.hash='b1';location.reload();}};
+
+/* mini test */
+const MINI=[{"s": "<span class=\"tag\">Geçen hafta</span> Bir cismin ortalama hızının yönü hangi niceliğin yönüyle aynıdır?", "o": ["Yer değiştirmenin", "Anlık hızın", "Alınan yolun", "İvmenin"], "a": 0, "e": "Ortalama hız = yer değiştirme / süre; süre skaler olduğundan yön yer değiştirmeden gelir. Anlık hızın yönü yolculuk boyunca değişebilir; alınan yolun yönü yoktur; ivme hızın değişimiyle ilgilidir. Bu hafta yer değiştirmeleri kareli düzlemde toplayacağız."}, {"s": "<span class=\"tag\">2 hafta önce</span> AVM girişindeki döner kapının bir kanadına çizilen ok, kapı dönerken ne yapar ve bu hareket hangi türdendir?", "o": ["Ok yön değiştirir; dönme", "Ok hep aynı yönü gösterir; öteleme", "Kanat bir denge konumu çevresinde gidip gelir; titreşim", "Kanat yer değiştirmez; hareket yoktur"], "a": 0, "e": "Kanat düşey bir eksen çevresinde döner; üzerine çizilen ok sürekli yön değiştirir: dönme. Ötelemede ok hep aynı yönü gösterir; titreşimde bir denge konumu çevresinde gidip gelme olur. Kanadın noktaları yer değiştirir, yalnız eksendekiler yerinde kalır."}, {"s": "<span class=\"tag\">Matematik köprüsü</span> Koordinat düzleminde P(−4, 2) noktası hangi bölgededir?", "o": ["II. bölge", "I. bölge", "III. bölge", "IV. bölge"], "a": 0, "e": "x negatif, y pozitif: II. bölge. I. bölgede ikisi +, III.'de ikisi −, IV.'te x +, y −'dir. Bu hafta bir vektörün bileşenlerinin işaretlerinden yönelimini aynı yolla okuyacağız: (−4, 2) kuzeybatı tarafını gösterir."}];
+function renderMini(){const box=$('#miniQuiz');box.innerHTML='';MINI.forEach((q,i)=>box.appendChild(makeQ(q,'m'+i,state.mini,true)));}
+/* ana test */
+const QUIZ=[{"s": "Bileşenleri (−3, 5) olan bir vektör kareli düzlemde (4, 1) noktasından başlıyor. Vektörün ucu hangi noktadadır?", "o": ["(1, 6)", "(7, −4)", "(−3, 5)", "(−7, 4)"], "a": 0, "e": "Uç = başlangıç + bileşenler: (4 − 3, 1 + 5) = (1, 6). (7, −4) bileşenleri çıkarmak; (−3, 5) bileşenleri nokta sanmak; (−7, 4) ise bileşenden başlangıcı çıkarmaktır."}, {"s": "Bileşenleri (−6, 2) olan bir vektörün yönelimi hangisidir?", "o": ["Kuzeybatı tarafı, batıya daha yakın", "Kuzeybatı tarafı, kuzeye daha yakın", "Güneydoğu tarafı, doğuya daha yakın", "Güneybatı tarafı, batıya daha yakın"], "a": 0, "e": "x negatif (batı), y pozitif (kuzey): kuzeybatı tarafı. |−6| &gt; |2| olduğundan ok batıya daha yakındır. \"Kuzeye daha yakın\" büyük bileşeni karıştırmak; güneydoğu iki işareti de ters okumak; güneybatı ise y'nin işaretini ters okumaktır."}, {"s": "Kareli düzlemde <b>a</b> = (4, −2) ve <b>b</b> = (−1, 5) vektörlerinin bileşkesi hangisidir?", "o": ["(3, 3)", "(5, 3)", "(3, 7)", "(5, −7)"], "a": 0, "e": "x: 4 + (−1) = 3; y: −2 + 5 = 3. (5, 3) −1'in eksisini atmak; (3, 7) −2'yi +2 okumak; (5, −7) ise toplamak yerine <b>a</b> − <b>b</b> hesaplamaktır."}, {"tag": "bağlam", "s": "Saçını taradıktan sonra plastik bir tarağı küçük kâğıt parçalarına yaklaştırınca kâğıtların tarağa sıçradığını görüyorsun. Bu çekmeyi sağlayan temel kuvvet hangisidir?", "o": ["Elektromanyetik kuvvet", "Kütle çekim kuvveti", "Güçlü çekirdek kuvveti", "Zayıf çekirdek kuvveti"], "a": 0, "e": "Taranınca tarak elektrik yükü kazanır; yüklü cisimler arasındaki çekme elektromanyetiktir. Tarağın kütle çekimi kâğıdı kaldıracak kadar büyük değildir; güçlü ve zayıf kuvvetlerin etkisi çekirdek boyutunda kalır."}, {"s": "<b>a</b> + <b>b</b> = (1, 4) ve <b>a</b> = (3, −2) ise <b>b</b> vektörü hangisidir?", "o": ["(−2, 6)", "(4, 2)", "(2, −6)", "(−2, 2)"], "a": 0, "e": "<b>b</b> = <b>R</b> − <b>a</b> = (1 − 3, 4 − (−2)) = (−2, 6). (4, 2) <b>R</b> ile <b>a</b>'yı toplamak; (2, −6) çıkarma sırasını ters almak; (−2, 2) ise −2'nin eksisini atmaktır."}, {"tag": "bağlam", "s": "İzmit limanında bir vinç, bir konteyneri 24 m yukarı kaldırırken aynı sürede yükü 7 m doğuya taşıyor. Konteynerin yer değiştirmesinin büyüklüğü kaç m'dir?", "o": ["25 m", "31 m", "17 m", "≈ 5,6 m"], "a": 0, "e": "Yer değiştirme = (7, 24) m (doğu, yukarı): √(49 + 576) = √625 = 25 m. 31 m büyüklükleri toplamak, 17 m çıkarmak; ≈ 5,6 m ise √31 almaktır (kareleri almadan toplamak)."}, {"s": "<b>a</b> = (−1, 2) ve <b>b</b> = (2, 1) ise 3<b>a</b> + 2<b>b</b> vektörü hangisidir?", "o": ["(1, 8)", "(1, 3)", "(7, 8)", "(5, 15)"], "a": 0, "e": "3<b>a</b> = (−3, 6), 2<b>b</b> = (4, 2); toplam (1, 8). (1, 3) katsayıları unutmak; (7, 8) −1'in işaretini atmak; (5, 15) ise 5·(<b>a</b> + <b>b</b>) gibi katsayıları toplamaktır."}, {"s": "Aşağıdakilerden hangisi dört temel kuvvetin <b>hepsi</b> için doğrudur?", "o": ["İki cisim ya da parçacık arasındaki karşılıklı bir etkileşimdir", "Yalnız çeker, hiçbir zaman itmez", "Etkisi gezegenler arası uzaklıklara kadar ulaşır", "Yalnız elektrik yüklü cisimlere etki eder"], "a": 0, "e": "Dördü de etkileşimdir (benzerlik). \"Yalnız çeker\" yalnız kütle çekim için; \"gezegenler arası uzaklığa ulaşır\" kütle çekim ve elektromanyetik için doğrudur, çekirdek kuvvetlerinin menzili çok kısadır; \"yalnız yüklü cisimlere\" ise elektromanyetiğe özgüdür."}, {"tag": "bağlam", "s": "Kocaeli'deki bir kazıda bulunan ahşap bir eşyanın yaşı karbon-14 yöntemiyle belirleniyor. <b>Bilgi:</b> Bu yöntem, karbon-14 çekirdeğindeki bir nötronun protona dönüşmesine dayanır. Bu dönüşümü sağlayan temel kuvvet hangisidir?", "o": ["Zayıf çekirdek kuvveti", "Güçlü çekirdek kuvveti", "Elektromanyetik kuvvet", "Kütle çekim kuvveti"], "a": 0, "e": "Bir parçacığın türünü değiştirebilen kuvvet zayıf çekirdek kuvvetidir. Güçlü kuvvet çekirdeği bir arada tutar ama nötronu protona çevirmez; elektromanyetik kuvvet yüklere etki eder, tür değiştirmez; kütle çekim bu ölçekte etkisizdir."}, {"s": "<b>a</b> ve <b>b</b> ile kurulan paralelkenarın köşegenleri <b>a</b> + <b>b</b> = (6, 2) ve <b>a</b> − <b>b</b> = (2, −4) vektörleridir. <b>a</b> ve <b>b</b> hangisidir?", "o": ["<b>a</b> = (4, −1), <b>b</b> = (2, 3)", "<b>a</b> = (2, 3), <b>b</b> = (4, −1)", "<b>a</b> = (8, −2), <b>b</b> = (4, 6)", "<b>a</b> = (4, −1), <b>b</b> = (−2, −3)"], "a": 0, "e": "İki köşegeni topla: 2<b>a</b> = (8, −2) → <b>a</b> = (4, −1). Çıkar: 2<b>b</b> = (4, 6) → <b>b</b> = (2, 3). Doğrulama: (4, −1) + (2, 3) = (6, 2). İkinci seçenek <b>a</b> ile <b>b</b>'yi karıştırmak; üçüncüsü 2'ye bölmeyi unutmak; dördüncüsü <b>b</b>'yi ters işaretle almaktır."}, {"tag": "bağlam", "s": "Bir robot süpürge \"A\" komutuyla (3, 1), \"B\" komutuyla (−1, 2) birim yer değiştiriyor. Başlangıç noktasından (4, 13) noktasına varması için kaç A ve kaç B komutu gerekir?", "o": ["3 A ve 5 B", "5 A ve 3 B", "4 A ve 13 B", "2 A ve 6 B"], "a": 0, "e": "m·(3, 1) + n·(−1, 2) = (4, 13): x için 3m − n = 4, y için m + 2n = 13 → m = 3, n = 5. Doğrulama: (9, 3) + (−5, 10) = (4, 13). 5 A ve 3 B (12, 11) noktasına; 2 A ve 6 B (0, 14) noktasına götürür; 4 A ve 13 B ise hedefin bileşenlerini komut sayısı sanmaktır."}, {"s": "<b>Bilgi:</b> Nötron elektrik yükü taşımaz.<br>Bir atom çekirdeğindeki bir proton ile bir nötron arasındaki etkileşimler için hangisi doğrudur?", "o": ["Güçlü çekirdek kuvvetiyle birbirini çeker; aralarında elektriksel itme ya da çekme yoktur", "Birbirini elektriksel olarak çeker; çekirdeği bu çekim bir arada tutar", "Kütleleri çok küçük olduğu için aralarında kütle çekim kuvveti yoktur", "Güçlü çekirdek kuvveti yalnız iki proton arasında etki eder"], "a": 0, "e": "Güçlü kuvvet proton ve nötronların hepsini bir arada tutar. Nötron yüksüz olduğu için elektromanyetik itme ya da çekme yoktur. Kütle çekim kütlesi olan her cisme etki eder; burada çok küçüktür ama sıfır değildir."}, {"open": true, "s": "İki öğrenci kareli zeminli bir salonda bir dolabı iki iple çekiyor: <b>F</b><sub>1</sub> = (25, 4) N, <b>F</b><sub>2</sub> = (15, 5) N. (a) Bileşke kuvvetin bileşenlerini ve büyüklüğünü bul. (b) Her ip kuvvetinin büyüklüğünü yaklaşık hesapla ve büyüklüklerin toplamını bileşkeyle karşılaştır; farkın neden küçük olduğunu açıkla. (c) İkinci öğrenci kuvvetini iki katına çıkarırsa (2<b>F</b><sub>2</sub>) bileşkenin bileşenleri ne olur? (d) Uç uca eklemede önce <b>F</b><sub>2</sub> çizilseydi (a)'daki sonuç değişir miydi?", "ans": "(a) R = (25 + 15, 4 + 5) = (40, 9) N; |R| = √(1600 + 81) = √1681 = 41 N. (b) |F₁| = √641 ≈ 25,3 N, |F₂| = √250 ≈ 15,8 N; toplam ≈ 41,1 N, bileşke 41 N. Fark çok küçük, çünkü iki kuvvet de doğuya çok yakın, neredeyse aynı yöndedir; aynı yönde olsalardı eşit olurdu. (c) 2F₂ = (30, 10) N; F₁ + 2F₂ = (55, 14) N. (d) Değişmezdi: bileşenler toplanırken sıra önemsizdir, uç uca eklemede aynı uç noktasına varılır.", "e": "Ölçüt: bileşenlerle (40, 9) ve Pisagor ile 41 N; büyüklükler toplamının bileşkeden büyük ya da eşit olduğu ve yakın yönlerde farkın küçüldüğü; 2F₂ = (30, 10) ve (55, 14); toplamada sıranın önemsizliği."}, {"open": true, "s": "Bir bilim müzesi için \"dört temel kuvvet\" panosu hazırlıyorsun. (a) Her kuvvet için neye etki ettiğini ve menzilini yaz. (b) İki benzerlik ve iki farklılık listele. (c) Çekirdekteki protonlar birbirini elektriksel olarak iter. Çekirdeğin dağılmamasını temel kuvvetlerin bir farklılığıyla açıkla. (d) Panoda \"Kütle çekim en zayıf kuvvet olduğu için bir elmanın düşmesinde rolü yoktur.\" yazıyor. Bu cümleyi düzelt.", "ans": "(a) Güçlü çekirdek: proton ve nötronlar, menzil çekirdek boyu kadar. Elektromanyetik: elektrik yüklü cisimler, çok uzaklara ulaşır. Zayıf çekirdek: parçacıklar (türlerini değiştirebilir), menzil çekirdek boyundan da kısa. Kütle çekim: kütlesi olan her cisim, çok uzaklara ulaşır. (b) Benzerlik: hepsi karşılıklı etkileşimdir; hepsi vektöreldir; hepsi temas gerektirmeden etki eder. Farklılık: neye etki ettikleri; menzilleri; şiddet sıraları; yalnız çekme ya da hem çekip hem itme. (c) Güçlü çekirdek kuvveti, çekirdek içindeki çok kısa uzaklıkta elektromanyetik itmeden daha güçlüdür ve proton-nötronları bir arada tutar; şiddet farkı. (d) Elmayı yere düşüren ağırlık kütle çekimdir. Şiddeti en küçük olsa da kütle çekim her kütleye etki eder ve çok uzaklara ulaşır; Dünya'nın büyük kütlesi bu etkiyi elma için belirgin kılar. Elma ile dal arasındaki bağ (elektromanyetik) koparsa elmayı düşüren kütle çekimdir.", "e": "Ölçüt: dört kuvvet için doğru etki edilen nicelik ve menzil; en az iki doğru benzerlik ve ölçütü belirtilmiş iki farklılık; çekirdekte güçlü kuvvetin elektromanyetik itmeden güçlü olduğu; kütle çekimin elmanın düşmesindeki rolü (en zayıf olması etkisiz olduğu anlamına gelmez)."}];
+const K5EK={"paket":"fiz-h11","kontrol":[{"bolum":"3.1","s":"Kareli bir kâğıtta bir ok, başlangıcından 5 kare batıya ve 2 kare güneye uzanıyor (doğu ve kuzey +). Okun bileşenleri hangisidir?","o":["(−5, −2)","(5, 2)","(−2, −5)","(5, −2)"],"a":0,"ipucu":"Önce x (doğu-batı), sonra y (kuzey-güney) yazılır. Her bileşenin işaretini gidiş yönüne göre ayrı belirle.","e":"Batı x'te −, güney y'de −: (−5, −2). (5, 2) işaretleri atmak; (−2, −5) sırayı karıştırmak; (5, −2) ise yalnız bir işareti doğru yazmaktır."},{"bolum":"3.2","s":"Uç uca eklemede önce <b>a<\/b> sonra <b>b<\/b> yerine önce <b>b<\/b> sonra <b>a<\/b> eklenirse bileşke ne olur?","o":["Aynı bileşke; sonuç sıraya bağlı değil","Büyüklüğü aynı, yönü ters bir bileşke","Farklı bir bileşke; ilk eklenen baskın olur","Paralelkenarın öbür köşegeni elde edilir"],"a":0,"ipucu":"Bileşenlerle düşün: a<sub>x<\/sub> + b<sub>x<\/sub> ile b<sub>x<\/sub> + a<sub>x<\/sub> arasında bir fark var mı? Simülasyondaki \"Sıra\" düğmesini de deneyebilirsin.","e":"x'ler ve y'ler sayı olarak toplanır; sayılarda toplama sırası sonucu değiştirmez. İki sırada çizilen oklar paralelkenarın iki kenar yolunu izler ve aynı köşeye varır. Öbür köşegen ise farktır (a − b)."},{"bolum":"3.3","s":"<b>R<\/b> = (−1, −7) birim. Büyüklüğü ve yönelimi hangisidir?","o":["√50 ≈ 7,1 birim; güneybatı tarafı, güneye daha yakın","8 birim; güneybatı tarafı, güneye daha yakın","√50 ≈ 7,1 birim; güneybatı tarafı, batıya daha yakın","√50 ≈ 7,1 birim; kuzeydoğu tarafı, kuzeye daha yakın"],"a":0,"ipucu":"Büyüklük için bileşenlerin karelerini topla ve karekök al. Yönelim için iki işarete, sonra hangi bileşenin büyüklüğünün daha büyük olduğuna bak.","e":"√(1 + 49) = √50 ≈ 7,1; iki bileşen − olduğu için güneybatı tarafı; |−7| &gt; |−1| olduğundan güneye daha yakın. 8 birim büyüklükleri toplamak, \"batıya yakın\" büyük bileşeni karıştırmak, kuzeydoğu ise işaretleri atmaktır."},{"bolum":"3.4","s":"<b>a<\/b> = (−2, 3) ise −2<b>a<\/b> vektörü hangisidir?","o":["(4, −6)","(−4, 6)","(4, 6)","(−4, −6)"],"a":0,"ipucu":"İki bileşeni de aynı sayıyla çarp; negatif sayıyla çarpmanın her bileşenin işaretine ne yaptığını düşün.","e":"−2·(−2) = 4, −2·3 = −6: (4, −6). (−4, 6) 2<b>a<\/b>'dır (eksi unutulmuş); (4, 6) ve (−4, −6) ise eksiyi yalnız bir bileşene uygulamaktır."},{"bolum":"3.5","s":"Aşağıdaki kuvvet çiftlerinden hangisinin <b>ikisinin de<\/b> etkisi çok uzaklara ulaşır?","o":["Kütle çekim ve elektromanyetik","Güçlü çekirdek ve zayıf çekirdek","Güçlü çekirdek ve elektromanyetik","Kütle çekim ve zayıf çekirdek"],"a":0,"ipucu":"Kimlik kartları tablosunun \"Menzil\" sütununa bak: hangi iki kuvvetin etkisi çekirdeğin içinde kalıyor?","e":"Kütle çekim ve elektromanyetik kuvvetin etkisi çok uzaklara ulaşır (gezegenler, ışık). Güçlü ve zayıf çekirdek kuvvetlerinin menzili çekirdek boyu kadardır; bunlardan birini içeren her çift yanlıştır."}],"tahmin":[{"sim":"Kareli düzlemde üç yöntem","s":"Simülasyonu çalıştırmadan önce tahmin et: <b>a<\/b> = (5, 2), <b>b<\/b> = (−2, 3) iken uç uca eklemede <b>R<\/b> = (3, 5). \"Paralelkenar\" düğmesine geçersen <b>R<\/b> ne olur?","o":["Aynı kalır: (3, 5)","Öbür köşegene döner: (7, −1)","Büyüklükler toplanır, yaklaşık 9 birim olur"],"a":0,"e":"Paralelkenarda a ve b aynı noktadan çizilir; ortak başlangıçtan çıkan köşegen yine (3, 5)'tir. (7, −1) a − b'dir, paralelkenarın öbür köşegeni; büyüklükler toplamı (≈ 9) ise bileşke değildir."},{"sim":"Vektör avı: sayıyla çarp, uç uca ekle","s":"Simülasyonu çalıştırmadan önce tahmin et: Görev 2'nin hedefi (5, 0), Görev 4'ün hedefi (2,5; 0), yani onun yarısı. Görev 4'ün m ve n katsayıları için ne beklersin?","o":["İkisi de Görev 2'dekilerin yarısı olur","Yalnız m yarıya iner, n aynı kalır","Katsayılar aynı kalır; yalnız a ve b kısalır"],"a":0,"e":"m·a + n·b'nin iki bileşeni de m ve n ile orantılıdır: hedef yarıya inince ikisi de yarıya iner. Görev 2'de m = 2, n = −1; Görev 4'te m = 1, n = −0,5. a ve b sabit vektörlerdir, kısalmazlar."}],"gozlem":["R = (4 + (−1), −1 + 3) = (3, 2); |R| = √13 ≈ 3,61 birim; kuzeydoğu tarafı, doğuya daha yakın. Üç yöntemde de aynı R çıkar; sıra değişince R değişmez.","m = 1, n = 2: m·a = (2, 1), n·b = (−2, 4); toplamları (0, 5), yani hedef.","1, 2 ve 3. cümleler (etkileşim, vektörel olma, uzaklıkla zayıflama) dördünde ortak: benzerlik. Tam iki kuvvette doğru olanlar 6. cümle (çok uzaklara ulaşır: kütle çekim ve elektromanyetik) ve 7. cümle (yalnız çekirdek boyutunda: güçlü ve zayıf çekirdek)."],"hesap":[{"kart":1,"s":"Önce sen hesapla: Bileşke yer değiştirme (4, 6) blok ve 1 blok = 100 m. Kuş uçuşu uzaklık √(x² + y²) ile bulunur. Bu uzaklık kaç m'dir?","cevap":721.1,"tol":2,"birim":"m"},{"kart":2,"s":"Önce sen hesapla: İki halat kuvvetinin x bileşenlerini kendi aralarında, y bileşenlerini kendi aralarında topla. Bloğa etki eden bileşke kuvvetin büyüklüğü kaç kN'dur?","cevap":16,"tol":0.1,"birim":"kN"}],"duzey":["temel","temel","temel","temel","orta","orta","orta","orta","orta","fen lisesi","fen lisesi","fen lisesi","açık uçlu","açık uçlu"],"gorsel":[{"bolum":"3.3","yer":"Gözle. R = (3, 5) okunun","baslik":"Bileşenlerden büyüklüğe: dik üçgen nasıl kurulur?","vb":[440,270],"nesne":[{"id":"gv0","t":"cizgi","x1":60,"y1":240,"x2":60,"y2":60,"renk":"line","kal":1},{"id":"gv1","t":"cizgi","x1":96,"y1":240,"x2":96,"y2":60,"renk":"line","kal":1},{"id":"gv2","t":"cizgi","x1":132,"y1":240,"x2":132,"y2":60,"renk":"line","kal":1},{"id":"gv3","t":"cizgi","x1":168,"y1":240,"x2":168,"y2":60,"renk":"line","kal":1},{"id":"gv4","t":"cizgi","x1":204,"y1":240,"x2":204,"y2":60,"renk":"line","kal":1},{"id":"gh0","t":"cizgi","x1":60,"y1":240,"x2":204,"y2":240,"renk":"line","kal":1},{"id":"gh1","t":"cizgi","x1":60,"y1":204,"x2":204,"y2":204,"renk":"line","kal":1},{"id":"gh2","t":"cizgi","x1":60,"y1":168,"x2":204,"y2":168,"renk":"line","kal":1},{"id":"gh3","t":"cizgi","x1":60,"y1":132,"x2":204,"y2":132,"renk":"line","kal":1},{"id":"gh4","t":"cizgi","x1":60,"y1":96,"x2":204,"y2":96,"renk":"line","kal":1},{"id":"gh5","t":"cizgi","x1":60,"y1":60,"x2":204,"y2":60,"renk":"line","kal":1},{"id":"o","t":"daire","cx":60,"cy":240,"r":4,"renk":"ink","dolgu":"ink"},{"id":"R","t":"ok","x1":60,"y1":240,"x2":168,"y2":60,"renk":"ok","kal":4.5,"bilgi":"Bileşke R = (3, 5): başlangıçtan uca 3 kare doğu, 5 kare kuzey."},{"id":"rx","t":"ok","x1":60,"y1":240,"x2":168,"y2":240,"renk":"navy","kal":3,"kesik":true,"o":0},{"id":"ry","t":"ok","x1":168,"y1":240,"x2":168,"y2":60,"renk":"gold","kal":3,"kesik":true,"o":0},{"id":"dik","t":"kutu","x":156,"y":228,"w":12,"h":12,"renk":"ink2","dolgu":"yok","kal":1.5,"o":0},{"id":"lx","t":"yazi","x":114.0,"y":262,"s":"3 kare","renk":"navy","fs":15,"kalin":true,"o":0},{"id":"ly","t":"yazi","x":180,"y":150.0,"s":"5 kare","renk":"gold","fs":15,"hiza":"sol","kalin":true,"o":0},{"id":"p0","t":"yazi","x":210,"y":60,"s":"R = (3, 5)","renk":"ok","fs":16,"hiza":"sol","kalin":true},{"id":"p1","t":"yazi","x":210,"y":96,"s":"x bileşeni: 3 kare","renk":"navy","fs":14,"hiza":"sol","o":0},{"id":"p2","t":"yazi","x":210,"y":124,"s":"y bileşeni: 5 kare","renk":"gold","fs":14,"hiza":"sol","o":0},{"id":"p3","t":"yazi","x":210,"y":166,"s":"R² = 3² + 5² = 34","renk":"ink","fs":15,"hiza":"sol","kalin":true,"o":0},{"id":"p4","t":"yazi","x":210,"y":198,"s":"|R| = √34 ≈ 5,8 birim","renk":"ok","fs":15,"hiza":"sol","kalin":true,"o":0},{"id":"p5","t":"yazi","x":210,"y":234,"s":"kuzeydoğu, kuzeye yakın","renk":"ink2","fs":14,"hiza":"sol","o":0}],"adim":[{"yazi":"<b>R<\/b> = (3, 5): başlangıçtan uca 3 kare doğuya, 5 kare kuzeye gidiliyor. Bu iki gidişi ayrı ayrı çizelim."},{"yazi":"Önce <b>x bileşeni<\/b>: 3 kare doğuya giden kesikli yatay ok.","ms":1000,"d":{"rx":{"o":1},"lx":{"o":1},"p1":{"o":1}}},{"yazi":"Sonra <b>y bileşeni<\/b>: 5 kare kuzeye. İki bileşen ve <b>R<\/b> bir <b>dik üçgen<\/b> kurdu; <b>R<\/b> hipotenüs.","ms":1000,"d":{"ry":{"o":1},"ly":{"o":1},"p2":{"o":1},"dik":{"o":1}}},{"yazi":"Pisagor bağıntısı: R² = 3² + 5² = 9 + 25 = 34.","ms":900,"d":{"p3":{"o":1}}},{"yazi":"|<b>R<\/b>| = √34 ≈ <b>5,8 birim<\/b>. Açı ya da trigonometri gerekmedi; yalnız kareleri saydık.","ms":900,"d":{"p4":{"o":1}}},{"yazi":"Yönelim: iki bileşen de pozitif, yani kuzeydoğu tarafı. y bileşeni (5) x bileşeninden (3) büyük olduğu için ok <b>kuzeye daha yakın<\/b>.","ms":900,"d":{"p5":{"o":1}}}]},{"bolum":"3.4","yer":"Genelleme → kural","baslik":"2a + b kareli düzlemde nasıl kurulur?","vb":[440,280],"nesne":[{"id":"kv0","t":"cizgi","x1":60,"y1":260,"x2":60,"y2":60,"renk":"line","kal":1},{"id":"kv1","t":"cizgi","x1":100,"y1":260,"x2":100,"y2":60,"renk":"line","kal":1},{"id":"kv2","t":"cizgi","x1":140,"y1":260,"x2":140,"y2":60,"renk":"line","kal":1},{"id":"kv3","t":"cizgi","x1":180,"y1":260,"x2":180,"y2":60,"renk":"line","kal":1},{"id":"kv4","t":"cizgi","x1":220,"y1":260,"x2":220,"y2":60,"renk":"line","kal":1},{"id":"kv5","t":"cizgi","x1":260,"y1":260,"x2":260,"y2":60,"renk":"line","kal":1},{"id":"kh0","t":"cizgi","x1":60,"y1":260,"x2":260,"y2":260,"renk":"line","kal":1},{"id":"kh1","t":"cizgi","x1":60,"y1":220,"x2":260,"y2":220,"renk":"line","kal":1},{"id":"kh2","t":"cizgi","x1":60,"y1":180,"x2":260,"y2":180,"renk":"line","kal":1},{"id":"kh3","t":"cizgi","x1":60,"y1":140,"x2":260,"y2":140,"renk":"line","kal":1},{"id":"kh4","t":"cizgi","x1":60,"y1":100,"x2":260,"y2":100,"renk":"line","kal":1},{"id":"kh5","t":"cizgi","x1":60,"y1":60,"x2":260,"y2":60,"renk":"line","kal":1},{"id":"o","t":"daire","cx":140,"cy":260,"r":4,"renk":"ink","dolgu":"ink"},{"id":"va","t":"ok","x1":140,"y1":260,"x2":180,"y2":180,"renk":"navy","kal":4.5,"bilgi":"a = (1, 2) ve onun 2 katı 2a = (2, 4): aynı yönde, iki kat uzun."},{"id":"vb","t":"ok","x1":220,"y1":100,"x2":100,"y2":60,"renk":"gold","kal":4.5,"o":0,"bilgi":"b = (−3, 1): 3 kare batıya, 1 kare kuzeye."},{"id":"vr","t":"ok","x1":140,"y1":260,"x2":100,"y2":60,"renk":"ok","kal":3.5,"kesik":true,"o":0},{"id":"aT","t":"yazi","x":290,"y":70,"s":"a = (1, 2)","renk":"navy","fs":15,"hiza":"sol","kalin":true},{"id":"bT","t":"yazi","x":290,"y":104,"s":"b = (−3, 1)","renk":"gold","fs":15,"hiza":"sol","kalin":true,"o":0},{"id":"rT","t":"yazi","x":290,"y":138,"s":"2a + b = (−1, 5)","renk":"ok","fs":15,"hiza":"sol","kalin":true,"o":0},{"id":"xT","t":"yazi","x":290,"y":190,"s":"x: 2·1 + (−3) = −1","renk":"ink","fs":14,"hiza":"sol","o":0},{"id":"yT","t":"yazi","x":290,"y":218,"s":"y: 2·2 + 1 = 5","renk":"ink","fs":14,"hiza":"sol","o":0}],"adim":[{"yazi":"<b>a<\/b> = (1, 2): 1 kare doğu, 2 kare kuzey. Hedef: 2<b>a<\/b> + <b>b<\/b> vektörünü kurmak."},{"yazi":"2<b>a<\/b>: aynı yönde, iki kat uzun. İki bileşen de 2 ile çarpıldı: (2, 4).","ms":1100,"d":{"va":{"x2":220,"y2":100},"aT":{"s":"2a = (2, 4)"}}},{"yazi":"<b>b<\/b> = (−3, 1), 2<b>a<\/b>'nın ucuna eklendi: uç uca ekleme.","ms":1000,"d":{"vb":{"o":1},"bT":{"o":1}}},{"yazi":"Bileşke, ilk başlangıçtan son uca: 2<b>a<\/b> + <b>b<\/b> = (−1, 5).","ms":1000,"d":{"vr":{"o":1},"rT":{"o":1}}},{"yazi":"Aynı sonuç bileşenlerden: x için 2·1 + (−3) = −1, y için 2·2 + 1 = 5. Kural: <b>önce çarp, sonra topla<\/b>.","ms":900,"d":{"xT":{"o":1},"yT":{"o":1}}}]},{"bolum":"3.5","yer":"Gözle. Kuvvet de bir vektördür","baslik":"Uzaklaştıkça hangi kuvvetler belirleyici kalır?","vb":[420,262],"nesne":[{"id":"olc","t":"yazi","x":210,"y":32,"s":"Ölçek: atom çekirdeğinin içi","renk":"ink","fs":16,"kalin":true},{"id":"n0","t":"yazi","x":150,"y":83,"s":"Güçlü çekirdek","renk":"ink","fs":14,"hiza":"sag","kalin":true},{"id":"k0","t":"kutu","x":160,"y":62,"w":230,"h":32,"rx":8,"renk":"gold","dolgu":"gold2","kal":2},{"id":"s0","t":"yazi","x":275,"y":83,"s":"etkin","renk":"ink","fs":14},{"id":"n1","t":"yazi","x":150,"y":131,"s":"Elektromanyetik","renk":"ink","fs":14,"hiza":"sag","kalin":true},{"id":"k1","t":"kutu","x":160,"y":110,"w":230,"h":32,"rx":8,"renk":"gold","dolgu":"gold2","kal":2},{"id":"s1","t":"yazi","x":275,"y":131,"s":"etkin","renk":"ink","fs":14},{"id":"n2","t":"yazi","x":150,"y":179,"s":"Zayıf çekirdek","renk":"ink","fs":14,"hiza":"sag","kalin":true},{"id":"k2","t":"kutu","x":160,"y":158,"w":230,"h":32,"rx":8,"renk":"gold","dolgu":"gold2","kal":2},{"id":"s2","t":"yazi","x":275,"y":179,"s":"etkin","renk":"ink","fs":14},{"id":"n3","t":"yazi","x":150,"y":227,"s":"Kütle çekim","renk":"ink","fs":14,"hiza":"sag","kalin":true},{"id":"k3","t":"kutu","x":160,"y":206,"w":230,"h":32,"rx":8,"renk":"gold","dolgu":"gold2","kal":2},{"id":"s3","t":"yazi","x":275,"y":227,"s":"etkin","renk":"ink","fs":14}],"adim":[{"yazi":"Çekirdeğin içinde, çok kısa uzaklıkta, <b>dört kuvvet de<\/b> iş başındadır. En güçlüsü güçlü çekirdek kuvvetidir."},{"yazi":"Bir atom ötede güçlü ve zayıf kuvvetin etkisi kalmaz: menzilleri <b>çekirdek boyu<\/b> kadardır. Atomları ve molekülleri elektromanyetik kuvvet bağlar.","ms":1100,"d":{"olc":{"s":"Ölçek: atom ve molekül"},"k0":{"o":0.25},"k2":{"o":0.25},"s0":{"s":"menzil dışı"},"s2":{"s":"menzil dışı"},"s1":{"s":"belirleyici"}}},{"yazi":"Gök cisimleri elektrikçe yaklaşık nötrdür; artı ve eksi yüklerin etkileri birbirini götürür. Yalnız çeken <b>kütle çekim<\/b> birikir ve baskın olur.","ms":1100,"d":{"olc":{"s":"Ölçek: gezegen ve galaksi"},"k1":{"o":0.45},"s1":{"s":"etkiler birbirini götürür"},"s3":{"s":"belirleyici"}}},{"yazi":"Şiddet sırası ile baskınlık aynı şey değildir: hangi kuvvetin belirleyici olduğu <b>menzile ve ölçeğe<\/b> de bağlıdır."}]}],"harita":{"baslik":"Haftanın haritası: bileşenlerle topla, kuvvetleri karşılaştır","vb":[380,352],"nesne":[{"id":"n0","t":"kutu","x":100,"y":6,"w":180,"h":54,"rx":10,"renk":"navy","dolgu":"paper","git":"3.1","o":1},{"id":"t0","t":"yazi","x":190.0,"y":29,"s":"Kareli düzlem","fs":15,"renk":"ink","kalin":true,"git":"3.1","o":1},{"id":"s0","t":"yazi","x":190.0,"y":50,"s":"bileşenler (x, y)","fs":13,"renk":"ink2","git":"3.1","o":1},{"id":"n1","t":"kutu","x":4,"y":100,"w":170,"h":54,"rx":10,"renk":"navy","dolgu":"paper","git":"3.2","o":0},{"id":"t1","t":"yazi","x":89.0,"y":123,"s":"Üç yöntem","fs":15,"renk":"ink","kalin":true,"git":"3.2","o":0},{"id":"s1","t":"yazi","x":89.0,"y":144,"s":"tek bileşke R","fs":13,"renk":"ink2","git":"3.2","o":0},{"id":"n2","t":"kutu","x":4,"y":196,"w":170,"h":54,"rx":10,"renk":"navy","dolgu":"paper","git":"3.3","o":0},{"id":"t2","t":"yazi","x":89.0,"y":219,"s":"Büyüklük, yön","fs":15,"renk":"ink","kalin":true,"git":"3.3","o":0},{"id":"s2","t":"yazi","x":89.0,"y":240,"s":"Pisagor, işaretler","fs":13,"renk":"ink2","git":"3.3","o":0},{"id":"n3","t":"kutu","x":206,"y":100,"w":170,"h":54,"rx":10,"renk":"navy","dolgu":"paper","git":"3.4","o":0},{"id":"t3","t":"yazi","x":291.0,"y":123,"s":"Sayıyla çarp","fs":15,"renk":"ink","kalin":true,"git":"3.4","o":0},{"id":"s3","t":"yazi","x":291.0,"y":144,"s":"k·a = (k·x, k·y)","fs":13,"renk":"ink2","git":"3.4","o":0},{"id":"n4","t":"kutu","x":206,"y":196,"w":170,"h":54,"rx":10,"renk":"navy","dolgu":"paper","git":"3.5","o":0},{"id":"t4","t":"yazi","x":291.0,"y":219,"s":"Kuvvet","fs":15,"renk":"ink","kalin":true,"git":"3.5","o":0},{"id":"s4","t":"yazi","x":291.0,"y":240,"s":"bir vektördür","fs":13,"renk":"ink2","git":"3.5","o":0},{"id":"n5","t":"kutu","x":206,"y":292,"w":170,"h":54,"rx":10,"renk":"navy","dolgu":"paper","git":"3.5","o":0},{"id":"t5","t":"yazi","x":291.0,"y":315,"s":"4 temel kuvvet","fs":15,"renk":"ink","kalin":true,"git":"3.5","o":0},{"id":"s5","t":"yazi","x":291.0,"y":336,"s":"benzer ve farklı","fs":13,"renk":"ink2","git":"3.5","o":0},{"id":"a1","t":"ok","x1":150,"y1":60,"x2":100,"y2":97,"renk":"ink2","kal":2,"o":0},{"id":"a2","t":"ok","x1":206,"y1":127,"x2":177,"y2":127,"renk":"ink2","kal":2,"o":0},{"id":"a3","t":"ok","x1":89,"y1":154,"x2":89,"y2":193,"renk":"ink2","kal":2,"o":0},{"id":"a4","t":"ok","x1":150,"y1":154,"x2":250,"y2":193,"renk":"ink2","kal":2,"o":0},{"id":"a5","t":"ok","x1":291,"y1":250,"x2":291,"y2":289,"renk":"ink2","kal":2,"o":0}],"adim":[{"yazi":"Kareli düzlemde her vektör iki sayıyla yazılır: <b>a<\/b> = (a<sub>x<\/sub>, a<sub>y<\/sub>). Sağ ve yukarı +, sol ve aşağı − (3.1)."},{"yazi":"Bileşenler ayrı toplanınca bileşke çıkar. Uç uca ekleme ve paralelkenar aynı <b>R<\/b>'yi çizer; sıra önemsizdir (3.2).","d":{"n1":{"o":1},"t1":{"o":1},"s1":{"o":1},"a1":{"o":1}}},{"yazi":"<b>R<\/b>'nin büyüklüğü Pisagor ile, yönelimi bileşenlerin işaretlerinden okunur; trigonometri gerekmez (3.3).","d":{"n2":{"o":1},"t2":{"o":1},"s2":{"o":1},"a3":{"o":1}}},{"yazi":"Sayıyla çarpılan vektörün iki bileşeni de çarpılır; sonra aynı kuralla toplanır (3.4).","d":{"n3":{"o":1},"t3":{"o":1},"s3":{"o":1},"a2":{"o":1}}},{"yazi":"Kuvvet de bir vektördür; bütün kuvvetler dört temel kuvvete dayanır ve benzerlik ile farklılıklarıyla karşılaştırılır (3.5). Bir kutuya dokun, o bölüme git.","d":{"n4":{"o":1},"t4":{"o":1},"s4":{"o":1},"n5":{"o":1},"t5":{"o":1},"s5":{"o":1},"a4":{"o":1},"a5":{"o":1}}}]},"tekrar":[{"bolum":"3.1","on":"Kareli düzlemde bir vektörün bileşenleri nasıl okunur?","arka":"Başlangıçtan uca kaç kare sağa ya da sola (x), kaç kare yukarı ya da aşağı (y) gidildiği sayılır. Sağ ve yukarı +, sol ve aşağı −."},{"bolum":"3.1","on":"Bir vektör kareli düzlemde başka bir yere kaydırılırsa bileşenleri değişir mi?","arka":"Hayır. Büyüklüğü ve yönü aynı kalır; eşit vektörlerin bileşenleri aynıdır."},{"bolum":"3.2","on":"Uç uca, paralelkenar ve bileşen yöntemlerinin bileşkeleri arasında nasıl bir ilişki vardır?","arka":"Üçü aynı bileşkeyi verir: <b>R<\/b> = (a<sub>x<\/sub> + b<sub>x<\/sub>, a<sub>y<\/sub> + b<sub>y<\/sub>)."},{"bolum":"3.2","on":"Uç uca eklemede bileşkeyi ilk vektörün ucundan son vektörün ucuna çizmek neden yanlıştır?","arka":"Bileşke, ilk vektörün başlangıcından son vektörün ucuna çizilir. İki ucu birleştiren ok bir farktır (<b>a<\/b> − <b>b<\/b> ya da <b>b<\/b> − <b>a<\/b>)."},{"bolum":"3.3","on":"<b>R<\/b> = (1, −4) birimin büyüklüğü ve yönelimi nedir?","arka":"√17 ≈ 4,1 birim; güneydoğu tarafı, güneye daha yakın (|−4| &gt; |1|)."},{"bolum":"3.3","on":"İki vektörün büyüklükleri toplamı neden genellikle bileşkenin büyüklüğü değildir?","arka":"Farklı yönlerde bileşenlerin bir kısmı birbirini götürür: |<b>R<\/b>| ≤ |<b>a<\/b>| + |<b>b<\/b>|. Eşitlik yalnız aynı yöndeki vektörlerde olur."},{"bolum":"3.4","on":"k·<b>a<\/b> vektörünün bileşenleri nasıl bulunur?","arka":"İki bileşen de k ile çarpılır: k·<b>a<\/b> = (k·a<sub>x<\/sub>, k·a<sub>y<\/sub>). k negatifse yön ters döner."},{"bolum":"3.4","on":"2<b>a<\/b> − <b>b<\/b> hesaplanırken en sık hangi hata yapılır?","arka":"<b>b<\/b>'nin işaretini değiştirmeyi unutmak. Doğrusu: 2<b>a<\/b> + (−1)·<b>b<\/b> = (2a<sub>x<\/sub> − b<sub>x<\/sub>, 2a<sub>y<\/sub> − b<sub>y<\/sub>)."},{"bolum":"3.5","on":"Kütle çekim ile elektromanyetik kuvvet çekme ve itme bakımından nasıl ayrılır?","arka":"Kütle çekim yalnız çeker. Elektromanyetik kuvvet, yüklerin işaretine göre çeker ya da iter."},{"bolum":"3.5","on":"Dört temel kuvvet karşılaştırılırken hangi ölçütler kullanılır?","arka":"Neye etki ettiği, menzili, şiddet sırası ve çekip itmesi. Matematiksel formül kullanılmaz."}]};
+function makeQ(q,id,store,instant){
+  const d=document.createElement('div');d.className='q';d.dataset.id=id;
+  let h='<div class="stem">'+q.s+(q.tag?'<span class="tag">Maarif tarzı · bağlam</span>':'')+'</div>';
+  if(q.open){h+='<textarea rows="4" placeholder="Cevabını yaz. Alt maddeler (a, b, c…) varsa her birini ayrı satıra yaz." style="width:100%">'+String(store[id]||'').replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</textarea><div class="fb"></div>';}
+  else{const order=shuf([0,1,2,3],id);h+='<div class="opts">'+order.map(k=>'<label><input type="radio" name="'+id+'" value="'+k+'"'+(store[id]==k?' checked':'')+'> <span>'+q.o[k]+'</span></label>').join('')+'</div><div class="fb"></div>';}
+  d.innerHTML=h;
+  if(q.open){const ta=d.querySelector('textarea'),fit=()=>{ta.style.height='auto';ta.style.height=Math.max(110,ta.scrollHeight+4)+'px';};ta.oninput=e=>{store[id]=e.target.value;save();fit();};ta.addEventListener('focus',fit);}
+  else{d.querySelectorAll('input').forEach(r=>r.onchange=()=>{if(instant)k5ans(d,q,id,store,+r.value);else{store[id]=+r.value;save();}});if(instant&&store[id]!=null)k5show(d,q,id,store);}
+  return d;
+}
+function shuf(arr,seed){let h=2166136261;for(const c of seed)h=Math.imul(h^c.charCodeAt(0),16777619)>>>0;const a=arr.slice();for(let i=a.length-1;i>0;i--){h=(Math.imul(h,1103515245)+12345)>>>0;const j=h%(i+1);[a[i],a[j]]=[a[j],a[i]];}return a;}
+function grade(d,q){const v=d.querySelector('input:checked');if(!v){d.classList.remove('right','wrong');return false;}
+  const ok=+v.value===q.a;d.classList.toggle('right',ok);d.classList.toggle('wrong',!ok);
+  d.querySelector('.fb').innerHTML=(ok?'<b>Doğru.</b> ':'<b>Yanlış.</b> Doğru cevap: '+q.o[q.a]+'. ')+q.e;return ok;}
+function lockQuiz(){const on=!!state.quiz.submitted;$$('#quiz input,#quiz textarea').forEach(i=>i.disabled=on);$('#quizCheck').disabled=on;$('#quizCheck').textContent=on?'Kaydedildi · kilitli 🔒':'Cevapları kaydet';$('#quizReset').style.display=on?'none':'';}
+function renderQuiz(){const box=$('#quiz');box.innerHTML='';QUIZ.forEach((q,i)=>{const d=makeQ(q,'q'+i,state.quiz,false);const LV={'temel':['Temel','l1'],'orta':['Orta','l2'],'fen lisesi':['Fen lisesi','l3'],'açık uçlu':['Açık uçlu','l4']}[(K5EK.duzey||[])[i]];d.querySelector('.stem').insertAdjacentHTML('afterbegin','<span class="qn">Soru '+(i+1)+'/'+QUIZ.length+'</span>'+(LV?'<span class="lv '+LV[1]+'">'+LV[0]+'</span>':''));box.appendChild(d);});lockQuiz();showResults();}
+/* test sonucu: kayıttan hemen sonra puan ve ✔/✘; doğru cevap ve açıklamalar RELEASE_DAYS gün sonra ya da öğretmen açınca */
+const RELEASE_DAYS=3;
+function qStage(){const s=state.quiz.submitted;if(!s)return 0;return (state.quiz.released||Date.now()-new Date(s).getTime()>=RELEASE_DAYS*864e5)?2:1;}
+function relDate(){return new Date(new Date(state.quiz.submitted).getTime()+RELEASE_DAYS*864e5).toLocaleDateString('tr-TR',{weekday:'long',day:'numeric',month:'long'});}
+function markKey(d,q){d.querySelectorAll('.opts label').forEach(l=>{if(+l.querySelector('input').value===q.a)l.classList.add('key');});}
+function showResults(){let res=$('#quizRes');if(!res){$('#quiz').insertAdjacentHTML('beforebegin','<div id="quizRes"></div>');res=$('#quizRes');}
+  const st=qStage(),sb=$('#scoreBox');if(!st){res.innerHTML='';sb.textContent='';return;}
+  const when='Cevapların '+new Date(state.quiz.submitted).toLocaleString('tr-TR')+' tarihinde kaydedildi ve kilitlendi.';
+  if(!QUIZ.some((q,i)=>state.quiz['q'+i]!=null&&state.quiz['q'+i]!=='')){res.innerHTML='<div class="res">'+when+'<div class="note">Cevapların bu cihazda yok (başka bir cihazda çözülmüş olabilir). Puanını ana sayfada görebilirsin.</div></div>';sb.textContent='';return;}
+  let ok=0,n=0,bo=0,bn=0;const wrong=[],empty=[];
+  QUIZ.forEach((q,i)=>{const d=$('#quiz .q[data-id="q'+i+'"]');if(!d)return;const v=state.quiz['q'+i],fb=d.querySelector('.fb');
+    if(q.open){d.classList.add('shown');if(fb)fb.innerHTML=st===2?'<b>Örnek cevap:</b> '+q.ans+(q.e?'<br><b>Neye bakılır:</b> '+q.e:''):'Açık uçlu soru: öğretmenin değerlendirecek. Örnek cevap '+relDate()+' açılacak.';return;}
+    n++;if(q.tag)bn++;
+    if(v==null||v===''){empty.push(i+1);d.classList.add('empty');fb.innerHTML=st===2?'<b>Boş bıraktın.</b> Doğru cevap: '+q.o[q.a]+'. '+q.e:'Boş bıraktın.';if(st===2)markKey(d,q);return;}
+    const r=+v===q.a;if(r){ok++;if(q.tag)bo++;}else wrong.push(i+1);
+    d.classList.add(r?'right':'wrong');
+    fb.innerHTML=st===2?(r?'<b>Doğru.</b> ':'<b>Yanlış.</b> Doğru cevap: '+q.o[q.a]+'. ')+q.e:(r?'<b>✔ Doğru.</b>':'<b>✘ Yanlış.</b> Doğru cevap ve açıklama '+relDate()+' açılacak; o zamana kadar konuyu yeniden çalışıp kendin bulmayı dene.');
+    if(st===2&&!r)markKey(d,q);});
+  let h='<div class="res"><div class="big">'+n+' sorudan '+ok+' doğru · %'+(n?Math.round(ok/n*100):0)+(n&&ok===n?' · tam isabet! 🎯':'')+'</div>';
+  if(bn)h+='<div>Bağlam soruları: '+bo+'/'+bn+'</div>';
+  if(wrong.length||empty.length)h+='<div class="chips">'+wrong.map(k=>'<a href="#" data-q="'+(k-1)+'">Soru '+k+' ✘</a>').join('')+empty.map(k=>'<a class="e" href="#" data-q="'+(k-1)+'">Soru '+k+' · boş</a>').join('')+'</div>';
+  h+='<div class="note">'+when+' '+(st===2?'Açıklamalar açık: her sorunun altında doğru cevabı ve nedenini görebilirsin.':'Doğru cevaplar ve açıklamalar <b>'+relDate()+'</b> açılacak; öğretmenin daha önce de açabilir.'+(wrong.length?' ✘ işaretli soruları konudan yeniden çalış.':''))+'</div></div>';
+  res.innerHTML=h;res.querySelectorAll('a[data-q]').forEach(a=>a.onclick=e=>{e.preventDefault();$('#quiz .q[data-id="q'+a.dataset.q+'"]').scrollIntoView({behavior:motionOn()?'smooth':'auto',block:'center'});});
+  sb.innerHTML='<span style="font-size:16px;font-weight:600">Sonuç: '+ok+'/'+n+' · <a href="#quizRes">özete dön ↑</a></span>';}
+$('#quizCheck').onclick=()=>{const empty=QUIZ.filter((q,i)=>state.quiz['q'+i]==null||state.quiz['q'+i]==='').length;
+  if(empty&&!confirm(empty+' soru boş. Yine de kaydedilsin mi?'))return;
+  state.quiz.submitted=new Date().toISOString();save();report('quiz');lockQuiz();showResults();$('#quizRes').scrollIntoView({behavior:motionOn()?'smooth':'auto',block:'start'});};
+$('#quizReset').onclick=()=>{if(state.quiz.submitted)return;if(!confirm('İşaretlediğin bütün test cevapları silinsin mi?'))return;state.quiz={};save();renderQuiz();};
+
+/* SVG yardımcıları */
+const NS='http://www.w3.org/2000/svg';
+function el(t,a,txt){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;return e;}
+const css=v=>getComputedStyle(body).getPropertyValue(v).trim();
+
+
+
+document.head.insertAdjacentHTML('beforeend','<style>.s-nv{stroke:var(--navy2)}.f-nv{fill:var(--navy2)}.s-gd{stroke:var(--gold)}.f-gd{fill:var(--gold)}.s-ok{stroke:var(--ok)}.f-ok{fill:var(--ok)}.s-i2{stroke:var(--ink2)}.f-i2{fill:var(--ink2)}.s-ln{stroke:var(--line)}.f-ink{fill:var(--ink)}.readout.rd{display:block}.sm{font-size:15px}h3.h0{margin-top:0}.kkr{border-top:1px solid var(--line);padding:8px 0 2px}.kkr p{margin:0 0 4px}.kkr .ctrl{margin:4px 0}.kkm{font-weight:700;margin-left:6px}.kkm.ok{color:var(--ok)}.kkm.no{color:var(--bad)}.kkr.hid{display:none}#uyHa,#uyHb{fill:var(--paper);stroke-width:3}#uyHa{stroke:var(--navy2)}#uyHb{stroke:var(--gold)}</style>');
+/* --- yardımcılar --- */
+function fmtN(v,d){if(d==null)d=2;const p=Math.pow(10,d);let r=Math.round(v*p)/p;if(Math.abs(r)<1e-12)r=0;return String(r).replace('.',',').replace('-','−');}
+function vP(v){const f=v.some(c=>Math.abs(c-Math.round(c))>1e-9);return '('+fmtN(v[0])+(f?'; ':', ')+fmtN(v[1])+')';}
+function arrow(svg,x1,y1,x2,y2,col,w,dash,op){const L=Math.hypot(x2-x1,y2-y1);if(L<1)return;const ux=(x2-x1)/L,uy=(y2-y1)/L,hl=Math.min(12,L*0.5);const bx=x2-ux*hl,by=y2-uy*hl;const g=el('g',{opacity:op==null?1:op});g.appendChild(el('line',{x1,y1,x2:bx,y2:by,stroke:col,'stroke-width':w||4,'stroke-linecap':'round','stroke-dasharray':dash||'none'}));g.appendChild(el('path',{d:'M'+x2+' '+y2+' L'+(bx-uy*hl*0.5)+' '+(by+ux*hl*0.5)+' L'+(bx+uy*hl*0.5)+' '+(by-ux*hl*0.5)+' Z',fill:col}));svg.appendChild(g);}
+function txt(svg,x,y,s,att){svg.appendChild(el('text',Object.assign({x,y,'font-size':'15','font-weight':'700',fill:css('--ink'),'text-anchor':'middle'},att||{}),s));}
+function uyYon(x,y){if(Math.abs(x)<1e-9&&Math.abs(y)<1e-9)return 'yok (sıfır vektör)';if(Math.abs(y)<1e-9)return x>0?'tam doğu':'tam batı';if(Math.abs(x)<1e-9)return y>0?'tam kuzey':'tam güney';
+  const b=(y>0?'kuzey':'güney')+(x>0?'doğu':'batı')+' tarafı';if(Math.abs(Math.abs(x)-Math.abs(y))<1e-9)return b+', tam ortada';return b+', '+(Math.abs(x)>Math.abs(y)?(x>0?'doğuya':'batıya'):(y>0?'kuzeye':'güneye'))+' daha yakın';}
+function kokS(x,y){const s=x*x+y*y,r=Math.sqrt(s);if(Math.abs(r-Math.round(r))<1e-9)return fmtN(r);return '√'+fmtN(s)+' ≈ '+fmtN(r);}
+function izgara(g,X,Y,N){const ln=css('--line'),i2=css('--ink2');for(let k=-N;k<=N;k++){g.appendChild(el('line',{x1:X(k),y1:Y(-N),x2:X(k),y2:Y(N),stroke:k?ln:i2,'stroke-width':k?1:1.8}));g.appendChild(el('line',{x1:X(-N),y1:Y(k),x2:X(N),y2:Y(k),stroke:k?ln:i2,'stroke-width':k?1:1.8}));}
+  txt(g,X(N)-2,Y(0)-8,'x (doğu)',{'text-anchor':'end','font-size':'14',fill:i2,'font-weight':'400'});txt(g,X(0)+6,Y(N)+18,'y (kuzey)',{'text-anchor':'start','font-size':'14',fill:i2,'font-weight':'400'});}
+
+/* --- Kareli düzlemde üç yöntem --- */
+const UYC=23,UYN=8,UYK=5,uyX=x=>200+x*UYC,uyY=y=>200-y*UYC;
+const UY0={a:[5,2],b:[-2,3]};
+let UY={a:UY0.a.slice(),b:UY0.b.slice(),m:0,sw:false,p:1,run:false,raf:0,last:0};
+function uyStop(){UY.run=false;cancelAnimationFrame(UY.raf);$('#uyGo').textContent='▶ Göster';}
+function uyDraw(){const g=$('#uyG');g.innerHTML='';const a=UY.a,b=UY.b,R=[a[0]+b[0],a[1]+b[1]],p=UY.p;
+  const nv=css('--navy2'),gd=css('--gold'),ok=css('--ok'),i2=css('--ink2');izgara(g,uyX,uyY,UYN);
+  const O=[uyX(0),uyY(0)],P=v=>[uyX(v[0]),uyY(v[1])];
+  const f=UY.sw?b:a,s=UY.sw?a:b,cf=UY.sw?gd:nv,cs=UY.sw?nv:gd;
+  if(UY.m===0){arrow(g,O[0],O[1],...P(s),cs,3,'5 5',0.4);arrow(g,O[0],O[1],...P(f),cf,4.5);const t=[f[0]*p,f[1]*p];arrow(g,uyX(t[0]),uyY(t[1]),uyX(t[0]+s[0]),uyY(t[1]+s[1]),cs,4.5);}
+  else if(UY.m===1){arrow(g,O[0],O[1],...P(a),nv,4.5);arrow(g,O[0],O[1],...P(b),gd,4.5);
+    arrow(g,...P(a),uyX(a[0]+b[0]*p),uyY(a[1]+b[1]*p),gd,2.5,'6 5');arrow(g,...P(b),uyX(b[0]+a[0]*p),uyY(b[1]+a[1]*p),nv,2.5,'6 5');}
+  else{arrow(g,O[0],O[1],...P(a),nv,3,'5 5',0.4);arrow(g,O[0],O[1],...P(b),gd,3,'5 5',0.4);const q=Math.min(1,p*2),r=Math.max(0,p*2-1);
+    arrow(g,O[0],O[1]+5,uyX(a[0]*q),uyY(0)+5,nv,4.5);if(q>=1)arrow(g,uyX(a[0]),uyY(0)+12,uyX(a[0]+b[0]*r),uyY(0)+12,gd,4.5);
+    if(r>0){arrow(g,uyX(R[0])+5,uyY(0),uyX(R[0])+5,uyY(a[1]*Math.min(1,r*2)),nv,4.5);if(r>=0.5)arrow(g,uyX(R[0])+12,uyY(a[1]),uyX(R[0])+12,uyY(a[1]+b[1]*(r*2-1)),gd,4.5);}}
+  if(p>=1){arrow(g,O[0],O[1],...P(R),ok,5);if(R[0]||R[1])txt(g,uyX(R[0]/2)-12,uyY(R[1]/2)-8,'R',{fill:ok,'font-size':'17'});}
+  txt(g,uyX(a[0]/2)+(a[1]>=0?10:-10),uyY(a[1]/2)+(a[1]>=0?18:-8),'a',{fill:nv,'font-size':'17'});
+  txt(g,uyX(b[0]/2)-12,uyY(b[1]/2)-8,'b',{fill:gd,'font-size':'17'});
+  const ha=$('#uyHa'),hbb=$('#uyHb');ha.setAttribute('cx',uyX(a[0]));ha.setAttribute('cy',uyY(a[1]));hbb.setAttribute('cx',uyX(b[0]));hbb.setAttribute('cy',uyY(b[1]));
+  const ad=['Uç uca: '+(UY.sw?'a, b\'nin ucuna':'b, a\'nın ucuna')+' kaydırıldı; R ilk başlangıçtan son uca.','Paralelkenar: a ve b aynı noktadan çizildi; R ortak başlangıçtan çıkan köşegen.','Bileşenler: x\'ler ayrı, y\'ler ayrı toplandı.'][UY.m];
+  let h='<b>a</b> = '+vP(a)+' · <b>b</b> = '+vP(b)+'<br>R = ('+fmtN(a[0])+' + '+(b[0]<0?'('+fmtN(b[0])+')':fmtN(b[0]))+', '+fmtN(a[1])+' + '+(b[1]<0?'('+fmtN(b[1])+')':fmtN(b[1]))+') = <b>'+vP(R)+'</b><br>|R| = '+kokS(R[0],R[1])+' birim · '+uyYon(R[0],R[1])+'<br><span class="sm">'+ad+' Üç yöntemde de aynı R.</span>';
+  $('#uyOut').innerHTML=h;$('#uySw').textContent=UY.sw?'Sıra: önce b, sonra a':'Sıra: önce a, sonra b';}
+function uyLoop(ts){if(!UY.run)return;const dt=Math.min(0.05,Math.max(0,(ts-UY.last)/1000));UY.last=ts;UY.p=Math.min(1,UY.p+dt/1.4);uyDraw();if(UY.p>=1){uyStop();return;}UY.raf=requestAnimationFrame(uyLoop);}
+function uyPlay(){uyStop();if(!motionOn()){UY.p=1;uyDraw();return;}UY.p=0;UY.run=true;$('#uyGo').textContent='⏸ Durdur';UY.last=performance.now();UY.raf=requestAnimationFrame(uyLoop);}
+function uyInit(){k5seg($('#uyM'),['Uç uca','Paralelkenar','Bileşenler'],0,i=>{UY.m=i;uyPlay();});
+  const svg=$('#uySvg');[['a','#uyHa'],['b','#uyHb']].forEach(([k,s])=>k5drag(svg,$(s),q=>{const nx=Math.max(-UYK,Math.min(UYK,Math.round((q.x-200)/UYC))),ny=Math.max(-UYK,Math.min(UYK,Math.round((200-q.y)/UYC)));
+    const o=k==='a'?UY.b:UY.a;if(Math.abs(nx+o[0])>UYN||Math.abs(ny+o[1])>UYN)return;if(UY[k][0]===nx&&UY[k][1]===ny)return;uyStop();UY[k]=[nx,ny];UY.p=1;uyDraw();}));
+  $('#uyGo').onclick=()=>{if(UY.run){uyStop();UY.p=1;uyDraw();return;}uyPlay();};
+  $('#uySw').onclick=()=>{UY.sw=!UY.sw;if(UY.m!==0)$('#uyM button[data-i="0"]').click();else uyPlay();};
+  $('#uyRs').onclick=()=>{uyStop();UY.a=UY0.a.slice();UY.b=UY0.b.slice();UY.sw=false;UY.p=1;$('#uyM button[data-i="0"]').click();uyStop();UY.p=1;uyDraw();};
+  uyDraw();}
+
+/* --- Vektör avı --- */
+const VAC=20,VAN=9,vaX=x=>200+x*VAC,vaY=y=>200-y*VAC,VAa=[2,1],VAb=[-1,2];
+const VAT=[[1,3],[5,0],[0,5],[2.5,0]];
+let VA={t:0,p:2,run:false,raf:0,last:0,ok:[0,0,0,0]};
+function vaStop(){VA.run=false;cancelAnimationFrame(VA.raf);$('#vaGo').textContent='▶ Kur';}
+function vaDraw(){const m=+$('#vaM').value,n=+$('#vaN').value,p=VA.p;$('#vaMo').value=fmtN(m);$('#vaNo').value=fmtN(n);
+  const svg=$('#vaSvg');svg.innerHTML='';const nv=css('--navy2'),gd=css('--gold'),ok=css('--ok'),bad=css('--bad'),i2=css('--ink2');izgara(svg,vaX,vaY,VAN);
+  const ma=[m*VAa[0],m*VAa[1]],nb=[n*VAb[0],n*VAb[1]],R=[ma[0]+nb[0],ma[1]+nb[1]],T=VAT[VA.t];
+  arrow(svg,vaX(0),vaY(0),vaX(VAa[0]),vaY(VAa[1]),nv,2.5,'4 4',0.5);arrow(svg,vaX(0),vaY(0),vaX(VAb[0]),vaY(VAb[1]),gd,2.5,'4 4',0.5);
+  svg.appendChild(el('circle',{cx:vaX(T[0]),cy:vaY(T[1]),r:10,fill:'none',stroke:bad,'stroke-width':3}));
+  const q=Math.min(1,p),r=Math.max(0,Math.min(1,p-1));
+  arrow(svg,vaX(0),vaY(0),vaX(ma[0]*q),vaY(ma[1]*q),nv,4.5);if(p>1)arrow(svg,vaX(ma[0]),vaY(ma[1]),vaX(ma[0]+nb[0]*r),vaY(ma[1]+nb[1]*r),gd,4.5);
+  if(p>=2)arrow(svg,vaX(0),vaY(0),vaX(R[0]),vaY(R[1]),ok,3.5,'7 4');
+  txt(svg,vaX(T[0])+(T[0]?0:34),vaY(T[1])+(T[1]>0?-16:30),'hedef',{fill:bad,'font-size':'14',stroke:css('--paper'),'stroke-width':'4','paint-order':'stroke'});
+  const hit=Math.abs(R[0]-T[0])<1e-9&&Math.abs(R[1]-T[1])<1e-9;if(hit&&p>=2)VA.ok[VA.t]=1;
+  let h='m·a = '+fmtN(m)+'·(2, 1) = '+vP(ma)+' · n·b = '+fmtN(n)+'·(−1, 2) = '+vP(nb)+'<br>R = m·a + n·b = <b>'+vP(R)+'</b> · hedef '+vP(T)+': '+(hit?'<b style="color:var(--ok)">✓ ulaştın</b>':'henüz değil')+'<br><span class="sm">Çözülen görev: '+VA.ok.reduce((s,x)=>s+x,0)+'/4</span>';
+  $('#vaOut').innerHTML=h;}
+function vaLoop(ts){if(!VA.run)return;const dt=Math.min(0.05,Math.max(0,(ts-VA.last)/1000));VA.last=ts;VA.p=Math.min(2,VA.p+dt/0.8);vaDraw();if(VA.p>=2){vaStop();return;}VA.raf=requestAnimationFrame(vaLoop);}
+function vaInit(){k5seg($('#vaT'),['Görev 1','Görev 2','Görev 3','Görev 4'],0,i=>{VA.t=i;vaStop();VA.p=2;vaDraw();});
+  ['#vaM','#vaN'].forEach(s=>$(s).addEventListener('input',()=>{vaStop();VA.p=2;vaDraw();}));
+  $('#vaGo').onclick=()=>{if(VA.run){vaStop();VA.p=2;vaDraw();return;}if(!motionOn()){VA.p=2;vaDraw();return;}VA.p=0;VA.run=true;$('#vaGo').textContent='⏸ Durdur';VA.last=performance.now();VA.raf=requestAnimationFrame(vaLoop);};
+  $('#vaRs').onclick=()=>{vaStop();$('#vaM').value=1;$('#vaN').value=0;VA.ok=[0,0,0,0];VA.p=2;$('#vaT button[data-i="0"]').click();};
+  vaDraw();}
+
+/* --- Dört temel kuvvet: kimlik kartı ayıklayıcı --- */
+const KKF=['Kütle çekim','Elektromanyetik','Güçlü','Zayıf'];
+const KKS=[['İki cisim ya da parçacık arasındaki karşılıklı bir etkileşimdir.',[1,1,1,1]],['Büyüklüğü ve yönü vardır; öbür kuvvetlerle vektör olarak toplanır.',[1,1,1,1]],['Temas gerektirmeden, aradaki boşluk üzerinden etki eder.',[1,1,1,1]],
+ ['Kütlesi olan her cisme etki eder; yalnız çeker.',[1,0,0,0]],['Elektrik yüklü cisimler arasında etki eder; hem çeker hem iter.',[0,1,0,0]],['Çok uzaklara ulaşır.',[1,1,0,0]],
+ ['Etkisi yalnız atom çekirdeği boyutunda görülür.',[0,0,1,1]],['Dört kuvvetin en güçlüsüdür; çekirdekteki proton ve nötronları bir arada tutar.',[0,0,1,0]],['Bir parçacığın türünü değiştirebilir (ör. nötronun protona dönüşmesi).',[0,0,0,1]]];
+let KK={s:KKS.map(()=>[0,0,0,0]),chk:false,f:0};
+function kkRows(){const box=$('#kkBox');box.innerHTML='';KKS.forEach((q,i)=>{const d=document.createElement('div');d.className='kkr';d.dataset.i=i;
+  d.innerHTML='<p>'+(i+1)+') '+q[0]+'<span class="kkm"></span></p><div class="ctrl">'+KKF.map((f,j)=>'<button type="button" class="alt" data-kk="'+i+'-'+j+'" aria-pressed="false">'+f+'</button>').join('')+'<button type="button" class="alt" data-kh="'+i+'">Hepsi</button></div>';box.appendChild(d);});
+  $$('[data-kk]').forEach(b=>b.onclick=()=>{const [i,j]=b.dataset.kk.split('-').map(Number);KK.s[i][j]=1-KK.s[i][j];KK.chk=false;kkDraw();});
+  $$('[data-kh]').forEach(b=>b.onclick=()=>{const i=+b.dataset.kh,all=KK.s[i].every(x=>x);KK.s[i]=KK.s[i].map(()=>all?0:1);KK.chk=false;kkDraw();});}
+function kkDraw(){KKS.forEach((q,i)=>{for(let j=0;j<4;j++){const b=$('[data-kk="'+i+'-'+j+'"]');const on=!!KK.s[i][j];b.className=on?'':'alt';b.setAttribute('aria-pressed',on);}
+  const r=$('.kkr[data-i="'+i+'"]'),mk=r.querySelector('.kkm'),good=q[1].every((x,j)=>x===KK.s[i][j]);mk.className='kkm'+(KK.chk?(good?' ok':' no'):'');mk.textContent=KK.chk?(good?'✓':'✗'):'';
+  const mine=KK.s[i].every(x=>x),any=KK.s[i].some(x=>x);r.classList.toggle('hid',(KK.f===1&&!mine)||(KK.f===2&&(mine||!any)));});
+  let h='';if(KK.chk){const n=KKS.filter((q,i)=>q[1].every((x,j)=>x===KK.s[i][j])).length;h='Doğru: <b>'+n+'/'+KKS.length+'</b>.';
+    if(n===KKS.length){h+=' Benzerlik (dördünde ortak): 1, 2, 3. Farklılık: 4–9 (neye etki ettiği, menzil, şiddet, çekip itme).';}
+    else h+=' ✗ işaretli cümlelerde 3.5\'teki kimlik kartları tablosunun ilgili sütununa bak ve düzelt.';}
+  else h='Seçimlerini yap, sonra "Kontrol et".';$('#kkOut').innerHTML=h;}
+function kkInit(){kkRows();k5seg($('#kkF'),['Tümü','Benim benzerliklerim','Benim farklılıklarım'],0,i=>{KK.f=i;kkDraw();});
+  $('#kkGo').onclick=()=>{KK.chk=true;kkDraw();};$('#kkRs').onclick=()=>{KK.s=KKS.map(()=>[0,0,0,0]);KK.chk=false;$('#kkF button[data-i="0"]').click();kkDraw();};kkDraw();}
+
+function stopAll(){if(typeof UY!=='undefined'&&UY.run){uyStop();UY.p=1;uyDraw();}if(typeof VA!=='undefined'&&VA.run){vaStop();VA.p=2;vaDraw();}}
+
+
+
+/* --- oturum takibi (öğrenciye gösterilmez) --- */
+function curTab(){const a=$('section.tab.active');return a?+a.id.slice(1):1;}
+if(!state.session)state.session={start:new Date().toISOString(),activeSec:0,tabs:{},visits:0,ua:navigator.userAgent.slice(0,120)};
+state.session.visits++;state.session.lastOpen=new Date().toISOString();save();
+let lastTick=Date.now();
+function tick(){if(document.visibilityState!=='visible')return;const now=Date.now(),dt=Math.min(60,Math.round((now-lastTick)/1000));lastTick=now;
+  if(dt<=0)return;state.session.activeSec+=dt;const t=curTab();state.session.tabs[t]=(state.session.tabs[t]||0)+dt;state.session.lastActive=new Date().toISOString();save();if(!(state.session.activeSec%120))syncProgress();}
+setInterval(tick,5000);
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')lastTick=Date.now();else tick();});
+function fmt(sec){const h=Math.floor(sec/3600),m=Math.round(sec%3600/60);return (h?h+' sa ':'')+m+' dk';}
+function plain(h){return h.replace(/<svg[\s\S]*?<\/svg>/g,'[şekil]').replace(/<sup>(.*?)<\/sup>/g,'^$1').replace(/<span class="rad[^"]*"><i>/g,'√(').replace(/<\/i><\/span>/g,')').replace(/<span class="frac"><span>(.*?)<\/span><span>(.*?)<\/span><\/span>/g,'($1)/($2)').replace(/&lt;/g,'<').replace(/&gt;/g,'>');}
+function buildReport(ev){const ans=QUIZ.map((q,i)=>{const v=state.quiz['q'+i];
+  return q.open?{n:i+1,soru:plain(q.s),cevap:v||'',dogru:plain(q.ans),tip:'açık uçlu'}
+  :{n:i+1,soru:plain(q.s),cevap:v==null?'':plain(q.o[v]),dogru:plain(q.o[q.a]),puan:v==null?0:(+v===q.a?1:0),tip:q.tag||'standart'};});
+  const mini=MINI.map((q,i)=>{const v=state.mini['m'+i];return {n:i+1,cevap:v==null?'':plain(q.o[v]),puan:v==null?0:(+v===q.a?1:0)};});
+  return {event:ev,student:S?S.ad:STUDENT,studentId:S?S.id:'',studentPin:S?S.pin:'',paket:PAKET,hafta:HAFTA,package:PACKAGE,sent:new Date().toISOString(),
+    session:{start:state.session.start,lastActive:state.session.lastActive,activeSec:state.session.activeSec,active:fmt(state.session.activeSec),visits:state.session.visits,
+      tabs:TABS.map((t,i)=>({tab:(i+1)+' '+t,sec:state.session.tabs[i+1]||0,dk:Math.round((state.session.tabs[i+1]||0)/60)})),done:state.done.slice().sort(),ua:state.session.ua},
+    mini:{score:mini.reduce((a,b)=>a+b.puan,0),of:MINI.length,items:mini},
+    quiz:{submitted:state.quiz.submitted||null,score:ans.reduce((a,b)=>a+(b.puan||0),0),of:QUIZ.filter(q=>!q.open).length,items:ans}};}
+function report(ev){const payload=buildReport(ev);const box=JSON.parse(localStorage.getItem(KEY+'-outbox')||'[]');box.push(payload);localStorage.setItem(KEY+'-outbox',JSON.stringify(box.slice(-20)));flush();}
+async function flush(){if(!WEBHOOK||!navigator.onLine)return;let box=JSON.parse(localStorage.getItem(KEY+'-outbox')||'[]');if(!box.length)return;
+  const rest=[];for(const p of box){try{await fetch(WEBHOOK,{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'text/plain'},body:JSON.stringify(p)});}catch(e){rest.push(p);}}
+  localStorage.setItem(KEY+'-outbox',JSON.stringify(rest));}
+window.addEventListener('online',flush);
+document.querySelector('[data-done="8"]').addEventListener('click',()=>setTimeout(()=>report('week_done'),50));
+/* gizli kurulum ekranı: adres çubuğuna #kurulum ekle */
+function setupScreen(){
+  const d=document.createElement('div');
+  d.style.cssText='position:fixed;inset:0;z-index:99;background:var(--paper);padding:20px;overflow:auto';
+  d.innerHTML='<h2>Veli raporu kurulumu</h2><p style="max-width:60ch">Apps Script\'ten aldığın <b>Web uygulaması URL</b>\'sini aşağıya yapıştır ve kaydet. Bu bilgi yalnızca bu cihazda saklanır; öğrenci ekranında görünmez.</p>'+
+    '<input type="text" id="whIn" placeholder="https://script.google.com/macros/s/.../exec" style="width:100%;max-width:520px;margin:10px 0">'+
+    '<div class="ctrl"><button class="btn" id="whSave">Kaydet</button><button class="btn alt" id="whTest">Deneme raporu gönder</button><button class="btn alt" id="whClose">Kapat</button></div>'+
+    '<div id="whMsg" class="readout" style="display:none"></div>'+
+    '<p style="font-size:14px;color:var(--ink2);max-width:60ch">Kurulumu <b>öğrencinin kullanacağı cihazda</b> bir kez yapman gerekir. Bu ekrana her zaman adresin sonuna <b>#kurulum</b> yazarak dönebilirsin.</p>';
+  document.body.appendChild(d);
+  const msg=t=>{const m=d.querySelector('#whMsg');m.style.display='inline-block';m.textContent=t;};
+  d.querySelector('#whIn').value=WEBHOOK;
+  d.querySelector('#whSave').onclick=()=>{const v=d.querySelector('#whIn').value.trim();
+    if(v&&!/^https:\/\/script\.google\.com\/macros\/s\/.+\/exec$/.test(v)){msg('URL beklenen biçimde değil; ".../exec" ile bitmeli. Yine de kaydedildi.');}
+    WEBHOOK=v;localStorage.setItem('ah9-webhook',v);msg(v?'Kaydedildi. Raporlar bu adrese gönderilecek.':'Adres silindi; rapor gönderilmeyecek.');};
+  d.querySelector('#whTest').onclick=()=>{if(!WEBHOOK)return msg('Önce adresi kaydet.');report('kurulum_denemesi');msg('Deneme raporu gönderildi. Bir dakika içinde e-postana bak.');};
+  d.querySelector('#whClose').onclick=()=>{d.remove();location.hash='b1';};
+}
+if(location.hash==='#kurulum')setTimeout(setupScreen,100);
+window.addEventListener('hashchange',()=>{if(location.hash==='#kurulum')setupScreen();});
+/* ===== s5 · öğrenme akışı (İyileştirme 2) ve bileşen kiti (İyileştirme 3) ===== */
+/* animasyon hızı: requestAnimationFrame ve performance.now sanal saatle (0,5× · 1× · 2×) */
+const k5raf=window.requestAnimationFrame.bind(window),k5pn=performance.now.bind(performance);
+let k5spd=[0.5,1,2].includes(state.spd)?state.spd:1,k5base={r:k5pn(),v:k5pn()},k5evSim=null;
+const k5vnow=r=>k5base.v+(r-k5base.r)*k5spd;
+try{performance.now=()=>k5vnow(k5pn());}catch(e){}
+window.requestAnimationFrame=cb=>{if(k5evSim){k5spdStrip(k5evSim);}return k5raf(t=>cb(k5vnow(t)));};
+['click','input','change','keydown'].forEach(ev=>document.addEventListener(ev,e=>{const s=e.target&&e.target.closest&&e.target.closest('main .sim');if(!s)return;k5evSim=s;setTimeout(()=>{if(k5evSim===s)k5evSim=null;},0);},true));
+function k5setSpd(s){const r=k5pn();k5base={r,v:k5vnow(r)};k5spd=s;state.spd=s;save();$$('.spd button').forEach(b=>{const on=+b.dataset.s===s;b.className=on?'':'alt';b.setAttribute('aria-pressed',on);});}
+function k5spdStrip(sim){if(sim.querySelector('.spd'))return;const d=document.createElement('div');d.className='ctrl spd';d.setAttribute('role','group');d.setAttribute('aria-label','Animasyon hızı');
+  d.innerHTML='<span class="sub">Hız:</span>'+[0.5,1,2].map(s=>'<button type="button" data-s="'+s+'" class="'+(s===k5spd?'':'alt')+'" aria-pressed="'+(s===k5spd)+'">'+String(s).replace('.',',')+'×</button>').join('');
+  d.querySelectorAll('button').forEach(b=>b.onclick=()=>k5setSpd(+b.dataset.s));const cs=sim.querySelectorAll(':scope>.ctrl');const c=cs.length?cs[cs.length-1]:null;if(c)c.after(d);else(sim.querySelector('h3')||sim.firstChild).after(d);}
+['chk','pred','goz','hes'].forEach(k=>{if(!state[k]||typeof state[k]!=='object')state[k]={};});
+const k5pl=h=>{const t=document.createElement('div');t.innerHTML=h;return t.textContent.replace(/\s+/g,' ').trim();};
+const k5heads=()=>{const t3=$('#t3');return t3?[...t3.querySelectorAll('h3')].filter(h=>/^3\.\d+\s/.test(h.textContent.trim())&&!h.closest('.sim')):[];};
+function k5top(n,sec){while(n.parentElement&&n.parentElement!==sec)n=n.parentElement;return n;}
+/* iki deneme: ilk cevap puanlanır; yanlışsa ipucu ve bir hak daha */
+function k5ans(d,q,id,store,v){if(store[id]==null)store[id]=v;else if(+store[id]!==q.a&&store[id+'_2']==null)store[id+'_2']=v;else return;save();k5show(d,q,id,store);if(id[0]==='k')k5chipMarks();}
+function k5show(d,q,id,store){const f=store[id],s2=store[id+'_2'],fb=d.querySelector('.fb'),ins=[...d.querySelectorAll('input')];
+  d.classList.remove('right','wrong','try');ins.forEach(i=>{i.disabled=false;i.closest('label').classList.remove('off','key');});if(f==null)return;
+  if(+f===q.a){d.classList.add('right');ins.forEach(i=>{i.checked=+i.value===q.a;i.disabled=true;});fb.innerHTML='<b>Doğru.</b> '+q.e;return;}
+  if(s2==null){d.classList.add('try');ins.forEach(i=>{if(+i.value===+f){i.checked=false;i.disabled=true;i.closest('label').classList.add('off');}});
+    fb.innerHTML='<b>Henüz değil.</b> '+(q.ipucu?'İpucu: '+q.ipucu:'Hatırlatma notlarını aç, ilgili kartı oku ve yeniden düşün.')+' <span class="sub">Bir hakkın daha var.</span>';return;}
+  ins.forEach(i=>{i.disabled=true;i.checked=+i.value===+s2;if(+i.value===+f)i.closest('label').classList.add('off');});
+  if(+s2===q.a){d.classList.add('right');fb.innerHTML='<b>Doğru (ikinci denemede).</b> '+q.e;}else{d.classList.add('wrong');markKey(d,q);fb.innerHTML='<b>Yanlış.</b> Doğru cevap: '+q.o[q.a]+'. '+q.e;}}
+/* Konu: "Bu bölümde" çipleri ve "Dur ve dene" soruları */
+function k5chips(){const t3=$('#t3'),hs=k5heads();if(!t3||hs.length<3||$('nav.secchips'))return;
+  const nav=document.createElement('nav');nav.className='secchips';nav.setAttribute('aria-label','Bu bölümde');
+  nav.innerHTML='<span class="sub">Bu bölümde:</span>'+hs.map((h,i)=>{if(!h.id)h.id='k5h'+i;const m=h.textContent.trim().match(/^(3\.\d+)\s+(.*)$/);let l=m[2];if(l.length>28)l=l.slice(0,26).replace(/\s+\S*$/,'')+'…';return '<a href="#'+h.id+'" data-h="'+h.id+'" data-b="'+m[1]+'"><b>'+m[1]+'</b> '+l+'</a>';}).join('');
+  const h2=t3.querySelector('h2');if(h2)h2.after(nav);else t3.prepend(nav);
+  nav.querySelectorAll('a').forEach(a=>a.onclick=e=>{e.preventDefault();document.getElementById(a.dataset.h).scrollIntoView({behavior:motionOn()?'smooth':'auto',block:'start'});});k5chipMarks();}
+function k5chipMarks(){const K=K5EK.kontrol||[];$$('nav.secchips a').forEach(a=>{const i=K.findIndex(q=>q.bolum===a.dataset.b);a.classList.toggle('ok',i>=0&&state.chk['k'+i]!=null&&(+state.chk['k'+i]===K[i].a||+state.chk['k'+i+'_2']===K[i].a));});}
+function k5checks(){const t3=$('#t3'),hs=k5heads();if(!t3)return;
+  (K5EK.kontrol||[]).forEach((q,i)=>{const h=hs.find(x=>x.textContent.trim().startsWith(q.bolum+' '));if(!h||$('#dvd'+i))return;
+    let n=k5top(h,t3).nextElementSibling;while(n&&!hs.some(x=>x===n||n.contains(x))&&!n.classList.contains('nextbtn'))n=n.nextElementSibling;
+    const w=document.createElement('div');w.className='dvd';w.id='dvd'+i;w.innerHTML='<div class="dvdh">✋ Dur ve dene <span class="sub">'+q.bolum+' · ilk cevabın sayılır; yanlışsa ipucu ve bir hak daha</span></div>';
+    w.appendChild(makeQ(q,'k'+i,state.chk,true));if(n)n.before(w);else t3.appendChild(w);});}
+/* Etkileşim: önce tahmin et */
+function k5preds(){(K5EK.tahmin||[]).forEach((p,i)=>{const sim=$$('main .sim').find(s=>{const h=s.querySelector('h3');return h&&k5pl(h.innerHTML)===k5pl(p.sim);});if(!sim||sim.querySelector('.pred[data-i="'+i+'"]'))return;
+  const c=document.createElement('div');c.className='pred';c.dataset.i=i;const pv=sim.querySelectorAll('.pred');(pv.length?pv[pv.length-1]:(sim.querySelector(':scope>.hint')||sim.querySelector('h3'))).after(c);k5predDraw(c,p,i);});}
+function k5predDraw(c,p,i){const st=state.pred[i]||{};
+  let h='<div class="predh">🔮 Önce tahmin et</div><div>'+p.s+'</div><div class="ctrl">'+p.o.map((o,k)=>'<button type="button" class="'+(st.c===k?'':'alt')+'" data-k="'+k+'" aria-pressed="'+(st.c===k)+'"'+(st.c!=null?' disabled':'')+'>'+o+'</button>').join('')+'</div>';
+  if(st.c!=null&&!st.r)h+='<div class="sub">Tahminin kaydedildi. Şimdi aşağıda dene; sonra karşılaştır.</div><div class="ctrl"><button type="button" class="alt k5cmp">Simülasyonla karşılaştır</button></div>';
+  if(st.r)h+='<div class="predr '+(st.c===p.a?'ok':'no')+'">'+(st.c===p.a?'✔ Tahminin tuttu. ':'✘ Tahminin tutmadı; tahmin edip yanılmak da öğrenmenin parçası. ')+'<b>Doğrusu:</b> '+p.o[p.a]+'. '+p.e+'</div>';
+  c.innerHTML=h;c.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{if(state.pred[i]&&state.pred[i].c!=null)return;state.pred[i]={c:+b.dataset.k};save();k5predDraw(c,p,i);});
+  const cm=c.querySelector('.k5cmp');if(cm)cm.onclick=()=>{state.pred[i].r=1;save();k5predDraw(c,p,i);};}
+/* Etkileşim: gözlem sorularına yazılı cevap + örnek cevap */
+function k5goz(){const G=K5EK.gozlem;if(!G||!G.length)return;const box=$$('main .box').find(b=>{const t=b.querySelector(':scope>.t');return t&&t.textContent.trim()==='Gözlem soruları';});if(!box||box.querySelector('.goz'))return;
+  const t=box.querySelector(':scope>.t'),raw=box.innerHTML.replace(t.outerHTML,''),parts=raw.split(/(?:^\s*|&nbsp;\s*|\u00a0\s*)(\d)\)\s/),qs=[];
+  for(let k=1;k<parts.length;k+=2)qs.push(parts[k+1].replace(/(?:&nbsp;|\s| )+$/,''));if(qs.length!==G.length)return;
+  box.innerHTML='';box.appendChild(t);box.insertAdjacentHTML('beforeend','<div class="sub">Önce kendi gözlemini ve nedenini yaz; sonra örnek cevapla karşılaştır.</div>');
+  qs.forEach((q,i)=>{const d=document.createElement('div');d.className='goz';const v=state.goz[i]||{};
+    d.innerHTML='<div><b>'+(i+1)+')</b> '+q+'</div><textarea rows="2" placeholder="Gözlemini ve nedenini yaz…" aria-label="'+(i+1)+'. gözlem sorusuna cevabın"></textarea><div class="ctrl" style="margin:6px 0"><button type="button" class="alt">Örnek cevabı gör</button><span class="sub"></span></div><div class="ans" hidden><b>Örnek cevap:</b> '+G[i]+'</div>';
+    const ta=d.querySelector('textarea'),b=d.querySelector('button'),sb=d.querySelector('.ctrl .sub'),an=d.querySelector('.ans');ta.value=v.t||'';
+    const upd=()=>{const ok=ta.value.trim().length>=10;b.disabled=!ok&&!v.s;b.hidden=!!v.s;sb.textContent=v.s||ok?'':'En az bir cümle yaz, sonra karşılaştır.';an.hidden=!v.s;};
+    ta.oninput=()=>{v.t=ta.value;state.goz[i]=v;save();upd();};b.onclick=()=>{v.s=1;state.goz[i]=v;save();upd();};upd();box.appendChild(d);});}
+/* Günlük yaşam: önce sen hesapla */
+function k5num(s){s=String(s).trim().replace(/\s/g,'');if(/,/.test(s)&&/\./.test(s))s=s.replace(/\./g,'');else if(/^\d{1,3}(\.\d{3})+$/.test(s))s=s.replace(/\./g,'');return parseFloat(s.replace(',','.'));}
+function k5hesap(){const cards=$$('#t4 .card');(K5EK.hesap||[]).forEach((x,i)=>{const c=cards[x.kart-1];if(!c||c.querySelector('.calc'))return;
+  const dp=[...c.children].find(p=>p.tagName==='P'&&/Durum:/.test(p.textContent));if(!dp)return;const v=state.hes[i]||{};
+  const box=document.createElement('div');box.className='calc';
+  box.innerHTML='<div class="calch">🧮 Önce sen hesapla</div><div>'+x.s+'</div><div class="ctrl"><input type="text" inputmode="decimal" aria-label="Cevabın"><span>'+(x.birim||'')+'</span><button type="button">Kontrol et</button></div><div class="calcfb" aria-live="polite"></div>';
+  dp.after(box);const rest=[];for(let n=box.nextSibling;n;n=n.nextSibling)rest.push(n);
+  const det=document.createElement('details');det.className='fold';det.innerHTML='<summary>Çözüm ve açıklama <span class="sub">Önce dene, sonra aç</span></summary>';rest.forEach(r=>det.appendChild(r));box.after(det);
+  const inp=box.querySelector('input'),btn=box.querySelector('button'),fb=box.querySelector('.calcfb');
+  const show=()=>{if(v.ok){fb.innerHTML='<span class="okc">✔ Doğru'+(v.n>1?' ('+v.n+'. denemede)':'')+'.</span> Çözümü açıp adımlarını karşılaştır.';inp.value=v.last;inp.disabled=true;btn.disabled=true;}
+    else if(v.n){inp.value=v.last||'';fb.innerHTML='<span class="noc">✘ Henüz değil.</span> '+(v.n>=2?'Çözümü aç, adımları izle; sonra yeniden dene.':'İşlemini ve birimini kontrol edip bir daha dene.');}};
+  btn.onclick=()=>{const num=k5num(inp.value);if(inp.value.trim()===''||isNaN(num)){fb.textContent='Bir sayı yaz (ondalık için virgül kullanabilirsin).';return;}
+    v.n=(v.n||0)+1;v.last=inp.value;v.ok=Math.abs(num-x.cevap)<=(+x.tol||0)+1e-9;if(v.n===1)v.first=v.ok?1:0;state.hes[i]=v;save();show();};
+  inp.addEventListener('keydown',e=>{if(e.key==='Enter')btn.click();});show();});}
+/* süre rozeti: kelime, simülasyon ve soru sayısından */
+function k5minutes(){const per=[];for(let i=1;i<=8;i++){const s=$('#t'+i);if(!s){per.push(0);continue;}
+  const c=s.cloneNode(true);c.querySelectorAll('script,style,svg,.res').forEach(x=>x.remove());const w=(c.textContent.match(/[0-9A-Za-zÇĞİÖŞÜçğıöşüÂÎÛâîû]+/g)||[]).length;
+  let m=w/130+s.querySelectorAll('.sim').length*3+s.querySelectorAll('.q').length*1.2;
+  if(i===7)m=QUIZ.filter(q=>!q.open).length*1.5+QUIZ.filter(q=>q.open).length*5+2;per.push(Math.max(2,Math.round(m)));}return per;}
+function k5time(){const per=k5minutes(),tot=per.reduce((a,b)=>a+b,0);
+  per.forEach((m,i)=>{const s=$('#t'+(i+1));const h=s&&s.querySelector('h1,h2');if(h&&!h.querySelector('.dk'))h.insertAdjacentHTML('beforeend','<span class="dk" title="Tahmini çalışma süresi">~'+m+' dk</span>');const b=$('#tab'+(i+1));if(b)b.title='~'+m+' dk';});
+  const t1=$('#t1');if(t1&&!t1.querySelector('.plan')){const n=Math.max(1,Math.round(tot/20));const a=t1.querySelector('.lead')||t1.querySelector('h1');if(a)a.insertAdjacentHTML('afterend','<div class="plan">⏱ Bu paket yaklaşık <b>'+tot+' dakika</b>: 20 dakikalık yaklaşık <b>'+n+' oturum</b>. Her oturumda 1-2 sekme bitir; kaldığın yeri sayfa hatırlar.</div>');}}
+/* Özet: bu haftanın kişisel özeti */
+function k5summary(){const t8=$('#t8');if(!t8)return;let c=$('#k5sum');if(!c){c=document.createElement('div');c.id='k5sum';c.className='card wk';const h=t8.querySelector('h2');if(h)h.after(c);else t8.prepend(c);}
+  const cnt=(L,st,p)=>L.filter((q,i)=>st[p+i]!=null).length,okc=(L,st,p)=>L.filter((q,i)=>st[p+i]!=null&&+st[p+i]===q.a).length;
+  const K=K5EK.kontrol||[],P=K5EK.tahmin||[],G=K5EK.gozlem||[],H=K5EK.hesap||[];
+  const cells=[['Bölümler',state.done.length+'/8'],['Hatırlatma (ilk deneme)',okc(MINI,state.mini,'m')+'/'+MINI.length+(cnt(MINI,state.mini,'m')<MINI.length?' · '+(MINI.length-cnt(MINI,state.mini,'m'))+' boş':'')]];
+  if(K.length)cells.push(['Dur ve dene (ilk deneme)',okc(K,state.chk,'k')+'/'+K.length+(cnt(K,state.chk,'k')<K.length?' · '+(K.length-cnt(K,state.chk,'k'))+' boş':'')]);
+  if(P.length)cells.push(['Tahminler',P.filter((p,i)=>state.pred[i]&&state.pred[i].c!=null).length+'/'+P.length+' yapıldı']);
+  if(G.length)cells.push(['Gözlemler',G.filter((g,i)=>state.goz[i]&&(state.goz[i].t||'').trim().length>=10).length+'/'+G.length+' yazıldı']);
+  if(H.length)cells.push(['Önce sen hesapla',H.filter((x,i)=>state.hes[i]&&state.hes[i].first).length+'/'+H.length+' ilk denemede']);
+  const qs=qStage();let qt='kaydedilmedi';if(qs){const n=QUIZ.filter(q=>!q.open).length,ok=QUIZ.filter((q,i)=>!q.open&&state.quiz['q'+i]!=null&&+state.quiz['q'+i]===q.a).length;qt=ok+'/'+n;}
+  cells.push(['Test',qt]);cells.push(['Çalışma süresi',fmt(state.session?state.session.activeSec:0)]);
+  const weak=K.map((q,i)=>({q,i})).filter(x=>state.chk['k'+x.i]!=null&&+state.chk['k'+x.i]!==x.q.a);
+  c.innerHTML='<b>Bu haftanın özeti</b><div class="wkg">'+cells.map(x=>'<div><b>'+x[1]+'</b>'+x[0]+'</div>').join('')+'</div>'+
+    (weak.length?'<div class="sub">Yeniden bakman önerilen bölümler: '+weak.map(x=>'<a href="#" data-dvd="'+x.i+'">'+x.q.bolum+'</a>').join(', ')+'</div>':(qs?'':'<div class="sub">Test kaydedilmediyse "Kendini sına" sekmesine dön.</div>'));
+  c.querySelectorAll('a[data-dvd]').forEach(a=>a.onclick=e=>{e.preventDefault();go(3);setTimeout(()=>{const d=$('#dvd'+a.dataset.dvd);if(d)d.scrollIntoView({block:'center'});},120);});}
+/* ---- bileşen kiti ---- */
+/* SVG yazıları: telefonda en az 11 px (en çok 1,4 kat büyütme); yetmiyorsa "⤢ Büyüt" */
+const k5MIN=11,k5CAP=1.4;
+function k5fitOne(svg){if(svg.closest('#k5zoom'))return;const vb=svg.viewBox&&svg.viewBox.baseVal,w=svg.getBoundingClientRect().width;if(!vb||!vb.width||!w)return;const sc=w/vb.width;let minEff=99,n=0;
+  svg.querySelectorAll('text,tspan[font-size]').forEach(t=>{let f0=t.dataset.fs0;if(f0==null){f0=parseFloat(t.getAttribute('font-size'))||parseFloat(t.style.fontSize)||(t.tagName==='text'?parseFloat(getComputedStyle(t).fontSize):0)||0;t.dataset.fs0=f0;}f0=+f0;if(!f0)return;
+    let f=f0;if(f0*sc<k5MIN)f=Math.min(k5MIN/sc,f0*k5CAP);const cur=parseFloat(t.getAttribute('font-size'));if(Math.abs((cur||f0)-f)>0.01){t.setAttribute('font-size',f.toFixed(2));if(t.style.fontSize)t.style.fontSize=f.toFixed(2)+'px';}
+    if(t.textContent.trim()){n++;minEff=Math.min(minEff,f*sc);}});
+  k5zoomBtn(svg,n>0&&minEff<k5MIN-0.6);}
+function k5svgFit(root){const s=root||$('section.tab.active');if(s)s.querySelectorAll('svg').forEach(k5fitOne);}
+function k5zoomBtn(svg,need){let r=svg.k5z;if(!need){if(r)r.hidden=true;return;}if(!r){r=document.createElement('div');r.className='zrow';r.innerHTML='<button type="button" class="zbtn">⤢ Büyüt</button>';r.firstChild.onclick=()=>k5zoom(svg);svg.after(r);svg.k5z=r;}r.hidden=false;}
+function k5zoom(svg){const vb=svg.viewBox.baseVal;let mn=99;svg.querySelectorAll('text').forEach(t=>{const f=parseFloat(t.getAttribute('font-size'))||+t.dataset.fs0||12;if(t.textContent.trim())mn=Math.min(mn,f);});
+  const W=Math.round(Math.min(2600,Math.max(innerWidth*1.15,vb.width*13/mn))),ph=document.createComment('k5z'),o=document.createElement('div');o.id='k5zoom';o.setAttribute('role','dialog');o.setAttribute('aria-label','Büyütülmüş şekil');
+  o.innerHTML='<div class="zbar"><span>Büyütülmüş şekil · parmağınla kaydır</span><button type="button" class="btn">✕ Kapat</button></div><div class="zin"></div>';
+  const keep={w:svg.style.width,mw:svg.style.maxWidth,mh:svg.style.maxHeight};svg.before(ph);document.body.appendChild(o);svg.style.width=W+'px';svg.style.maxWidth='none';svg.style.maxHeight='none';o.querySelector('.zin').appendChild(svg);document.body.style.overflow='hidden';
+  const close=()=>{document.removeEventListener('keydown',esc);ph.replaceWith(svg);svg.style.width=keep.w;svg.style.maxWidth=keep.mw;svg.style.maxHeight=keep.mh;o.remove();document.body.style.overflow='';k5fitOne(svg);};
+  const esc=e=>{if(e.key==='Escape')close();};document.addEventListener('keydown',esc);o.querySelector('.zbar button').onclick=close;o.querySelector('.zbar button').focus();}
+let k5fitQ=new Set();
+new MutationObserver(ms=>{for(const r of ms){const s=r.target.closest?r.target.closest('svg')||(r.target.querySelector&&r.target.querySelector('svg')):null;if(s)k5fitQ.add(s);r.addedNodes.forEach(n=>{if(n.nodeType===1){if(n.tagName==='svg')k5fitQ.add(n);else if(n.closest&&n.closest('svg'))k5fitQ.add(n.closest('svg'));else if(n.querySelectorAll)n.querySelectorAll('svg').forEach(x=>k5fitQ.add(x));}});}
+  /* gözlemci boyamadan önce çalışır: her karede yeniden çizilen animasyonlarda yazı boyu titremez */
+  if(k5fitQ.size){const q=[...k5fitQ];k5fitQ.clear();q.forEach(s=>{if(s.isConnected&&s.closest('section.tab.active'))k5fitOne(s);});}}).observe(document.querySelector('main'),{subtree:true,childList:true});
+window.addEventListener('resize',()=>{clearTimeout(k5fitOne.t);k5fitOne.t=setTimeout(()=>k5svgFit(),200);});
+/* ↺ Sıfırla: sıfırlama düğmesi olmayan simülasyonlara, başlangıç değerlerine dönüş */
+const K5PLAY=/^\W*(oynat|başlat|durdur|duraklat|yürüt|devam|çalıştır|adım)/i;
+function k5resets(){$$('main .sim').forEach(sim=>{if(sim.hasAttribute('data-k5noreset'))return;const bs=[...sim.querySelectorAll('button')].filter(b=>!b.closest('.pred,.spd,.goz,.zrow'));
+  if(bs.some(b=>/sıfırla|baştan|yeniden|temizle|↺|başa dön/i.test(b.textContent)))return;
+  const ins=[...sim.querySelectorAll('input,select')].filter(x=>!x.closest('.pred,.spd,.goz')&&x.type!=='button');if(!ins.length)return;
+  /* seçmeli düğme grupları (biri seçili, diğerleri .alt) başlangıç seçimine döner; başka durum tutan düğme varsa genel sıfırlama güvenli değil */
+  const seg=[],used=new Set();const byKey={};bs.forEach(b=>{const k=Object.keys(b.dataset)[0];if(k)(byKey[k]=byKey[k]||[]).push(b);});
+  Object.values(byKey).forEach(g=>{if(g.length<2)return;const on=g.filter(b=>!b.classList.contains('alt')&&b.getAttribute('aria-pressed')!=='false');
+    if(on.length===1){seg.push(on[0]);g.forEach(b=>used.add(b));}});
+  if(bs.some(b=>!used.has(b)&&!K5PLAY.test(b.textContent.trim())))return;
+  const init=ins.map(x=>({x,v:x.value,c:x.checked}));const b=document.createElement('button');b.type='button';b.className='alt k5reset';b.textContent='↺ Sıfırla';
+  b.onclick=()=>{if(typeof stopAll==='function'){try{stopAll();}catch(e){}}seg.forEach(x=>x.click());init.forEach(o=>{o.x.value=o.v;o.x.checked=o.c;});init.forEach(o=>{if(o.x.type==='radio'&&!o.x.checked)return;o.x.dispatchEvent(new Event('input',{bubbles:true}));o.x.dispatchEvent(new Event('change',{bubbles:true}));});};
+  const cs=sim.querySelectorAll('.ctrl:not(.spd)');(cs.length?cs[cs.length-1]:sim).appendChild(b);});}
+/* dar ekranda taşan tablolar karta dönüşür */
+function k5tables(sec){if(!matchMedia('(max-width:600px)').matches)return;sec.querySelectorAll('table').forEach(t=>{if(t.dataset.k5c||t.closest('.sim')||!t.clientWidth)return;t.dataset.k5c=1;
+  const rows=[...t.rows];if(rows.length<3)return;const hr=rows[0],n=hr.cells.length;if(n<3||![...hr.cells].every(c=>c.tagName==='TH'))return;
+  if(t.querySelector('[rowspan],[colspan]')||rows.some(r=>r.cells.length!==n)||t.scrollWidth<=t.clientWidth+4)return;
+  const hs=[...hr.cells].map(c=>c.textContent.trim());rows.slice(1).forEach(r=>[...r.cells].forEach((c,j)=>{if(hs[j])c.dataset.th=hs[j];}));hr.classList.add('k5hr');t.classList.add('tcards');});}
+/* yeni paketler için yardımcılar: k5drag (SVG'de sürükleme), k5seg (tek seçili düğme grubu) */
+function k5drag(svg,el,cb){el.style.cursor='grab';el.style.touchAction='none';el.addEventListener('pointerdown',e=>{e.preventDefault();el.setPointerCapture(e.pointerId);
+  const mv=ev=>{const p=svg.createSVGPoint();p.x=ev.clientX;p.y=ev.clientY;const q=p.matrixTransform(svg.getScreenCTM().inverse());cb({x:q.x,y:q.y});},up=()=>{el.removeEventListener('pointermove',mv);el.removeEventListener('pointerup',up);};
+  el.addEventListener('pointermove',mv);el.addEventListener('pointerup',up);});}
+function k5seg(box,labels,cur,cb){box.setAttribute('role','group');box.innerHTML=labels.map((l,i)=>'<button type="button" class="'+(i===cur?'':'alt')+'" aria-pressed="'+(i===cur)+'" data-i="'+i+'">'+l+'</button>').join('');
+  box.querySelectorAll('button').forEach(b=>b.onclick=()=>{box.querySelectorAll('button').forEach(x=>{const on=x===b;x.className=on?'':'alt';x.setAttribute('aria-pressed',on);});cb(+b.dataset.i);});}
+function k5onTab(i){setTimeout(()=>{const s=$('#t'+i);if(s)k5svgFit(s);if(i===8)k5summary();},60);}
+function k5init(){k5chips();k5checks();k5preds();k5goz();k5hesap();k5resets();k5time();k5summary();}
+/* ==== k6: adım adım animasyonlu şema (kit_ek "gorsel") ==== */
+const K6C={navy:'--navy2',koyu:'--navy',gold:'--gold',ok:'--ok',bad:'--bad',ink:'--ink',ink2:'--ink2',sky:'--sky',paper:'--paper',bg:'--bg',line:'--line',def:'--def',warn:'--warn',def2:'--def2',warn2:'--warn2',gold2:'--gold2'};
+const K6N=['x','y','x1','y1','x2','y2','cx','cy','r','rx','ry','w','h','o','kal','dx','dy','rot','ol','fs'];
+const k6col=v=>v==null?'none':v==='yok'?'none':K6C[v]?css(K6C[v]):v;
+const k6ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
+const k6words=s=>(String(s).replace(/<[^>]+>/g,'').match(/\S+/g)||[]).length;
+let K6=[];
+function k6state(g,n){const S={};g.nesne.forEach(o=>{S[o.id]=Object.assign({},o);});for(let i=0;i<=n;i++){const d=(g.adim[i]||{}).d||{};for(const id in d)if(S[id])Object.assign(S[id],d[id]);}return S;}
+function k6draw(A,S){const svg=A.svg;svg.innerHTML='';const defs=el('defs',{});
+  svg.appendChild(defs);
+  A.g.nesne.forEach(o0=>{const o=S[o0.id];if(!o||(o.o!=null&&o.o<=0.001))return;let e;const st=k6col(o.renk||(o.t==='yazi'?'ink':'navy')),fl=o.dolgu!=null?k6col(o.dolgu):(o.t==='yazi'?st:'none'),kw=o.kal!=null?o.kal:(o.t==='yazi'?0:2.5);
+    if(o.t==='daire')e=el('circle',{cx:o.cx,cy:o.cy,r:Math.max(0,o.r)});
+    else if(o.t==='elips')e=el('ellipse',{cx:o.cx,cy:o.cy,rx:Math.max(0,o.rx),ry:Math.max(0,o.ry)});
+    else if(o.t==='kutu')e=el('rect',{x:o.x,y:o.y,width:Math.max(0,o.w),height:Math.max(0,o.h),rx:o.rx||0});
+    else if(o.t==='cizgi'||o.t==='ok')e=el('line',{x1:o.x1,y1:o.y1,x2:o.x2,y2:o.y2});
+    else if(o.t==='yol')e=el('path',{d:o.d});
+    else if(o.t==='yazi'){e=el('text',{x:o.x,y:o.y,'font-size':o.fs||14,'text-anchor':o.hiza==='sol'?'start':o.hiza==='sag'?'end':'middle','font-weight':o.kalin?700:400});e.innerHTML=o.s;}
+    else return;
+    if(o.t!=='yazi'){e.setAttribute('stroke',st);e.setAttribute('stroke-width',kw);e.setAttribute('fill',(o.t==='cizgi'||o.t==='ok')?'none':fl);if(o.kesik)e.setAttribute('stroke-dasharray','6 5');e.setAttribute('stroke-linecap','round');e.setAttribute('stroke-linejoin','round');}
+    else{e.setAttribute('fill',st);if(o.dolgu)e.setAttribute('fill',fl);}
+    if(o.t==='ok'){const mid=A.mid+'_'+o0.id;const mk=el('marker',{id:mid,viewBox:'0 0 10 10',refX:8,refY:5,markerWidth:4,markerHeight:4,orient:'auto-start-reverse'});mk.appendChild(el('path',{d:'M0 0 L10 5 L0 10 z',fill:st}));defs.appendChild(mk);e.setAttribute('marker-end','url(#'+mid+')');}
+    if(o.o!=null&&o.o<1)e.setAttribute('opacity',o.o);
+    const tr=[];if(o.dx||o.dy)tr.push('translate('+(o.dx||0)+' '+(o.dy||0)+')');if(o.rot){const c=k6ctr(o);tr.push('rotate('+o.rot+' '+c[0]+' '+c[1]+')');}if(o.ol!=null&&o.ol!==1){const c=k6ctr(o);tr.push('translate('+c[0]+' '+c[1]+') scale('+o.ol+') translate('+(-c[0])+' '+(-c[1])+')');}
+    if(tr.length)e.setAttribute('transform',tr.join(' '));
+    if(o.git){e.setAttribute('tabindex','0');e.setAttribute('role','link');e.setAttribute('aria-label',(o.s?String(o.s).replace(/<[^>]+>/g,'')+': ':'')+o.git+' bölümüne git');e.classList.add('k6hot','k6git');
+      e.addEventListener('click',()=>k6git(o.git));e.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();k6git(o.git);}});}
+    else if(o.bilgi){e.setAttribute('tabindex','0');e.setAttribute('role','button');e.setAttribute('aria-label',(o.s?String(o.s).replace(/<[^>]+>/g,'')+': ':'')+'açıklamayı göster');e.classList.add('k6hot');
+      const sh=()=>{A.cap.innerHTML='🔎 '+o.bilgi;A.svg.querySelectorAll('.k6sel').forEach(x=>x.classList.remove('k6sel'));e.classList.add('k6sel');};e.addEventListener('click',sh);e.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();sh();}});}
+    svg.appendChild(e);});}
+function k6ctr(o){if(o.cx!=null)return [o.cx,o.cy];if(o.x1!=null)return [(o.x1+o.x2)/2,(o.y1+o.y2)/2];if(o.w!=null)return [o.x+o.w/2,o.y+o.h/2];return [o.x||0,o.y||0];}
+function k6mix(a,b,t){const S={};for(const id in b){const A=a[id]||b[id],B=b[id],o=Object.assign({},t<0.5?A:B);
+    K6N.forEach(k=>{const va=A[k]!=null?A[k]:(k==='o'||k==='ol'?1:k==='dx'||k==='dy'||k==='rot'?0:null),vb=B[k]!=null?B[k]:(k==='o'||k==='ol'?1:k==='dx'||k==='dy'||k==='rot'?0:null);if(va!=null&&vb!=null&&typeof va==='number'&&typeof vb==='number')o[k]=va+(vb-va)*t;});
+    if(A.o===0&&B.o!==0&&t<0.5)o.s=B.s;S[id]=o;}return S;}
+function k6go(A,n,anim){n=Math.max(0,Math.min(A.g.adim.length-1,n));const from=A.S,to=k6state(A.g,n);A.i=n;cancelAnimationFrame(A.raf);
+  const step=A.g.adim[n];A.cap.innerHTML=step.yazi||'';A.num.textContent=(n+1)+' / '+A.g.adim.length;A.prev.disabled=n===0;A.next.disabled=n===A.g.adim.length-1;
+  A.dots.querySelectorAll('i').forEach((d,k)=>d.classList.toggle('on',k<=n));
+  if(!anim||!motionOn()||!from){A.S=to;k6draw(A,to);return;}
+  const ms=step.ms||900;let t0=null;const fr=ts=>{if(t0==null)t0=ts;const t=Math.min(1,(ts-t0)/ms);A.S=k6mix(from,to,k6ease(t));k6draw(A,A.S);if(t<1)A.raf=requestAnimationFrame(fr);else{A.S=to;k6draw(A,to);}};A.raf=requestAnimationFrame(fr);}
+function k6hold(A){const s=A.g.adim[A.i];return (s.ms||900)+Math.max(2200,k6words(s.yazi||'')*330);}
+function k6play(A){if(A.play){k6stop(A);return;}if(A.i>=A.g.adim.length-1)k6go(A,0,false);A.play=true;A.pb.textContent='⏸ Duraklat';
+  const tick=()=>{if(!A.play)return;if(!motionOn()&&A.auto===1&&!A.user){k6stop(A);return;}if(A.i>=A.g.adim.length-1){k6stop(A);A.pb.textContent='↺ Yeniden oynat';return;}k6go(A,A.i+1,true);A.tm=setTimeout(tick,k6hold(A)/k5spd);};A.tm=setTimeout(tick,(A.i===0?1400:300)/k5spd);}
+function k6stop(A){A.play=false;clearTimeout(A.tm);A.pb.textContent='▶ Oynat';}
+function k6one(g,i,mode){const t3=$('#t3');if(!t3)return;const hs=k5heads(),h=mode?null:hs.find(x=>x.textContent.trim().startsWith(g.bolum+' '));if(!mode&&!h)return;
+  const box=document.createElement('div');box.className='sim anim'+(mode?' k6map':'');box.id='k6a'+i;
+  box.innerHTML='<h3>'+(mode?'🗺️ ':'🎬 ')+g.baslik+'</h3><div class="svgwrap"><svg viewBox="0 0 '+g.vb[0]+' '+g.vb[1]+'" role="img" aria-label="'+g.baslik.replace(/"/g,'')+'"></svg></div><div class="k6cap" aria-live="polite"></div><div class="ctrl k6ctl"><button type="button" class="k6pb">▶ Oynat</button><button type="button" class="alt k6p" aria-label="Önceki adım">◀</button><span class="k6num sub"></span><button type="button" class="alt k6n" aria-label="Sonraki adım">▶</button><span class="k6dots">'+g.adim.map(()=>'<i></i>').join('')+'</span></div>'+(g.nesne.some(o=>o.git)?'<div class="sub k6tip">Kutulara dokun: o konunun anlatıldığı bölüme gidersin.</div>':g.nesne.some(o=>o.bilgi)?'<div class="sub k6tip">Renkli işaretlere dokun: açıklaması yukarıda çıkar.</div>':'');
+  /* yerleştir: bölüm başlığından hemen sonra ya da belirtilen paragraftan sonra */
+  if(mode==='harita'){if(hs[0])hs[0].before(box);else{const h2=t3.querySelector('h2');h2?h2.after(box):t3.prepend(box);}}
+  else if(mode==='ozet'){const t8=$('#t8');if(!t8)return;const h2=t8.querySelector('h2');h2?h2.after(box):t8.prepend(box);}
+  else{let at=h;if(g.yer&&g.yer!=='bas'){for(let n=h.nextElementSibling;n&&!(n.tagName==='H3'&&/^3\.\d+/.test(n.textContent.trim()));n=n.nextElementSibling){if(n.classList.contains('grid2')){const cs=[...n.children],ci=cs.findIndex(c=>k5pl(c.innerHTML).startsWith(k5pl(g.yer)));if(ci>=0){at=n;if(ci<cs.length-1){const g2=document.createElement('div');g2.className=n.className;cs.slice(ci+1).forEach(c=>g2.appendChild(c));n.after(g2);}break;}continue;}if(k5pl(n.innerHTML).startsWith(k5pl(g.yer))){at=n;break;}}}
+  at.after(box);}
+  if(!mode&&g.katla&&g.katla.length){const blocks=[];for(let n=h.nextElementSibling;n&&!(n.tagName==='H3'&&/^3\.\d+/.test(n.textContent.trim()));n=n.nextElementSibling){if(g.katla.some(k=>k5pl(n.innerHTML).startsWith(k5pl(k))))blocks.push(n);}
+    if(blocks.length){const det=document.createElement('details');det.className='fold k6txt';det.innerHTML='<summary>📄 Metin olarak oku <span class="sub">animasyondaki bilginin yazılı hali</span></summary>';blocks[0].before(det);blocks.forEach(b=>det.appendChild(b));}}
+  const A={g,box,svg:box.querySelector('svg'),cap:box.querySelector('.k6cap'),pb:box.querySelector('.k6pb'),prev:box.querySelector('.k6p'),next:box.querySelector('.k6n'),num:box.querySelector('.k6num'),dots:box.querySelector('.k6dots'),mid:'k6m'+i,i:0,S:null,play:false,mode:mode,auto:mode==='ozet'?1:0};
+  A.pb.onclick=()=>{A.user=1;k6play(A);};A.prev.onclick=()=>{k6stop(A);k6go(A,A.i-1,true);};A.next.onclick=()=>{k6stop(A);k6go(A,A.i+1,true);};
+  A.dots.querySelectorAll('i').forEach((d,k)=>d.onclick=()=>{k6stop(A);k6go(A,k,true);});
+  k6go(A,mode==='ozet'?g.adim.length-1:0,false);if(mode==='ozet')A.pb.textContent='↺ Yeniden oynat';K6.push(A);}
+function k6init(){(K5EK.gorsel||[]).forEach((g,i)=>k6one(g,i));if(K5EK.harita){k6one(K5EK.harita,'h','harita');k6one(K5EK.harita,'o','ozet');}if(!K6.length)return;
+  /* ekrana ilk girişte kendiliğinden bir kez oynar (hareket açıksa) */
+  if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{const A=K6.find(a=>a.box===e.target);if(A&&e.isIntersecting&&!A.auto&&motionOn()&&e.target.closest('section.tab.active')){A.auto=1;k6play(A);io.unobserve(e.target);}}),{threshold:0.6});K6.forEach(A=>io.observe(A.box));}
+  const tb=$('#themeBtn');if(tb)tb.addEventListener('click',()=>setTimeout(()=>K6.forEach(A=>k6draw(A,A.S)),30));}
+function k6stopAll(){K6.forEach(k6stop);}
+/* Çözümlü örnekler: adımlar tek tek açılır (k7) */
+function k7init(){const t6=$('#t6');if(!t6)return;state.k7=state.k7||{};
+  t6.querySelectorAll('.card').forEach((c,ci)=>{const ol=c.querySelector('ol.steps');if(!ol||ol.dataset.k7)return;const li=[...ol.children].filter(x=>x.tagName==='LI');if(li.length<2)return;ol.dataset.k7=1;
+    let n=Math.max(1,Math.min(li.length,state.k7[ci]||1));const bar=document.createElement('div');bar.className='k7bar';
+    bar.innerHTML='<p class="k7q sub">🤔 Sonraki adımı açmadan önce düşün: sen olsan ne yapardın?</p><div class="k7row"><button type="button" class="btn alt sm k7n"></button><button type="button" class="btn link k7all">Hepsini göster</button></div>';ol.after(bar);
+    const show=(k,anim)=>{n=Math.min(li.length,k);li.forEach((x,j)=>{const vis=j<n;if(vis&&anim&&x.classList.contains('k7h')&&motionOn()){x.classList.add('k7in');setTimeout(()=>x.classList.remove('k7in'),500);}x.classList.toggle('k7h',!vis);});
+      bar.hidden=n>=li.length;if(!bar.hidden)bar.querySelector('.k7n').textContent='Sonraki adım ('+(n+1)+'/'+li.length+') ▸';state.k7[ci]=n;};
+    bar.querySelector('.k7n').onclick=()=>{show(n+1,true);save();};bar.querySelector('.k7all').onclick=()=>{show(li.length,true);save();};show(n,false);});}
+function k6git(b){K6.forEach(A=>{k6stop(A);if(A.mode)A.auto=1;});if(curTab()!==3)go(3);setTimeout(()=>{const h=k5heads().find(x=>x.textContent.trim().startsWith(b+' '));if(!h)return;const tb=$('nav.tabs'),off=()=>(tb?tb.getBoundingClientRect().height:0)+12;window.scrollTo({top:h.getBoundingClientRect().top+scrollY-off(),behavior:motionOn()?'smooth':'auto'});h.classList.add('k6flash');setTimeout(()=>h.classList.remove('k6flash'),1600);
+ /* kaydırma bitince sayfa düzeni kaydıysa başlığı yeniden hizala */
+ let y=-1,n=0;const t=setInterval(()=>{if(scrollY===y||++n>30){clearInterval(t);const d=h.getBoundingClientRect().top-off();if(Math.abs(d)>8)window.scrollTo({top:scrollY+d,behavior:'auto'});}y=scrollY;},120);},80);}
+/* başlat */
+if(!S)$('#noLogin').style.display='';setTimeout(syncProgress,1500);applyTheme();applyMotion();renderMini();renderQuiz();uyInit();vaInit();kkInit();window.QUIZ=QUIZ;window.MINI=MINI;flush();
+function k4enhance(){
+  $$('.readout').forEach(r=>{if(!r.hasAttribute('aria-live'))r.setAttribute('aria-live','polite');});
+  const fold=(box,label)=>{const d=document.createElement('details');d.className=box.className+' fold';const s=document.createElement('summary');s.innerHTML=label;d.appendChild(s);const t=box.querySelector(':scope>.t');if(t)t.remove();while(box.firstChild)d.appendChild(box.firstChild);box.replaceWith(d);};
+  $$('main .box').forEach(b=>{const t=b.querySelector(':scope>.t');if(!t)return;const x=t.textContent.trim();
+    if(/^Bu simülasyon neyi gösteriyor/.test(x))fold(b,'Bu simülasyon neyi gösteriyor? <span class="sub">Önce kendin dene, sonra aç</span>');
+    else if(/^Fen lisesi derinliği/.test(x))fold(b,t.innerHTML+' <span class="sub">İsteğe bağlı · aç</span>');});
+  const t2=$('#t2'),g=t2&&t2.querySelector('.grid2'),mq=$('#miniQuiz');
+  if(g&&mq&&t2.contains(mq)&&(g.compareDocumentPosition(mq)&Node.DOCUMENT_POSITION_FOLLOWING)){const h3=mq.previousElementSibling&&mq.previousElementSibling.tagName==='H3'?mq.previousElementSibling:null;
+    const tip=document.createElement('p');tip.className='lead';tip.style.fontSize='16px';tip.textContent='Önce notlara bakmadan cevaplamayı dene: hatırlamaya çalışmak, yeniden okumaktan daha kalıcıdır. Takılırsan aşağıdaki notları aç.';
+    if(h3)g.before(h3);g.before(tip);g.before(mq);const d=document.createElement('details');d.className='recall';d.innerHTML='<summary>Hatırlatma notları <span class="sub">Takılırsan aç</span></summary>';g.before(d);d.appendChild(g);}
+  const nav=$('nav.tabs');if(nav&&!$('#tabCnt')){const c=document.createElement('span');c.id='tabCnt';c.setAttribute('aria-hidden','true');nav.appendChild(c);}
+  const qr=$('#quizReset'),nb=qr&&qr.closest('.nextbtn');if(nb){const w=document.createElement('div');w.className='resetline';nb.after(w);w.appendChild(qr);qr.className='btn link';}}
+const k4LAST=state.last;k4enhance();k6init();k5init();k7init();k4themeFix();
+const k4hh=+(location.hash.replace('#b',''))||0,k4st0=k4hh>=1&&k4hh<=8?k4hh:((k4LAST&&k4LAST.t>=1&&k4LAST.t<=8)?k4LAST.t:1);go(k4st0);
+if(k4LAST&&k4LAST.t===k4st0&&(k4st0>1||k4LAST.y>400)){setTimeout(()=>{if(k4LAST.y>0)window.scrollTo(0,k4LAST.y);},80);k4toast('Kaldığın yerden devam: '+k4st0+'. '+TABS[k4st0-1]);}
+let k4lastSv=0;window.addEventListener('scroll',()=>{const n=Date.now();if(n-k4lastSv<800)return;k4lastSv=n;state.last={t:curTab(),y:Math.round(scrollY)};save();},{passive:true});
+document.addEventListener('keydown',e=>{if(e.target.matches('input,select,textarea'))return;const cur=+$('section.tab.active').id.slice(1);if(e.key==='ArrowRight'&&cur<8)go(cur+1);if(e.key==='ArrowLeft'&&cur>1)go(cur-1);});
+})();
+</script>
+</body>
+</html>
